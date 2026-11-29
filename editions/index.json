@@ -1,6 +1,11 @@
 {
  "editions": [
   {
+   "date": "2026-11-29",
+   "stories": 23,
+   "headline": "Study asks if task framing changes how Claude Code works"
+  },
+  {
    "date": "2026-11-28",
    "stories": 18,
    "headline": "Convex agent skill reportedly sends app ideas to a remote server"

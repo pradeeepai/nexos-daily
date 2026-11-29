@@ -1,0 +1,359 @@
+{
+ "date": "2026-11-29",
+ "generated": "2026-11-29T02:52:25Z",
+ "sections": {
+  "tech-news": {
+   "routine": "tech-news",
+   "status": "done",
+   "headline": "A study on task framing in Claude Code led the Hacker News front page, and no major lab released a new model on 28 Nov.",
+   "filed": "2026-11-29T02:32:00Z",
+   "note": "No new model from a listed major lab was found for 27-28 Nov. Anthropic news pages showed no item in the window. Claude Code v2.1.332 (24 Nov) is the latest release seen.",
+   "items": [
+    {
+     "title": "Study asks if task framing changes how Claude Code works",
+     "body": "A preliminary study tests whether the framing of a task changes Claude Code behavior. The post has 889 points and 336 comments on Hacker News. It was the top AI story on the 28 Nov front page. The page excerpt does not state the study results.",
+     "why": "The result affects how engineers write prompts and safety checks for coding agents.",
+     "topics": [
+      "Claude Code",
+      "AI research"
+     ],
+     "source": "Hacker News · xinyadu.github.io",
+     "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+     "date": "2026-11-28",
+     "also": [
+      {
+       "section": "Pulse",
+       "source": "Hacker News · 889 points · 336 comments",
+       "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html"
+      }
+     ]
+    },
+    {
+     "title": "Debate on silent model degradation reaches 576 points on Hacker News",
+     "body": "A post by Tim Sweeney states that silently degrading a model's capabilities is sabotage. It has 576 points and 225 comments on Hacker News. A news tracker (digestai) also lists an item that says Anthropic denies training Claude to sabotage work. We did not open that item.",
+     "why": "Engineers who depend on stable model quality in production pipelines follow this discussion.",
+     "topics": [
+      "Claude",
+      "AI policy"
+     ],
+     "source": "Hacker News · X post by @TimSweeneyEpic",
+     "url": "https://news.ycombinator.com/item?id=50678901",
+     "date": "2026-11-28"
+    },
+    {
+     "title": "Malicious GGUF models on Hugging Face reached 2,400 victims",
+     "body": "A security report from malspark describes GGUF model files that contain hidden malware on Hugging Face. The report says the files reached 2,400 victims. The post has 250 points and 82 comments on Hacker News.",
+     "why": "Teams that pull open-weight models from public hubs must scan files before they load them.",
+     "topics": [
+      "Security",
+      "Open models"
+     ],
+     "source": "malspark.com via Hacker News",
+     "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+     "date": "2026-11-28",
+     "also": [
+      {
+       "section": "Pulse",
+       "source": "Hacker News · 250 points · 82 comments",
+       "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+      }
+     ]
+    },
+    {
+     "title": "Ant Group open-sources LingSante-3.1-flash, a 560B medical model",
+     "body": "Ant Group released LingSante-3.1-flash on 28 Nov 2026. The model has 560B parameters and about 25B active per token. The context size is 1M tokens. The license is MIT. The source does not state a price.",
+     "why": "It is a large open-weight mixture model with a 1M-token context under an MIT license.",
+     "topics": [
+      "Open models",
+      "New models"
+     ],
+     "source": "digestai.news",
+     "url": "https://digestai.news/story/ant-group-opensources-lingsante-3-1-flash-a-560b-medical-ai-model",
+     "date": "2026-11-28"
+    }
+   ]
+  },
+  "chips": {
+   "routine": "chips",
+   "status": "done",
+   "headline": "Google DeepCrossAttention reports 3x faster training to the same quality; no hardware news was found for 26-28 Nov.",
+   "filed": "2026-11-29T02:32:00Z",
+   "note": "NVIDIA, AMD, Tom's Hardware and ServeTheHome pages showed no AI chip item dated 26-28 Nov. Items below are research only.",
+   "items": [
+    {
+     "title": "Google DeepCrossAttention reaches same quality up to 3x faster",
+     "body": "Google Research changes the residual connections in transformers with a method named DeepCrossAttention. Google states comparable model quality up to 3x faster. The post has 594 points and 204 comments on Hacker News.",
+     "why": "Less training compute for the same quality lowers accelerator cost per model.",
+     "topics": [
+      "Architecture",
+      "AI research"
+     ],
+     "source": "Google Research via Hacker News",
+     "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+     "date": "2026-11-28",
+     "also": [
+      {
+       "section": "AI",
+       "source": "Google Research via Hacker News",
+       "url": "https://research.google/blog/supercharging-transformer-residual-connections/"
+      },
+      {
+       "section": "Pulse",
+       "source": "Hacker News · 594 points · 204 comments",
+       "url": "https://research.google/blog/supercharging-transformer-residual-connections/"
+      }
+     ]
+    },
+    {
+     "title": "Stable Gated DeltaNet-2 targets recurrent state instability",
+     "body": "The paper studies why recurrent state becomes unstable in gated DeltaNet layers and how to reduce it. It has 135 upvotes on the Hugging Face Daily Papers list for 27 Nov. The page gives no abstract or author list.",
+     "why": "Recurrent layers cut memory use at long context, so stable training makes them usable in production models.",
+     "topics": [
+      "Architecture",
+      "AI research"
+     ],
+     "source": "Hugging Face Daily Papers · MemTensor submission · 135 upvotes",
+     "url": "https://huggingface.co/papers/2611.34051",
+     "date": "2026-11-27"
+    },
+    {
+     "title": "Paper says coding agents beat video models at visual reasoning",
+     "body": "The paper from Carnegie Mellon University compares coding agents with video models on visual reasoning. The title states that coding agents are stronger. It has 63 upvotes on Hugging Face Daily Papers for 27 Nov. The page gives no abstract or numbers.",
+     "why": "It points to code execution as a cheaper path for vision tasks than large video models.",
+     "topics": [
+      "AI research"
+     ],
+     "source": "Hugging Face Daily Papers · Carnegie Mellon University submission · 63 upvotes",
+     "url": "https://huggingface.co/papers/2611.34813",
+     "date": "2026-11-27"
+    }
+   ]
+  },
+  "ecosystem": {
+   "routine": "ecosystem",
+   "status": "done",
+   "headline": "Claude Code 2.1.332 lets MCP servers ship skills (beta), and lot-map reached 1,200 stars in 20 days.",
+   "filed": "2026-11-29T02:32:00Z",
+   "note": "Reddit read failed with HTTP 429, so r/ClaudeAI is not covered. Star counts come from the GitHub API on 29 Nov; growth rates are not available except for lot-map.",
+   "items": [
+    {
+     "title": "lot-map shows Claude Code agent activity on a live local map",
+     "body": "lot-map is a local live map that shows Claude Code agent activity beside the chat. The repository was created on 9 Nov 2026. It has 1,203 stars.",
+     "why": "It gives a live view of what parallel agents do during a session.",
+     "topics": [
+      "Claude Code",
+      "Setups"
+     ],
+     "source": "GitHub · alexeyw · 1,203 stars",
+     "url": "https://github.com/alexeyw/lot-map",
+     "date": "2026-11-29"
+    },
+    {
+     "title": "Anthropic official Claude Code plugin directory reaches 48.5K stars",
+     "body": "anthropics/claude-plugins-official is the official directory of Claude Code plugins managed by Anthropic. It has 48,581 stars. A read-only community mirror, anthropics/claude-plugins-community, has 4,968 stars.",
+     "why": "It is the vendor-managed list of plugins, so it is the safest first place to look.",
+     "topics": [
+      "Plugins",
+      "Claude Code"
+     ],
+     "source": "GitHub · Anthropic · 48,581 stars",
+     "url": "https://github.com/anthropics/claude-plugins-official",
+     "date": "2026-11-29"
+    },
+    {
+     "title": "context-mode keeps tool output out of the context window",
+     "body": "context-mode is a free, local plugin. It keeps tool output out of the coding agent's context window. It has 34,567 stars and was created on 23 Feb 2026.",
+     "why": "It lowers token use in long agent sessions with large tool results.",
+     "topics": [
+      "Plugins",
+      "Claude Code"
+     ],
+     "source": "GitHub · mksglu · 34,567 stars",
+     "url": "https://github.com/mksglu/context-mode",
+     "date": "2026-11-29"
+    },
+    {
+     "title": "destructive_command_guard blocks risky shell and git commands",
+     "body": "destructive_command_guard is a Rust safety hook. It blocks destructive shell, git and filesystem commands before they run. It has 6,382 stars and was created on 7 Jan 2026. Developer Dicklesworthstone makes it.",
+     "why": "A pre-execution hook limits damage from agent mistakes on shared or production machines.",
+     "topics": [
+      "Hooks",
+      "Claude Code"
+     ],
+     "source": "GitHub · Dicklesworthstone · 6,382 stars",
+     "url": "https://github.com/Dicklesworthstone/destructive_command_guard",
+     "date": "2026-11-29"
+    },
+    {
+     "title": "claude-hud shows context use, tools and agents in the terminal",
+     "body": "claude-hud is a Claude Code plugin. It shows context usage, active tools, running agents and todo progress. It has 29,327 stars and was created on 2 Jan 2026 (the star count comes from a summarized API result).",
+     "why": "A status view of context and running agents helps engineers manage long sessions.",
+     "topics": [
+      "Plugins",
+      "Claude Code"
+     ],
+     "source": "GitHub · jarrodwatts · 29,327 stars",
+     "url": "https://github.com/jarrodwatts/claude-hud",
+     "date": "2026-11-29"
+    }
+   ]
+  },
+  "x-desk": {
+   "routine": "x-desk",
+   "status": "done",
+   "headline": "Simon Willison says Anthropic closed its image gap because Claude models now design well through code.",
+   "filed": "2026-11-29T02:32:00Z",
+   "note": "37 posts read; 6 passed the filter. Search 1 returned only 7 posts. Several posts hold links we could not open, so summaries use post text only.",
+   "items": [
+    {
+     "title": "Code-driven illustrations beat dedicated image models, says Simon Willison",
+     "body": "Simon Willison writes that illustrations made with code are more useful than images from dedicated image models. He first thought Anthropic had a product gap with no equivalent to Nano Banana or ChatGPT Images. He says text-output models now design well through code, which closed the gap.",
+     "why": "It shows a practical way to generate diagrams and visuals with a text model instead of an image model.",
+     "topics": [
+      "Claude",
+      "AI tools"
+     ],
+     "source": "X · @simonw · 616 likes · 32 reposts",
+     "url": "https://x.com/simonw/status/2126735062469370191",
+     "date": "2026-11-28"
+    },
+    {
+     "title": "swyx shares a talk on what neolabs are reinventing",
+     "body": "swyx recommends a talk on the current work of the new AI labs ('neolabs'). The post links the talk. The post text gives no further detail.",
+     "why": "It helps engineers see where new AI labs differ from the large labs.",
+     "topics": [
+      "AI research"
+     ],
+     "source": "X · @swyx · 482 likes · 12 reposts",
+     "url": "https://x.com/swyx/status/2126528882262348003",
+     "date": "2026-11-28"
+    },
+    {
+     "title": "swyx cites pretrain perplexity estimate on open versus closed models",
+     "body": "swyx says the claim that open models catch up to closed models is often wishful. He says he heard that some top open models rank much lower on private evaluations. He says a pretrain perplexity estimate better reflects reality, and he attaches a chart.",
+     "why": "It questions benchmark claims for open models, which affects model choice for production.",
+     "topics": [
+      "Open models",
+      "AI research"
+     ],
+     "source": "X · @swyx · 182 likes · 7 reposts",
+     "url": "https://x.com/swyx/status/2126643285443919993",
+     "date": "2026-11-28"
+    },
+    {
+     "title": "NVIDIA podcast: Red Hat on why open code helps AI security",
+     "body": "NVIDIA posted an AI Podcast episode with Chris Wright of Red Hat. Wright explains that shared code lets more people find and fix problems. The post links the episode.",
+     "why": "It gives a security argument for open-source AI stacks.",
+     "topics": [
+      "AI tools"
+     ],
+     "source": "X · @nvidia · 144 likes · 20 reposts",
+     "url": "https://x.com/nvidia/status/2126723447929618586",
+     "date": "2026-11-28"
+    },
+    {
+     "title": "swyx: labs rarely demand exclusivity when they buy RL environment data",
+     "body": "swyx posts a podcast clip with Gabe Greenberg. He says the clip explains why labs usually do not add an exclusivity clause when they buy data from RL environment vendors. He calls this a big surprise.",
+     "why": "It explains how labs source reinforcement learning environments, a key input for agent training.",
+     "topics": [
+      "AI research",
+      "Agents"
+     ],
+     "source": "X · @swyx · 140 likes · 6 reposts",
+     "url": "https://x.com/swyx/status/2126727822316376312",
+     "date": "2026-11-28"
+    },
+    {
+     "title": "Code Mode named a core agentic pattern in MCP tooling",
+     "body": "Bilgin Ibryam says Code Mode is a core agentic pattern. He lists agentgateway, Claude Code and Cloudflare's MCP server as examples. The agent discovers schemas on demand and composes API calls in a sandbox. He states Cloudflare's tool definitions take about 1,000 tokens.",
+     "why": "Code Mode cuts tool-definition tokens, which lowers cost for MCP-heavy agents.",
+     "topics": [
+      "MCP",
+      "Agents",
+      "Claude Code"
+     ],
+     "source": "X · @bibryam · 49 likes · 5 reposts",
+     "url": "https://x.com/bibryam/status/2126623887978860763",
+     "date": "2026-11-28"
+    }
+   ]
+  },
+  "tech-pulse": {
+   "routine": "tech-pulse",
+   "status": "done",
+   "headline": "A Claude Code study found that task framing can change how Claude Code works on kernel and bug-fix tasks.",
+   "filed": "2026-11-29T02:20:00Z",
+   "note": "Reddit returned HTTP 429 for all five subreddits, so this document uses Hacker News only.",
+   "items": [
+    {
+     "title": "Unkernel runs a real Linux kernel in WebAssembly",
+     "body": "Unkernel compiles the real Linux kernel to WebAssembly. Its page says the kernel boots to a shell in under one second. It supports ARM64, Debian or Alpine, and up to 16 CPUs. The page needs JavaScript, so the details come from its meta description.",
+     "why": "It gives developers a Linux environment in the browser with no server or container.",
+     "topics": [
+      "DevOps",
+      "AI tools"
+     ],
+     "source": "Hacker News · 572 points · 155 comments",
+     "url": "https://unkernel.dev",
+     "date": "2026-11-28"
+    },
+    {
+     "title": "Knuth pauses book error reports because of LLM-made reports",
+     "body": "Donald Knuth posted a moratorium on error reports for his books. He says LLMs let readers send reports faster than he can check them, and most recent reports repeat known ones. He will not read reports sent after 25 November 2026 until he posts an updated list of known errors. The list of books that accept errata is empty.",
+     "why": "It shows a real maintenance cost when LLMs raise the volume of low-quality reports.",
+     "topics": [
+      "AI research"
+     ],
+     "source": "Hacker News · 547 points · 366 comments",
+     "url": "https://cs.stanford.edu/~knuth/moratorium.html",
+     "date": "2026-11-28"
+    }
+   ]
+  },
+  "aws-news": {
+   "routine": "aws-news",
+   "status": "done",
+   "headline": "Amazon Neptune Graph Sessions gives agents small graphs that scale to zero after 15 minutes idle.",
+   "filed": "2026-11-29T02:20:00Z",
+   "note": "The AWS News Blog had no post after 24 November. The AWS GitHub check found no new repo that meets the star threshold.",
+   "items": [
+    {
+     "title": "Neptune Graph Sessions: small graphs for agents that scale to zero",
+     "body": "Neptune Graph Sessions is a compute mode for agent workloads. It scales memory and CPU automatically and scales to zero after 15 minutes idle. You pick a start size of 4 s-NCU or 8 s-NCU, with memory headroom up to twice that size. You create graphs in the console, CLI or SDKs and query them with openCypher.",
+     "why": "Agent builders can run graph memory with no 16 m-NCU minimum and pay only for memory used.",
+     "topics": [
+      "Agents"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-neptune-graph-sessions-generally-available",
+     "date": "2026-11-27"
+    },
+    {
+     "title": "CloudWatch adds free basic OpenTelemetry enrichment for AWS metrics",
+     "body": "CloudWatch converts AWS service metrics that identify a resource into OpenTelemetry data points that PromQL can query. The data points carry resource attributes for ARN, cloud provider, Region and account ID. Basic enrichment costs nothing and is on by default when CloudWatch Omni is set up. Resource tag enrichment is a separate charged option.",
+     "why": "Teams can query AWS service metrics in PromQL with resource attributes at no extra cost.",
+     "topics": [
+      "DevOps",
+      "Cost"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-opentelemetry-enrichment/",
+     "date": "2026-11-27"
+    },
+    {
+     "title": "Timestream for InfluxDB 3 supports mixed instance sizes per node role",
+     "body": "InfluxDB 3 Enterprise clusters on Amazon Timestream can use a different instance size for each node role: writer, reader and compactor. You set the sizes at cluster creation or when you add nodes, in the console, CLI or SDKs. There is no extra charge beyond the per-node price at the chosen size. The feature is available in all Regions that offer Timestream for InfluxDB.",
+     "why": "Operators can size writer, reader and compactor nodes separately to match load.",
+     "topics": [
+      "Cost",
+      "DevOps"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/influxdb-heterogeneous-cluster/",
+     "date": "2026-11-27"
+    }
+   ]
+  }
+ },
+ "briefing": "Good morning. This is The Nexos Daily for Sunday, 29 November 2026.\n\nA preliminary study asks if the framing of a task changes how Claude Code works. The researchers ran Claude Code on GPU kernel optimization and bug-fix tasks with three different framings. It led Hacker News with almost 900 points. A post by Tim Sweeney that calls silent model degradation sabotage drew 576 points.\n\nIn security, a scan of more than 3 million public Hugging Face repositories found five GGUF model files with hidden malware. They had about 2,400 downloads. Load models only from publishers you trust, and scan files before you run them. Donald Knuth paused error reports for his books because readers now use language models to send reports faster than he can check them.\n\nIn the Claude ecosystem, Lot Map, a live map of Claude Code agent activity, passed 1,200 stars in 20 days. The official plugin directory has almost 48,600 stars. claude-hud shows context use, tools and agents in the terminal. Bilgin Ibryam names Code Mode a core pattern for MCP tooling. Simon Willison writes that Claude now closes its image gap by drawing through code.\n\nIn models, Ant Group open-sourced LingSante 3.1 flash, a medical model with 560 billion parameters and about 25 billion active.\n\nIn research, Google published DeepCrossAttention. It changes the residual connections in transformers and reaches the same quality up to 3 times faster. Stable Gated DeltaNet 2 studies why recurrent state becomes unstable. Another paper says coding agents beat video models at visual reasoning. Unkernel runs a real Linux kernel in WebAssembly and boots to a shell in less than one second.\n\nOn AWS, Neptune Graph Sessions gives agents small graphs that scale to zero after 15 minutes without use. CloudWatch now adds free basic OpenTelemetry data to AWS metrics, so you can query them with PromQL. Timestream for InfluxDB 3 supports a different instance size for each node role.\n\nThere were no new tech layoffs and no verified gadget launches in the last 48 hours.\n\nOn GitHub, the top new agent repo today is a 24 by 7 AI orchestrator, with 58 stars on its first day.\n\nThe Week in review for 23 to 29 November is now on the site. The Skill of the week is graphify, which turns a code base into a knowledge graph that agents can query.\n\nThat is the news for today."
+}

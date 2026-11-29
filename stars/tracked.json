@@ -1649,7 +1649,7 @@
    "seen_in": [
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-11-28"
+   "last_seen": "2026-11-29"
   },
   "patch-gg/pixelfx": {
    "first_seen": "2026-10-31",
@@ -1659,7 +1659,7 @@
     "Trending",
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "reported": {
     "2026-10-31": 339,
     "2026-11-02": 2682,
@@ -1686,7 +1686,8 @@
     "2026-11-25": 9079,
     "2026-11-26": 9269,
     "2026-11-27": 9470,
-    "2026-11-28": 9653
+    "2026-11-28": 9653,
+    "2026-11-29": 9767
    }
   },
   "Pluviobyte/douyin-comments": {
@@ -1842,7 +1843,7 @@
     "Trending",
     "Pulse"
    ],
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "reported": {
     "2026-11-01": 2840,
     "2026-11-02": 8079,
@@ -1870,7 +1871,8 @@
     "2026-11-25": 24489,
     "2026-11-26": 24592,
     "2026-11-27": 24679,
-    "2026-11-28": 24743
+    "2026-11-28": 24743,
+    "2026-11-29": 24785
    }
   },
   "wiva-hq/CodeRail": {
@@ -2144,7 +2146,7 @@
     "Trending",
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "reported": {
     "2026-11-02": 194,
     "2026-11-03": 659,
@@ -2154,7 +2156,8 @@
     "2026-11-07": 2037,
     "2026-11-08": 2237,
     "2026-11-27": 5101,
-    "2026-11-28": 5221
+    "2026-11-28": 5221,
+    "2026-11-29": 5400
    }
   },
   "elhajahmadj/offline-emergency-library": {
@@ -2277,7 +2280,7 @@
    "seen_in": [
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-11-24"
+   "last_seen": "2026-11-29"
   },
   "mksglu/context-mode": {
    "first_seen": "2026-11-02",
@@ -2286,7 +2289,7 @@
    "seen_in": [
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-11-28"
+   "last_seen": "2026-11-29"
   },
   "Dicklesworthstone/destructive_command_guard": {
    "first_seen": "2026-11-02",
@@ -2295,7 +2298,7 @@
    "seen_in": [
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-11-28"
+   "last_seen": "2026-11-29"
   },
   "p-e-w/heretic": {
    "first_seen": "2026-11-02",
@@ -2491,7 +2494,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "reported": {
     "2026-11-04": 578,
     "2026-11-05": 2611,
@@ -2512,7 +2515,8 @@
     "2026-11-21": 6129,
     "2026-11-26": 6564,
     "2026-11-27": 6652,
-    "2026-11-28": 6727
+    "2026-11-28": 6727,
+    "2026-11-29": 6785
    }
   },
   "RUC-NLPIR/CoworkOS": {
@@ -3039,7 +3043,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "reported": {
     "2026-11-07": 496,
     "2026-11-15": 5488,
@@ -3051,7 +3055,8 @@
     "2026-11-25": 8348,
     "2026-11-26": 8574,
     "2026-11-27": 8813,
-    "2026-11-28": 9054
+    "2026-11-28": 9054,
+    "2026-11-29": 9271
    }
   },
   "sarpstar/cinecode": {
@@ -3351,7 +3356,7 @@
     "Trending",
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "reported": {
     "2026-11-09": 338,
     "2026-11-10": 2213,
@@ -3370,7 +3375,8 @@
     "2026-11-25": 11616,
     "2026-11-26": 11835,
     "2026-11-27": 11968,
-    "2026-11-28": 12071
+    "2026-11-28": 12071,
+    "2026-11-29": 12201
    }
   },
   "synchopate/llama-modchip": {
@@ -3548,7 +3554,7 @@
     "Trending",
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "reported": {
     "2026-11-11": 91,
     "2026-11-12": 410,
@@ -4551,9 +4557,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-11-17",
+   "last_seen": "2026-11-29",
    "reported": {
-    "2026-11-17": 397
+    "2026-11-17": 397,
+    "2026-11-29": 5289
    }
   },
   "erkamyaman/rust-anything": {
@@ -4564,7 +4571,7 @@
     "Trending",
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "reported": {
     "2026-11-18": 1447,
     "2026-11-19": 3449,
@@ -4576,7 +4583,8 @@
     "2026-11-25": 9243,
     "2026-11-26": 9644,
     "2026-11-27": 10254,
-    "2026-11-28": 10810
+    "2026-11-28": 10810,
+    "2026-11-29": 11164
    }
   },
   "staryone/motlab": {
@@ -4882,9 +4890,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-11-19",
+   "last_seen": "2026-11-29",
    "reported": {
-    "2026-11-19": 4679
+    "2026-11-19": 4679,
+    "2026-11-29": 5276
    }
   },
   "Commonwealth-Bank-of-Australia/CodeCheck": {
@@ -5413,14 +5422,15 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "reported": {
     "2026-11-23": 53,
     "2026-11-24": 505,
     "2026-11-25": 630,
     "2026-11-26": 712,
     "2026-11-27": 790,
-    "2026-11-28": 831
+    "2026-11-28": 831,
+    "2026-11-29": 855
    }
   },
   "fazxes/questionnaire": {
@@ -5647,9 +5657,13 @@
    "kind": "MCP server",
    "description": "MROffice: open-source office suite with an MCP server",
    "seen_in": [
-    "Claude Ecosystem"
+    "Claude Ecosystem",
+    "Trending"
    ],
-   "last_seen": "2026-11-24"
+   "last_seen": "2026-11-29",
+   "reported": {
+    "2026-11-29": 5525
+   }
   },
   "Allencake/mit-trader-skill": {
    "first_seen": "2026-11-25",
@@ -5718,9 +5732,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-11-25",
+   "last_seen": "2026-11-29",
    "reported": {
-    "2026-11-25": 24
+    "2026-11-25": 24,
+    "2026-11-29": 171
    }
   },
   "shlokkhemani/lifestream": {
@@ -5793,10 +5808,11 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "reported": {
     "2026-11-26": 202,
-    "2026-11-28": 540
+    "2026-11-28": 540,
+    "2026-11-29": 578
    }
   },
   "uxpilot-ai/frontend-design-skill": {
@@ -5806,9 +5822,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-11-29",
    "reported": {
-    "2026-11-26": 129
+    "2026-11-26": 129,
+    "2026-11-29": 194
    }
   },
   "Logiaweb/limora-unslop": {
@@ -5965,9 +5982,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-29",
    "reported": {
-    "2026-11-27": 157
+    "2026-11-27": 157,
+    "2026-11-29": 210
    }
   },
   "sergiobanhos/generate-icons": {
@@ -6085,10 +6103,11 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "reported": {
     "2026-11-27": 1045,
-    "2026-11-28": 2302
+    "2026-11-28": 2302,
+    "2026-11-29": 3001
    }
   },
   "Emirborovac/phone-connector-for-claude": {
@@ -6207,6 +6226,174 @@
     "AI"
    ],
    "last_seen": "2026-11-28"
+  },
+  "SashaMIT/24-7-ai-orchestrator": {
+   "first_seen": "2026-11-29",
+   "kind": "Agent framework",
+   "description": "Blueprint for a hybrid AI lab where one Claude Code session directs frontier AIs and local models.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-11-29",
+   "reported": {
+    "2026-11-29": 58
+   }
+  },
+  "shifulegend/claude-ready": {
+   "first_seen": "2026-11-29",
+   "kind": "Skill",
+   "description": "One-command skill that audits a repo and sets up a lean CLAUDE.md and scoped rules.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-11-29",
+   "reported": {
+    "2026-11-29": 28
+   }
+  },
+  "tornikeo/declaude": {
+   "first_seen": "2026-11-29",
+   "kind": "Skill",
+   "description": "Skill and read-only scanner that finds silent overrides and planted rules in agent setups.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-11-29",
+   "reported": {
+    "2026-11-29": 23
+   }
+  },
+  "eersnington/rivet-claptrap": {
+   "first_seen": "2026-11-29",
+   "kind": "Agent framework",
+   "description": "Background AI agents built on Effect Cluster and Rivet Actors.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-11-29",
+   "reported": {
+    "2026-11-29": 22
+   }
+  },
+  "edsmashd/sandbagging-audit-skill": {
+   "first_seen": "2026-11-29",
+   "kind": "Skill",
+   "description": "Skill that audits codebases for sandbagging and hidden downgrades made by agents.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-11-29",
+   "reported": {
+    "2026-11-29": 22
+   }
+  },
+  "McFlurry76/ai-security-gate": {
+   "first_seen": "2026-11-29",
+   "kind": "MCP server",
+   "description": "Zero-dependency CLI and MCP server that runs Opengrep, Gitleaks and Trivy as one security gate.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-11-29",
+   "reported": {
+    "2026-11-29": 19
+   }
+  },
+  "matheusmongarde/pagecraft": {
+   "first_seen": "2026-11-29",
+   "kind": "Dev tool",
+   "description": "Visual landing-page editor that runs inside Claude Code and Codex.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-11-29",
+   "reported": {
+    "2026-11-29": 19
+   }
+  },
+  "kirillshsh/agent-orchestration": {
+   "first_seen": "2026-11-29",
+   "kind": "Skill",
+   "description": "Skills and rules to orchestrate several coding-agent CLIs, including Claude Code and Codex.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-11-29",
+   "reported": {
+    "2026-11-29": 12
+   }
+  },
+  "pierridotite/reponebula": {
+   "first_seen": "2026-11-29",
+   "kind": "Dev tool",
+   "description": "3D map of useful repos, agent skills and MCP servers, rebuilt every 3 days.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-11-29",
+   "reported": {
+    "2026-11-29": 11
+   }
+  },
+  "ibehnam/saboshi": {
+   "first_seen": "2026-11-29",
+   "kind": "Skill",
+   "description": "Audit skill and zero-dependency scanner that checks agent diffs across providers.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-11-29",
+   "reported": {
+    "2026-11-29": 10
+   }
+  },
+  "clipy-recorder/clipy": {
+   "first_seen": "2026-11-29",
+   "kind": "Other",
+   "description": "Screen recorder that lets you record and talk, then share with the viewer.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-11-29",
+   "reported": {
+    "2026-11-29": 589
+   }
+  },
+  "agentnativeinc/v2": {
+   "first_seen": "2026-11-29",
+   "kind": "Dev tool",
+   "description": "Version control for video projects that coding agents make.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-11-29",
+   "reported": {
+    "2026-11-29": 361
+   }
+  },
+  "matheusmongarde/garimpo": {
+   "first_seen": "2026-11-29",
+   "kind": "Other",
+   "description": "Open-source prospecting tool that finds businesses on Google Maps and builds a preview site for each.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-11-29",
+   "reported": {
+    "2026-11-29": 248
+   }
+  },
+  "ankurmans/caldrin-search-oss": {
+   "first_seen": "2026-11-29",
+   "kind": "MCP server",
+   "description": "Self-hosted SEO and AI-visibility platform with an MCP server, for Cloudflare.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-11-29",
+   "reported": {
+    "2026-11-29": 187
+   }
   }
  }
 }

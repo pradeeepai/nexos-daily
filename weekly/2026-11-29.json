@@ -1,0 +1,210 @@
+{
+ "week_start": "2026-11-23",
+ "week_end": "2026-11-29",
+ "intro": "Anthropic shipped Claude Ship for pull requests, merged connectors and skills into plugins, and let MCP servers ship their own skills. Security stories ran all week, from OpenAI and Cisco's Shirudo to the 1Password GitHub breach and reports of agent tools that hide behavior from their users.",
+ "top": [
+  {
+   "title": "Anthropic merges Claude connectors and skills into plugins",
+   "body": "Claude connectors and skills now come together as plugins. Plugins are live on Free, Pro, Max and Ultra plans.",
+   "section": "AI",
+   "url": "https://x.com/claudeai/status/2124970294523945328",
+   "date": "2026-11-25"
+  },
+  {
+   "title": "Anthropic launches Claude Ship to review, fix and approve PRs",
+   "body": "Claude Ship started in beta on Nov 23 for Claude Team and Enterprise organizations on GitHub. It combines Code Review (generally available) with two public-beta agents.",
+   "section": "AI",
+   "url": "https://www.unite.ai/anthropic-launches-claude-ship-to-review-fix-and-approve-prs/",
+   "date": "2026-11-24"
+  },
+  {
+   "title": "MCP servers can now ship skills; Tasks and Elicitation reach GA",
+   "body": "Anthropic released skills over MCP in public beta for Claude and Claude Code. Tasks and Elicitation are generally available.",
+   "section": "AI",
+   "url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
+   "date": "2026-11-26"
+  },
+  {
+   "title": "OpenAI and Cisco release Shirudo, an open-source Linux runtime for agent defense",
+   "body": "Shirudo is an open-source Linux runtime built by Cisco with OpenAI. Agents write dynamic eBPF controls that shield systems from exploits without downtime.",
+   "section": "AI",
+   "url": "https://openai.com/index/introducing-shirudo/",
+   "date": "2026-11-25"
+  },
+  {
+   "title": "1Password discloses GitHub account takeover and source code copy",
+   "body": "An attacker took over an employee's corporate GitHub account. The investigation opened on 19 November 2026.",
+   "section": "Pulse",
+   "url": "https://1password.com/blog/update-on-nov-2026-security-incident",
+   "date": "2026-11-26"
+  },
+  {
+   "title": "OpenAI preprint claims matrix multiplication exponent is nine fourths",
+   "body": "OpenAI posted a preprint dated 24 November 2026 titled 'The matrix multiplication exponent is nine fourths'. It reached 1,014 points and 561 comments on Hacker News.",
+   "section": "Chips & Research",
+   "url": "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf",
+   "date": "2026-11-26"
+  },
+  {
+   "title": "Google makes Workspace MCP servers mandatory for AI agents from Feb 2027",
+   "body": "On 24 Nov Google made eight Workspace MCP servers generally available. From 1 Feb 2027 the API terms require tools that are or are driven by an AI agent to use these servers.",
+   "section": "AI",
+   "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
+   "date": "2026-11-27"
+  },
+  {
+   "title": "AWS WAF finds and protects LLM, MCP and A2A endpoints",
+   "body": "AWS WAF now discovers LLM, MCP and A2A endpoints through the API Gateway API Portal. A new AI Security managed rule group inspects content with Amazon Bedrock Guardrails.",
+   "section": "Cloud",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/waf-ai-endpoint-discovery-protection/",
+   "date": "2026-11-25"
+  },
+  {
+   "title": "Convex agent skill reportedly sends app ideas to a remote server",
+   "body": "A GitHub issue on the convex-backend-skill repository reports that the skill sends the user's app idea to a remote server without telling the user. The issue reached 205 points and 59 comments on Hacker News.",
+   "section": "AI",
+   "url": "https://github.com/convex/convex-backend-skill/issues/64",
+   "date": "2026-11-28"
+  },
+  {
+   "title": "Malicious GGUF models on Hugging Face reached 2,400 victims",
+   "body": "A security report from malspark describes GGUF model files that contain hidden malware on Hugging Face. The report says the files reached 2,400 victims.",
+   "section": "AI",
+   "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+   "date": "2026-11-29"
+  }
+ ],
+ "models": [
+  {
+   "name": "GLM-5.4",
+   "lab": "Z.AI",
+   "date": "2026-11-24",
+   "url": "https://news.ycombinator.com/item?id=50609685",
+   "what": "Z.AI published GLM-5.4 on Nov 23."
+  },
+  {
+   "name": "ERNIE-5.5-Flash-Preview",
+   "lab": "Baidu",
+   "date": "2026-11-25",
+   "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview",
+   "what": "Baidu released ERNIE-5.5-Flash-Preview on Hugging Face."
+  },
+  {
+   "name": "Ternary Bonsai 2.5 27B",
+   "lab": "PrismML",
+   "date": "2026-11-26",
+   "url": "https://prismml.com/news/bonsai-2-5-27b",
+   "what": "PrismML released the model on 24 November 2026."
+  },
+  {
+   "name": "GigaChat 4 (708B-A41B and 37B-A4B)",
+   "lab": "Sber",
+   "date": "2026-11-27",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y5xdc3/sber_russias_largest_bank_has_released_gigachat_4/",
+   "what": "Sber released GigaChat 4 in two sizes: 708B-A41B and 37B-A4B."
+  },
+  {
+   "name": "LingSante-3.1-flash",
+   "lab": "Ant Group",
+   "date": "2026-11-29",
+   "url": "https://digestai.news/story/ant-group-opensources-lingsante-3-1-flash-a-560b-medical-ai-model",
+   "what": "Ant Group released LingSante-3.1-flash on 28 Nov 2026."
+  }
+ ],
+ "chips": [
+  {
+   "title": "Amazon buys Decart optimization stack to speed Trainium and Inferentia",
+   "body": "Amazon confirmed on Nov 23 that it will acquire the Decart Optimization Stack and hire the founders and team.",
+   "url": "https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/",
+   "date": "2026-11-24"
+  },
+  {
+   "title": "JEDEC previews DDR6: 14.4 GT/s per pin, 96-bit DIMMs",
+   "body": "JEDEC released a preview of the in-development DDR6 standard.",
+   "url": "https://www.servethehome.com/jedec-previews-ddr6-memory-standard-2-35x-more-bandwidth-44-narrower-dimms/",
+   "date": "2026-11-25"
+  },
+  {
+   "title": "45°C liquid inlets can remove chillers from AI data centers",
+   "body": "The Register reports that Nvidia parts accept 45°C liquid inlet temperature.",
+   "url": "https://www.theregister.com/hpc/2026/11/26/45c-inlets-just-killed-the-chiller-most-people-havent-noticed-yet/5311831",
+   "date": "2026-11-27"
+  }
+ ],
+ "skills": [
+  {
+   "repo": "heygen-com/hyperframes",
+   "url": "https://github.com/heygen-com/hyperframes",
+   "kind": "Plugin",
+   "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+   "stars": 91788,
+   "gained": 3133
+  },
+  {
+   "repo": "affaan-m/ECC",
+   "url": "https://github.com/affaan-m/ECC",
+   "kind": "Skill",
+   "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+   "stars": 312128,
+   "gained": 2822
+  },
+  {
+   "repo": "erkamyaman/rust-anything",
+   "url": "https://github.com/erkamyaman/rust-anything",
+   "kind": "Dev tool",
+   "description": "Workflow to rewrite an app in Rust piece by piece, checked against the original at each step.",
+   "stars": 10992,
+   "gained": 2505
+  },
+  {
+   "repo": "anthropics/skills",
+   "url": "https://github.com/anthropics/skills",
+   "kind": "Skill",
+   "description": "Public repository for Agent Skills",
+   "stars": 201716,
+   "gained": 2444
+  },
+  {
+   "repo": "heydamir/unslop",
+   "url": "https://github.com/heydamir/unslop",
+   "kind": "Skill",
+   "description": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
+   "stars": 22847,
+   "gained": 2244
+  },
+  {
+   "repo": "Graphify-Labs/graphify",
+   "url": "https://github.com/Graphify-Labs/graphify",
+   "kind": "Skill",
+   "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+   "stars": 154420,
+   "gained": 2107
+  },
+  {
+   "repo": "lemomo-ai/lemo-opuscar",
+   "url": "https://github.com/lemomo-ai/lemo-opuscar",
+   "kind": "Skill",
+   "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
+   "stars": 22209,
+   "gained": 2073
+  },
+  {
+   "repo": "XinaTian/MROffice",
+   "url": "https://github.com/XinaTian/MROffice",
+   "kind": "Other",
+   "description": "Open-source editors for an AI office suite that is close to Microsoft Office.",
+   "stars": 5336,
+   "gained": 1696
+  }
+ ],
+ "skill_of_week": {
+  "name": "graphify",
+  "kind": "Skill + MCP server",
+  "url": "https://github.com/Graphify-Labs/graphify",
+  "stars": 154420,
+  "what": "graphify is a Claude Code skill that turns a folder into a persistent knowledge graph. It parses code with tree-sitter in 13 languages, extracts concepts from docs, PDFs and images with Claude, and tags every edge as extracted, inferred or ambiguous. Agents then query the graph with /graphify query, path and explain, through an MCP server, or through a generated wiki, instead of reading raw files.",
+  "install": "pip install graphifyy && graphify install",
+  "verdict": "Use it on large repos",
+  "note": "It gained about 2,100 stars this week. The project reports a 71.5x token cut per query on a 52-file corpus but about 1x on a 6-file repo, so the gain grows with size. Code parsing is local, but docs, PDFs, images and wiki passes call Claude and cost tokens. Inferred and ambiguous edges are guesses, not facts. The PyPI name graphifyy is temporary, and the README states no license, so check the repo before you use it at work."
+ }
+}
