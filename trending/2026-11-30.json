@@ -1,0 +1,339 @@
+{
+ "date": "2026-11-30",
+ "generated": "2026-11-30T02:51:32Z",
+ "headline": "nexu-io/opengame, a game-building agent for coding agents, leads the past week with 3,630 stars (GitHub trending pages were stale, so lists use GitHub search by total stars of new repos).",
+ "periods": {
+  "daily": {
+   "topics": [
+    "Account managers",
+    "Agent skills",
+    "Agent sandboxes",
+    "Agent safety SDKs"
+   ],
+   "repos": [
+    {
+     "repo": "zoefix/claude-manager",
+     "url": "https://github.com/zoefix/claude-manager",
+     "description": "Lets one computer run many Claude accounts, each in its own sandbox.",
+     "kind": "Dev tool",
+     "language": "Rust",
+     "stars": 65,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "fierceauditorgrasp/claude-account-switcher",
+     "url": "https://github.com/fierceauditorgrasp/claude-account-switcher",
+     "description": "Switches between separate profiles for Claude Desktop and Claude Code on Windows and macOS.",
+     "kind": "Dev tool",
+     "language": "PowerShell",
+     "stars": 31,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "johunsang/kimchidot",
+     "url": "https://github.com/johunsang/kimchidot",
+     "description": "Android AI assistant that does tasks such as booking, shopping and calls, with a choice of AI models including Claude.",
+     "kind": "Other",
+     "language": "Kotlin",
+     "stars": 20,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "francosae/maneki-vfx",
+     "url": "https://github.com/francosae/maneki-vfx",
+     "description": "Godot 4 addon and agent skill that compiles JSON game effects into GLSL.",
+     "kind": "Skill",
+     "language": "GDScript",
+     "stars": 19,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "SlightlyOffSync/chicken-scratch",
+     "url": "https://github.com/SlightlyOffSync/chicken-scratch",
+     "description": "Sketchbook where you circle part of a drawing and ask an agent to change it.",
+     "kind": "Other",
+     "language": "TypeScript",
+     "stars": 18,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "feng082/fengge-cad-su",
+     "url": "https://github.com/feng082/fengge-cad-su",
+     "description": "Agent skill that automates CAD and SketchUp work with Codex, with MCP sources and checks.",
+     "kind": "Skill",
+     "language": null,
+     "stars": 15,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "whitecircle/whitecircle-python",
+     "url": "https://github.com/whitecircle/whitecircle-python",
+     "description": "Official Python SDK to check messages, tool calls and agent steps against safety policies.",
+     "kind": "AI infra",
+     "language": "Python",
+     "stars": 15,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "AlexjComeau/marmalade",
+     "url": "https://github.com/AlexjComeau/marmalade",
+     "description": "Open source tool that shows which brands AI answer engines mention.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 13,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "sh2001sh/kuroko",
+     "url": "https://github.com/sh2001sh/kuroko",
+     "description": "Local middleware for coding agents that handles identity, permissions and isolated browsers.",
+     "kind": "AI infra",
+     "language": "TypeScript",
+     "stars": 11,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "JustVugg/bunshin",
+     "url": "https://github.com/JustVugg/bunshin",
+     "description": "Gives AI agents Linux desktops on a microVM engine that starts a new desktop in milliseconds.",
+     "kind": "AI infra",
+     "language": "HTML",
+     "stars": 11,
+     "gained": null,
+     "source": "GitHub search"
+    }
+   ]
+  },
+  "weekly": {
+   "topics": [
+    "Agent skills",
+    "MCP servers",
+    "Game agents",
+    "Coding-agent tools",
+    "Trading agents"
+   ],
+   "repos": [
+    {
+     "repo": "nexu-io/opengame",
+     "url": "https://github.com/nexu-io/opengame",
+     "description": "Game-building agent that turns coding agents into a game engine, with many games to remix.",
+     "kind": "Coding agent",
+     "language": "TypeScript",
+     "stars": 3630,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "sol1560/Captae",
+     "url": "https://github.com/sol1560/Captae",
+     "description": "Local media downloader and library with a browser extension and an MCP server.",
+     "kind": "MCP server",
+     "language": "Rust",
+     "stars": 1214,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "Moh4696/inkworks-skill",
+     "url": "https://github.com/Moh4696/inkworks-skill",
+     "description": "Agent skill that makes interactive 3D pages explaining how things work.",
+     "kind": "Skill",
+     "language": "JavaScript",
+     "stars": 650,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "agentnativeinc/v2",
+     "url": "https://github.com/agentnativeinc/v2",
+     "description": "Version control for video projects made with coding agents.",
+     "kind": "Dev tool",
+     "language": "Go",
+     "stars": 491,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "EL4CTEO/shrink-anything",
+     "url": "https://github.com/EL4CTEO/shrink-anything",
+     "description": "Removes dead code, files and dependencies while the tests still pass.",
+     "kind": "Dev tool",
+     "language": "Rust",
+     "stars": 448,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "51bodila/Gemini-TradingAgents",
+     "url": "https://github.com/51bodila/Gemini-TradingAgents",
+     "description": "Multi-agent trading research system built on Gemini.",
+     "kind": "Agent framework",
+     "language": "Python",
+     "stars": 333,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+     "url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+     "description": "Research code that feeds organoid neural recordings into reinforcement learning for LLM agents.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 302,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "matheusmongarde/garimpo",
+     "url": "https://github.com/matheusmongarde/garimpo",
+     "description": "Open source tool that finds local businesses on Google Maps and builds preview sites for them.",
+     "kind": "Other",
+     "language": "TypeScript",
+     "stars": 275,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "scrolltide/ai-studio-skill",
+     "url": "https://github.com/scrolltide/ai-studio-skill",
+     "description": "Free Claude skill for websites with scroll-driven animation.",
+     "kind": "Skill",
+     "language": "JavaScript",
+     "stars": 268,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "ankurmans/caldrin-search-oss",
+     "url": "https://github.com/ankurmans/caldrin-search-oss",
+     "description": "Self-hosted SEO and AI-visibility platform with an MCP server.",
+     "kind": "MCP server",
+     "language": "TypeScript",
+     "stars": 235,
+     "gained": null,
+     "source": "GitHub search"
+    }
+   ]
+  },
+  "monthly": {
+   "topics": [
+    "Agent skills",
+    "Personal agents",
+    "Claude sandboxes",
+    "Rust rewrites with agents",
+    "Autonomous agents"
+   ],
+   "repos": [
+    {
+     "repo": "deepseek-ai/dsh-superagent-prototype",
+     "url": "https://github.com/deepseek-ai/dsh-superagent-prototype",
+     "description": "Prototype of a more autonomous agent system.",
+     "kind": "Agent framework",
+     "language": "TypeScript",
+     "stars": 24828,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "janestreet/agent_skills",
+     "url": "https://github.com/janestreet/agent_skills",
+     "description": "Collection of agent skills.",
+     "kind": "Skill",
+     "language": null,
+     "stars": 12303,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "erkamyaman/rust-anything",
+     "url": "https://github.com/erkamyaman/rust-anything",
+     "description": "Agent workflow that rewrites an app in Rust piece by piece and checks each step against the original.",
+     "kind": "Skill",
+     "language": "Rust",
+     "stars": 11598,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "Lee-xeo/Claude-Cage",
+     "url": "https://github.com/Lee-xeo/Claude-Cage",
+     "description": "Light virtual machine for Claude that blocks network leaks and supports many accounts.",
+     "kind": "AI infra",
+     "language": "Go",
+     "stars": 9431,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "KKKKhazix/agent-autoloop",
+     "url": "https://github.com/KKKKhazix/agent-autoloop",
+     "description": "Lets command-line agents pick up and follow tasks in the background, asking you only when unsure.",
+     "kind": "Coding agent",
+     "language": "TypeScript",
+     "stars": 6846,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "XinaTian/MROffice",
+     "url": "https://github.com/XinaTian/MROffice",
+     "description": "Open source AI office suite with document and spreadsheet editors.",
+     "kind": "Other",
+     "language": "TypeScript",
+     "stars": 5855,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "mromidev/claude-animated-shorts",
+     "url": "https://github.com/mromidev/claude-animated-shorts",
+     "description": "Free Claude skill that makes animated story shorts with three.js and Remotion.",
+     "kind": "Skill",
+     "language": "TypeScript",
+     "stars": 5599,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "simplexai-labs/linger",
+     "url": "https://github.com/simplexai-labs/linger",
+     "description": "Open source personal agent that runs fully on your own PC.",
+     "kind": "Coding agent",
+     "language": "TypeScript",
+     "stars": 5440,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "expo/exact",
+     "url": "https://github.com/expo/exact",
+     "description": "Agent-native, Rust-based way to build apps for web, mobile and desktop.",
+     "kind": "Dev tool",
+     "language": "Rust",
+     "stars": 5342,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "EL4CTEO/fast-anything",
+     "url": "https://github.com/EL4CTEO/fast-anything",
+     "description": "Profiles your app and ports only the slow hot functions to Rust with a coding agent.",
+     "kind": "Skill",
+     "language": "Rust",
+     "stars": 4930,
+     "gained": null,
+     "source": "GitHub search"
+    }
+   ]
+  }
+ }
+}

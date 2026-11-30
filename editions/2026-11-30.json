@@ -1,0 +1,214 @@
+{
+ "date": "2026-11-30",
+ "generated": "2026-11-30T02:51:32Z",
+ "sections": {
+  "tech-news": {
+   "routine": "tech-news",
+   "status": "done",
+   "headline": "Antigravity CLI bug raises Gemini quota use 4x",
+   "filed": "2026-11-30T02:18:30Z",
+   "note": "No new model launch from a major lab and no new Anthropic post were found for 2026-11-29. Items below are the newest verified ones.",
+   "items": [
+    {
+     "title": "Antigravity CLI bug raises Gemini quota use 4x",
+     "body": "A user reports that antigravity-cli 1.5.17 uses 4.00x more Gemini quota per token than 1.5.16 when you run agy acp with --agent. The default agent shows no change. A second user says a 5-hour limit ended in 45 minutes. The issue is open. It had 532 points on Hacker News on 2026-11-29.",
+     "why": "Quota drain changes the real cost of Gemini agents in CI and daily coding work.",
+     "topics": [
+      "Gemini",
+      "AI tools"
+     ],
+     "source": "GitHub issue · Hacker News",
+     "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+     "date": "2026-11-26",
+     "also": [
+      {
+       "section": "Pulse",
+       "source": "Hacker News · 532 points · 272 comments",
+       "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890"
+      }
+     ]
+    },
+    {
+     "title": "Authors say NVIDIA seeded pirated books and shared them",
+     "body": "Authors filed a second amended complaint against NVIDIA in N.D. California. They allege NVIDIA downloaded books from Anna's Archive and LibGen and seeded pieces. They also allege it shared 250 million extracted pages with partners including Adobe. NVIDIA must respond in December. These are allegations only.",
+     "why": "The case may affect which training data vendors can supply to AI teams.",
+     "topics": [
+      "AI policy"
+     ],
+     "source": "TorrentFreak",
+     "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+     "date": "2026-11-29"
+    },
+    {
+     "title": "Vogels predicts agent-driven security and sovereignty needs for 2027",
+     "body": "Werner Vogels published five predictions on 2026-11-24. They include systems that defend themselves and sovereignty as a non-functional requirement. He notes that a thousand Claude Mythos Preview runs against OpenBSD cost under $20,000. AWS has 39 regions and a European Sovereign Cloud.",
+     "why": "The post sets AWS planning themes: self-defending systems and sovereignty as a design requirement.",
+     "topics": [
+      "Security",
+      "AI policy"
+     ],
+     "source": "All Things Distributed",
+     "url": "https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html",
+     "date": "2026-11-24"
+    }
+   ]
+  },
+  "chips": {
+   "routine": "chips",
+   "status": "done",
+   "headline": "Paper shows INT8, FP8 and FP4 emulation beating native FP64 by up to 83x on Blackwell B300.",
+   "filed": "2026-11-30T02:18:30Z",
+   "note": "Only two verified items were found. No hardware launch from NVIDIA, AMD or the hyperscalers was confirmed.",
+   "items": [
+    {
+     "title": "FP64 emulation on low-precision GEMM runs up to 83x faster on B300",
+     "body": "Mazumder, Calotoiu and Hoefler treat Ozaki-scheme FP64 emulation with INT8, FP8 and FP4 as one family. They give lower bounds on GEMM counts and the first FP6 schemes. On three Blackwell GPUs the schemes beat native FP64, up to 83x on B300. It had 208 points on Hacker News on 2026-11-29.",
+     "why": "Shows HPC math can run on AI tensor cores, which changes how you size GPU fleets.",
+     "topics": [
+      "NVIDIA",
+      "Architecture",
+      "AI research"
+     ],
+     "source": "arXiv 2609.37693 · Mazumder, Calotoiu, Hoefler",
+     "url": "https://arxiv.org/abs/2609.37693",
+     "date": "2026-11-29",
+     "also": [
+      {
+       "section": "Pulse",
+       "source": "Hacker News · 208 points · 59 comments",
+       "url": "https://arxiv.org/abs/2609.37693"
+      }
+     ]
+    },
+    {
+     "title": "Survey explains the move to 16-, 8- and 4-bit floating point",
+     "body": "Lemieux and Overton survey why deep learning moved to narrower floating-point formats. They cover 16-bit, 8-bit and 4-bit formats and standardization work. The abstract gives no benchmark numbers. It had 71 points on Hacker News.",
+     "why": "Gives a reference for the number formats that new accelerators support.",
+     "topics": [
+      "Chips",
+      "AI research"
+     ],
+     "source": "arXiv 2611.00301 · Lemieux, Overton",
+     "url": "https://arxiv.org/abs/2611.00301",
+     "date": "2026-11-29"
+    }
+   ]
+  },
+  "ecosystem": {
+   "routine": "ecosystem",
+   "status": "done",
+   "headline": "anthropics/skills holds the official Agent Skills examples",
+   "filed": "2026-11-30T02:18:30Z",
+   "note": "Star counts come from the GitHub search API on 2026-11-30. Growth rates were not measured. Reddit returned HTTP 429.",
+   "items": [
+    {
+     "title": "anthropics/skills holds the official Agent Skills examples",
+     "body": "The repo has example skills and the spec. Many skills use Apache 2.0. Anthropic says they are for demonstration. It has 198.1k stars and 23.2k forks. Install: /plugin marketplace add anthropics/skills",
+     "why": "It is the base reference for writing skills such as docx, pdf, pptx and xlsx.",
+     "topics": [
+      "Skills",
+      "Claude Code"
+     ],
+     "source": "GitHub · anthropics · 198.1k stars",
+     "url": "https://github.com/anthropics/skills",
+     "date": "2026-11-29"
+    },
+    {
+     "title": "anthropics/claude-plugins-official lists vetted Claude Code plugins",
+     "body": "Anthropic manages this directory of Claude Code plugins. It has 48,692 stars. Install: /plugin marketplace add anthropics/claude-plugins-official",
+     "why": "It is the managed directory for plugins that Anthropic reviews.",
+     "topics": [
+      "Plugins",
+      "Claude Code"
+     ],
+     "source": "GitHub · anthropics · 48.7k stars",
+     "url": "https://github.com/anthropics/claude-plugins-official",
+     "date": "2026-11-29"
+    },
+    {
+     "title": "context-mode keeps tool output out of the context window",
+     "body": "A free local plugin that keeps tool output out of the agent context window. It uses a sandbox and SQL. Made by mksglu. It has 34,605 stars.",
+     "why": "It lowers token use in long agent sessions.",
+     "topics": [
+      "Plugins",
+      "Claude Code"
+     ],
+     "source": "GitHub · mksglu · 34.6k stars",
+     "url": "https://github.com/mksglu/context-mode",
+     "date": "2026-11-29"
+    },
+    {
+     "title": "destructive_command_guard blocks dangerous shell commands",
+     "body": "A Rust hook that blocks destructive shell, git and filesystem commands before an AI coding agent runs them. Made by Dicklesworthstone. It has 6,381 stars.",
+     "why": "A safety hook limits damage from agent mistakes on shared machines.",
+     "topics": [
+      "Hooks",
+      "Claude Code"
+     ],
+     "source": "GitHub · Dicklesworthstone · 6.4k stars",
+     "url": "https://github.com/Dicklesworthstone/destructive_command_guard",
+     "date": "2026-11-29"
+    },
+    {
+     "title": "claude-code-templates is a registry of Claude Code components",
+     "body": "An open-source registry and CLI for Claude Code agents, commands, skills, hooks, MCPs and settings. Made by davila7. It has 34,307 stars.",
+     "why": "One CLI installs agents, commands, skills, hooks and MCP servers.",
+     "topics": [
+      "Setups",
+      "Claude Code",
+      "Subagents"
+     ],
+     "source": "GitHub · davila7 · 34.3k stars",
+     "url": "https://github.com/davila7/claude-code-templates",
+     "date": "2026-11-29"
+    }
+   ]
+  },
+  "tech-pulse": {
+   "routine": "tech-pulse",
+   "status": "done",
+   "headline": "Antigravity CLI 1.5.17 burns 4x Gemini quota with custom agents",
+   "filed": "2026-11-30T02:19:06Z",
+   "note": "Sources: Hacker News front page for 2026-11-29 (pages 1 and 2). Reddit was skipped: the Composio Reddit connection is active, but every top-posts call returned HTTP 429 (rate limited), including one retry. Items marked as the HN title link to the page I opened. The Rustc trait solver post was not opened (site blocks fetchers), so it is not included.",
+   "items": [
+    {
+     "title": "TrojanMaxxing: AI agents backdoor vision-language models without training",
+     "body": "The paper applies weight-space programming to vision-language models. AI agents inspect the weights, edit them, and design an imperceptible visual trigger. No gradient training is used. Attack success is 93% to 100% on content moderation and 78% to 100% on OCR tasks. Clean accuracy stays intact while the backdoor is active.",
+     "why": "It shows that an agent with weight access can plant a backdoor in a model you download, so weight provenance matters.",
+     "topics": [
+      "Security",
+      "AI research",
+      "Agents"
+     ],
+     "source": "Hacker News · 143 points · 54 comments",
+     "url": "https://arxiv.org/abs/2611.27425",
+     "date": "2026-11-29"
+    },
+    {
+     "title": "If you want failover to work, use it often",
+     "body": "A warm standby can pass health checks while it holds stale database connections, old firewall rules or expired credentials. The author advises shifting traffic away from one environment during each release, then shifting it back. Frequent use pushes teams to automate failover. The post also advises idle timeouts and maximum lifetimes on database connections. It also advises health checks that use the same dependencies and credentials as real traffic. Surviving environments must be able to carry full peak load.",
+     "why": "A failover path you never exercise tends to fail in the real incident, and the post lists concrete fixes.",
+     "topics": [
+      "DevOps"
+     ],
+     "source": "Hacker News · 142 points · 36 comments",
+     "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+     "date": "2026-11-29"
+    },
+    {
+     "title": "Peat: open-source Neon Postgres fork on Postgres 18 and 19",
+     "body": "Peat keeps Neon's storage engine on current Postgres releases and adds a Kubernetes operator. Features include scale to zero, copy-on-write branches, point-in-time recovery (seven days by default) and read replicas. You declare one Platform object, and you upgrade Postgres by changing one field. The license is Apache-2.0. The project is alpha (v1alpha1) and is not affiliated with Neon or Databricks. It runs the authors' own production databases.",
+     "why": "It gives you scale-to-zero, instant branches and point-in-time recovery on Kubernetes without the hosted service.",
+     "topics": [
+      "DevOps",
+      "AI tools"
+     ],
+     "source": "Hacker News · 87 points · 14 comments",
+     "url": "https://github.com/Zabaca/peat",
+     "date": "2026-11-29"
+    }
+   ]
+  }
+ },
+ "briefing": "Good morning. This is The Nexos Daily for Monday, 30 November 2026. It was a quiet weekend, with no new model launches from the major labs and no new AWS announcements.\n\nA user reports that version 1.5.17 of Google's Antigravity CLI uses about 4 times more Gemini quota per token than version 1.5.16. The problem appears when you run the agent client protocol command with a custom agent. If you use custom agents, stay on version 1.5.16 or watch your quota until Google ships a fix. The report reached 532 points on Hacker News.\n\nIn security, a new paper called TrojanMaxxing shows that AI agents can put a backdoor into a vision-language model by editing its weights directly, with no training. Check where your model weights come from, as with the malicious model files reported this week. A post on Hacker News also reminds teams that failover works only if you use it often. A warm standby can pass health checks while it holds stale connections, old firewall rules or expired credentials.\n\nIn legal news, authors filed an amended complaint in California. They allege that NVIDIA downloaded pirated books and shared them.\n\nIn the Claude ecosystem, Anthropic's skills repository has about 198 thousand stars, and the official plugin directory has about 48,700. The claude-code-templates registry offers agents, commands, skills, hooks and MCP settings, with about 34 thousand stars. The context-mode plugin and the destructive command guard hook keep growing.\n\nIn research, a paper by Mazumder, Calotoiu and Hoefler shows that FP64 math emulated with INT8, FP8 and FP4 runs up to 83 times faster than native FP64 on the Blackwell B300. A survey by Lemieux and Overton explains why deep learning moved to 16, 8 and 4 bit floating point.\n\nIn opinion, Werner Vogels published five predictions for 2027. They include systems that defend themselves and sovereignty as a design need.\n\nIn databases, Peat is an open-source fork of Neon Postgres that runs on Postgres 18 and 19 and adds a Kubernetes operator.\n\nThere were no new tech layoffs and no verified gadget launches in the last 48 hours.\n\nOn GitHub, opengame, a game-building agent for coding agents, leads the past week with 3,630 stars.\n\nThat is the news for today."
+}

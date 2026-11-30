@@ -1649,7 +1649,7 @@
    "seen_in": [
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   "patch-gg/pixelfx": {
    "first_seen": "2026-10-31",
@@ -1843,7 +1843,7 @@
     "Trending",
     "Pulse"
    ],
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "reported": {
     "2026-11-01": 2840,
     "2026-11-02": 8079,
@@ -1872,7 +1872,8 @@
     "2026-11-26": 24592,
     "2026-11-27": 24679,
     "2026-11-28": 24743,
-    "2026-11-29": 24785
+    "2026-11-29": 24785,
+    "2026-11-30": 24828
    }
   },
   "wiva-hq/CodeRail": {
@@ -2146,7 +2147,7 @@
     "Trending",
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "reported": {
     "2026-11-02": 194,
     "2026-11-03": 659,
@@ -2157,7 +2158,8 @@
     "2026-11-08": 2237,
     "2026-11-27": 5101,
     "2026-11-28": 5221,
-    "2026-11-29": 5400
+    "2026-11-29": 5400,
+    "2026-11-30": 5599
    }
   },
   "elhajahmadj/offline-emergency-library": {
@@ -2289,7 +2291,7 @@
    "seen_in": [
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   "Dicklesworthstone/destructive_command_guard": {
    "first_seen": "2026-11-02",
@@ -2298,7 +2300,7 @@
    "seen_in": [
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   "p-e-w/heretic": {
    "first_seen": "2026-11-02",
@@ -2494,7 +2496,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "reported": {
     "2026-11-04": 578,
     "2026-11-05": 2611,
@@ -2516,7 +2518,8 @@
     "2026-11-26": 6564,
     "2026-11-27": 6652,
     "2026-11-28": 6727,
-    "2026-11-29": 6785
+    "2026-11-29": 6785,
+    "2026-11-30": 6846
    }
   },
   "RUC-NLPIR/CoworkOS": {
@@ -3043,7 +3046,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "reported": {
     "2026-11-07": 496,
     "2026-11-15": 5488,
@@ -3056,7 +3059,8 @@
     "2026-11-26": 8574,
     "2026-11-27": 8813,
     "2026-11-28": 9054,
-    "2026-11-29": 9271
+    "2026-11-29": 9271,
+    "2026-11-30": 9431
    }
   },
   "sarpstar/cinecode": {
@@ -3356,7 +3360,7 @@
     "Trending",
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "reported": {
     "2026-11-09": 338,
     "2026-11-10": 2213,
@@ -3376,7 +3380,8 @@
     "2026-11-26": 11835,
     "2026-11-27": 11968,
     "2026-11-28": 12071,
-    "2026-11-29": 12201
+    "2026-11-29": 12201,
+    "2026-11-30": 12303
    }
   },
   "synchopate/llama-modchip": {
@@ -4485,7 +4490,7 @@
     "Trending",
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-30",
    "reported": {
     "2026-11-17": 196091
    }
@@ -4557,10 +4562,11 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "reported": {
     "2026-11-17": 397,
-    "2026-11-29": 5289
+    "2026-11-29": 5289,
+    "2026-11-30": 5440
    }
   },
   "erkamyaman/rust-anything": {
@@ -4571,7 +4577,7 @@
     "Trending",
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "reported": {
     "2026-11-18": 1447,
     "2026-11-19": 3449,
@@ -4584,7 +4590,8 @@
     "2026-11-26": 9644,
     "2026-11-27": 10254,
     "2026-11-28": 10810,
-    "2026-11-29": 11164
+    "2026-11-29": 11164,
+    "2026-11-30": 11598
    }
   },
   "staryone/motlab": {
@@ -4890,10 +4897,11 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "reported": {
     "2026-11-19": 4679,
-    "2026-11-29": 5276
+    "2026-11-29": 5276,
+    "2026-11-30": 5342
    }
   },
   "Commonwealth-Bank-of-Australia/CodeCheck": {
@@ -5301,7 +5309,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-30",
    "reported": {
     "2026-11-22": 127,
     "2026-11-23": 1987,
@@ -5309,7 +5317,8 @@
     "2026-11-25": 3632,
     "2026-11-26": 3990,
     "2026-11-27": 4252,
-    "2026-11-28": 4486
+    "2026-11-28": 4486,
+    "2026-11-30": 4930
    }
   },
   "xikhar/papercraft": {
@@ -5589,10 +5598,11 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-30",
    "reported": {
     "2026-11-24": 43,
-    "2026-11-28": 392
+    "2026-11-28": 392,
+    "2026-11-30": 448
    }
   },
   "mbzuai-oryx/LoopedWSP": {
@@ -5660,9 +5670,10 @@
     "Claude Ecosystem",
     "Trending"
    ],
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "reported": {
-    "2026-11-29": 5525
+    "2026-11-29": 5525,
+    "2026-11-30": 5855
    }
   },
   "Allencake/mit-trader-skill": {
@@ -5808,11 +5819,12 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "reported": {
     "2026-11-26": 202,
     "2026-11-28": 540,
-    "2026-11-29": 578
+    "2026-11-29": 578,
+    "2026-11-30": 650
    }
   },
   "uxpilot-ai/frontend-design-skill": {
@@ -6103,11 +6115,12 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "reported": {
     "2026-11-27": 1045,
     "2026-11-28": 2302,
-    "2026-11-29": 3001
+    "2026-11-29": 3001,
+    "2026-11-30": 3630
    }
   },
   "Emirborovac/phone-connector-for-claude": {
@@ -6366,9 +6379,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "reported": {
-    "2026-11-29": 361
+    "2026-11-29": 361,
+    "2026-11-30": 491
    }
   },
   "matheusmongarde/garimpo": {
@@ -6378,9 +6392,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "reported": {
-    "2026-11-29": 248
+    "2026-11-29": 248,
+    "2026-11-30": 275
    }
   },
   "ankurmans/caldrin-search-oss": {
@@ -6390,10 +6405,206 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "reported": {
-    "2026-11-29": 187
+    "2026-11-29": 187,
+    "2026-11-30": 235
    }
+  },
+  "zoefix/claude-manager": {
+   "first_seen": "2026-11-30",
+   "kind": "Dev tool",
+   "description": "Lets one computer run many Claude accounts, each in its own sandbox.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-11-30",
+   "reported": {
+    "2026-11-30": 65
+   }
+  },
+  "fierceauditorgrasp/claude-account-switcher": {
+   "first_seen": "2026-11-30",
+   "kind": "Dev tool",
+   "description": "Switches between separate profiles for Claude Desktop and Claude Code on Windows and macOS.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-11-30",
+   "reported": {
+    "2026-11-30": 31
+   }
+  },
+  "johunsang/kimchidot": {
+   "first_seen": "2026-11-30",
+   "kind": "Other",
+   "description": "Android AI assistant that does tasks such as booking, shopping and calls, with a choice of AI models including Claude.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-11-30",
+   "reported": {
+    "2026-11-30": 20
+   }
+  },
+  "francosae/maneki-vfx": {
+   "first_seen": "2026-11-30",
+   "kind": "Skill",
+   "description": "Godot 4 addon and agent skill that compiles JSON game effects into GLSL.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-11-30",
+   "reported": {
+    "2026-11-30": 19
+   }
+  },
+  "SlightlyOffSync/chicken-scratch": {
+   "first_seen": "2026-11-30",
+   "kind": "Other",
+   "description": "Sketchbook where you circle part of a drawing and ask an agent to change it.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-11-30",
+   "reported": {
+    "2026-11-30": 18
+   }
+  },
+  "feng082/fengge-cad-su": {
+   "first_seen": "2026-11-30",
+   "kind": "Skill",
+   "description": "Agent skill that automates CAD and SketchUp work with Codex, with MCP sources and checks.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-11-30",
+   "reported": {
+    "2026-11-30": 15
+   }
+  },
+  "whitecircle/whitecircle-python": {
+   "first_seen": "2026-11-30",
+   "kind": "AI infra",
+   "description": "Official Python SDK to check messages, tool calls and agent steps against safety policies.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-11-30",
+   "reported": {
+    "2026-11-30": 15
+   }
+  },
+  "AlexjComeau/marmalade": {
+   "first_seen": "2026-11-30",
+   "kind": "Other",
+   "description": "Open source tool that shows which brands AI answer engines mention.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-11-30",
+   "reported": {
+    "2026-11-30": 13
+   }
+  },
+  "sh2001sh/kuroko": {
+   "first_seen": "2026-11-30",
+   "kind": "AI infra",
+   "description": "Local middleware for coding agents that handles identity, permissions and isolated browsers.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-11-30",
+   "reported": {
+    "2026-11-30": 11
+   }
+  },
+  "JustVugg/bunshin": {
+   "first_seen": "2026-11-30",
+   "kind": "AI infra",
+   "description": "Gives AI agents Linux desktops on a microVM engine that starts a new desktop in milliseconds.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-11-30",
+   "reported": {
+    "2026-11-30": 11
+   }
+  },
+  "sol1560/Captae": {
+   "first_seen": "2026-11-30",
+   "kind": "MCP server",
+   "description": "Local media downloader and library with a browser extension and an MCP server.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-11-30",
+   "reported": {
+    "2026-11-30": 1214
+   }
+  },
+  "51bodila/Gemini-TradingAgents": {
+   "first_seen": "2026-11-30",
+   "kind": "Agent framework",
+   "description": "Multi-agent trading research system built on Gemini.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-11-30",
+   "reported": {
+    "2026-11-30": 333
+   }
+  },
+  "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning": {
+   "first_seen": "2026-11-30",
+   "kind": "Other",
+   "description": "Research code that feeds organoid neural recordings into reinforcement learning for LLM agents.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-11-30",
+   "reported": {
+    "2026-11-30": 302
+   }
+  },
+  "scrolltide/ai-studio-skill": {
+   "first_seen": "2026-11-30",
+   "kind": "Skill",
+   "description": "Free Claude skill for websites with scroll-driven animation.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-11-30",
+   "reported": {
+    "2026-11-30": 268
+   }
+  },
+  "google-antigravity/antigravity-cli": {
+   "first_seen": "2026-11-30",
+   "kind": "Other",
+   "description": "Antigravity CLI bug raises Gemini quota use 4x",
+   "seen_in": [
+    "AI"
+   ],
+   "last_seen": "2026-11-30"
+  },
+  "davila7/claude-code-templates": {
+   "first_seen": "2026-11-30",
+   "kind": "Subagent",
+   "description": "claude-code-templates is a registry of Claude Code components",
+   "seen_in": [
+    "Claude Ecosystem"
+   ],
+   "last_seen": "2026-11-30"
+  },
+  "Zabaca/peat": {
+   "first_seen": "2026-11-30",
+   "kind": "Other",
+   "description": "Peat: open-source Neon Postgres fork on Postgres 18 and 19",
+   "seen_in": [
+    "Pulse"
+   ],
+   "last_seen": "2026-11-30"
   }
  }
 }
