@@ -2147,7 +2147,7 @@
     "Trending",
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "reported": {
     "2026-11-02": 194,
     "2026-11-03": 659,
@@ -2159,7 +2159,8 @@
     "2026-11-27": 5101,
     "2026-11-28": 5221,
     "2026-11-29": 5400,
-    "2026-11-30": 5599
+    "2026-11-30": 5599,
+    "2026-12-01": 5714
    }
   },
   "elhajahmadj/offline-emergency-library": {
@@ -2496,7 +2497,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "reported": {
     "2026-11-04": 578,
     "2026-11-05": 2611,
@@ -2519,7 +2520,8 @@
     "2026-11-27": 6652,
     "2026-11-28": 6727,
     "2026-11-29": 6785,
-    "2026-11-30": 6846
+    "2026-11-30": 6846,
+    "2026-12-01": 6923
    }
   },
   "RUC-NLPIR/CoworkOS": {
@@ -3360,7 +3362,7 @@
     "Trending",
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "reported": {
     "2026-11-09": 338,
     "2026-11-10": 2213,
@@ -3381,7 +3383,8 @@
     "2026-11-27": 11968,
     "2026-11-28": 12071,
     "2026-11-29": 12201,
-    "2026-11-30": 12303
+    "2026-11-30": 12303,
+    "2026-12-01": 12762
    }
   },
   "synchopate/llama-modchip": {
@@ -3746,14 +3749,15 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-11-17",
+   "last_seen": "2026-12-01",
    "reported": {
     "2026-11-12": 435,
     "2026-11-13": 967,
     "2026-11-14": 1286,
     "2026-11-15": 1501,
     "2026-11-16": 1716,
-    "2026-11-17": 1884
+    "2026-11-17": 1884,
+    "2026-12-01": 3957
    }
   },
   "vzroslieigry/maxagent": {
@@ -4562,11 +4566,12 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "reported": {
     "2026-11-17": 397,
     "2026-11-29": 5289,
-    "2026-11-30": 5440
+    "2026-11-30": 5440,
+    "2026-12-01": 5611
    }
   },
   "erkamyaman/rust-anything": {
@@ -4577,7 +4582,7 @@
     "Trending",
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "reported": {
     "2026-11-18": 1447,
     "2026-11-19": 3449,
@@ -4591,7 +4596,8 @@
     "2026-11-27": 10254,
     "2026-11-28": 10810,
     "2026-11-29": 11164,
-    "2026-11-30": 11598
+    "2026-11-30": 11598,
+    "2026-12-01": 12086
    }
   },
   "staryone/motlab": {
@@ -4897,11 +4903,12 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "reported": {
     "2026-11-19": 4679,
     "2026-11-29": 5276,
-    "2026-11-30": 5342
+    "2026-11-30": 5342,
+    "2026-12-01": 5424
    }
   },
   "Commonwealth-Bank-of-Australia/CodeCheck": {
@@ -5309,7 +5316,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "reported": {
     "2026-11-22": 127,
     "2026-11-23": 1987,
@@ -5318,7 +5325,8 @@
     "2026-11-26": 3990,
     "2026-11-27": 4252,
     "2026-11-28": 4486,
-    "2026-11-30": 4930
+    "2026-11-30": 4930,
+    "2026-12-01": 5130
    }
   },
   "xikhar/papercraft": {
@@ -5429,9 +5437,10 @@
    "kind": "Dev tool",
    "description": "A Rust scanner that finds web flaws, leaked secrets, and risky AI agent setups.",
    "seen_in": [
-    "Trending"
+    "Trending",
+    "Claude Ecosystem"
    ],
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-01",
    "reported": {
     "2026-11-23": 53,
     "2026-11-24": 505,
@@ -5670,10 +5679,11 @@
     "Claude Ecosystem",
     "Trending"
    ],
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "reported": {
     "2026-11-29": 5525,
-    "2026-11-30": 5855
+    "2026-11-30": 5855,
+    "2026-12-01": 6126
    }
   },
   "Allencake/mit-trader-skill": {
@@ -5819,12 +5829,13 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "reported": {
     "2026-11-26": 202,
     "2026-11-28": 540,
     "2026-11-29": 578,
-    "2026-11-30": 650
+    "2026-11-30": 650,
+    "2026-12-01": 696
    }
   },
   "uxpilot-ai/frontend-design-skill": {
@@ -5834,10 +5845,11 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-01",
    "reported": {
     "2026-11-26": 129,
-    "2026-11-29": 194
+    "2026-11-29": 194,
+    "2026-12-01": 205
    }
   },
   "Logiaweb/limora-unslop": {
@@ -5982,9 +5994,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-12-01",
    "reported": {
-    "2026-11-27": 406
+    "2026-11-27": 406,
+    "2026-12-01": 3332
    }
   },
   "es-ine/mcp": {
@@ -5994,10 +6007,11 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-01",
    "reported": {
     "2026-11-27": 157,
-    "2026-11-29": 210
+    "2026-11-29": 210,
+    "2026-12-01": 246
    }
   },
   "sergiobanhos/generate-icons": {
@@ -6115,12 +6129,13 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "reported": {
     "2026-11-27": 1045,
     "2026-11-28": 2302,
     "2026-11-29": 3001,
-    "2026-11-30": 3630
+    "2026-11-30": 3630,
+    "2026-12-01": 4158
    }
   },
   "Emirborovac/phone-connector-for-claude": {
@@ -6405,10 +6420,11 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "reported": {
     "2026-11-29": 187,
-    "2026-11-30": 235
+    "2026-11-30": 235,
+    "2026-12-01": 282
    }
   },
   "zoefix/claude-manager": {
@@ -6605,6 +6621,156 @@
     "Pulse"
    ],
    "last_seen": "2026-11-30"
+  },
+  "finiteloop/truss": {
+   "first_seen": "2026-12-01",
+   "kind": "Dev tool",
+   "description": "Programming language designed for software that AI agents write.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-01",
+   "reported": {
+    "2026-12-01": 254
+   }
+  },
+  "suki052/unspoken-heart": {
+   "first_seen": "2026-12-01",
+   "kind": "AI infra",
+   "description": "Lightweight engine that tracks emotion and desire state for conversational AI agents.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-01",
+   "reported": {
+    "2026-12-01": 130
+   }
+  },
+  "amElnagdy/claude-arabic-bidi": {
+   "first_seen": "2026-12-01",
+   "kind": "Plugin",
+   "description": "Claude Code mod that shows mixed Arabic and English messages right to left.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-01",
+   "reported": {
+    "2026-12-01": 51
+   }
+  },
+  "drost-ai/finetune-inkling-2-mini": {
+   "first_seen": "2026-12-01",
+   "kind": "Skill",
+   "description": "Agent skill that guides LoRA fine-tuning of the Inkling 2 Mini model.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-01",
+   "reported": {
+    "2026-12-01": 22
+   }
+  },
+  "SyedAliAsghar-512/touchbar-claude": {
+   "first_seen": "2026-12-01",
+   "kind": "Plugin",
+   "description": "Shows Claude Code status and slash commands on the MacBook Touch Bar.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-01",
+   "reported": {
+    "2026-12-01": 16
+   }
+  },
+  "liu-x-x-lab/rcodex": {
+   "first_seen": "2026-12-01",
+   "kind": "Coding agent",
+   "description": "Self-hosted AI coding console that continues one coding task across devices.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-01",
+   "reported": {
+    "2026-12-01": 16
+   }
+  },
+  "Rahuchpred/agentic-color-grading": {
+   "first_seen": "2026-12-01",
+   "kind": "Skill",
+   "description": "Agent (Claude Code) that color grades video footage in DaVinci Resolve.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-01",
+   "reported": {
+    "2026-12-01": 15
+   }
+  },
+  "anter-ai/agent": {
+   "first_seen": "2026-12-01",
+   "kind": "Agent framework",
+   "description": "TypeScript SDK for reusable AI agents with tools, skills and a shared execution layer.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-01",
+   "reported": {
+    "2026-12-01": 13
+   }
+  },
+  "mocasus/unprompted": {
+   "first_seen": "2026-12-01",
+   "kind": "Skill",
+   "description": "Web design skill with rules, reference tokens and automated UI checks.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-01",
+   "reported": {
+    "2026-12-01": 468
+   }
+  },
+  "itsthecsguy/ratchet": {
+   "first_seen": "2026-12-01",
+   "kind": "Dev tool",
+   "description": "Type checker that turns CLAUDE.md, AGENTS.md and SKILL.md guardrails into checked rules.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-01",
+   "reported": {
+    "2026-12-01": 240
+   }
+  },
+  "CodeGeek04/agent-desktop-fleet": {
+   "first_seen": "2026-12-01",
+   "kind": "AI infra",
+   "description": "Runs many lightweight sandboxed Linux desktops for AI agents on one computer.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-01",
+   "reported": {
+    "2026-12-01": 230
+   }
+  },
+  "chipfighter/lodestar": {
+   "first_seen": "2026-12-01",
+   "kind": "Skill",
+   "description": "lodestar lets you pick the skill set for each Claude Code session",
+   "seen_in": [
+    "Claude Ecosystem"
+   ],
+   "last_seen": "2026-12-01"
+  },
+  "QuixiAI/nvdriver": {
+   "first_seen": "2026-12-01",
+   "kind": "Other",
+   "description": "nvdriver: open-source Rust Linux driver for NVIDIA GPUs",
+   "seen_in": [
+    "Pulse"
+   ],
+   "last_seen": "2026-12-01"
   }
  }
 }

@@ -1,0 +1,390 @@
+{
+ "date": "2026-12-01",
+ "generated": "2026-12-01T02:51:27Z",
+ "sections": {
+  "tech-news": {
+   "routine": "tech-news",
+   "status": "done",
+   "headline": "Anthropic delays next frontier model by six weeks",
+   "filed": "2026-12-01T02:24:00Z",
+   "note": "Few items found for 2026-11-30. No new model from Anthropic, OpenAI, Google, Meta, xAI, Microsoft, Amazon, Apple, DeepSeek, Qwen, Kimi, GLM, MiniMax or NVIDIA was seen. Google, Meta, xAI and MCP pages were not checked in detail.",
+   "items": [
+    {
+     "title": "Anthropic delays next frontier model by six weeks",
+     "body": "Anthropic delayed pretraining of its next frontier model from November to January. The aim is to make model weights harder to steal and to improve alignment. CEO Dario Amodei described the plan in an essay, \"We Must Pace the Frontier, Part 2\". More than 100 more staff move to safety, security and monitoring work. For 14 days after it trains a frontier-advancing model, Anthropic will not use that model for research that makes future models more capable.",
+     "why": "The delay shows how a leading lab trades release speed for weight security and alignment work, and it affects when engineers get the next Claude model.",
+     "topics": [
+      "Claude",
+      "AI research"
+     ],
+     "source": "r/ClaudeAI · 1,225 upvotes",
+     "url": "https://madrobot.blog/2026/11/30/anthropic-delays-next-model-amodei-pace-frontier/",
+     "date": "2026-11-30"
+    },
+    {
+     "title": "Claude API retires Sonnet 4.5 and removes Opus 4.8 fast mode",
+     "body": "Requests to claude-sonnet-4-5-20250929 and claude-sonnet-4-5 now return an error. Anthropic recommends Claude Sonnet 5.5. Requests to claude-opus-4-8 with speed \"fast\" also return an error. Remove the speed setting to stay on Opus 4.8, or move to Claude Opus 5.5 to keep fast mode. Managed Agents that use fast mode on Opus 4.8 need an update, which creates a new agent version.",
+     "why": "Calls to retired models now fail, so AWS and DevOps teams must update model IDs and agent settings.",
+     "topics": [
+      "Claude"
+     ],
+     "source": "Claude Platform release notes",
+     "url": "https://platform.claude.com/docs/en/release-notes/overview",
+     "date": "2026-11-30"
+    },
+    {
+     "title": "Claude API adds Enterprise Analytics API and extends Compliance API (beta)",
+     "body": "The Enterprise Analytics API (beta) adds GET /v1/organizations/analytics/projects. It reports daily usage of the new projects experience. The Compliance API (beta) now covers the new projects experience. Projects return is_coordinated: true and chan_ IDs. The remote session list has a new project_ids[] filter.",
+     "why": "Admins can now report and audit usage of the new Claude projects experience through the API.",
+     "topics": [
+      "Claude",
+      "AI tools"
+     ],
+     "source": "Claude Platform release notes",
+     "url": "https://platform.claude.com/docs/en/release-notes/overview",
+     "date": "2026-11-30"
+    },
+    {
+     "title": "StepFun Step 5 reaches production API with 1M-token context",
+     "body": "The production API of Step 5 from StepFun is listed as available by 30 November. The tracker states a one-million-token context window. Price: $1 per million uncached input tokens, $0.10 per million cached input tokens, $2.70 per million output tokens. The prices match the Preview rates. A router listing shows 262,144 context for the Preview route. The source is a secondary tracker.",
+     "why": "A new low-price long-context model gives AI engineers another option for agent workloads.",
+     "topics": [
+      "New models"
+     ],
+     "source": "Digital Applied model release tracker",
+     "url": "https://www.digitalapplied.com/blog/ai-model-releases-november-2026-tracker",
+     "date": "2026-11-30"
+    },
+    {
+     "title": "Mistral releases Clipstral multimodal embedding model with open weights",
+     "body": "Mistral published Clipstral, a multimodal embedding model, on 30 November. The weights use the Apache 2.0 license. The source does not state context size or price. The source is a secondary tracker.",
+     "why": "Open Apache 2.0 weights let teams run multimodal search and retrieval on their own infrastructure.",
+     "topics": [
+      "Open models",
+      "New models"
+     ],
+     "source": "Digital Applied model release tracker",
+     "url": "https://www.digitalapplied.com/blog/ai-model-releases-november-2026-tracker",
+     "date": "2026-11-30"
+    },
+    {
+     "title": "OpenAI proposes shared safety standards for advanced AI",
+     "body": "Sam Altman and Greg Brockman propose shared safety standards for advanced AI systems. They say limits on superintelligence should change as safety confidence grows. They say each capability threshold needs proof of adequate safeguards, with monitorability as a key criterion. The post says OpenAI paused training of its most capable models in September for safety work. This is a policy statement, not a product release.",
+     "why": "The post may shape future rules that apply to frontier model access and deployment.",
+     "topics": [
+      "OpenAI",
+      "AI policy"
+     ],
+     "source": "OpenAI",
+     "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+     "date": "2026-11-30"
+    },
+    {
+     "title": "Ai2 releases Olmicro base models from 275M to 2.7B parameters",
+     "body": "Ai2 released five Olmicro base models: 275M, 450M, 810M, 1.4B and 2.7B parameters. The final checkpoints are available under the Apache 2.0 license. The source does not state context size or price. The source is a secondary tracker.",
+     "why": "Small open models with open checkpoints suit edge tests and low-cost research runs.",
+     "topics": [
+      "Open models",
+      "AI research"
+     ],
+     "source": "Digital Applied model release tracker",
+     "url": "https://www.digitalapplied.com/blog/ai-model-releases-november-2026-tracker",
+     "date": "2026-11-30"
+    }
+   ]
+  },
+  "chips": {
+   "routine": "chips",
+   "status": "done",
+   "headline": "Floodgates, a looped-model method, speeds up lossless LLM decoding by up to 7.5x.",
+   "filed": "2026-12-01T02:24:00Z",
+   "note": "No verified chip or research item was dated inside the last 48 hours. The items below are dated 2026-11-25 to 2026-11-28 and are the nearest real items found. NVIDIA, AMD and Tom's Hardware pages were not reached.",
+   "items": [
+    {
+     "title": "Floodgates: looped models act as fast multi-token predictors",
+     "body": "Paper \"Looped Models are Fast Multi-Token Predictors\" by Ayhan Suleymanzade, Sean McLeish, Sehoon Kim, Jinwoo Kim and Antoine Bosselut. The method, Floodgates, uses shallow loops of a looped language model to draft several tokens in parallel. It adds only LoRA weights and mask tokens, with no extra parameters. The authors report up to 7.5x acceleration across 7 models and 5 benchmarks, with greedy and sampled decoding. The paper reached the Hacker News front page on 30 November with 125 points.",
+     "why": "A lossless decoding speedup of this size lowers inference cost per token on the same GPUs.",
+     "topics": [
+      "AI research",
+      "Architecture"
+     ],
+     "source": "arXiv 2611.33896",
+     "url": "https://arxiv.org/abs/2611.33896",
+     "date": "2026-11-25"
+    },
+    {
+     "title": "Kioxia GP2 SSD targets direct GPU access to NAND",
+     "body": "Kioxia GP2 Series SSD reaches over 18M random read IOPS at 512B, nearly 2x GP1. It uses PCIe 6.0 with NVMe 2.3, XL-FLASH gen 3 and up to 28 GB/s sequential read. The endurance rating is up to 50 DWPD. Form factors are E1.S and E3.S with direct liquid cooling support. Capacity is not stated. Evaluation samples go to select customers by the end of 2027.",
+     "why": "A GPU-readable flash tier could hold large datasets at lower cost than HBM or DRAM.",
+     "topics": [
+      "Chips",
+      "Data centers"
+     ],
+     "source": "ServeTheHome",
+     "url": "https://www.servethehome.com/kioxia-gp2-series-ssd/",
+     "date": "2026-11-26"
+    },
+    {
+     "title": "NextSilicon shows Arbel RISC-V server CPU test chip at SC26",
+     "body": "Arbel is built on TSMC 5nm. The test chip runs at 2.5 GHz. Earlier coverage lists 10-wide issue, a 480-entry reorder buffer, 1 MB L2 and 2 MB L3 per core, and RVV vector support. It supports DDR5, with CXL planned. Core count, power and launch date are not stated. Arbel began as the control processor for the NextSilicon Maverick-2 dataflow accelerator.",
+     "why": "It is an early non-x86, non-Arm host CPU option for AI and HPC systems.",
+     "topics": [
+      "Chips",
+      "Data centers"
+     ],
+     "source": "ServeTheHome",
+     "url": "https://www.servethehome.com/nextsilicon-arbel-risc-v-cpu-shown-at-sc26/",
+     "date": "2026-11-28"
+    },
+    {
+     "title": "EponaX gives recipes for real-world world-action driving models",
+     "body": "Paper \"Recipes for Training and Deploying World-Action Models in the Real World\" has 15 authors, including Mingxiao Li, Zhijian Shu and Wei Yin. The model trains on about 35K hours of driving data. It scores 91.9 PDMS on NAVSIM v1 (92.5 after GRPO) and 91.8 EPDMS on NAVSIM v2. It plans at 10 Hz onboard. Real-world tests cover about 240 km with 3 to 5 safety interventions per 100 km. It was the top paper on Hugging Face daily papers with 105 upvotes.",
+     "why": "The design trains on rich targets but runs a small trajectory path, which keeps onboard inference light.",
+     "topics": [
+      "AI research",
+      "Architecture"
+     ],
+     "source": "arXiv 2611.35081",
+     "url": "https://arxiv.org/abs/2611.35081",
+     "date": "2026-11-25"
+    }
+   ]
+  },
+  "ecosystem": {
+   "routine": "ecosystem",
+   "status": "done",
+   "headline": "New Claude Code plugins lot-map and lodestar add a live activity map and per-session skill sets.",
+   "filed": "2026-12-01T02:24:00Z",
+   "note": "Reddit r/ClaudeAI read failed with HTTP 429. Star counts differ between the GitHub search API and repo pages, so no star count is given as fact. No new official anthropics item was found.",
+   "items": [
+    {
+     "title": "lodestar lets you pick the skill set for each Claude Code session",
+     "body": "lodestar by chipfighter is a Claude Code plugin with an optional Windows tray client. A card on the first message asks which skill set to load, and the model sees only those skills. Subagents can have their own sets. Codex is supported through the tray client. Data is plain JSON in ~/.skill-loadout/. The Windows installer is not code-signed. Install: /plugin install skill-loadout --marketplace chipfighter/lodestar",
+     "why": "Smaller skill sets cut context use and limit which skills a session can run.",
+     "topics": [
+      "Skills",
+      "Plugins",
+      "Subagents"
+     ],
+     "source": "GitHub · chipfighter/lodestar (created 2026-11-22; stars unverified)",
+     "url": "https://github.com/chipfighter/lodestar",
+     "date": "2026-11-29"
+    },
+    {
+     "title": "safe-anything scans code and audits MCP servers and Claude Code hooks",
+     "body": "safe-anything by erkamyaman is a local Rust scanner. It checks source code for issues such as SQL injection and XSS, leaked secrets, Docker, GitHub Actions and Terraform config, and locked dependencies against OSV.dev. It also audits AI agent setups, including MCP servers and Claude Code hooks. It exits with code 1 on high or critical findings. Install: cargo install safe-anything, or npx safe-anything .",
+     "why": "One local scanner can gate CI and pre-commit runs and check AI agent setups for risk.",
+     "topics": [
+      "Hooks",
+      "MCP",
+      "Claude Code"
+     ],
+     "source": "GitHub · erkamyaman/safe-anything (created 2026-11-22; stars unverified)",
+     "url": "https://github.com/erkamyaman/safe-anything",
+     "date": "2026-11-30"
+    }
+   ]
+  },
+  "x-desk": {
+   "routine": "x-desk",
+   "status": "done",
+   "headline": "Simon Willison shares a long talk on coding agents, AI security research and self-improving AI.",
+   "filed": "2026-12-01T02:24:00Z",
+   "note": "Read 40 posts in 3 searches. 1 passed the filter. Search 1 returned only 5 posts. Most posts from search 2 and 3 had very few likes, and part of the search 2 output was cut off.",
+   "items": [
+    {
+     "title": "Simon Willison discusses coding agents and AI security research in new conversation",
+     "body": "Simon Willison posted a conversation covering coding agents, Deep Blue, vibe game development, AI-assisted security research and recursive self-improvement. The post also gives an update on kakapo breeding season. The post links to the full recording.",
+     "why": "A practitioner view of coding agents and AI-assisted security work helps engineers plan agent use.",
+     "topics": [
+      "AI tools",
+      "Agents"
+     ],
+     "source": "X · @simonw · 341 likes · 20 reposts",
+     "url": "https://x.com/simonw/status/2127200261739618540",
+     "date": "2026-11-30"
+    }
+   ]
+  },
+  "tech-pulse": {
+   "routine": "tech-pulse",
+   "status": "done",
+   "headline": "Anthropic delays its next frontier model by six weeks to improve weight security and alignment.",
+   "filed": "2026-12-01T02:23:18Z",
+   "note": "Reddit worked through Composio. The Guardian page on the Anthropic encryption report was blocked, so that story is not included. Reddit post bodies were not opened.",
+   "items": [
+    {
+     "title": "nvdriver: open-source Rust Linux driver for NVIDIA GPUs",
+     "body": "nvdriver is a clean-room, no_std Rust Linux kernel driver for NVIDIA GPUs. It builds as nvidia_rs.ko. The README says it replaces NVIDIA's proprietary kernel driver and works with unmodified CUDA and PyTorch. On Tesla V100 it raises the HBM2 memory clock from 877.5 MHz to 1080 MHz. PyTorch STREAM Triad reaches about 1,019.5 GB/s, against 821.9 GB/s with the proprietary driver 580.178.04. Only Volta is verified on real hardware. Other GPU generations still need tests.",
+     "why": "A clean-room Rust kernel driver that runs unmodified CUDA and PyTorch could change how engineers tune and manage NVIDIA GPUs on Linux.",
+     "topics": [
+      "Open models",
+      "AI tools"
+     ],
+     "source": "Hacker News · 612 points · 336 comments",
+     "url": "https://github.com/QuixiAI/nvdriver",
+     "date": "2026-11-30"
+    },
+    {
+     "title": "LLM built from tables that another LLM wrote as code",
+     "body": "An independent researcher had an LLM write a compiler program. The program builds about 97% of a language model's stored weights as sparse tables from 31.8B tokens of corpus statistics. Gradient descent then trains a 103M-parameter network on top. After 10B training tokens on one GPU, word-level perplexity is 46.4, against 52.1 for a parameter-matched baseline. Over 10,000 edits, the edit layer answers 99.9% of edited questions at 12 ms per fact. Fine-tuning and LoRA recall at most 36.3%.",
+     "why": "The method edits model facts with no gradient step, which could help teams that must update knowledge in a model without retraining.",
+     "topics": [
+      "AI research",
+      "Open models"
+     ],
+     "source": "Hacker News · 407 points · 139 comments",
+     "url": "https://weights-as-code.pages.dev/",
+     "date": "2026-11-30"
+    },
+    {
+     "title": "Roc language reaches version 0.1.0 after eight years",
+     "body": "Roc has its first numbered release, 0.1.0. Design started in 2018 and the first compiler commit came in 2019. The compiler was rewritten in 2025. In 144 compression benchmarks, roc-deflate showed a median slowdown of 2.6% against C's libdeflate on an M1 MacBook Pro and 8.9% on a Ryzen 3900X. The author expects release 0.1.1 around December 2026.",
+     "why": "Roc is a new compiled language with performance near C and Rust in early benchmarks, so engineers can now test it with a numbered release.",
+     "topics": [
+      "AI tools"
+     ],
+     "source": "Hacker News · 362 points · 77 comments",
+     "url": "https://rtfeldman.com/roc-0.1.0",
+     "date": "2026-11-30"
+    },
+    {
+     "title": "Claude Mythos 5.2 reaches AWS GovCloud for cyber defense",
+     "body": "Claude Mythos 5.2, Claude Opus 5.5 and Claude Sonnet 5.5 are available for cyber defense through Amazon Bedrock in AWS GovCloud (US). Access is limited to verified organizations in the Cyber Verification Program. This is the first GovCloud (US) Region with Mythos, and the first where approved customers can use it for ITAR-subject workloads. Anthropic says organizations in the earlier limited program found at least 129,000 verified software vulnerabilities between April and July 2026.",
+     "why": "US public-sector security teams can now run Mythos on vulnerability work, including ITAR-subject workloads, inside GovCloud.",
+     "topics": [
+      "Claude",
+      "Security"
+     ],
+     "source": "Hacker News · 79 points · 38 comments",
+     "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+     "date": "2026-11-30"
+    }
+   ]
+  },
+  "aws-news": {
+   "routine": "aws-news",
+   "status": "done",
+   "headline": "AgentCore payments lets shopping agents check out through Stripe, PayPal and Amazon Pay.",
+   "filed": "2026-12-01T02:23:18Z",
+   "note": "Bodies for the first three items come from opened pages. The other four use the What's New feed text. GitHub repo pages could not be opened, so no new AWS repo is listed. aws-emulator, ai-eval-studio, uaef and codekb were already reported.",
+   "items": [
+    {
+     "title": "AgentCore payments adds checkout with Stripe, PayPal, Amazon Pay",
+     "body": "Amazon Bedrock AgentCore payments lets shopping agents complete checkout through Stripe, PayPal and Amazon Pay. Every charge needs buyer approval of the items and total. The service keeps a signed approval record. It is available in US East (N. Virginia), US East (Ohio), US West (Oregon), Europe (Ireland) and Europe (Paris). Pricing is on the AgentCore pricing page.",
+     "why": "Teams that build shopping agents get a managed checkout path with buyer approval and a signed record for each charge.",
+     "topics": [
+      "Agents",
+      "Bedrock"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-payments-agentic-e-commerce/",
+     "date": "2026-11-29"
+    },
+    {
+     "title": "AWS IAM Credential Broker enters public preview",
+     "body": "IAM Credential Broker provides OAuth access tokens and API keys for external systems such as Snowflake, Databricks, Salesforce, Azure and GCP. It uses identities from providers such as Okta, Microsoft Entra ID and Auth0. It supports client credentials, authorization code and token exchange flows. It is available in all commercial Regions and is free during the preview.",
+     "why": "Engineers can give workloads short-lived tokens for external systems and avoid stored API keys.",
+     "topics": [
+      "Security"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iam-credential-broker-preview/",
+     "date": "2026-11-29"
+    },
+    {
+     "title": "Bedrock Guardrails adds stateful guardrails in gated preview",
+     "body": "Stateful guardrails use the system prompt and session history. Two checks run on the InvokeGuardrailChecks API: a Stateful Prompt attack check and a security threat check on prompts and agent tool calls. The preview is gated to allowlisted customers in US East (N. Virginia) and US West (Oregon). Customers request access through the account team or a form.",
+     "why": "Checks that read the system prompt and session history can catch prompt attacks and unsafe agent tool calls that single-message checks miss.",
+     "topics": [
+      "Bedrock",
+      "Security",
+      "Agents"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/bedrock-guardrails-stateful-guardrails-preview/",
+     "date": "2026-11-29"
+    },
+    {
+     "title": "AgentCore Runtime adds x86 support and larger limits",
+     "body": "AgentCore Runtime v2 runs x86_64 agents. It raises limits to 8 vCPUs and 32 GB memory per session and to images of 10 GB. It also supports S3 file mounts. It is available in the Regions listed in the AgentCore documentation.",
+     "why": "Teams can now run x86_64 agent images and larger agent sessions without a rebuild for Arm.",
+     "topics": [
+      "Agents",
+      "Bedrock",
+      "Containers"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-runtime-x86-support/",
+     "date": "2026-11-29"
+    },
+    {
+     "title": "AgentCore adds central setup for external tools in preview",
+     "body": "Administrators set up external tools once in a new console and approve the actions that agents may take. Developers attach the tools to agents without handling credentials. The catalog includes GitHub, Atlassian, Stripe, PagerDuty, Linear and Zapier. The preview is in the Regions listed in the AgentCore documentation.",
+     "why": "Administrators approve agent actions once, and developers attach tools without handling credentials.",
+     "topics": [
+      "Agents",
+      "Security"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-connections-preview/",
+     "date": "2026-11-29"
+    },
+    {
+     "title": "AWS publishes open-source Multicloud Placement Advisor",
+     "body": "The Multicloud Placement Advisor is an open-source tool under Apache 2.0. It scores where workloads should run across clouds from customer-set priorities, using Multi-Attribute Utility Theory. It adds an AI layer based on Amazon Bedrock. The repository is github.com/awslabs/multicloud-workload-placement-advisor.",
+     "why": "Cost and platform teams get a scoring tool, under Apache 2.0, that compares where a workload should run across clouds.",
+     "topics": [
+      "Cost",
+      "DevOps",
+      "Bedrock"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/multicloud-placement-advisor/",
+     "date": "2026-11-29"
+    },
+    {
+     "title": "S3 Files can mount from agents outside your VPC",
+     "body": "Agents on AgentCore Runtime or Lambda MicroVMs can mount S3 Files without VPC configuration. The access is off by default. It is limited to granted IAM roles and users. The bucket and the agent must be in the same Region. There is no extra charge.",
+     "why": "Agents on AgentCore Runtime or Lambda can read S3 data as files without VPC setup.",
+     "topics": [
+      "Agents",
+      "Serverless"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-files-mount-agents-outside-vpc/",
+     "date": "2026-11-29"
+    }
+   ]
+  },
+  "layoffs": {
+   "routine": "layoffs",
+   "status": "done",
+   "headline": "Automattic cut more than 30 jobs in November, per TechCrunch.",
+   "filed": "2026-12-01T02:23:18Z",
+   "note": "Count 30 is the lower bound of 'more than 30'. TrueUp could not be read. GoLayoffs had no new entries.",
+   "items": [
+    {
+     "title": "Automattic cuts more than 30 jobs in November",
+     "body": "Automattic let go of more than 30 people in November, per anonymous sources cited by TechCrunch. The cuts follow a round in October. A spokesperson declined to comment on the number. The company said in September that its board tried and failed to remove CEO Matt Mullenweg. The CFO, an interim CFO and the chief legal officer have left since then.",
+     "why": "Automattic, parent of WordPress.com and WooCommerce, cuts staff again after board and executive turnover, which matters to teams that build on WordPress.",
+     "topics": [
+      "Layoffs",
+      "Startups"
+     ],
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/11/30/automattics-troubles-continue-with-more-layoffs-sources-say/",
+     "date": "2026-11-30",
+     "company": "Automattic",
+     "count": 30,
+     "pct": null,
+     "country": "Global",
+     "location": "",
+     "industry": "Other tech",
+     "kind": "layoff"
+    }
+   ]
+  }
+ },
+ "briefing": "Good morning. This is The Nexos Daily for Tuesday, 1 December 2026.\n\nAnthropic delayed the pretraining of its next frontier model from November to January. The aim is to make the model weights harder to steal and to improve alignment before training starts. News reports say Anthropic disclosed the pause in its IPO filing. The post on the Claude subreddit had more than 1,200 upvotes.\n\nIn API changes, the Claude API retired Claude Sonnet 4.5. Requests to the Sonnet 4.5 model names now return an error, and Anthropic recommends Sonnet 5.5. Fast mode was also removed from Opus 4.8. Check your integrations today. Anthropic also added an Enterprise Analytics API in beta and extended the Compliance API.\n\nIn security, AWS released IAM Credential Broker in public preview. It gives agents OAuth tokens and API keys for external systems such as Snowflake, Databricks and Salesforce, so agents do not hold long-term secrets. Bedrock Guardrails added stateful guardrails in gated preview, which use the system prompt and session history. The safe-anything tool scans code and audits MCP servers and Claude Code hooks.\n\nIn the Claude ecosystem, the lodestar plugin lets you pick the skill set for each Claude Code session. Claude Mythos 5.2, Opus 5.5 and Sonnet 5.5 are now available for cyber defense through Amazon Bedrock in GovCloud.\n\nIn models, StepFun's Step 5 reached a production API with a 1 million token context. Mistral released Clipstral, a multimodal embedding model with open weights under Apache 2.0. Ai2 released five small Olmicro base models, from 275 million to 2.7 billion parameters. OpenAI leaders proposed shared safety standards for advanced AI.\n\nIn chips and research, a paper called Floodgates shows that looped models can speed up lossless decoding by up to 7.5 times. Kioxia's GP2 SSD reaches more than 18 million random reads per second with direct GPU access. NextSilicon showed its Arbel RISC-V server chip. nvdriver is a new open-source Linux driver for NVIDIA GPUs, written in Rust.\n\nOn AWS, AgentCore payments lets shopping agents check out through Stripe, PayPal and Amazon Pay. AgentCore Runtime now supports x86 and larger sessions with 8 virtual CPUs and 32 gigabytes of memory. AgentCore adds a central setup for external tools. S3 Files can now mount from agents outside your VPC. AWS also published an open-source Multicloud Placement Advisor.\n\nIn layoffs, Automattic cut more than 30 jobs in November.\n\nThere were no verified gadget launches in the last 48 hours.\n\nOn GitHub, Truss, a new Rust-based language for software that agents write, gained 254 stars on its first day.\n\nThat is the news for today."
+}
