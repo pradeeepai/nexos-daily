@@ -443,7 +443,7 @@
     "AI",
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-11-26"
+   "last_seen": "2026-12-02"
   },
   "anthropics/single-agent-loop-kit": {
    "first_seen": "2026-10-25",
@@ -1640,7 +1640,7 @@
    "seen_in": [
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-11-20"
+   "last_seen": "2026-12-02"
   },
   "anthropics/claude-plugins-official": {
    "first_seen": "2026-10-30",
@@ -2497,7 +2497,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "reported": {
     "2026-11-04": 578,
     "2026-11-05": 2611,
@@ -2521,7 +2521,8 @@
     "2026-11-28": 6727,
     "2026-11-29": 6785,
     "2026-11-30": 6846,
-    "2026-12-01": 6923
+    "2026-12-01": 6923,
+    "2026-12-02": 6989
    }
   },
   "RUC-NLPIR/CoworkOS": {
@@ -3362,7 +3363,7 @@
     "Trending",
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "reported": {
     "2026-11-09": 338,
     "2026-11-10": 2213,
@@ -3384,7 +3385,8 @@
     "2026-11-28": 12071,
     "2026-11-29": 12201,
     "2026-11-30": 12303,
-    "2026-12-01": 12762
+    "2026-12-01": 12762,
+    "2026-12-02": 13806
    }
   },
   "synchopate/llama-modchip": {
@@ -3749,7 +3751,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "reported": {
     "2026-11-12": 435,
     "2026-11-13": 967,
@@ -3757,7 +3759,8 @@
     "2026-11-15": 1501,
     "2026-11-16": 1716,
     "2026-11-17": 1884,
-    "2026-12-01": 3957
+    "2026-12-01": 3957,
+    "2026-12-02": 4022
    }
   },
   "vzroslieigry/maxagent": {
@@ -4566,12 +4569,13 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "reported": {
     "2026-11-17": 397,
     "2026-11-29": 5289,
     "2026-11-30": 5440,
-    "2026-12-01": 5611
+    "2026-12-01": 5611,
+    "2026-12-02": 5747
    }
   },
   "erkamyaman/rust-anything": {
@@ -4582,7 +4586,7 @@
     "Trending",
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "reported": {
     "2026-11-18": 1447,
     "2026-11-19": 3449,
@@ -4597,7 +4601,8 @@
     "2026-11-28": 10810,
     "2026-11-29": 11164,
     "2026-11-30": 11598,
-    "2026-12-01": 12086
+    "2026-12-01": 12086,
+    "2026-12-02": 12693
    }
   },
   "staryone/motlab": {
@@ -4903,12 +4908,13 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "reported": {
     "2026-11-19": 4679,
     "2026-11-29": 5276,
     "2026-11-30": 5342,
-    "2026-12-01": 5424
+    "2026-12-01": 5424,
+    "2026-12-02": 5649
    }
   },
   "Commonwealth-Bank-of-Australia/CodeCheck": {
@@ -5262,7 +5268,7 @@
    "seen_in": [
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-11-26"
+   "last_seen": "2026-12-02"
   },
   "openssl/openssl": {
    "first_seen": "2026-11-21",
@@ -5316,7 +5322,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "reported": {
     "2026-11-22": 127,
     "2026-11-23": 1987,
@@ -5326,7 +5332,8 @@
     "2026-11-27": 4252,
     "2026-11-28": 4486,
     "2026-11-30": 4930,
-    "2026-12-01": 5130
+    "2026-12-01": 5130,
+    "2026-12-02": 5330
    }
   },
   "xikhar/papercraft": {
@@ -5679,11 +5686,12 @@
     "Claude Ecosystem",
     "Trending"
    ],
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "reported": {
     "2026-11-29": 5525,
     "2026-11-30": 5855,
-    "2026-12-01": 6126
+    "2026-12-01": 6126,
+    "2026-12-02": 4911
    }
   },
   "Allencake/mit-trader-skill": {
@@ -5829,13 +5837,14 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "reported": {
     "2026-11-26": 202,
     "2026-11-28": 540,
     "2026-11-29": 578,
     "2026-11-30": 650,
-    "2026-12-01": 696
+    "2026-12-01": 696,
+    "2026-12-02": 751
    }
   },
   "uxpilot-ai/frontend-design-skill": {
@@ -6129,13 +6138,14 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "reported": {
     "2026-11-27": 1045,
     "2026-11-28": 2302,
     "2026-11-29": 3001,
     "2026-11-30": 3630,
-    "2026-12-01": 4158
+    "2026-12-01": 4158,
+    "2026-12-02": 4585
    }
   },
   "Emirborovac/phone-connector-for-claude": {
@@ -6241,9 +6251,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-12-02",
    "reported": {
-    "2026-11-28": 2247
+    "2026-11-28": 2247,
+    "2026-12-02": 4600
    }
   },
   "convex/convex-backend-skill": {
@@ -6552,9 +6563,10 @@
    "kind": "MCP server",
    "description": "Local media downloader and library with a browser extension and an MCP server.",
    "seen_in": [
-    "Trending"
+    "Trending",
+    "Claude Ecosystem"
    ],
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "reported": {
     "2026-11-30": 1214
    }
@@ -6629,9 +6641,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "reported": {
-    "2026-12-01": 254
+    "2026-12-01": 254,
+    "2026-12-02": 440
    }
   },
   "suki052/unspoken-heart": {
@@ -6641,9 +6654,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "reported": {
-    "2026-12-01": 130
+    "2026-12-01": 130,
+    "2026-12-02": 200
    }
   },
   "amElnagdy/claude-arabic-bidi": {
@@ -6653,9 +6667,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "reported": {
-    "2026-12-01": 51
+    "2026-12-01": 51,
+    "2026-12-02": 63
    }
   },
   "drost-ai/finetune-inkling-2-mini": {
@@ -6665,9 +6680,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "reported": {
-    "2026-12-01": 22
+    "2026-12-01": 22,
+    "2026-12-02": 43
    }
   },
   "SyedAliAsghar-512/touchbar-claude": {
@@ -6723,11 +6739,13 @@
    "kind": "Skill",
    "description": "Web design skill with rules, reference tokens and automated UI checks.",
    "seen_in": [
-    "Trending"
+    "Trending",
+    "Claude Ecosystem"
    ],
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "reported": {
-    "2026-12-01": 468
+    "2026-12-01": 468,
+    "2026-12-02": 504
    }
   },
   "itsthecsguy/ratchet": {
@@ -6737,9 +6755,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "reported": {
-    "2026-12-01": 240
+    "2026-12-01": 240,
+    "2026-12-02": 333
    }
   },
   "CodeGeek04/agent-desktop-fleet": {
@@ -6771,6 +6790,135 @@
     "Pulse"
    ],
    "last_seen": "2026-12-01"
+  },
+  "NebuSec/ArtexPot": {
+   "first_seen": "2026-12-02",
+   "kind": "Other",
+   "description": "Honeypots that attack back when a hacking agent probes them.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-02",
+   "reported": {
+    "2026-12-02": 307
+   }
+  },
+  "xintu1314/screenbench": {
+   "first_seen": "2026-12-02",
+   "kind": "MCP server",
+   "description": "A local MCP visual workbench with multi-screen UI design systems for Claude Code, Cursor and Codex.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-02",
+   "reported": {
+    "2026-12-02": 134
+   }
+  },
+  "xuliang2024/wechat-notify-agent": {
+   "first_seen": "2026-12-02",
+   "kind": "Dev tool",
+   "description": "Self-hosted gateway that sends WeChat messages from Claude Code or any agent with one HTTP call.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-02",
+   "reported": {
+    "2026-12-02": 120
+   }
+  },
+  "ScienceGradient/shoal": {
+   "first_seen": "2026-12-02",
+   "kind": "Coding agent",
+   "description": "One sign-in for every coding agent on your computer.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-02",
+   "reported": {
+    "2026-12-02": 39
+   }
+  },
+  "ybouane/melon": {
+   "first_seen": "2026-12-02",
+   "kind": "Other",
+   "description": "A browser where each project has its own world, with Chromium, MV3 extensions and Claude and Codex agents.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-02",
+   "reported": {
+    "2026-12-02": 38
+   }
+  },
+  "openai/mcpfs": {
+   "first_seen": "2026-12-02",
+   "kind": "MCP server",
+   "description": "MCP filesystem tools from OpenAI.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-02",
+   "reported": {
+    "2026-12-02": 17
+   }
+  },
+  "Root0ne/gguf-radar": {
+   "first_seen": "2026-12-02",
+   "kind": "AI infra",
+   "description": "Scans LLM model files for hidden malware and poisoned chat templates without running them.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-02",
+   "reported": {
+    "2026-12-02": 591
+   }
+  },
+  "sherwinvishesh/clara": {
+   "first_seen": "2026-12-02",
+   "kind": "Dev tool",
+   "description": "Project management for teams that work with coding agents, with a Markdown board.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-02",
+   "reported": {
+    "2026-12-02": 569
+   }
+  },
+  "forguse/ref-to-pptx-skill": {
+   "first_seen": "2026-12-02",
+   "kind": "Skill",
+   "description": "A skill that turns visual references into editable PowerPoint files.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-02",
+   "reported": {
+    "2026-12-02": 515
+   }
+  },
+  "firecrawl/yoji": {
+   "first_seen": "2026-12-02",
+   "kind": "Coding agent",
+   "description": "A minimal agentic workspace that keeps your work in one place.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-02",
+   "reported": {
+    "2026-12-02": 446
+   }
+  },
+  "eust-w/open-robotics-plugin": {
+   "first_seen": "2026-12-02",
+   "kind": "Plugin",
+   "description": "open-robotics-plugin: robotics skills for coding agents",
+   "seen_in": [
+    "Claude Ecosystem"
+   ],
+   "last_seen": "2026-12-02"
   }
  }
 }

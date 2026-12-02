@@ -1,0 +1,339 @@
+{
+ "date": "2026-12-02",
+ "generated": "2026-12-02T02:52:02Z",
+ "headline": "finiteloop/truss, a language for agent-written software, reached 440 stars in about one day.",
+ "periods": {
+  "daily": {
+   "topics": [
+    "Agent-written software",
+    "MCP workbenches",
+    "Agent skills",
+    "Coding agent tooling"
+   ],
+   "repos": [
+    {
+     "repo": "finiteloop/truss",
+     "url": "https://github.com/finiteloop/truss",
+     "description": "A programming language designed for software that agents write.",
+     "kind": "Dev tool",
+     "language": "Rust",
+     "stars": 440,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "NebuSec/ArtexPot",
+     "url": "https://github.com/NebuSec/ArtexPot",
+     "description": "Honeypots that attack back when a hacking agent probes them.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 307,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "suki052/unspoken-heart",
+     "url": "https://github.com/suki052/unspoken-heart",
+     "description": "A light emotion and desire state engine for conversational AI agents.",
+     "kind": "Agent framework",
+     "language": "Python",
+     "stars": 200,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "xintu1314/screenbench",
+     "url": "https://github.com/xintu1314/screenbench",
+     "description": "A local MCP visual workbench with multi-screen UI design systems for Claude Code, Cursor and Codex.",
+     "kind": "MCP server",
+     "language": "HTML",
+     "stars": 134,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "xuliang2024/wechat-notify-agent",
+     "url": "https://github.com/xuliang2024/wechat-notify-agent",
+     "description": "Self-hosted gateway that sends WeChat messages from Claude Code or any agent with one HTTP call.",
+     "kind": "Dev tool",
+     "language": "Python",
+     "stars": 120,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "amElnagdy/claude-arabic-bidi",
+     "url": "https://github.com/amElnagdy/claude-arabic-bidi",
+     "description": "A Claude Code mod that shows mixed Arabic and English messages right to left.",
+     "kind": "Plugin",
+     "language": "TypeScript",
+     "stars": 63,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "drost-ai/finetune-inkling-2-mini",
+     "url": "https://github.com/drost-ai/finetune-inkling-2-mini",
+     "description": "An agent skill that guides LoRA fine-tuning of Inkling 2 Mini on Tinker.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 43,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "ScienceGradient/shoal",
+     "url": "https://github.com/ScienceGradient/shoal",
+     "description": "One sign-in for every coding agent on your computer.",
+     "kind": "Coding agent",
+     "language": "Rust",
+     "stars": 39,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "ybouane/melon",
+     "url": "https://github.com/ybouane/melon",
+     "description": "A browser where each project has its own world, with Chromium, MV3 extensions and Claude and Codex agents.",
+     "kind": "Other",
+     "language": "Swift",
+     "stars": 38,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "openai/mcpfs",
+     "url": "https://github.com/openai/mcpfs",
+     "description": "MCP filesystem tools from OpenAI.",
+     "kind": "MCP server",
+     "language": "Rust",
+     "stars": 17,
+     "gained": null,
+     "source": "GitHub search"
+    }
+   ]
+  },
+  "weekly": {
+   "topics": [
+    "Agent skills",
+    "Coding agents",
+    "Local LLM inference",
+    "Model security",
+    "Agent project management"
+   ],
+   "repos": [
+    {
+     "repo": "alesha-pro/llm.asm",
+     "url": "https://github.com/alesha-pro/llm.asm",
+     "description": "Qwen3-0.6B inference in a 12 KB assembly program, with a bootable OS and a Mini-GPT trainer.",
+     "kind": "AI infra",
+     "language": "Assembly",
+     "stars": 4600,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "nexu-io/opengame",
+     "url": "https://github.com/nexu-io/opengame",
+     "description": "A game-building agent that works with more than 20 coding agents.",
+     "kind": "Coding agent",
+     "language": "TypeScript",
+     "stars": 4585,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "Moh4696/inkworks-skill",
+     "url": "https://github.com/Moh4696/inkworks-skill",
+     "description": "An agent skill that builds interactive 3D how-it-works pages in an engineering-sheet style.",
+     "kind": "Skill",
+     "language": "JavaScript",
+     "stars": 751,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "Root0ne/gguf-radar",
+     "url": "https://github.com/Root0ne/gguf-radar",
+     "description": "Scans LLM model files for hidden malware and poisoned chat templates without running them.",
+     "kind": "AI infra",
+     "language": "Python",
+     "stars": 591,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "sherwinvishesh/clara",
+     "url": "https://github.com/sherwinvishesh/clara",
+     "description": "Project management for teams that work with coding agents, with a Markdown board.",
+     "kind": "Dev tool",
+     "language": "TypeScript",
+     "stars": 569,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "forguse/ref-to-pptx-skill",
+     "url": "https://github.com/forguse/ref-to-pptx-skill",
+     "description": "A skill that turns visual references into editable PowerPoint files.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 515,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "mocasus/unprompted",
+     "url": "https://github.com/mocasus/unprompted",
+     "description": "A web design engine and anti-slop filter for AI coding agents.",
+     "kind": "Skill",
+     "language": "JavaScript",
+     "stars": 504,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "firecrawl/yoji",
+     "url": "https://github.com/firecrawl/yoji",
+     "description": "A minimal agentic workspace that keeps your work in one place.",
+     "kind": "Coding agent",
+     "language": "TypeScript",
+     "stars": 446,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "finiteloop/truss",
+     "url": "https://github.com/finiteloop/truss",
+     "description": "A programming language designed for software that agents write.",
+     "kind": "Dev tool",
+     "language": "Rust",
+     "stars": 440,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "itsthecsguy/ratchet",
+     "url": "https://github.com/itsthecsguy/ratchet",
+     "description": "Turns CLAUDE.md, AGENTS.md and SKILL.md guardrails into deterministic type-checked rules.",
+     "kind": "Dev tool",
+     "language": "Rust",
+     "stars": 333,
+     "gained": null,
+     "source": "GitHub search"
+    }
+   ]
+  },
+  "monthly": {
+   "topics": [
+    "Agent skills",
+    "Autonomous agents",
+    "Rust rewrites",
+    "Local-first AI",
+    "Open-source AI office"
+   ],
+   "repos": [
+    {
+     "repo": "janestreet/agent_skills",
+     "url": "https://github.com/janestreet/agent_skills",
+     "description": "A public set of agent skills from Jane Street.",
+     "kind": "Skill",
+     "language": "",
+     "stars": 13806,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "erkamyaman/rust-anything",
+     "url": "https://github.com/erkamyaman/rust-anything",
+     "description": "Rewrites an app in Rust piece by piece and checks each step against the original.",
+     "kind": "Skill",
+     "language": "Rust",
+     "stars": 12693,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "KKKKhazix/agent-autoloop",
+     "url": "https://github.com/KKKKhazix/agent-autoloop",
+     "description": "Lets a command-line agent take work in the background and ask you for a decision only on unclear points.",
+     "kind": "Coding agent",
+     "language": "TypeScript",
+     "stars": 6989,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "simplexai-labs/linger",
+     "url": "https://github.com/simplexai-labs/linger",
+     "description": "An open-source personal agent that runs fully on your PC.",
+     "kind": "Agent framework",
+     "language": "TypeScript",
+     "stars": 5747,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "expo/exact",
+     "url": "https://github.com/expo/exact",
+     "description": "An agent-native, Rust-based way to build apps for web, iOS, macOS and Android.",
+     "kind": "Dev tool",
+     "language": "Rust",
+     "stars": 5649,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "EL4CTEO/fast-anything",
+     "url": "https://github.com/EL4CTEO/fast-anything",
+     "description": "Profiles your app and ports only the slow 5% of functions to Rust.",
+     "kind": "Skill",
+     "language": "Rust",
+     "stars": 5330,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "XinaTian/MROffice",
+     "url": "https://github.com/XinaTian/MROffice",
+     "description": "Open-source editors for an AI office suite that follows Microsoft Office.",
+     "kind": "Other",
+     "language": "TypeScript",
+     "stars": 4911,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "alesha-pro/llm.asm",
+     "url": "https://github.com/alesha-pro/llm.asm",
+     "description": "Qwen3-0.6B inference in a 12 KB assembly program, with a bootable OS and a Mini-GPT trainer.",
+     "kind": "AI infra",
+     "language": "Assembly",
+     "stars": 4600,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "nexu-io/opengame",
+     "url": "https://github.com/nexu-io/opengame",
+     "description": "A game-building agent that works with more than 20 coding agents.",
+     "kind": "Coding agent",
+     "language": "TypeScript",
+     "stars": 4585,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "FrigadeHQ/yogurt",
+     "url": "https://github.com/FrigadeHQ/yogurt",
+     "description": "Private AI meeting notes that stay on your computer, with no meeting bot.",
+     "kind": "Other",
+     "language": "TypeScript",
+     "stars": 4022,
+     "gained": null,
+     "source": "GitHub search"
+    }
+   ]
+  }
+ }
+}
