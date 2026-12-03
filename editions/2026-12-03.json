@@ -1,0 +1,346 @@
+{
+ "date": "2026-12-03",
+ "generated": "2026-12-03T02:52:05Z",
+ "sections": {
+  "tech-news": {
+   "routine": "tech-news",
+   "status": "done",
+   "headline": "OpenAI puts GPT-6 Cyber, Sol and Luna on Amazon Bedrock and lets AWS AI Factories run them in customer data centers.",
+   "filed": "2026-12-03T02:18:01Z",
+   "note": "Six items found. Anthropic news page showed no new post dated 2 December. Price and context size not published for Gemini 4 Live.",
+   "items": [
+    {
+     "title": "OpenAI models arrive on Amazon Bedrock and AWS AI Factories",
+     "body": "OpenAI announced an expanded AWS partnership on 1 December. GPT-6 Cyber (Daybreak Red) and GPT-6 Sol and Luna (Daybreak Blue) are available now to eligible AWS customers. GPT-6.2 Cyber is coming soon. Bedrock Managed Agents for OpenAI is in public preview. OpenAI offers up to US$25M in AWS credits, with US$50,000 per eligible customer, valid until 31 March 2027.",
+     "why": "AWS teams can call OpenAI models with Bedrock APIs, and can keep inference inside their own data center.",
+     "topics": [
+      "OpenAI",
+      "Bedrock",
+      "Security"
+     ],
+     "source": "OpenAI · openai.com",
+     "url": "https://openai.com/index/openai-aws-reinvent-2026/",
+     "date": "2026-12-01",
+     "also": [
+      {
+       "section": "Trending on X",
+       "source": "X · @OpenAI · 2958 likes · 184 reposts",
+       "url": "https://x.com/OpenAI/status/2128193948124619259"
+      }
+     ]
+    },
+    {
+     "title": "Gemini 4 Live and Gemini 4 Live Translate launch in Gemini API",
+     "body": "Google released two audio models. Gemini 4 Live cuts time to first audio by more than 3x compared with Gemini 3.8 Live. It has an optional high thinking level. Gemini 4 Live Translate supports 70+ languages. Both are available in AI Studio and the Gemini API. The sources do not give price or context size.",
+     "why": "Voice agents get lower latency and a high thinking level for multi-step tasks.",
+     "topics": [
+      "Gemini",
+      "New models"
+     ],
+     "source": "X · @GoogleDeepMind",
+     "url": "https://x.com/GoogleDeepMind/status/2128176059686248660",
+     "date": "2026-12-02",
+     "also": [
+      {
+       "section": "Trending on X",
+       "source": "X · @GoogleDeepMind · 3606 likes · 310 reposts",
+       "url": "https://x.com/GoogleDeepMind/status/2128176059686248660"
+      },
+      {
+       "section": "Trending on X",
+       "source": "X · @OfficialLoganK · 3581 likes · 182 reposts",
+       "url": "https://x.com/OfficialLoganK/status/2128177250336166383"
+      }
+     ]
+    },
+    {
+     "title": "Claude Code 2.1.334 adds model search and folder-level REVIEW.md",
+     "body": "Release 2.1.334 (1 December) adds a search box in /model when the list has more than 25 models. /code-review reads REVIEW.md files at folder level. The command 'claude gateway --config <file> --check config' validates a config without starting the gateway. It fixes worktree and resume problems that dropped unpushed commits.",
+     "why": "Teams can set review rules per folder and validate gateway config before deploy.",
+     "topics": [
+      "Claude Code",
+      "DevOps"
+     ],
+     "source": "GitHub · anthropics/claude-code releases",
+     "url": "https://github.com/anthropics/claude-code/releases",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "Anthropic studies AI use and wellbeing across ~2,000 Claude users",
+     "body": "Anthropic ran a paid observational study. It surveyed about 2,000 Claude users on life satisfaction, capabilities, relationships and self-knowledge. It followed up with about 600 of them six months later and compared the answers. Anthropic announced it on X on 2 December.",
+     "why": "Gives data on long-term effects of daily AI use on work and life.",
+     "topics": [
+      "Claude",
+      "AI research"
+     ],
+     "source": "X · @AnthropicAI",
+     "url": "https://x.com/AnthropicAI/status/2128191064435802542",
+     "date": "2026-12-02",
+     "also": [
+      {
+       "section": "Trending on X",
+       "source": "X · @AnthropicAI · 1543 likes · 136 reposts",
+       "url": "https://x.com/AnthropicAI/status/2128191064435802542"
+      }
+     ]
+    },
+    {
+     "title": "Claude used at Garvan Institute to study causes of disease",
+     "body": "Anthropic showed work at the Garvan Institute in Sydney. Scientists use Claude to study what causes disease and to develop new medicines. The post links to a longer story.",
+     "why": "Shows a research deployment of Claude in a life-science lab.",
+     "topics": [
+      "Claude"
+     ],
+     "source": "X · @claudeai",
+     "url": "https://x.com/claudeai/status/2128148913991397700",
+     "date": "2026-12-02",
+     "also": [
+      {
+       "section": "Trending on X",
+       "source": "X · @claudeai · 3997 likes · 262 reposts",
+       "url": "https://x.com/claudeai/status/2128148913991397700"
+      }
+     ]
+    }
+   ]
+  },
+  "chips": {
+   "routine": "chips",
+   "status": "done",
+   "headline": "NVIDIA and AWS make Vera Rubin generally available on Amazon EC2 with 2.3x to 2.6x the GPU compute of Blackwell Ultra instances.",
+   "filed": "2026-12-03T02:18:01Z",
+   "note": "Only three items had verified source detail. No AMD, Intel or TPU news was found in the window.",
+   "items": [
+    {
+     "title": "Vera Rubin reaches general availability on Amazon EC2",
+     "body": "NVIDIA and AWS announced EC2 P7-VeraRubin UltraServers (Vera Rubin NVL72) and P7-Rubin instances on 1 December. P7-VeraRubin gives 2.3x the GPU compute of P6e-GB300. P7-Rubin gives 2.6x that of P6-B300 and serves models up to about 1 trillion parameters. The article does not list GPU count, memory or regions.",
+     "why": "AWS teams can rent Rubin GPUs now, with large compute gains over Blackwell Ultra.",
+     "topics": [
+      "NVIDIA",
+      "Data centers"
+     ],
+     "source": "NVIDIA Blog",
+     "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+     "date": "2026-12-01",
+     "also": [
+      {
+       "section": "Cloud",
+       "source": "AWS What's New",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/"
+      }
+     ]
+    },
+    {
+     "title": "NVIDIA shows Kyber Galaxy, a Rubin rack for orbit, with SpaceX",
+     "body": "At GTC DC, NVIDIA unveiled Kyber Galaxy. It is about one third the size of a Vera Rubin NVL72 rack. It holds 72 Rubin GPUs and 32 Vera CPUs linked by NVLink and NVSwitch. NVIDIA rebuilt thermal, mechanical and electrical design for space. SpaceX plans to fly it in Starmind satellites in 2027.",
+     "why": "First reference design for space-rated AI compute; launch planned for 2027.",
+     "topics": [
+      "NVIDIA",
+      "Data centers",
+      "Architecture"
+     ],
+     "source": "The Next Platform",
+     "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+     "date": "2026-12-02"
+    },
+    {
+     "title": "Microsoft Research paper: the bitter lesson applied to agent harnesses",
+     "body": "Freehand is the top Microsoft paper on Hugging Face daily papers on 2 December, with 87 upvotes. It asks whether general, learning-based methods can outperform hand-engineered agent harnesses. The listing gives no abstract or benchmark numbers.",
+     "why": "Tests whether learned agent control can replace hand-built harness code.",
+     "topics": [
+      "AI research",
+      "Architecture"
+     ],
+     "source": "Hugging Face Papers · Microsoft Research",
+     "url": "https://huggingface.co/papers/2612.02442",
+     "date": "2026-12-02"
+    }
+   ]
+  },
+  "ecosystem": {
+   "routine": "ecosystem",
+   "status": "done",
+   "headline": "Claude Code 2.1.332 adds skills served by MCP servers (beta), and a security-review plugin gained 976 stars in 11 days.",
+   "filed": "2026-12-03T02:18:01Z",
+   "note": "Reddit returned HTTP 429, so r/ClaudeAI was skipped. Star growth rates were not available; install commands were not in the sources.",
+   "items": [
+    {
+     "title": "Managed plugin marketplaces auto-update by default from 30 November",
+     "body": "From 30 November 2026, marketplaces in managed extraKnownMarketplaces auto-update. To opt out, set \"autoUpdate\": false on the entry. Release 2.1.331 also adds optionalDependencies in plugin manifests.",
+     "why": "Admins who pin plugin versions must set autoUpdate to false.",
+     "topics": [
+      "Plugins",
+      "Claude Code"
+     ],
+     "source": "GitHub · anthropics/claude-code",
+     "url": "https://github.com/anthropics/claude-code/releases",
+     "date": "2026-11-23"
+    },
+    {
+     "title": "ui-ux-pro-max-skill passes 157,000 stars",
+     "body": "AI skill that gives UI and UX design guidance across platforms. Maker: nextlevelbuilder. 157,651 stars. Created 30 November 2025.",
+     "why": "Largest design skill; actively updated (pushed 3 December).",
+     "topics": [
+      "Skills"
+     ],
+     "source": "GitHub · nextlevelbuilder/ui-ux-pro-max-skill · 157,651 stars",
+     "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+     "date": "2026-12-03"
+    },
+    {
+     "title": "caveman: skill and local proxy that shortens agent output",
+     "body": "Skill plus local proxy that shortens agent answers and tool output. Maker: JuliusBrussee. 124,479 stars. Pushed 1 December.",
+     "why": "Cuts output and tool-result length, which reduces token use.",
+     "topics": [
+      "Skills",
+      "Setups"
+     ],
+     "source": "GitHub · JuliusBrussee/caveman · 124,479 stars",
+     "url": "https://github.com/JuliusBrussee/caveman",
+     "date": "2026-12-01"
+    }
+   ]
+  },
+  "tech-pulse": {
+   "routine": "tech-pulse",
+   "status": "done",
+   "headline": "The NSA told US national security system owners to move to post-quantum cryptography now (Hacker News, 1,325 points).",
+   "filed": "2026-12-03T02:21:43Z",
+   "note": "Reddit was skipped: the Composio Reddit tool returned HTTP 429 on all five subreddits, twice. Topics come from Hacker News only.",
+   "items": [
+    {
+     "title": "NSA advises immediate move to post-quantum cryptography",
+     "body": "The NSA advisory (dated Dec 1) asks owners and vendors of National Security Systems to accelerate the move to post-quantum cryptography. It asks them to inventory algorithms that CNSA 1.0 and 2.0 do not approve, such as EdDSA and curves other than P-384 and P-521. Filippo Valsorda's analysis reads the exclusion list as a sign that 256-bit curves may be weaker than believed. He says ML-KEM and ML-DSA look sound. A joint ONCD, NSA and CISA statement says recent advances are not an immediate, widespread threat.",
+     "why": "Teams that run TLS, SSH or certificate systems must now plan to replace 256-bit elliptic curve keys.",
+     "topics": [
+      "Security"
+     ],
+     "source": "Hacker News · 1,325 points · 769 comments",
+     "url": "https://news.ycombinator.com/item?id=50730738",
+     "date": "2026-12-02"
+    },
+    {
+     "title": "Simon Willison: code-driven AI illustrations beat image-model output",
+     "body": "Willison asks a text LLM to write an SVG poster, then refines it with text and image feedback. He used Gemini 4 Neon in Google AI Studio and edited the result in tools such as Inkscape. His example is a poster for the kākāpō recovery project, with a population rise from 51 to 325 birds. He contrasts this with image models that output flat bitmaps.",
+     "why": "SVG output from a text model stays editable, so engineers can fix single elements and track changes.",
+     "topics": [
+      "AI tools"
+     ],
+     "source": "Hacker News · 441 points · 196 comments",
+     "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+     "date": "2026-12-02"
+    },
+    {
+     "title": "Researcher finds ISP router password with PPPoE capture",
+     "body": "The author runs a PPPoE server on a pfSense router and connects the ISP router to it. A tcpdump capture opened in Wireshark shows the username and password in the PAP request, plus the MAC address and VLAN ID. The author then configures a replacement router with these values. CHAP-protected passwords would need offline cracking instead.",
+     "why": "The method shows that PAP sends credentials in plaintext, which matters for network security reviews.",
+     "topics": [
+      "Security"
+     ],
+     "source": "Hacker News · 278 points · 111 comments",
+     "url": "https://xetera.dev/article/finding-your-isp-routers-credentials",
+     "date": "2026-12-02"
+    },
+    {
+     "title": "Post argues new models make elaborate agent workflows obsolete",
+     "body": "The post says each new frontier model absorbs what earlier AI workflows did. It cites Dan Luu's test of 26 testing instructions for agents that implement Zstd: none scored above average. It also cites a result on DeepSWE where a near-bare mini-swe-agent matched or beat Claude Code and Codex CLI. The rest of the post is opinion and anecdote, not measured data.",
+     "why": "It cites benchmark data on agent harnesses and testing instructions, which agent builders can check.",
+     "topics": [
+      "Agents",
+      "AI research"
+     ],
+     "source": "Hacker News · 331 points · 264 comments",
+     "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+     "date": "2026-12-02"
+    }
+   ]
+  },
+  "aws-news": {
+   "routine": "aws-news",
+   "status": "done",
+   "headline": "Amazon Ergo, an open-weight model for coding and agents, is now on Bedrock.",
+   "filed": "2026-12-03T02:21:43Z",
+   "note": "AWS GitHub check: aws/aws-emulator, awslabs/ai-eval-studio, codekb and uaef were already reported. aws-samples repos had 3 stars or fewer.",
+   "items": [
+    {
+     "title": "Claude Managed Agents for Amazon Bedrock enters preview",
+     "body": "This is a managed service for Claude agents. Agents plan, write and run code, and call tools. Agent data stays in AWS and is encrypted at rest. Tools and code run in your account. It is available in 14 Regions through the Bedrock console or the Anthropic SDK. AWS charges nothing extra for the service. You pay for the Claude models and AWS resources that agents use.",
+     "why": "Claude agents run inside your AWS account under IAM, CloudTrail and CloudWatch controls.",
+     "topics": [
+      "Claude",
+      "Agents",
+      "Bedrock"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "IAM adds verifiable identity for agents and workloads (preview)",
+     "body": "The identities build on an existing IAM role. They are SPIFFE-compliant and use short-lived JSON Web Tokens and X.509 certificates. You can use them in IAM policies. They work with Amazon EKS, AgentCore Runtime and AgentCore Gateway in all commercial Regions. AWS says setup is once per account or organization. The page lists no price.",
+     "why": "Each agent gets its own identity, so policies and CloudTrail show which agent made a call.",
+     "topics": [
+      "Security",
+      "Agents"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-agent-workload-identity/",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "AWS Credential Daemon: open-source local credential manager (preview)",
+     "body": "credsd stores AWS and third-party secrets under a hardware-backed key in the OS keystore. It issues short-lived credentials over a Unix socket and audits each request. It runs on macOS and Linux. The GitHub repo (aws/credential-daemon, Apache-2.0) is a pre-release preview and has 98 stars. Commands and formats can change without migration paths.",
+     "why": "It replaces plaintext credential files on developer machines and agent hosts.",
+     "topics": [
+      "Security",
+      "DevOps"
+     ],
+     "source": "GitHub · aws/credential-daemon · 98 stars",
+     "url": "https://github.com/aws/credential-daemon",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "AWS adds free AI cost dashboard and budgets",
+     "body": "The dashboard covers Amazon Bedrock, AWS Quick and Kiro. It updates within minutes of use. Budgets can be daily, weekly or monthly and send alerts at set thresholds. At launch, blocking new spend works only for Bedrock at account level. The features are free in all commercial Regions. They are not in GovCloud (US) or China Regions.",
+     "why": "You can track and cap AI spend by account, model and IAM principal.",
+     "topics": [
+      "Cost",
+      "Bedrock"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-cost-governance/",
+     "date": "2026-12-01"
+    }
+   ]
+  },
+  "layoffs": {
+   "routine": "layoffs",
+   "status": "done",
+   "headline": "Flock will cut 28% of its staff, about 350 jobs.",
+   "filed": "2026-12-03T02:21:43Z",
+   "note": "GoLayoffs had no entries after Nov 19. TrueUp could not be fetched. Amazon's Dec 1 cuts were already reported.",
+   "items": [
+    {
+     "title": "Flock lays off 28% of staff, about 350 jobs",
+     "body": "Flock announced the cuts on Dec 2 in an internal email that it later published. Axios and 404 Media put the number at about 350. The company cites slower growth in 2026. In October a voluntary buyout cut 18% of staff, about 270 people. Flock also faces a class action in California over privacy law and some police departments let contracts lapse.",
+     "why": "The public-safety camera company cuts deeply for the second time in two months, which signals risk for its engineering and vendor contracts.",
+     "topics": [
+      "Layoffs",
+      "Startups"
+     ],
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/02/flock-to-lay-off-28-percent-of-its-staff/",
+     "date": "2026-12-02",
+     "company": "Flock",
+     "count": 350,
+     "pct": 28,
+     "country": "United States",
+     "location": "",
+     "industry": "Other tech",
+     "kind": "layoff"
+    }
+   ]
+  }
+ },
+ "briefing": "Good morning. This is The Nexos Daily for Thursday, 3 December 2026.\n\nOpenAI expanded its partnership with AWS. GPT 6 Cyber, Sol and Luna are now on Amazon Bedrock. AWS AI Factories can also run OpenAI models inside a customer's own data center, so inference stays inside that customer's security perimeter. At the same time, Claude Managed Agents for Amazon Bedrock entered preview. Claude agents can plan, write and run code there, and agent data stays in AWS.\n\nIn security, the NSA told owners and vendors of national security systems to move to post-quantum cryptography now. The Hacker News thread had more than 1,300 points. This follows the lattice cryptography papers from earlier this week. AWS added verifiable identities for agents and workloads in preview. They build on IAM roles and use short-lived SPIFFE tokens and certificates. AWS also released Credential Daemon, an open-source local manager that keeps secrets under a hardware-backed key and issues short-lived credentials.\n\nIn the Claude ecosystem, Claude Code version 2.1.334 adds a search box in the model menu and reads REVIEW.md files per folder. From 30 November, managed plugin marketplaces update automatically. Set auto update to false if you need to pin versions. Anthropic published a study of AI use and wellbeing with about 2,000 Claude users, and showed Claude at the Garvan Institute in Sydney, where scientists study the causes of disease.\n\nIn models, Google released Gemini 4 Live and Gemini 4 Live Translate in the Gemini API. Time to first audio is more than 3 times faster than before, with 2,000 preset voices. A popular post argues that each new frontier model makes complex agent workflows less necessary.\n\nIn chips, NVIDIA and AWS made Vera Rubin generally available on EC2. A P7 Vera Rubin UltraServer has 72 Rubin GPUs in one NVLink domain, with about 2.3 times the GPU compute of the GB300 servers. NVIDIA also showed Kyber Galaxy, a Rubin rack for computing in orbit, with SpaceX.\n\nOn AWS, a free AI cost dashboard now covers Bedrock, Quick and Kiro, with daily, weekly or monthly budgets. Use it to watch agent spend.\n\nIn layoffs, Flock will cut 28 percent of its staff, about 350 jobs.\n\nThere were no verified gadget launches in the last 48 hours.\n\nOn GitHub, forma, a headless Blender written in Rust for AI agents, gained 1,029 stars on its first day.\n\nThat is the news for today."
+}

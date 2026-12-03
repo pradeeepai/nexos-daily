@@ -1,6 +1,11 @@
 {
  "editions": [
   {
+   "date": "2026-12-03",
+   "stories": 20,
+   "headline": "OpenAI models arrive on Amazon Bedrock and AWS AI Factories"
+  },
+  {
    "date": "2026-12-02",
    "stories": 30,
    "headline": "Anthropic publishes four lattice-cryptography papers; says no real-world effect yet"

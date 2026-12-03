@@ -443,7 +443,7 @@
     "AI",
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-12-02"
+   "last_seen": "2026-12-03"
   },
   "anthropics/single-agent-loop-kit": {
    "first_seen": "2026-10-25",
@@ -1640,7 +1640,7 @@
    "seen_in": [
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-12-02"
+   "last_seen": "2026-12-03"
   },
   "anthropics/claude-plugins-official": {
    "first_seen": "2026-10-30",
@@ -2497,7 +2497,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "reported": {
     "2026-11-04": 578,
     "2026-11-05": 2611,
@@ -2522,7 +2522,8 @@
     "2026-11-29": 6785,
     "2026-11-30": 6846,
     "2026-12-01": 6923,
-    "2026-12-02": 6989
+    "2026-12-02": 6989,
+    "2026-12-03": 7040
    }
   },
   "RUC-NLPIR/CoworkOS": {
@@ -3073,12 +3074,13 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-11-10",
+   "last_seen": "2026-12-03",
    "reported": {
     "2026-11-07": 490,
     "2026-11-08": 855,
     "2026-11-09": 1612,
-    "2026-11-10": 1923
+    "2026-11-10": 1923,
+    "2026-12-03": 3331
    }
   },
   "dsx-ai-factory/nvke": {
@@ -3363,7 +3365,7 @@
     "Trending",
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "reported": {
     "2026-11-09": 338,
     "2026-11-10": 2213,
@@ -3386,7 +3388,8 @@
     "2026-11-29": 12201,
     "2026-11-30": 12303,
     "2026-12-01": 12762,
-    "2026-12-02": 13806
+    "2026-12-02": 13806,
+    "2026-12-03": 14267
    }
   },
   "synchopate/llama-modchip": {
@@ -4569,13 +4572,14 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "reported": {
     "2026-11-17": 397,
     "2026-11-29": 5289,
     "2026-11-30": 5440,
     "2026-12-01": 5611,
-    "2026-12-02": 5747
+    "2026-12-02": 5747,
+    "2026-12-03": 5883
    }
   },
   "erkamyaman/rust-anything": {
@@ -4586,7 +4590,7 @@
     "Trending",
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "reported": {
     "2026-11-18": 1447,
     "2026-11-19": 3449,
@@ -4602,7 +4606,8 @@
     "2026-11-29": 11164,
     "2026-11-30": 11598,
     "2026-12-01": 12086,
-    "2026-12-02": 12693
+    "2026-12-02": 12693,
+    "2026-12-03": 13151
    }
   },
   "staryone/motlab": {
@@ -4996,7 +5001,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "reported": {
     "2026-11-20": 30,
     "2026-11-21": 180,
@@ -5004,7 +5009,8 @@
     "2026-11-23": 555,
     "2026-11-24": 795,
     "2026-11-25": 1204,
-    "2026-11-26": 1524
+    "2026-11-26": 1524,
+    "2026-12-03": 3316
    }
   },
   "tracebit-com/turingpot": {
@@ -5322,7 +5328,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "reported": {
     "2026-11-22": 127,
     "2026-11-23": 1987,
@@ -5333,7 +5339,8 @@
     "2026-11-28": 4486,
     "2026-11-30": 4930,
     "2026-12-01": 5130,
-    "2026-12-02": 5330
+    "2026-12-02": 5330,
+    "2026-12-03": 5565
    }
   },
   "xikhar/papercraft": {
@@ -5549,9 +5556,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-12-03",
    "reported": {
-    "2026-11-23": 592
+    "2026-11-23": 592,
+    "2026-12-03": 3225
    }
   },
   "JimLiu/open-artifact": {
@@ -5686,12 +5694,13 @@
     "Claude Ecosystem",
     "Trending"
    ],
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "reported": {
     "2026-11-29": 5525,
     "2026-11-30": 5855,
     "2026-12-01": 6126,
-    "2026-12-02": 4911
+    "2026-12-02": 4911,
+    "2026-12-03": 4993
    }
   },
   "Allencake/mit-trader-skill": {
@@ -6138,14 +6147,15 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "reported": {
     "2026-11-27": 1045,
     "2026-11-28": 2302,
     "2026-11-29": 3001,
     "2026-11-30": 3630,
     "2026-12-01": 4158,
-    "2026-12-02": 4585
+    "2026-12-02": 4585,
+    "2026-12-03": 4960
    }
   },
   "Emirborovac/phone-connector-for-claude": {
@@ -6566,9 +6576,10 @@
     "Trending",
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "reported": {
-    "2026-11-30": 1214
+    "2026-11-30": 1214,
+    "2026-12-03": 1778
    }
   },
   "51bodila/Gemini-TradingAgents": {
@@ -6641,10 +6652,11 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "reported": {
     "2026-12-01": 254,
-    "2026-12-02": 440
+    "2026-12-02": 440,
+    "2026-12-03": 598
    }
   },
   "suki052/unspoken-heart": {
@@ -6742,10 +6754,11 @@
     "Trending",
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "reported": {
     "2026-12-01": 468,
-    "2026-12-02": 504
+    "2026-12-02": 504,
+    "2026-12-03": 528
    }
   },
   "itsthecsguy/ratchet": {
@@ -6755,10 +6768,11 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "reported": {
     "2026-12-01": 240,
-    "2026-12-02": 333
+    "2026-12-02": 333,
+    "2026-12-03": 373
    }
   },
   "CodeGeek04/agent-desktop-fleet": {
@@ -6768,9 +6782,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "reported": {
-    "2026-12-01": 230
+    "2026-12-01": 230,
+    "2026-12-03": 253
    }
   },
   "chipfighter/lodestar": {
@@ -6798,9 +6813,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "reported": {
-    "2026-12-02": 307
+    "2026-12-02": 307,
+    "2026-12-03": 441
    }
   },
   "xintu1314/screenbench": {
@@ -6882,9 +6898,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "reported": {
-    "2026-12-02": 569
+    "2026-12-02": 569,
+    "2026-12-03": 756
    }
   },
   "forguse/ref-to-pptx-skill": {
@@ -6906,9 +6923,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "reported": {
-    "2026-12-02": 446
+    "2026-12-02": 446,
+    "2026-12-03": 498
    }
   },
   "eust-w/open-robotics-plugin": {
@@ -6919,6 +6937,156 @@
     "Claude Ecosystem"
    ],
    "last_seen": "2026-12-02"
+  },
+  "wrong-nebula/forma": {
+   "first_seen": "2026-12-03",
+   "kind": "AI infra",
+   "description": "A 1.2 MB Rust rewrite of headless Blender with a 3D modeling engine, a CLI and an MCP server for AI agents.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-03",
+   "reported": {
+    "2026-12-03": 1029
+   }
+  },
+  "matheusmongarde/zapflow": {
+   "first_seen": "2026-12-03",
+   "kind": "Other",
+   "description": "Open-source WhatsApp CRM with a Kanban funnel and AI agents that use Claude, GPT or Gemini.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-03",
+   "reported": {
+    "2026-12-03": 269
+   }
+  },
+  "JerryXiong/agy-bot": {
+   "first_seen": "2026-12-03",
+   "kind": "Coding agent",
+   "description": "Multi-agent chat workbench that runs inside Antigravity through its ACP.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-03",
+   "reported": {
+    "2026-12-03": 37
+   }
+  },
+  "vtrivedy/skills": {
+   "first_seen": "2026-12-03",
+   "kind": "Skill",
+   "description": "A set of agent skills for daily tasks.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-03",
+   "reported": {
+    "2026-12-03": 22
+   }
+  },
+  "XTxiaoting14332/gemini-agent-mcp": {
+   "first_seen": "2026-12-03",
+   "kind": "MCP server",
+   "description": "Remote MCP harness that lets Gemini clients read and edit files and run shell commands on a local machine.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-03",
+   "reported": {
+    "2026-12-03": 19
+   }
+  },
+  "markfulton/heartbeat-for-claude-code": {
+   "first_seen": "2026-12-03",
+   "kind": "Plugin",
+   "description": "Makes Claude Code message you first, propose the next step and start desktop sessions from your phone.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-03",
+   "reported": {
+    "2026-12-03": 12
+   }
+  },
+  "uni-medical/Sage-Med-Harness": {
+   "first_seen": "2026-12-03",
+   "kind": "Agent framework",
+   "description": "Open component ecosystem to discover capabilities and build medical AI agents.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-03",
+   "reported": {
+    "2026-12-03": 12
+   }
+  },
+  "aaldrich29/gridfinity-workshop": {
+   "first_seen": "2026-12-03",
+   "kind": "Skill",
+   "description": "Claude skill and Claude Code plugin that designs Gridfinity bins in OpenSCAD from a photo.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-03",
+   "reported": {
+    "2026-12-03": 6
+   }
+  },
+  "mdsami/repo-metrics": {
+   "first_seen": "2026-12-03",
+   "kind": "Skill",
+   "description": "Claude Code skill that builds a code-metrics dashboard for a git repo.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-03",
+   "reported": {
+    "2026-12-03": 6
+   }
+  },
+  "klove-app/saga-mcp": {
+   "first_seen": "2026-12-03",
+   "kind": "MCP server",
+   "description": "Read-only MCP server for the SAGA accounting software, with optional write mode.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-03",
+   "reported": {
+    "2026-12-03": 4
+   }
+  },
+  "JamesDimachkie/make-the-film": {
+   "first_seen": "2026-12-03",
+   "kind": "Skill",
+   "description": "Agent skill that lets coding agents make short films with synced picture and sound.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-03",
+   "reported": {
+    "2026-12-03": 334
+   }
+  },
+  "nextlevelbuilder/ui-ux-pro-max-skill": {
+   "first_seen": "2026-12-03",
+   "kind": "Skill",
+   "description": "ui-ux-pro-max-skill passes 157,000 stars",
+   "seen_in": [
+    "Claude Ecosystem"
+   ],
+   "last_seen": "2026-12-03"
+  },
+  "aws/credential-daemon": {
+   "first_seen": "2026-12-03",
+   "kind": "Other",
+   "description": "AWS Credential Daemon: open-source local credential manager (preview)",
+   "seen_in": [
+    "Cloud"
+   ],
+   "last_seen": "2026-12-03"
   }
  }
 }

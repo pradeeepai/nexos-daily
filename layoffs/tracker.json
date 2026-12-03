@@ -1,6 +1,20 @@
 {
  "entries": [
   {
+   "date": "2026-12-02",
+   "company": "Flock",
+   "count": 350,
+   "count_text": "",
+   "pct": 28,
+   "location": "",
+   "country": "United States",
+   "industry": "Other tech",
+   "kind": "layoff",
+   "confirmed": true,
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/02/flock-to-lay-off-28-percent-of-its-staff/"
+  },
+  {
    "date": "2026-12-01",
    "company": "Amazon",
    "count": 95,
@@ -2171,5 +2185,5 @@
    "url": "https://golayoffs.com/tech-layoff-tracker/"
   }
  ],
- "updated": "2026-12-02T02:52:02Z"
+ "updated": "2026-12-03T02:52:05Z"
 }

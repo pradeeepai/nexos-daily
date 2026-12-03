@@ -1,0 +1,339 @@
+{
+ "date": "2026-12-03",
+ "generated": "2026-12-03T02:52:05Z",
+ "headline": "forma (wrong-nebula/forma), a Rust headless Blender for AI agents, gained 1,029 stars in its first day.",
+ "periods": {
+  "daily": {
+   "topics": [
+    "MCP servers",
+    "Agent skills",
+    "Coding agent tools",
+    "AI for 3D and design"
+   ],
+   "repos": [
+    {
+     "repo": "wrong-nebula/forma",
+     "url": "https://github.com/wrong-nebula/forma",
+     "description": "A 1.2 MB Rust rewrite of headless Blender with a 3D modeling engine, a CLI and an MCP server for AI agents.",
+     "kind": "AI infra",
+     "language": "Rust",
+     "stars": 1029,
+     "gained": 1029,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "matheusmongarde/zapflow",
+     "url": "https://github.com/matheusmongarde/zapflow",
+     "description": "Open-source WhatsApp CRM with a Kanban funnel and AI agents that use Claude, GPT or Gemini.",
+     "kind": "Other",
+     "language": "JavaScript",
+     "stars": 269,
+     "gained": 269,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "JerryXiong/agy-bot",
+     "url": "https://github.com/JerryXiong/agy-bot",
+     "description": "Multi-agent chat workbench that runs inside Antigravity through its ACP.",
+     "kind": "Coding agent",
+     "language": "JavaScript",
+     "stars": 37,
+     "gained": 37,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "vtrivedy/skills",
+     "url": "https://github.com/vtrivedy/skills",
+     "description": "A set of agent skills for daily tasks.",
+     "kind": "Skill",
+     "language": "",
+     "stars": 22,
+     "gained": 22,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "XTxiaoting14332/gemini-agent-mcp",
+     "url": "https://github.com/XTxiaoting14332/gemini-agent-mcp",
+     "description": "Remote MCP harness that lets Gemini clients read and edit files and run shell commands on a local machine.",
+     "kind": "MCP server",
+     "language": "TypeScript",
+     "stars": 19,
+     "gained": 19,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "markfulton/heartbeat-for-claude-code",
+     "url": "https://github.com/markfulton/heartbeat-for-claude-code",
+     "description": "Makes Claude Code message you first, propose the next step and start desktop sessions from your phone.",
+     "kind": "Plugin",
+     "language": "JavaScript",
+     "stars": 12,
+     "gained": 12,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "uni-medical/Sage-Med-Harness",
+     "url": "https://github.com/uni-medical/Sage-Med-Harness",
+     "description": "Open component ecosystem to discover capabilities and build medical AI agents.",
+     "kind": "Agent framework",
+     "language": "JavaScript",
+     "stars": 12,
+     "gained": 12,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "aaldrich29/gridfinity-workshop",
+     "url": "https://github.com/aaldrich29/gridfinity-workshop",
+     "description": "Claude skill and Claude Code plugin that designs Gridfinity bins in OpenSCAD from a photo.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 6,
+     "gained": 6,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "mdsami/repo-metrics",
+     "url": "https://github.com/mdsami/repo-metrics",
+     "description": "Claude Code skill that builds a code-metrics dashboard for a git repo.",
+     "kind": "Skill",
+     "language": "HTML",
+     "stars": 6,
+     "gained": 6,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "klove-app/saga-mcp",
+     "url": "https://github.com/klove-app/saga-mcp",
+     "description": "Read-only MCP server for the SAGA accounting software, with optional write mode.",
+     "kind": "MCP server",
+     "language": "TypeScript",
+     "stars": 4,
+     "gained": 4,
+     "source": "GitHub search"
+    }
+   ]
+  },
+  "weekly": {
+   "topics": [
+    "Agent infrastructure",
+    "Agent skills",
+    "MCP servers",
+    "Agent project management",
+    "Agent security"
+   ],
+   "repos": [
+    {
+     "repo": "sol1560/Captae",
+     "url": "https://github.com/sol1560/Captae",
+     "description": "Local media downloader and library with a browser extension and an MCP server.",
+     "kind": "Other",
+     "language": "Rust",
+     "stars": 1778,
+     "gained": 1778,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "wrong-nebula/forma",
+     "url": "https://github.com/wrong-nebula/forma",
+     "description": "Rust rewrite of headless Blender with a CLI and an MCP server for AI agents.",
+     "kind": "AI infra",
+     "language": "Rust",
+     "stars": 1029,
+     "gained": 1029,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "sherwinvishesh/clara",
+     "url": "https://github.com/sherwinvishesh/clara",
+     "description": "Project board stored as Markdown in your repo; people use a CLI and web board, agents use MCP.",
+     "kind": "Dev tool",
+     "language": "TypeScript",
+     "stars": 756,
+     "gained": 756,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "finiteloop/truss",
+     "url": "https://github.com/finiteloop/truss",
+     "description": "A programming language designed for software that agents write.",
+     "kind": "Dev tool",
+     "language": "Rust",
+     "stars": 598,
+     "gained": 598,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "mocasus/unprompted",
+     "url": "https://github.com/mocasus/unprompted",
+     "description": "Web design engine and rule checker for AI coding agents, with a 5-tool MCP server.",
+     "kind": "Skill",
+     "language": "JavaScript",
+     "stars": 528,
+     "gained": 528,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "firecrawl/yoji",
+     "url": "https://github.com/firecrawl/yoji",
+     "description": "Minimal agentic workspace that keeps your work in one place.",
+     "kind": "Coding agent",
+     "language": "TypeScript",
+     "stars": 498,
+     "gained": 498,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "NebuSec/ArtexPot",
+     "url": "https://github.com/NebuSec/ArtexPot",
+     "description": "Honeypots that counter-attack hacking agents.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 441,
+     "gained": 441,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "itsthecsguy/ratchet",
+     "url": "https://github.com/itsthecsguy/ratchet",
+     "description": "Turns CLAUDE.md, AGENTS.md and SKILL.md guardrails into deterministic rules across coding-agent harnesses.",
+     "kind": "Dev tool",
+     "language": "Rust",
+     "stars": 373,
+     "gained": 373,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "JamesDimachkie/make-the-film",
+     "url": "https://github.com/JamesDimachkie/make-the-film",
+     "description": "Agent skill that lets coding agents make short films with synced picture and sound.",
+     "kind": "Skill",
+     "language": "",
+     "stars": 334,
+     "gained": 334,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "CodeGeek04/agent-desktop-fleet",
+     "url": "https://github.com/CodeGeek04/agent-desktop-fleet",
+     "description": "Runs many sandboxed Linux desktops for AI agents on your computer with microVMs and MCP tools.",
+     "kind": "AI infra",
+     "language": "Go",
+     "stars": 253,
+     "gained": 253,
+     "source": "GitHub search"
+    }
+   ]
+  },
+  "monthly": {
+   "topics": [
+    "Agent skills",
+    "Autonomous coding agents",
+    "Personal and local agents",
+    "MCP plugins",
+    "Agent testing"
+   ],
+   "repos": [
+    {
+     "repo": "janestreet/agent_skills",
+     "url": "https://github.com/janestreet/agent_skills",
+     "description": "A set of agent skills from Jane Street.",
+     "kind": "Skill",
+     "language": "",
+     "stars": 14267,
+     "gained": 14267,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "erkamyaman/rust-anything",
+     "url": "https://github.com/erkamyaman/rust-anything",
+     "description": "Agent skill that rewrites an app in Rust piece by piece and checks each step against the original.",
+     "kind": "Skill",
+     "language": "Rust",
+     "stars": 13151,
+     "gained": 13151,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "KKKKhazix/agent-autoloop",
+     "url": "https://github.com/KKKKhazix/agent-autoloop",
+     "description": "Lets a command-line agent pick up and finish work in the background, and ask you only when it is unsure.",
+     "kind": "Coding agent",
+     "language": "TypeScript",
+     "stars": 7040,
+     "gained": 7040,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "simplexai-labs/linger",
+     "url": "https://github.com/simplexai-labs/linger",
+     "description": "Open-source personal agent that runs fully on your PC.",
+     "kind": "Agent framework",
+     "language": "TypeScript",
+     "stars": 5883,
+     "gained": 5883,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "EL4CTEO/fast-anything",
+     "url": "https://github.com/EL4CTEO/fast-anything",
+     "description": "Profiles an app, ports the slow 5% to Rust with your coding agent and checks that behavior stays the same.",
+     "kind": "Skill",
+     "language": "Rust",
+     "stars": 5565,
+     "gained": 5565,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "XinaTian/MROffice",
+     "url": "https://github.com/XinaTian/MROffice",
+     "description": "Open-source browser editors for documents, sheets and slides, with an MCP server for Claude, Cursor and Codex.",
+     "kind": "Other",
+     "language": "TypeScript",
+     "stars": 4993,
+     "gained": 4993,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "nexu-io/opengame",
+     "url": "https://github.com/nexu-io/opengame",
+     "description": "Game agent kit for 20+ coding agents to build and publish games.",
+     "kind": "Coding agent",
+     "language": "TypeScript",
+     "stars": 4960,
+     "gained": 4960,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "sarpstar/cinecode",
+     "url": "https://github.com/sarpstar/cinecode",
+     "description": "An AI coding agent writes the script, builds every frame in code and outputs an MP4 film.",
+     "kind": "Coding agent",
+     "language": "Python",
+     "stars": 3331,
+     "gained": 3331,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "INK-Q/agy-fast",
+     "url": "https://github.com/INK-Q/agy-fast",
+     "description": "MCP plugin for Google Antigravity that cuts LLM turns by 34% and token quota by 31%.",
+     "kind": "MCP server",
+     "language": "TypeScript",
+     "stars": 3316,
+     "gained": 3316,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "pierridotite/mobile-agent-testers",
+     "url": "https://github.com/pierridotite/mobile-agent-testers",
+     "description": "Runs 20 Claude Code testers on phone simulators in parallel on GitHub runners.",
+     "kind": "Dev tool",
+     "language": "Python",
+     "stars": 3225,
+     "gained": 3225,
+     "source": "GitHub search"
+    }
+   ]
+  }
+ }
+}
