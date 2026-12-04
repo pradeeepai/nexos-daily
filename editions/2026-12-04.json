@@ -1,0 +1,542 @@
+{
+ "date": "2026-12-04",
+ "generated": "2026-12-04T02:51:31Z",
+ "sections": {
+  "tech-news": {
+   "routine": "tech-news",
+   "status": "done",
+   "headline": "Eight companies issue joint post-quantum cryptography statement",
+   "filed": "2026-12-04T02:19:00Z",
+   "note": "",
+   "items": [
+    {
+     "title": "Eight companies issue joint post-quantum cryptography statement",
+     "body": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle signed the statement. They support US government guidance to move to the NIST algorithms.",
+     "why": "DevOps and security teams need a plan to move to NIST post-quantum algorithms.",
+     "topics": [
+      "Security",
+      "AI policy"
+     ],
+     "source": "Anthropic",
+     "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+     "date": "2026-12-02",
+     "also": [
+      {
+       "section": "Trending on X",
+       "source": "X · @AnthropicAI · 82885 likes · 15741 reposts",
+       "url": "https://x.com/AnthropicAI/status/2128328091781226844"
+      }
+     ]
+    },
+    {
+     "title": "MiniMax releases M4 with 1M-token context",
+     "body": "MiniMax M4 is a mixture-of-experts model for long coding and agent tasks. The repository lists 2.74T total parameters and about 66B active per token. The price is $0.80 input, $3.10 output and $0.05 cache read per million tokens. MiniMax has not released the weights yet.",
+     "why": "It adds a low-price coding model with Anthropic-compatible and OpenAI-compatible endpoints.",
+     "topics": [
+      "New models",
+      "Open models"
+     ],
+     "source": "TestingCatalog and MiniMax GitHub",
+     "url": "https://www.testingcatalog.com/minimax-rolls-out-3t-parameter-m4-model-on-apis-and-code/",
+     "date": "2026-12-03",
+     "also": [
+      {
+       "section": "Pulse",
+       "source": "Hacker News · 305 points · 102 comments",
+       "url": "https://github.com/MiniMax-AI/MiniMax-M4"
+      }
+     ]
+    },
+    {
+     "title": "Claude now runs on premises through AWS AI Factories",
+     "body": "AWS builds and operates the dedicated deployment. The customer supplies the facility, power and cooling. Claude runs through Amazon Bedrock with Opus, Sonnet and Haiku models. Fable access depends on geography.",
+     "why": "Regulated workloads can keep prompts and outputs in the customer data center.",
+     "topics": [
+      "Claude",
+      "Bedrock",
+      "Security"
+     ],
+     "source": "Anthropic",
+     "url": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
+     "date": "2026-12-02",
+     "also": [
+      {
+       "section": "Cloud",
+       "source": "AWS What's New",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/"
+      }
+     ]
+    },
+    {
+     "title": "Google releases MedGemma 2 open health models",
+     "body": "MedGemma 2 is built on Gemma 4. E4B supports up to 128K tokens. The 26B mixture-of-experts size supports up to 256K tokens. The weights are available on Hugging Face and other runtimes under Google HAI-DEF terms.",
+     "why": "The E4B size can run on one 24 GB GPU, so teams can host a health model privately.",
+     "topics": [
+      "New models",
+      "Open models",
+      "Gemini"
+     ],
+     "source": "NeoTeo",
+     "url": "https://www.neoteo.com/en/google-launches-medgemma-2-for-healthcare-ai-developers",
+     "date": "2026-12-03",
+     "also": [
+      {
+       "section": "Trending on X",
+       "source": "X · @GoogleDeepMind · 2118 likes · 241 reposts",
+       "url": "https://x.com/GoogleDeepMind/status/2128536778009108496"
+      }
+     ]
+    },
+    {
+     "title": "Gemini API can change instructions and tools mid-conversation",
+     "body": "The public preview uses the Interactions API and covers Gemini 4 models. A system_input step has the same authority as the system instruction. Tool changes support function tools only. Google says applications must still authorize every function call.",
+     "why": "Agents can change rules and tools without loss of the prompt cache.",
+     "topics": [
+      "Gemini",
+      "Agents",
+      "AI tools"
+     ],
+     "source": "The Outpost",
+     "url": "https://theoutpost.ai/news-story/google-s-gemini-api-can-now-change-an-agent-s-rules-mid-conversation-without-the-cost-penalty-34574/",
+     "date": "2026-12-03",
+     "also": [
+      {
+       "section": "Trending on X",
+       "source": "X · @GoogleAIStudio · 471 likes · 39 reposts",
+       "url": "https://x.com/GoogleAIStudio/status/2128550175950135454"
+      }
+     ]
+    },
+    {
+     "title": "Claude voice conversations arrive on Apple Watch",
+     "body": "Users can start a voice conversation or continue a recent one from the watch. It is available on all plans. It is off by default on Enterprise plans.",
+     "why": "It adds a new Claude client that Enterprise administrators may need to review.",
+     "topics": [
+      "Claude"
+     ],
+     "source": "Claude release notes (via Releasebot)",
+     "url": "https://support.anthropic.com/en/articles/12138966-release-notes",
+     "date": "2026-12-03",
+     "also": [
+      {
+       "section": "Trending on X",
+       "source": "X · @claudeai · 17358 likes · 915 reposts",
+       "url": "https://x.com/claudeai/status/2128507514912407674"
+      }
+     ]
+    },
+    {
+     "title": "Personal Finance in Claude reaches all US paid users",
+     "body": "Anthropic says the beta now covers 100% of Pro, Max and Ultra users in the US.",
+     "why": "It shows how Anthropic extends Claude into products that handle sensitive user data.",
+     "topics": [
+      "Claude"
+     ],
+     "source": "X · @claudeai",
+     "url": "https://x.com/claudeai/status/2128554320027066723",
+     "date": "2026-12-03",
+     "also": [
+      {
+       "section": "Trending on X",
+       "source": "X · @claudeai · 7172 likes · 311 reposts",
+       "url": "https://x.com/claudeai/status/2128554320027066723"
+      }
+     ]
+    },
+    {
+     "title": "Prelude 9B ships as a fully open European model",
+     "body": "Prelude 9B is a text base model trained on about 10 trillion tokens on 1,024 GPUs. Its context was extended from 4K to 256K tokens. The training data covers 35 languages. It has no instruction tuning or safety filter.",
+     "why": "Weights, data, code and logs under Apache 2.0 allow audit and reproduction.",
+     "topics": [
+      "Open models",
+      "New models"
+     ],
+     "source": "OpenEuroLLM",
+     "url": "https://openeurollm.eu/blog/prelude-announcement",
+     "date": "2026-12-03",
+     "also": [
+      {
+       "section": "Pulse",
+       "source": "Hacker News · 436 points · 85 comments",
+       "url": "https://openeurollm.eu/blog/prelude-announcement"
+      }
+     ]
+    }
+   ]
+  },
+  "chips": {
+   "routine": "chips",
+   "status": "done",
+   "headline": "AWS announced the Trainium3SR SRAM inference system and said Trainium4 will arrive in the second half of 2027.",
+   "filed": "2026-12-04T02:19:00Z",
+   "note": "",
+   "items": [
+    {
+     "title": "Verified eBPF-style hooks improve agent harnesses",
+     "body": "Ron Yifeng Wang and Aditya Akella of UT Austin present ext. A Z3 verifier checks each policy before it loads. The authors report zero rule violations in 556 audited runs and about 24 ms of verification per load. Opus solves on nine coding tasks rose from 14/27 to 22/27.",
+     "why": "Typed and verified hooks can enforce budget and safety rules on agents such as Claude Code.",
+     "topics": [
+      "AI research",
+      "Architecture"
+     ],
+     "source": "UT Austin",
+     "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+     "date": "2026-12-01",
+     "also": [
+      {
+       "section": "Pulse",
+       "source": "Hacker News · 271 points · 79 comments",
+       "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/"
+      }
+     ]
+    },
+    {
+     "title": "Paper compresses sequence length to speed up models",
+     "body": "Marc Neumann proposes sequence length compression as a primitive that can be combined with other methods. It reduces the number of tokens that pass through the network. This summary comes from an arXiv digest, which gave no benchmark numbers.",
+     "why": "It targets token-wise compute cost, which attention optimizations do not reduce.",
+     "topics": [
+      "AI research",
+      "Architecture"
+     ],
+     "source": "arXiv (via AI Radar digest)",
+     "url": "http://arxiv.org/abs/2612.02368v1",
+     "date": "2026-12-03"
+    },
+    {
+     "title": "Method shrinks recurrent state in Gated DeltaNet models",
+     "body": "Krivorotov and co-authors compress the state matrices with a shared value basis and a low-rank residual. The goal is to ease memory limits. This summary comes from an arXiv digest, which gave no benchmark numbers.",
+     "why": "Smaller state can reduce inference memory for linear-attention models.",
+     "topics": [
+      "AI research",
+      "Architecture"
+     ],
+     "source": "arXiv (via AI Radar digest)",
+     "url": "http://arxiv.org/abs/2612.02307v1",
+     "date": "2026-12-03"
+    }
+   ]
+  },
+  "ecosystem": {
+   "routine": "ecosystem",
+   "status": "done",
+   "headline": "Claude-BugHunter led the Claude skill repositories on GitHub Trending with 1,590 stars in one day.",
+   "filed": "2026-12-04T02:19:00Z",
+   "note": "Reddit returned HTTP 429, so r/ClaudeAI is not included.",
+   "items": [
+    {
+     "title": "Claude-BugHunter skill bundle gains 1,590 stars in a day",
+     "body": "elementalsouls publishes this Claude Code skill bundle for bug bounty and red-team work. GitHub Trending showed 31,102 total stars.",
+     "why": "Security engineers can use it for authorized testing, after a review of the skill contents.",
+     "topics": [
+      "Skills",
+      "Claude Code"
+     ],
+     "source": "GitHub Trending",
+     "url": "https://github.com/elementalsouls/Claude-BugHunter",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Superpowers skills framework keeps growing fast",
+     "body": "obra publishes composable skills for planning, subagent implementation and test-driven development. It gained 1,020 stars in a day and has about 330,000. Install: /plugin install superpowers@claude-plugins-official",
+     "why": "It gives coding agents a fixed process with design approval, tests and code review.",
+     "topics": [
+      "Skills",
+      "Plugins",
+      "Subagents"
+     ],
+     "source": "GitHub",
+     "url": "https://github.com/obra/superpowers",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Diagram Design skill creates HTML and SVG diagrams",
+     "body": "cathrynlavery publishes the skill with 45 diagram types. It can redraw draw.io, Mermaid and Excalidraw files. GitHub Trending showed 893 stars in a day. Install: npx skills add cathrynlavery/diagram-design",
+     "why": "Engineers can produce architecture diagrams from an agent.",
+     "topics": [
+      "Skills"
+     ],
+     "source": "GitHub",
+     "url": "https://github.com/cathrynlavery/diagram-design",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "last30days skill researches recent discussion across many sources",
+     "body": "mvanhorn publishes a skill that searches Reddit, X, YouTube, Hacker News and other sources. GitHub Trending showed 754 stars in a day. Install: /plugin marketplace add mvanhorn/last30days-skill, then /plugin install last30days",
+     "why": "It shortens research on new tools and incidents.",
+     "topics": [
+      "Skills",
+      "Plugins"
+     ],
+     "source": "GitHub",
+     "url": "https://github.com/mvanhorn/last30days-skill",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Ratchet turns agent guidance files into enforced rules",
+     "body": "itsthecsguy publishes a Rust CLI that lints CLAUDE.md, AGENTS.md and SKILL.md files. It runs offline at about 1.8 ms per check. The repository is new, and star counts differed between GitHub pages (70 and 383). Install: cargo install --git https://github.com/itsthecsguy/ratchet --locked ratchet-cli",
+     "why": "Hooks can block forbidden commands and protected file writes before they run.",
+     "topics": [
+      "Hooks",
+      "Claude Code"
+     ],
+     "source": "GitHub",
+     "url": "https://github.com/itsthecsguy/ratchet",
+     "date": "2026-12-04"
+    }
+   ]
+  },
+  "x-desk": {
+   "routine": "x-desk",
+   "status": "done",
+   "headline": "The joint post-quantum cryptography statement was the most shared AI-lab post, with more than 82,000 likes.",
+   "filed": "2026-12-04T02:19:00Z",
+   "note": "The searches returned about 40 posts; part of the output was cut off, so I ranked 6 posts from the visible results only.",
+   "items": [
+    {
+     "title": "OpenAI explains how it measures alignment",
+     "body": "OpenAI combines fixed evaluations, monitoring in training and deployment, and adversarial audits. It says no single method is sufficient.",
+     "why": "The methods are useful for teams that evaluate and monitor agents.",
+     "topics": [
+      "OpenAI",
+      "AI research"
+     ],
+     "source": "X · @OpenAI · 1964 likes · 175 reposts",
+     "url": "https://x.com/OpenAI/status/2128551052429635794",
+     "date": "2026-12-03"
+    }
+   ]
+  },
+  "gadgets": {
+   "routine": "gadgets",
+   "status": "done",
+   "headline": "Nikon launched the Z70, a 41MP APS-C mirrorless camera, at $2,200.",
+   "filed": "2026-12-04T02:20:30Z",
+   "note": "The Verge, Gadgets 360 and parts of other sites were blocked or showed no dated items, and no India prices were found.",
+   "items": [
+    {
+     "title": "Nikon Z70 brings 41MP and 8K60 RAW video",
+     "body": "The Nikon Z70 has a 41MP backside-illuminated sensor and an Expeed 7 processor. It records 8K N-RAW video at up to 60 fps. It weighs 594 g. Pre-orders are open at $2,200 for the body and $2,630 with an 18-140mm lens.",
+     "why": "It puts 8K RAW video in an APS-C body for technical content creators.",
+     "topics": [
+      "Gaming"
+     ],
+     "source": "Engadget",
+     "url": "https://www.engadget.com/2334546/nikons-new-flagship-z70-dx-camera-offers-41mp-and-8k-60-fps-raw-video/",
+     "date": "2026-12-03"
+    },
+    {
+     "title": "Sony launches the $45 UAB-C200 USB-C DAC",
+     "body": "The Sony UAB-C200 connects over USB-C and has a 3.5 mm headphone jack. It includes Sony Walkman audio processing, including upscaling for streamed audio. It costs $45. Pre-orders are open and shipments start in January.",
+     "why": "It adds a wired headphone output to laptops and phones at a low price.",
+     "topics": [
+      "Audio"
+     ],
+     "source": "Engadget",
+     "url": "https://www.engadget.com/2333839/sony-has-integrated-newfangled-walkman-tech-into-its-latest-external-dac/",
+     "date": "2026-12-02"
+    }
+   ]
+  },
+  "tech-pulse": {
+   "routine": "tech-pulse",
+   "status": "done",
+   "headline": "Cloudflare moved its full post-quantum target from 2029 to 2027 (Hacker News, 648 points).",
+   "filed": "2026-12-04T02:20:30Z",
+   "note": "Reddit was skipped because the Composio Reddit tool returned HTTP 429.",
+   "items": [
+    {
+     "title": "Cloudflare will be fully post-quantum in 2027",
+     "body": "Cloudflare moved its target from 2029 to 2027. It says 73% of browser connections to its network already use post-quantum encryption. It plans to issue its first Merkle Tree Certificates in early 2027, free of charge. Post-quantum JWT, TLS and SSH support is planned for Q2 2027.",
+     "why": "Teams must plan new certificates, tokens and SSH keys sooner.",
+     "topics": [
+      "Security",
+      "DevOps"
+     ],
+     "source": "Hacker News · 648 points · 359 comments",
+     "url": "https://blog.cloudflare.com/project-quantum-leap/",
+     "date": "2026-12-03"
+    },
+    {
+     "title": "Raschka measures how far open-weight models trail",
+     "body": "The analysis uses the Artificial Analysis Progress Index. Kimi K3.1 Pro, the best open-weight model, scores 337, a level Claude Fable 5.1 reached 93 days earlier. The proprietary leader, Claude Fable 5.2, scores 368. Amazon Ergo, the best US open-weight model, scores 323.",
+     "why": "The data helps teams decide between open-weight and proprietary models.",
+     "topics": [
+      "Open models",
+      "AI research",
+      "Claude"
+     ],
+     "source": "Hacker News · 321 points · 258 comments",
+     "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+     "date": "2026-12-03"
+    }
+   ]
+  },
+  "aws-news": {
+   "routine": "aws-news",
+   "status": "done",
+   "headline": "AWS AI Factories now run Anthropic and OpenAI models in customers' own data centers.",
+   "filed": "2026-12-04T02:20:30Z",
+   "note": "The What's New feed had no items after 2 December in the part read, and no new AWS GitHub repo met the star thresholds.",
+   "items": [
+    {
+     "title": "AWS Ops Agent code change risk analysis is generally available",
+     "body": "The agent checks whether a change can break alarms, fail under IAM or resource policies, or break data flows. You set the review depth per branch. It is in all commercial Regions where AWS Ops Agent is available. It has no extra cost through February 2, 2027.",
+     "why": "It finds production risks in code changes before deployment.",
+     "topics": [
+      "DevOps",
+      "Agents"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ops-agent-code-change-analysis/",
+     "date": "2026-12-02"
+    },
+    {
+     "title": "Aurora PostgreSQL adds database branching, including Mumbai (preview)",
+     "body": "Each branch has serverless compute that scales to zero and copy-on-write storage. It needs Aurora PostgreSQL 17 or higher. The preview runs in Ohio, Frankfurt and Mumbai. You pay for branch compute and changed data.",
+     "why": "Developers and agents can test migrations on isolated copies of production data.",
+     "topics": [
+      "DevOps",
+      "Serverless",
+      "Cost"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/",
+     "date": "2026-12-02"
+    },
+    {
+     "title": "Athena powered by DuckDB enters preview",
+     "body": "The new Athena engine uses DuckDB and queries data in Amazon S3. AWS says it is up to twice as fast as Athena engine version 3. AWS also says large queries cost up to 50% less. It is in preview.",
+     "why": "It can lower the cost and time of queries on data in S3.",
+     "topics": [
+      "Cost",
+      "Serverless"
+     ],
+     "source": "AWS News Blog",
+     "url": "https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/",
+     "date": "2026-12-02"
+    },
+    {
+     "title": "AWS Ops Agent adds a networking specialist (preview)",
+     "body": "The specialist troubleshoots connectivity across accounts and Regions. It uses AWS network runbooks, a network topology and automated reasoning to check paths. The preview is in select Regions. It is free during the preview.",
+     "why": "It helps engineers diagnose connectivity and network security faults.",
+     "topics": [
+      "DevOps",
+      "Agents",
+      "Security"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-AWS-ops-agent-for-networking-preview/",
+     "date": "2026-12-02"
+    },
+    {
+     "title": "Ops Agent for FinOps now covers a whole AWS Organization",
+     "body": "The preview agent runs from the management or delegated administrator account. It has read-only access to cost data, CloudWatch metrics and CloudTrail activity. New skills cover Savings Plans recommendations and purchase analysis. The preview is in US East (N. Virginia).",
+     "why": "One agent can investigate cost anomalies across all member accounts.",
+     "topics": [
+      "Cost",
+      "Agents"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-finops/",
+     "date": "2026-12-02"
+    },
+    {
+     "title": "AWS Ops Agent adds directed mitigation plans",
+     "body": "The agent guides users through a mitigation plan. Users define the allowed actions and approve each one before it runs. The agent checks that each action is safe. It then confirms that the issue is resolved.",
+     "why": "Responders can run fixes with approval for each action.",
+     "topics": [
+      "DevOps",
+      "Agents"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-directed-mitigation-plans/",
+     "date": "2026-12-02"
+    }
+   ]
+  },
+  "layoffs": {
+   "routine": "layoffs",
+   "status": "done",
+   "headline": "Playtika will cut about 15% of its workforce, reported as more than 400 jobs.",
+   "filed": "2026-12-04T02:20:30Z",
+   "note": "TrueUp could not be fetched, GoLayoffs showed nothing after 19 November (it listed the same LinkedIn and Cisco counts on that date), and the 1 December items are slightly older than 48 hours.",
+   "items": [
+    {
+     "title": "Playtika cuts about 15% of staff",
+     "body": "Playtika filed an 8-K on December 2 for a cut of about 15% of employees. Globes puts the number at more than 400. The company expects about $15 million in costs. It plans to finish most cuts by the end of 2026.",
+     "why": "This is another large cut at a game company that moves toward AI and automation.",
+     "topics": [
+      "Layoffs"
+     ],
+     "source": "SEC 8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001828016/000182801626000059/pltk-20261202.htm",
+     "date": "2026-12-02",
+     "company": "Playtika",
+     "count": 400,
+     "pct": 15,
+     "country": "Global",
+     "location": "",
+     "industry": "Gaming",
+     "kind": "layoff"
+    },
+    {
+     "title": "Cisco files to cut 182 Bay Area jobs",
+     "body": "California filings reported on December 1 cover 182 Cisco jobs. They include 121 in San Jose and 61 in Milpitas. The cuts take effect on January 19, 2027.",
+     "why": "Network and platform vendors continue to cut staff while they move spending to AI.",
+     "topics": [
+      "Layoffs",
+      "Big tech"
+     ],
+     "source": "American Bazaar · cites San Francisco Chronicle",
+     "url": "https://americanbazaaronline.com/2026/12/02/linkedin-cisco-252-bay-area-job-cuts-2026-493642/",
+     "date": "2026-12-01",
+     "company": "Cisco",
+     "count": 182,
+     "pct": null,
+     "country": "United States",
+     "location": "San Jose and Milpitas, California",
+     "industry": "Hardware & networking",
+     "kind": "layoff"
+    },
+    {
+     "title": "LinkedIn files to cut 70 Bay Area jobs",
+     "body": "California filings reported on December 1 cover 70 LinkedIn jobs. They include 41 in Mountain View, 19 in Sunnyvale and 10 in San Francisco. The cuts take effect on July 12, 2027.",
+     "why": "The filing shows more cuts at a large professional network.",
+     "topics": [
+      "Layoffs",
+      "Big tech"
+     ],
+     "source": "American Bazaar · cites San Francisco Chronicle",
+     "url": "https://americanbazaaronline.com/2026/12/02/linkedin-cisco-252-bay-area-job-cuts-2026-493642/",
+     "date": "2026-12-01",
+     "company": "LinkedIn",
+     "count": 70,
+     "pct": null,
+     "country": "United States",
+     "location": "Mountain View, Sunnyvale and San Francisco, California",
+     "industry": "Social media",
+     "kind": "layoff"
+    },
+    {
+     "title": "JetBrains offers voluntary departures and plans a smaller team",
+     "body": "JetBrains announced the program on December 1. It did not give the number of eligible staff or expected departures. It says it will keep developing its IDEs, JetBrains Air and Kotlin.",
+     "why": "A major developer-tool vendor is moving resources toward AI agents.",
+     "topics": [
+      "Layoffs"
+     ],
+     "source": "bool.dev",
+     "url": "https://bool.dev/news/detail/jetbrains-offers-voluntary-buyouts",
+     "date": "2026-12-01",
+     "company": "JetBrains",
+     "count": null,
+     "pct": null,
+     "country": "Global",
+     "location": "",
+     "industry": "Enterprise software",
+     "kind": "buyout"
+    }
+   ]
+  }
+ },
+ "briefing": "Good morning. This is The Nexos Daily for Friday, 4 December 2026.\n\nEight companies issued a joint statement on post-quantum cryptography. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle support the US government plan to move to post-quantum cryptography. Anthropic's post had more than 82 thousand likes on X. Cloudflare also moved its target for full post-quantum protection from 2029 to 2027. It says 73 percent of browser connections to its network already use post-quantum key exchange. If you run TLS endpoints or VPNs, start your inventory of keys and protocols now.\n\nIn security, researchers at UT Austin presented ext, a harness that lets agents write policies which a solver checks before they load. It works with Claude Code. The Ratchet tool lints CLAUDE.md, AGENTS.md and SKILL.md files and turns their guidance into enforced rules.\n\nIn the Claude ecosystem, Claude now runs on premises through AWS AI Factories. AWS builds and runs the deployment in the customer's own facility. Claude voice conversations are now on Apple Watch on all plans. Personal Finance in Claude reached all paid users in the United States. On GitHub, the Claude BugHunter skill bundle for bug bounty work gained 1,590 stars in one day, and the Superpowers skills framework keeps growing.\n\nIn models, MiniMax released M4, a mixture of experts with 2.74 trillion parameters and a 1 million token context, at 80 cents per million input tokens. Google released MedGemma 2 open health models on Gemma 4. The Gemini API can now change instructions and tools in the middle of a conversation. OpenEuroLLM shipped Prelude 9B, a fully open European base model in 35 languages. Sebastian Raschka measured how far open-weight models trail the closed frontier.\n\nIn research, new papers compress sequence length and shrink the recurrent state in Gated DeltaNet models.\n\nOn AWS, the Ops Agent code change risk analysis is generally available. It checks if a change can break alarms, IAM access or data flows before you deploy. The Ops Agent also adds a networking specialist, directed mitigation plans that you approve step by step, and FinOps analysis across a whole AWS Organization. Aurora PostgreSQL adds database branching in preview, including in Mumbai. Athena now has a DuckDB engine in preview, up to twice as fast.\n\nIn layoffs, Playtika will cut about 15 percent of staff, more than 400 jobs. Cisco filed to cut 182 Bay Area jobs and LinkedIn 70. JetBrains offered voluntary departures.\n\nIn gadgets, Nikon launched the Z70, a 41 megapixel camera with 8K video, at 2,200 dollars.\n\nOn GitHub, zapflow, a self-hosted WhatsApp CRM with AI agents, leads today's new repos with 322 stars.\n\nThat is the news for today."
+}

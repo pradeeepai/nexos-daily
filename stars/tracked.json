@@ -3348,13 +3348,14 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-11-13",
+   "last_seen": "2026-12-04",
    "reported": {
     "2026-11-09": 870,
     "2026-11-10": 1452,
     "2026-11-11": 1705,
     "2026-11-12": 1880,
-    "2026-11-13": 2006
+    "2026-11-13": 2006,
+    "2026-12-04": 3012
    }
   },
   "janestreet/agent_skills": {
@@ -4554,7 +4555,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-12-04",
    "reported": {
     "2026-11-17": 146,
     "2026-11-18": 934,
@@ -4562,7 +4563,8 @@
     "2026-11-20": 1265,
     "2026-11-21": 1345,
     "2026-11-22": 1693,
-    "2026-11-23": 1966
+    "2026-11-23": 1966,
+    "2026-12-04": 3201
    }
   },
   "simplexai-labs/linger": {
@@ -4572,14 +4574,15 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "reported": {
     "2026-11-17": 397,
     "2026-11-29": 5289,
     "2026-11-30": 5440,
     "2026-12-01": 5611,
     "2026-12-02": 5747,
-    "2026-12-03": 5883
+    "2026-12-03": 5883,
+    "2026-12-04": 6015
    }
   },
   "erkamyaman/rust-anything": {
@@ -5328,7 +5331,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "reported": {
     "2026-11-22": 127,
     "2026-11-23": 1987,
@@ -5340,7 +5343,8 @@
     "2026-11-30": 4930,
     "2026-12-01": 5130,
     "2026-12-02": 5330,
-    "2026-12-03": 5565
+    "2026-12-03": 5565,
+    "2026-12-04": 5890
    }
   },
   "xikhar/papercraft": {
@@ -5350,14 +5354,15 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-12-04",
    "reported": {
     "2026-11-22": 101,
     "2026-11-24": 462,
     "2026-11-25": 617,
     "2026-11-26": 714,
     "2026-11-27": 819,
-    "2026-11-28": 955
+    "2026-11-28": 955,
+    "2026-12-04": 2779
    }
   },
   "pritamux/gridlines": {
@@ -5556,10 +5561,11 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "reported": {
     "2026-11-23": 592,
-    "2026-12-03": 3225
+    "2026-12-03": 3225,
+    "2026-12-04": 3442
    }
   },
   "JimLiu/open-artifact": {
@@ -5694,13 +5700,14 @@
     "Claude Ecosystem",
     "Trending"
    ],
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "reported": {
     "2026-11-29": 5525,
     "2026-11-30": 5855,
     "2026-12-01": 6126,
     "2026-12-02": 4911,
-    "2026-12-03": 4993
+    "2026-12-03": 4993,
+    "2026-12-04": 5024
    }
   },
   "Allencake/mit-trader-skill": {
@@ -6147,7 +6154,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "reported": {
     "2026-11-27": 1045,
     "2026-11-28": 2302,
@@ -6155,7 +6162,8 @@
     "2026-11-30": 3630,
     "2026-12-01": 4158,
     "2026-12-02": 4585,
-    "2026-12-03": 4960
+    "2026-12-03": 4960,
+    "2026-12-04": 5227
    }
   },
   "Emirborovac/phone-connector-for-claude": {
@@ -6652,11 +6660,12 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "reported": {
     "2026-12-01": 254,
     "2026-12-02": 440,
-    "2026-12-03": 598
+    "2026-12-03": 598,
+    "2026-12-04": 740
    }
   },
   "suki052/unspoken-heart": {
@@ -6754,11 +6763,12 @@
     "Trending",
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "reported": {
     "2026-12-01": 468,
     "2026-12-02": 504,
-    "2026-12-03": 528
+    "2026-12-03": 528,
+    "2026-12-04": 607
    }
   },
   "itsthecsguy/ratchet": {
@@ -6766,13 +6776,15 @@
    "kind": "Dev tool",
    "description": "Type checker that turns CLAUDE.md, AGENTS.md and SKILL.md guardrails into checked rules.",
    "seen_in": [
-    "Trending"
+    "Trending",
+    "Claude Ecosystem"
    ],
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "reported": {
     "2026-12-01": 240,
     "2026-12-02": 333,
-    "2026-12-03": 373
+    "2026-12-03": 373,
+    "2026-12-04": 383
    }
   },
   "CodeGeek04/agent-desktop-fleet": {
@@ -6782,10 +6794,11 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "reported": {
     "2026-12-01": 230,
-    "2026-12-03": 253
+    "2026-12-03": 253,
+    "2026-12-04": 254
    }
   },
   "chipfighter/lodestar": {
@@ -6808,15 +6821,16 @@
   },
   "NebuSec/ArtexPot": {
    "first_seen": "2026-12-02",
-   "kind": "Other",
+   "kind": "Dev tool",
    "description": "Honeypots that attack back when a hacking agent probes them.",
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "reported": {
     "2026-12-02": 307,
-    "2026-12-03": 441
+    "2026-12-03": 441,
+    "2026-12-04": 578
    }
   },
   "xintu1314/screenbench": {
@@ -6874,9 +6888,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-04",
    "reported": {
-    "2026-12-02": 17
+    "2026-12-02": 17,
+    "2026-12-04": 138
    }
   },
   "Root0ne/gguf-radar": {
@@ -6923,10 +6938,11 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "reported": {
     "2026-12-02": 446,
-    "2026-12-03": 498
+    "2026-12-03": 498,
+    "2026-12-04": 590
    }
   },
   "eust-w/open-robotics-plugin": {
@@ -6957,9 +6973,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "reported": {
-    "2026-12-03": 269
+    "2026-12-03": 269,
+    "2026-12-04": 322
    }
   },
   "JerryXiong/agy-bot": {
@@ -7065,9 +7082,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "reported": {
-    "2026-12-03": 334
+    "2026-12-03": 334,
+    "2026-12-04": 389
    }
   },
   "nextlevelbuilder/ui-ux-pro-max-skill": {
@@ -7087,6 +7105,174 @@
     "Cloud"
    ],
    "last_seen": "2026-12-03"
+  },
+  "kasonye/browser-pilot": {
+   "first_seen": "2026-12-04",
+   "kind": "MCP server",
+   "description": "A browser QA engine and MCP server for coding agents that uses the Chrome DevTools Protocol.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-04",
+   "reported": {
+    "2026-12-04": 160
+   }
+  },
+  "jinchenma94/jinchenma-ai-video-editing": {
+   "first_seen": "2026-12-04",
+   "kind": "Skill",
+   "description": "An agent skill that edits Chinese talking-head footage into finished video.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-04",
+   "reported": {
+    "2026-12-04": 54
+   }
+  },
+  "PROROBLOX43/roblox-devkit-ai": {
+   "first_seen": "2026-12-04",
+   "kind": "Plugin",
+   "description": "A Claude Code toolkit for Roblox with skills, agents, a hook and an MCP server.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-04",
+   "reported": {
+    "2026-12-04": 52
+   }
+  },
+  "jweihe/hee": {
+   "first_seen": "2026-12-04",
+   "kind": "Other",
+   "description": "An open benchmark where humans and AI agents propose and solve problems.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-04",
+   "reported": {
+    "2026-12-04": 52
+   }
+  },
+  "nanogenomic/NERFAudit": {
+   "first_seen": "2026-12-04",
+   "kind": "Dev tool",
+   "description": "A tool that audits coding agents for refusals, silent downgrades and weakened tests.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-04",
+   "reported": {
+    "2026-12-04": 51
+   }
+  },
+  "ssamuels8/vigil-mcp": {
+   "first_seen": "2026-12-04",
+   "kind": "MCP server",
+   "description": "An MCP server that selects lower-cost Claude Code settings from usage history.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-04",
+   "reported": {
+    "2026-12-04": 37
+   }
+  },
+  "EL4CTEO/rust-blender-mcp": {
+   "first_seen": "2026-12-04",
+   "kind": "MCP server",
+   "description": "A Blender MCP server written in Rust.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-04",
+   "reported": {
+    "2026-12-04": 31
+   }
+  },
+  "lumtekvn/lumreels": {
+   "first_seen": "2026-12-04",
+   "kind": "Other",
+   "description": "A text-to-vertical-video generator with a CLI, REST API and MCP support.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-04",
+   "reported": {
+    "2026-12-04": 485
+   }
+  },
+  "andylizf/open-daytona": {
+   "first_seen": "2026-12-04",
+   "kind": "AI infra",
+   "description": "Self-hosted sandboxes for agent reinforcement learning on Slurm clusters.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-04",
+   "reported": {
+    "2026-12-04": 242
+   }
+  },
+  "erkamyaman/unslop-anything": {
+   "first_seen": "2026-12-04",
+   "kind": "Skill",
+   "description": "An agent skill that finds and fixes generic AI-made interface design.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-04",
+   "reported": {
+    "2026-12-04": 2663
+   }
+  },
+  "microsoft/FreeHand": {
+   "first_seen": "2026-12-04",
+   "kind": "Agent framework",
+   "description": "A minimal agent harness with one shell tool and a self-editing context.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-04",
+   "reported": {
+    "2026-12-04": 1184
+   }
+  },
+  "elementalsouls/Claude-BugHunter": {
+   "first_seen": "2026-12-04",
+   "kind": "Skill",
+   "description": "Claude-BugHunter skill bundle gains 1,590 stars in a day",
+   "seen_in": [
+    "Claude Ecosystem"
+   ],
+   "last_seen": "2026-12-04"
+  },
+  "obra/superpowers": {
+   "first_seen": "2026-12-04",
+   "kind": "Skill",
+   "description": "Superpowers skills framework keeps growing fast",
+   "seen_in": [
+    "Claude Ecosystem"
+   ],
+   "last_seen": "2026-12-04"
+  },
+  "cathrynlavery/diagram-design": {
+   "first_seen": "2026-12-04",
+   "kind": "Skill",
+   "description": "Diagram Design skill creates HTML and SVG diagrams",
+   "seen_in": [
+    "Claude Ecosystem"
+   ],
+   "last_seen": "2026-12-04"
+  },
+  "mvanhorn/last30days-skill": {
+   "first_seen": "2026-12-04",
+   "kind": "Skill",
+   "description": "last30days skill researches recent discussion across many sources",
+   "seen_in": [
+    "Claude Ecosystem"
+   ],
+   "last_seen": "2026-12-04"
   }
  }
 }

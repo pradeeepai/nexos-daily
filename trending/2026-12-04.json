@@ -1,0 +1,319 @@
+{
+ "date": "2026-12-04",
+ "generated": "2026-12-04T02:51:31Z",
+ "headline": "matheusmongarde/zapflow, a self-hosted WhatsApp CRM with AI agents, leads today's verified new repos with 322 stars.",
+ "periods": {
+  "daily": {
+   "topics": [
+    "Coding agent QA",
+    "Agent skills",
+    "Agent auditing",
+    "MCP servers"
+   ],
+   "repos": [
+    {
+     "repo": "matheusmongarde/zapflow",
+     "url": "https://github.com/matheusmongarde/zapflow",
+     "description": "A self-hosted WhatsApp CRM with a Kanban pipeline and AI agents.",
+     "kind": "Other",
+     "language": "JavaScript",
+     "stars": 322,
+     "gained": 322,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "kasonye/browser-pilot",
+     "url": "https://github.com/kasonye/browser-pilot",
+     "description": "A browser QA engine and MCP server for coding agents that uses the Chrome DevTools Protocol.",
+     "kind": "MCP server",
+     "language": "TypeScript",
+     "stars": 160,
+     "gained": 160,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "jinchenma94/jinchenma-ai-video-editing",
+     "url": "https://github.com/jinchenma94/jinchenma-ai-video-editing",
+     "description": "An agent skill that edits Chinese talking-head footage into finished video.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 54,
+     "gained": 54,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "PROROBLOX43/roblox-devkit-ai",
+     "url": "https://github.com/PROROBLOX43/roblox-devkit-ai",
+     "description": "A Claude Code toolkit for Roblox with skills, agents, a hook and an MCP server.",
+     "kind": "Plugin",
+     "language": "Python",
+     "stars": 52,
+     "gained": 52,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "jweihe/hee",
+     "url": "https://github.com/jweihe/hee",
+     "description": "An open benchmark where humans and AI agents propose and solve problems.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 52,
+     "gained": 52,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "nanogenomic/NERFAudit",
+     "url": "https://github.com/nanogenomic/NERFAudit",
+     "description": "A tool that audits coding agents for refusals, silent downgrades and weakened tests.",
+     "kind": "Dev tool",
+     "language": "Python",
+     "stars": 51,
+     "gained": 51,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "ssamuels8/vigil-mcp",
+     "url": "https://github.com/ssamuels8/vigil-mcp",
+     "description": "An MCP server that selects lower-cost Claude Code settings from usage history.",
+     "kind": "MCP server",
+     "language": "TypeScript",
+     "stars": 37,
+     "gained": 37,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "EL4CTEO/rust-blender-mcp",
+     "url": "https://github.com/EL4CTEO/rust-blender-mcp",
+     "description": "A Blender MCP server written in Rust.",
+     "kind": "MCP server",
+     "language": "Rust",
+     "stars": 31,
+     "gained": 31,
+     "source": "GitHub search"
+    }
+   ]
+  },
+  "weekly": {
+   "topics": [
+    "Agent skills",
+    "Agent sandboxes",
+    "Guardrails for coding agents",
+    "Agent security",
+    "MCP tools"
+   ],
+   "repos": [
+    {
+     "repo": "finiteloop/truss",
+     "url": "https://github.com/finiteloop/truss",
+     "description": "A programming language for software that agents write.",
+     "kind": "Dev tool",
+     "language": "Rust",
+     "stars": 740,
+     "gained": 740,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "mocasus/unprompted",
+     "url": "https://github.com/mocasus/unprompted",
+     "description": "A web design engine and quality filter for coding agents.",
+     "kind": "Dev tool",
+     "language": "JavaScript",
+     "stars": 607,
+     "gained": 607,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "firecrawl/yoji",
+     "url": "https://github.com/firecrawl/yoji",
+     "description": "A minimal workspace for agents.",
+     "kind": "Other",
+     "language": "TypeScript",
+     "stars": 590,
+     "gained": 590,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "NebuSec/ArtexPot",
+     "url": "https://github.com/NebuSec/ArtexPot",
+     "description": "Honeypots that counter attacking AI agents.",
+     "kind": "Dev tool",
+     "language": "Python",
+     "stars": 578,
+     "gained": 578,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "lumtekvn/lumreels",
+     "url": "https://github.com/lumtekvn/lumreels",
+     "description": "A text-to-vertical-video generator with a CLI, REST API and MCP support.",
+     "kind": "Other",
+     "language": "JavaScript",
+     "stars": 485,
+     "gained": 485,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "JamesDimachkie/make-the-film",
+     "url": "https://github.com/JamesDimachkie/make-the-film",
+     "description": "An agent skill that makes short films with synchronized picture and sound.",
+     "kind": "Skill",
+     "language": "",
+     "stars": 389,
+     "gained": 389,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "itsthecsguy/ratchet",
+     "url": "https://github.com/itsthecsguy/ratchet",
+     "description": "A tool that turns CLAUDE.md, AGENTS.md and SKILL.md guardrails into deterministic rules.",
+     "kind": "Dev tool",
+     "language": "Rust",
+     "stars": 383,
+     "gained": 383,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "CodeGeek04/agent-desktop-fleet",
+     "url": "https://github.com/CodeGeek04/agent-desktop-fleet",
+     "description": "A runner for many sandboxed Linux desktops for AI agents in microVMs.",
+     "kind": "AI infra",
+     "language": "Go",
+     "stars": 254,
+     "gained": 254,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "andylizf/open-daytona",
+     "url": "https://github.com/andylizf/open-daytona",
+     "description": "Self-hosted sandboxes for agent reinforcement learning on Slurm clusters.",
+     "kind": "AI infra",
+     "language": "Python",
+     "stars": 242,
+     "gained": 242,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "openai/mcpfs",
+     "url": "https://github.com/openai/mcpfs",
+     "description": "Filesystem tools for the Model Context Protocol.",
+     "kind": "MCP server",
+     "language": "Rust",
+     "stars": 138,
+     "gained": 138,
+     "source": "GitHub search"
+    }
+   ]
+  },
+  "monthly": {
+   "topics": [
+    "Personal agents",
+    "Agent skills",
+    "Mobile device agents",
+    "Local LLM serving",
+    "Creative agent tools"
+   ],
+   "repos": [
+    {
+     "repo": "simplexai-labs/linger",
+     "url": "https://github.com/simplexai-labs/linger",
+     "description": "An open-source personal agent that runs fully on a PC.",
+     "kind": "Other",
+     "language": "TypeScript",
+     "stars": 6015,
+     "gained": 6015,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "EL4CTEO/fast-anything",
+     "url": "https://github.com/EL4CTEO/fast-anything",
+     "description": "A workflow that profiles an app and ports slow functions to Rust with a coding agent.",
+     "kind": "Skill",
+     "language": "Rust",
+     "stars": 5890,
+     "gained": 5890,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "nexu-io/opengame",
+     "url": "https://github.com/nexu-io/opengame",
+     "description": "An agent that builds and publishes games in Unity and Unreal.",
+     "kind": "Coding agent",
+     "language": "TypeScript",
+     "stars": 5227,
+     "gained": 5227,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "XinaTian/MROffice",
+     "url": "https://github.com/XinaTian/MROffice",
+     "description": "Open-source document, spreadsheet and presentation editors with AI tools.",
+     "kind": "Other",
+     "language": "TypeScript",
+     "stars": 5024,
+     "gained": 5024,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "pierridotite/mobile-agent-testers",
+     "url": "https://github.com/pierridotite/mobile-agent-testers",
+     "description": "A system that runs agents in parallel on simulators and emulators to find app bugs.",
+     "kind": "Dev tool",
+     "language": "Python",
+     "stars": 3442,
+     "gained": 3442,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "sybil-solutions/inference-optimisation-skill",
+     "url": "https://github.com/sybil-solutions/inference-optimisation-skill",
+     "description": "An agent skill that tunes local LLM serving speed.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 3201,
+     "gained": 3201,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "DIYgod/pinky",
+     "url": "https://github.com/DIYgod/pinky",
+     "description": "A tool that lets MCP agents operate a phone with a person in the loop.",
+     "kind": "MCP server",
+     "language": "Go",
+     "stars": 3012,
+     "gained": 3012,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "xikhar/papercraft",
+     "url": "https://github.com/xikhar/papercraft",
+     "description": "An agent skill that builds games and web pages in a papercraft style.",
+     "kind": "Skill",
+     "language": "JavaScript",
+     "stars": 2779,
+     "gained": 2779,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "erkamyaman/unslop-anything",
+     "url": "https://github.com/erkamyaman/unslop-anything",
+     "description": "An agent skill that finds and fixes generic AI-made interface design.",
+     "kind": "Skill",
+     "language": "JavaScript",
+     "stars": 2663,
+     "gained": 2663,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "microsoft/FreeHand",
+     "url": "https://github.com/microsoft/FreeHand",
+     "description": "A minimal agent harness with one shell tool and a self-editing context.",
+     "kind": "Agent framework",
+     "language": "Python",
+     "stars": 1184,
+     "gained": 1184,
+     "source": "GitHub search"
+    }
+   ]
+  }
+ }
+}

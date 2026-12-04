@@ -1,6 +1,11 @@
 {
  "editions": [
   {
+   "date": "2026-12-04",
+   "stories": 31,
+   "headline": "Eight companies issue joint post-quantum cryptography statement"
+  },
+  {
    "date": "2026-12-03",
    "stories": 20,
    "headline": "OpenAI models arrive on Amazon Bedrock and AWS AI Factories"
