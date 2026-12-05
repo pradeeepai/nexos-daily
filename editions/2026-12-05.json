@@ -1,0 +1,466 @@
+{
+ "date": "2026-12-05",
+ "generated": "2026-12-05T02:51:28Z",
+ "sections": {
+  "tech-news": {
+   "routine": "tech-news",
+   "status": "done",
+   "headline": "Alibaba releases open model Qwen4-35B-A3B with 1M context",
+   "filed": "2026-12-05T02:22:00Z",
+   "note": "Mistral Crash Dynamics, also a new model, is in Chips & Research.",
+   "items": [
+    {
+     "title": "Alibaba releases open model Qwen4-35B-A3B with 1M context",
+     "body": "The model has 35B parameters and activates 3B per token. The card also lists a 20B n-gram embedding and a 2B MTP component. It supports 1,048,576 tokens of context. Listed scores include 61.8 on Deep SWE and 86.9 on GPQA Diamond.",
+     "why": "An Apache-2.0 model with few active parameters is a candidate for self-hosted agent workloads.",
+     "topics": [
+      "Open models",
+      "New models"
+     ],
+     "source": "Hugging Face",
+     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+     "date": "2026-12-04",
+     "also": [
+      {
+       "section": "Pulse",
+       "source": "Hacker News · 956 points · 229 comments",
+       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+      },
+      {
+       "section": "Trending on X",
+       "source": "X · @huggingface · 2396 likes · 260 reposts",
+       "url": "https://x.com/huggingface/status/2128682577812914188"
+      }
+     ]
+    },
+    {
+     "title": "Claude Code 2.1.337 changes headless exit behavior in auto mode",
+     "body": "npm published version 2.1.337 on December 4. claude -p and SDK runs exit with code 1 when auto mode cannot check an action; an environment variable disables this. /plugin can now install from a git address. Version 2.1.334 moved the default auto-compact point to about 400K tokens on most 1M-window models.",
+     "why": "CI jobs that run claude -p or the SDK can now fail where they did not fail before.",
+     "topics": [
+      "Claude Code",
+      "DevOps"
+     ],
+     "source": "vandeblaak.com",
+     "url": "https://www.vandeblaak.com/blog/friday-claude-code-nieuws-2026-12-04/?lang=en",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Anthropic launches a Terraform provider for Claude Platform in beta",
+     "body": "The provider manages workspaces, service accounts, Workload Identity Federation issuers and federation rules. It also manages Managed Agents resources such as agents, environments, vaults and skills. Claude Platform on AWS supports many of these resources, and Managed Agents on Amazon Bedrock supports agents, memory stores and memories. The Registry source address is anthropics/anthropic.",
+     "why": "Teams can manage Claude workspaces, identity federation and Managed Agents as code, including on AWS.",
+     "topics": [
+      "Claude",
+      "DevOps",
+      "Bedrock"
+     ],
+     "source": "Claude Platform release notes",
+     "url": "https://platform.claude.com/docs/en/release-notes/overview",
+     "date": "2026-12-03"
+    },
+    {
+     "title": "Claude Code 2.1.335 adds an Interrupt hook and remote MCP setup",
+     "body": "The new Interrupt hook reports whether a person, another session or the system stopped a turn. claude mcp add --web adds a remote MCP server as a claude.ai connector on paid plans. /claude-api harness-audit finds agent harness code written for older models and proposes a diff.",
+     "why": "Automation can now react to interrupted turns and add remote MCP servers from the terminal.",
+     "topics": [
+      "Claude Code",
+      "MCP",
+      "Agents"
+     ],
+     "source": "Releasebot",
+     "url": "https://releasebot.io/updates/anthropic/claude-code",
+     "date": "2026-12-03"
+    },
+    {
+     "title": "Claude Enterprise inference hooks add file checks in beta",
+     "body": "An AI security server can allow or deny some files that members upload on claude.ai. The check runs before storage. The beta is for Claude Enterprise organizations.",
+     "why": "Security teams can block risky uploads before Claude stores them.",
+     "topics": [
+      "Claude",
+      "Security"
+     ],
+     "source": "Claude Platform release notes",
+     "url": "https://platform.claude.com/docs/en/release-notes/overview",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Microsoft releases MAI Transcribe 2.5 speech model",
+     "body": "The model recognizes speech in 65 languages and separates speakers. It is available in Microsoft Foundry, OpenRouter, Microsoft Labs and Vercel. The source gives no price.",
+     "why": "It adds a speech-to-text option with speaker labels for voice pipelines.",
+     "topics": [
+      "New models",
+      "AI tools"
+     ],
+     "source": "Opper (cites Microsoft AI)",
+     "url": "https://opper.ai/microsoft/mai-transcribe-2-5",
+     "date": "2026-12-03"
+    },
+    {
+     "title": "NVIDIA releases Alpamayo 2 Edge model for robot navigation",
+     "body": "The model predicts waypoints from camera frames and a goal, indoors and outdoors. Its backbone is Cosmos 3 Edge. Weights are on Hugging Face under a non-commercial NVIDIA license.",
+     "why": "It shows vision-language-action models moving to edge devices.",
+     "topics": [
+      "New models",
+      "Open models"
+     ],
+     "source": "Opper (cites NVIDIA)",
+     "url": "https://opper.ai/nvidia/alpamayo-2-edge-for-robotics",
+     "date": "2026-12-03"
+    }
+   ]
+  },
+  "chips": {
+   "routine": "chips",
+   "status": "done",
+   "headline": "Axel Labs ran the unmodified 748B DeepSeek-V4.1-Flash model with one RTX 4090 and one EPYC CPU.",
+   "filed": "2026-12-05T02:22:00Z",
+   "note": "The Ergo item is older than 48 hours. It stayed in discussion on December 4.",
+   "items": [
+    {
+     "title": "748B DeepSeek-V4.1-Flash runs on a single RTX 4090",
+     "body": "Axel Labs used its Axel Engine, one 24 GB RTX 4090 and one AMD EPYC 9534 socket, with no re-quantization. Resident host RAM was 468.1 GiB for 510.3 GB of weights. Short prompts averaged 42.81 decode tokens per second. A 127,993-token retrieval test took 196.90 s to the first token.",
+     "why": "It shows that very large models can run on one GPU when system RAM holds most weights.",
+     "topics": [
+      "NVIDIA",
+      "AMD",
+      "Architecture"
+     ],
+     "source": "Axel Labs",
+     "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+     "date": "2026-12-03",
+     "also": [
+      {
+       "section": "Pulse",
+       "source": "Hacker News · 395 points · 101 comments",
+       "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090"
+      }
+     ]
+    },
+    {
+     "title": "TSMC adds $100 billion to its Arizona campus",
+     "body": "TSMC announced the investment on December 4 at the groundbreaking for the fifth wafer factory. TSMC says the Arizona investment is now $265 billion.",
+     "why": "More advanced chip capacity in the US affects future AI accelerator supply.",
+     "topics": [
+      "Chips",
+      "Data centers"
+     ],
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Mistral previews Crashtral physics model for vehicle crash simulation",
+     "body": "Sizes are 29M, 358M and 1.5B parameters, trained on 40,000 full-vehicle simulations. It handles meshes above 20 million nodes. Against the best baseline, peak deceleration error is 23% lower. Open weights are planned for January 2027.",
+     "why": "A pretrained model can replace hours of HPC simulation with predictions in seconds.",
+     "topics": [
+      "AI research",
+      "Architecture"
+     ],
+     "source": "Mistral AI",
+     "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+     "date": "2026-12-03"
+    },
+    {
+     "title": "Recurloop Transformer reuses weights across depth and tokens",
+     "body": "The authors tested models from 113M to 1.3B parameters. They report up to 2.39x FLOP efficiency and 1.64x to 1.85x faster training on H100 GPUs. The 1.3B model has a 55.65% ten-task mean, against 53.60% for Qwen3.5-2B-Base.",
+     "why": "Better compute efficiency can reduce training cost for small models.",
+     "topics": [
+      "AI research",
+      "Architecture"
+     ],
+     "source": "Hugging Face Papers",
+     "url": "https://huggingface.co/papers/2612.03907",
+     "date": "2026-12-02"
+    }
+   ]
+  },
+  "ecosystem": {
+   "routine": "ecosystem",
+   "status": "done",
+   "headline": "unslop-anything skill fixes AI-looking interface design",
+   "filed": "2026-12-05T02:22:00Z",
+   "note": "Reddit returned HTTP 429 twice, so r/ClaudeAI is not included.",
+   "items": [
+    {
+     "title": "unslop-anything skill fixes AI-looking interface design",
+     "body": "erkamyaman made this agent skill. It finds and fixes AI-looking UI and UX. The repository was created on November 9 and GitHub search shows 2,898 stars.",
+     "why": "It is a popular new skill for UI review in web and mobile projects.",
+     "topics": [
+      "Skills"
+     ],
+     "source": "GitHub search",
+     "url": "https://github.com/erkamyaman/unslop-anything",
+     "date": "2026-11-09"
+    }
+   ]
+  },
+  "x-desk": {
+   "routine": "x-desk",
+   "status": "done",
+   "headline": "Hugging Face shipped Qwen 4 support in transformers, llama.cpp, Llama and oMLX.",
+   "filed": "2026-12-05T02:22:00Z",
+   "note": "The desk read about 40 posts. The tool cut part of the output, so only visible posts were ranked and 5 passed the filter.",
+   "items": [
+    {
+     "title": "Hugging Face launches containers for OCI and Docker images",
+     "body": "Images use the same organization permissions, tokens and storage as models and datasets. Xet deduplicates large inference images at chunk level.",
+     "why": "Inference images can live next to models without a separate registry.",
+     "topics": [
+      "AI tools"
+     ],
+     "source": "X · @huggingface · 420 likes · 73 reposts",
+     "url": "https://x.com/huggingface/status/2128879369602867696",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Latent Space publishes a deep dive on Grok Bot 1.0",
+     "body": "The video shows a user who tells a bot to talk to a coworker's bot in Slack. The bot learns about the change and returns a pull request.",
+     "why": "It shows how team bots can coordinate in Slack and return pull requests.",
+     "topics": [
+      "Agents"
+     ],
+     "source": "X · @swyx · 769 likes · 72 reposts",
+     "url": "https://x.com/swyx/status/2128724609763877013",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Datasette video shows new table creation and editing UI",
+     "body": "The demo covers create table, alter table, insert row and update row. It also covers foreign keys and many-to-many relationships. It starts with a uvx command and needs no install.",
+     "why": "It is a quick way to build and edit SQLite data with a web UI.",
+     "topics": [
+      "AI tools"
+     ],
+     "source": "X · @simonw · 79 likes · 2 reposts",
+     "url": "https://x.com/simonw/status/2128653093068042563",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "OpenAI opens a ChatGPT plugin hackathon on December 10",
+     "body": "The event is in San Francisco. Participants build a plugin or plugin extension. The prize pool is $100K in API credits.",
+     "why": "It signals that OpenAI wants developers to build ChatGPT plugins and extensions.",
+     "topics": [
+      "OpenAI"
+     ],
+     "source": "X · @OpenAIDevs · 964 likes · 59 reposts",
+     "url": "https://x.com/OpenAIDevs/status/2128613836022526291",
+     "date": "2026-12-04"
+    }
+   ]
+  },
+  "gadgets": {
+   "routine": "gadgets",
+   "status": "done",
+   "headline": "Sony opened PlayStation Link to other makers with the $99.99 Backbone Neo controller.",
+   "filed": "2026-12-05T02:28:00Z",
+   "note": "GSMArena could not be read, some searches failed, and no new India prices were found.",
+   "items": [
+    {
+     "title": "Backbone Neo is the first non-Sony PlayStation Link device",
+     "body": "Backbone Neo - PlayStation Edition is a smartphone controller for PS Remote Play. It costs $99.99 and ships worldwide from December 3. Sony also names Audeze, JBL, Nacon, Razer and Turtle Beach as partners, with no products announced yet.",
+     "why": "Sony now licenses its wireless link to outside hardware makers.",
+     "topics": [
+      "Gaming",
+      "Audio"
+     ],
+     "source": "PPC Land",
+     "url": "https://ppc.land/backbones-99-99-controller-is-the-first-non-sony-device-on-playstation-link/",
+     "date": "2026-12-03"
+    },
+    {
+     "title": "LG Apple Home thermostat and floodlight camera open for orders",
+     "body": "LG opened orders for a Smart Thermostat at $199.95, a Floodlight Cam at $399.95 and a Temperature Sensor at $39.95. Delivery estimates are December 14 to 18. The LG Smart Deadbolt Lock is not yet open for orders.",
+     "why": "Apple Home users get more compatible smart home hardware.",
+     "topics": [
+      "Smart home",
+      "Apple"
+     ],
+     "source": "9to5Mac",
+     "url": "https://9to5mac.com/2026/12/04/three-new-apple-home-collection-accessories-now-available-to-order",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Samsung sets January 4 event for 2027 products",
+     "body": "Samsung holds The First Look on January 4, 2027 at 7 p.m. PST at Wynn and Encore Las Vegas. The exhibition runs through January 7. The invitation names no specific products.",
+     "why": "The date marks when Samsung shows its next TVs, appliances and mobile devices.",
+     "topics": [
+      "Samsung",
+      "Smart home"
+     ],
+     "source": "Samsung Global Newsroom",
+     "url": "https://news.samsung.com/global/invitation-samsung-electronics-to-unveil-wide-range-of-new-products-for-2027-at-the-first-look",
+     "date": "2026-12-03"
+    }
+   ]
+  },
+  "tech-pulse": {
+   "routine": "tech-pulse",
+   "status": "done",
+   "headline": "Alibaba's open model Qwen4-35B-A3B led Hacker News yesterday with 956 points.",
+   "filed": "2026-12-05T02:28:00Z",
+   "note": "Reddit was skipped because the Composio Reddit tool returned HTTP 429. GitHub Trending pages did not show repository names.",
+   "items": [
+    {
+     "title": "Chrome will stop trusting P-256 certificate authority keys",
+     "body": "Google says Chrome stops trusting CA keys that use ECDSA P-256 by default on March 15, 2027. Sites that chain to such a CA need a certificate from a different CA. Google also recommends X25519MLKEM768 hybrid key agreement. Chrome targets Merkle Tree Certificate support for early 2027.",
+     "why": "Site operators must replace affected certificate chains or users see a full-page warning.",
+     "topics": [
+      "Security",
+      "DevOps"
+     ],
+     "source": "Hacker News · 488 points · 270 comments",
+     "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+     "date": "2026-12-03"
+    },
+    {
+     "title": "NixOS 26.11 ships with GNOME 51 and GCC 16",
+     "body": "The release adds 8,486 packages and updates 23,965. It adds 135 modules and removes 36. It gets security and bug fixes until June 30, 2027.",
+     "why": "NixOS 26.05 reaches end of life after December 31, so teams must upgrade.",
+     "topics": [
+      "DevOps"
+     ],
+     "source": "Hacker News · 487 points · 233 comments",
+     "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+     "date": "2026-12-03"
+    },
+    {
+     "title": "Anthropic explains why pretraining loss cannot pace frontier AI",
+     "body": "Jared Kaplan says pretraining loss misses gains from reinforcement learning and can be gamed. He says compute is a weaker metric. He proposes several metrics together, including overall capability and how much AI accelerates AI research. He also supports embedded external evaluators.",
+     "why": "The metrics that labs choose can affect the timing of future model releases.",
+     "topics": [
+      "Claude",
+      "AI research"
+     ],
+     "source": "Hacker News · 86 points · 37 comments",
+     "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+     "date": "2026-12-04"
+    }
+   ]
+  },
+  "aws-news": {
+   "routine": "aws-news",
+   "status": "done",
+   "headline": "AWS Continuum can block malicious open-source packages and MCP servers before installation (preview).",
+   "filed": "2026-12-05T02:28:00Z",
+   "note": "The What's New feed showed no items after December 2, so these are unreported December 1-2 launches; no new AWS GitHub repo was verified above the star threshold (aws-emulator-evaluation-suite star counts conflict and it was listed before).",
+   "items": [
+    {
+     "title": "AWS Continuum blocks malicious packages and MCP servers",
+     "body": "The blocking feature is in public preview and checks open-source packages and MCP servers before installation. It runs in N. Virginia, Oregon and Frankfurt. AWS charges for each package evaluated. Hardened runtime images for Python, Node.js, Java and Go are in gated preview.",
+     "why": "It adds a supply chain gate for developer machines, pipelines and coding agents.",
+     "topics": [
+      "Security",
+      "Agents",
+      "DevOps"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-software-supply-chain-preview/",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "AgentCore adds agent cost estimates and cuts evaluator prices",
+     "body": "AgentCore gives near-real-time cost estimates across agents, sessions and accounts. Cost views by session, trace and span are in preview in N. Virginia, Ohio and Oregon. Built-in evaluators are 10 times cheaper and custom evaluators are 3 times cheaper. CloudWatch alarms can watch cost thresholds.",
+     "why": "Teams can see agent spend per session and pay less for evaluations.",
+     "topics": [
+      "Bedrock",
+      "Agents",
+      "Cost"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-agent-fleet-cost-visibility/",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "Amazon EKS gives each workload its own identity (preview)",
+     "body": "EKS issues SPIFFE identities after it verifies the pod. Workloads get short-lived JWT and X.509 credentials that renew automatically. You enable it through EKS Pod Identity. There is no extra charge in commercial Regions except Bahrain and UAE.",
+     "why": "Pods can call APIs without stored secrets and audits can name the workload.",
+     "topics": [
+      "Kubernetes",
+      "Security",
+      "Agents"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/eks-supports-iam-for-agents-preview/",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "Aurora PostgreSQL replicates data to S3 Tables (preview)",
+     "body": "Managed replication writes Aurora PostgreSQL changes to S3 Tables within minutes. Column filters can exclude sensitive data. It supports versions 16.4, 17.4, 18.3 and higher. Athena, EMR and other Iceberg engines can query the tables.",
+     "why": "Teams can query operational data as Iceberg tables without their own pipeline.",
+     "topics": [
+      "Serverless",
+      "DevOps"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-s3-tables-preview/",
+     "date": "2026-12-02"
+    }
+   ]
+  },
+  "layoffs": {
+   "routine": "layoffs",
+   "status": "done",
+   "headline": "A new report puts the Flock Safety cut at about 391 jobs, 28% of its staff.",
+   "filed": "2026-12-05T02:28:00Z",
+   "note": "Flock and Amazon were reported before and appear again only because of new numbers; some sources and searches failed, and GoLayoffs showed no entries after November 19.",
+   "items": [
+    {
+     "title": "Flock Safety job cuts now put at about 391",
+     "body": "KPRC 2 reports that Flock cuts about 391 of 1,409 employees, roughly 28%. The company cites slower growth than expected in 2026 and a need to lower costs. It is putting more focus on its drone business.",
+     "why": "The new count is higher than the earlier figure of about 350.",
+     "topics": [
+      "Layoffs",
+      "Startups"
+     ],
+     "source": "KPRC 2 (Click2Houston)",
+     "url": "https://www.click2houston.com/news/local/2026/12/04/flock-safety-cuts-nearly-400-jobs-amid-growing-scrutiny-of-license-plate-readers/",
+     "date": "2026-12-02",
+     "company": "Flock",
+     "count": 391,
+     "pct": 28,
+     "country": "United States",
+     "location": "",
+     "industry": "Other tech",
+     "kind": "layoff"
+    },
+    {
+     "title": "Amazon says its latest cuts affect about 300 roles",
+     "body": "Amazon told TechCrunch that the reduction affected about 300 roles. A small number of Goodreads employees in Seattle are among them. Amazon says overall engineering support for Goodreads has not changed.",
+     "why": "This is the first count for the round that also reached Goodreads engineering.",
+     "topics": [
+      "Layoffs",
+      "Big tech"
+     ],
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/",
+     "date": "2026-12-01",
+     "company": "Amazon",
+     "count": 300,
+     "pct": null,
+     "country": "Global",
+     "location": "Includes Seattle, Washington",
+     "industry": "Big Tech",
+     "kind": "layoff"
+    },
+    {
+     "title": "Business Insider cuts about 25% of staff, including TechCrunch roles",
+     "body": "Business Insider announced a cut of about 25% of its workforce. At least two TechCrunch journalists confirmed that they are leaving. The company also plans a premium subscription tier in the first quarter of 2027.",
+     "why": "A major technology news outlet loses staff in the same round.",
+     "topics": [
+      "Layoffs"
+     ],
+     "source": "Exchange4media",
+     "url": "https://www.exchange4media.com/media-others-news/business-insider-to-cut-25-of-workforce-techcrunch-hit-by-fresh-layoffs-160918.html",
+     "date": "2026-12-02",
+     "company": "Business Insider",
+     "count": null,
+     "pct": 25,
+     "country": "United States",
+     "location": "",
+     "industry": "Digital media",
+     "kind": "layoff"
+    }
+   ]
+  }
+ },
+ "briefing": "Good morning. This is The Nexos Daily for Saturday, 5 December 2026.\n\nAlibaba released Qwen 4 35B A3B with open weights. It has 35 billion parameters, activates 3 billion per token and supports a 1 million token context. It led Hacker News with 956 points. Hugging Face shipped Qwen 4 support in transformers, llama.cpp and oMLX on the same day, with quantized versions.\n\nIn security, Chrome will stop trusting certificate authority keys that use ECDSA P-256 on 15 March 2027. Check the certificate chains of your public sites now. AWS Continuum can now block malicious open-source packages and MCP servers before installation, in public preview. Amazon EKS gives each workload its own SPIFFE identity in preview, with short-lived credentials that renew by themselves. Claude Enterprise inference hooks can now check files that members upload, before Claude stores them.\n\nIn the Claude ecosystem, Anthropic launched a Terraform provider for the Claude Platform in beta. It manages workspaces, service accounts and workload identity federation. Claude Code version 2.1.337 changes headless runs: in auto mode, a run now exits with code 1 when it cannot check an action. Update any CI job that runs claude with the p flag. Version 2.1.335 adds an Interrupt hook and remote MCP setup from the web. The unslop-anything skill finds and fixes interface design that looks AI-made.\n\nIn models, Microsoft released MAI Transcribe 2.5 for speech in 65 languages. NVIDIA released Alpamayo 2 Edge for robot navigation. Jared Kaplan of Anthropic explained why pretraining loss cannot pace frontier AI.\n\nIn chips and research, Axel Labs ran the 748 billion parameter DeepSeek V4.1 Flash on one RTX 4090 and one EPYC CPU, without new quantization. TSMC added 100 billion dollars to its Arizona campus. Mistral previewed Crashtral, a physics model for vehicle crash simulation. The Recurloop Transformer reuses weights across depth and tokens for up to 2.39 times better efficiency.\n\nOn AWS, AgentCore now gives near real-time cost estimates for agents and lowers evaluator prices. Aurora PostgreSQL can replicate data to S3 Tables in preview.\n\nIn layoffs, a new report puts the Flock cut at about 391 jobs. Amazon says its latest cuts affect about 300 roles. Business Insider cut about 25 percent of its staff.\n\nIn gadgets, Sony opened PlayStation Link to other makers with the 99 dollar Backbone Neo controller.\n\nOn GitHub, pixelcore, an agent skill for pixel art games, leads the new repos with 260 stars.\n\nThat is the news for today."
+}

@@ -3755,7 +3755,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-05",
    "reported": {
     "2026-11-12": 435,
     "2026-11-13": 967,
@@ -3764,7 +3764,8 @@
     "2026-11-16": 1716,
     "2026-11-17": 1884,
     "2026-12-01": 3957,
-    "2026-12-02": 4022
+    "2026-12-02": 4022,
+    "2026-12-05": 4209
    }
   },
   "vzroslieigry/maxagent": {
@@ -4555,7 +4556,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "reported": {
     "2026-11-17": 146,
     "2026-11-18": 934,
@@ -4564,7 +4565,8 @@
     "2026-11-21": 1345,
     "2026-11-22": 1693,
     "2026-11-23": 1966,
-    "2026-12-04": 3201
+    "2026-12-04": 3201,
+    "2026-12-05": 3228
    }
   },
   "simplexai-labs/linger": {
@@ -4574,7 +4576,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "reported": {
     "2026-11-17": 397,
     "2026-11-29": 5289,
@@ -4582,7 +4584,8 @@
     "2026-12-01": 5611,
     "2026-12-02": 5747,
     "2026-12-03": 5883,
-    "2026-12-04": 6015
+    "2026-12-04": 6015,
+    "2026-12-05": 6116
    }
   },
   "erkamyaman/rust-anything": {
@@ -4593,7 +4596,7 @@
     "Trending",
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-05",
    "reported": {
     "2026-11-18": 1447,
     "2026-11-19": 3449,
@@ -4610,7 +4613,8 @@
     "2026-11-30": 11598,
     "2026-12-01": 12086,
     "2026-12-02": 12693,
-    "2026-12-03": 13151
+    "2026-12-03": 13151,
+    "2026-12-05": 14051
    }
   },
   "staryone/motlab": {
@@ -5004,7 +5008,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-05",
    "reported": {
     "2026-11-20": 30,
     "2026-11-21": 180,
@@ -5013,7 +5017,8 @@
     "2026-11-24": 795,
     "2026-11-25": 1204,
     "2026-11-26": 1524,
-    "2026-12-03": 3316
+    "2026-12-03": 3316,
+    "2026-12-05": 4007
    }
   },
   "tracebit-com/turingpot": {
@@ -5331,7 +5336,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "reported": {
     "2026-11-22": 127,
     "2026-11-23": 1987,
@@ -5344,7 +5349,8 @@
     "2026-12-01": 5130,
     "2026-12-02": 5330,
     "2026-12-03": 5565,
-    "2026-12-04": 5890
+    "2026-12-04": 5890,
+    "2026-12-05": 6479
    }
   },
   "xikhar/papercraft": {
@@ -5561,11 +5567,12 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "reported": {
     "2026-11-23": 592,
     "2026-12-03": 3225,
-    "2026-12-04": 3442
+    "2026-12-04": 3442,
+    "2026-12-05": 3519
    }
   },
   "JimLiu/open-artifact": {
@@ -5700,14 +5707,15 @@
     "Claude Ecosystem",
     "Trending"
    ],
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "reported": {
     "2026-11-29": 5525,
     "2026-11-30": 5855,
     "2026-12-01": 6126,
     "2026-12-02": 4911,
     "2026-12-03": 4993,
-    "2026-12-04": 5024
+    "2026-12-04": 5024,
+    "2026-12-05": 5046
    }
   },
   "Allencake/mit-trader-skill": {
@@ -6154,7 +6162,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "reported": {
     "2026-11-27": 1045,
     "2026-11-28": 2302,
@@ -6163,7 +6171,8 @@
     "2026-12-01": 4158,
     "2026-12-02": 4585,
     "2026-12-03": 4960,
-    "2026-12-04": 5227
+    "2026-12-04": 5227,
+    "2026-12-05": 5475
    }
   },
   "Emirborovac/phone-connector-for-claude": {
@@ -6660,12 +6669,13 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "reported": {
     "2026-12-01": 254,
     "2026-12-02": 440,
     "2026-12-03": 598,
-    "2026-12-04": 740
+    "2026-12-04": 740,
+    "2026-12-05": 826
    }
   },
   "suki052/unspoken-heart": {
@@ -6763,12 +6773,13 @@
     "Trending",
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "reported": {
     "2026-12-01": 468,
     "2026-12-02": 504,
     "2026-12-03": 528,
-    "2026-12-04": 607
+    "2026-12-04": 607,
+    "2026-12-05": 651
    }
   },
   "itsthecsguy/ratchet": {
@@ -6779,12 +6790,13 @@
     "Trending",
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "reported": {
     "2026-12-01": 240,
     "2026-12-02": 333,
     "2026-12-03": 373,
-    "2026-12-04": 383
+    "2026-12-04": 383,
+    "2026-12-05": 393
    }
   },
   "CodeGeek04/agent-desktop-fleet": {
@@ -6826,11 +6838,12 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "reported": {
     "2026-12-02": 307,
     "2026-12-03": 441,
-    "2026-12-04": 578
+    "2026-12-04": 578,
+    "2026-12-05": 783
    }
   },
   "xintu1314/screenbench": {
@@ -6888,10 +6901,11 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "reported": {
     "2026-12-02": 17,
-    "2026-12-04": 138
+    "2026-12-04": 138,
+    "2026-12-05": 255
    }
   },
   "Root0ne/gguf-radar": {
@@ -6961,9 +6975,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-05",
    "reported": {
-    "2026-12-03": 1029
+    "2026-12-03": 1029,
+    "2026-12-05": 7821
    }
   },
   "matheusmongarde/zapflow": {
@@ -7082,10 +7097,11 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "reported": {
     "2026-12-03": 334,
-    "2026-12-04": 389
+    "2026-12-04": 389,
+    "2026-12-05": 509
    }
   },
   "nextlevelbuilder/ui-ux-pro-max-skill": {
@@ -7113,9 +7129,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "reported": {
-    "2026-12-04": 160
+    "2026-12-04": 160,
+    "2026-12-05": 161
    }
   },
   "jinchenma94/jinchenma-ai-video-editing": {
@@ -7209,9 +7226,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "reported": {
-    "2026-12-04": 242
+    "2026-12-04": 242,
+    "2026-12-05": 267
    }
   },
   "erkamyaman/unslop-anything": {
@@ -7219,9 +7237,10 @@
    "kind": "Skill",
    "description": "An agent skill that finds and fixes generic AI-made interface design.",
    "seen_in": [
-    "Trending"
+    "Trending",
+    "Claude Ecosystem"
    ],
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "reported": {
     "2026-12-04": 2663
    }
@@ -7273,6 +7292,126 @@
     "Claude Ecosystem"
    ],
    "last_seen": "2026-12-04"
+  },
+  "xikhar/pixelcore": {
+   "first_seen": "2026-12-05",
+   "kind": "Skill",
+   "description": "An agent skill that makes pixel art games and animations.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-05",
+   "reported": {
+    "2026-12-05": 260
+   }
+  },
+  "alchaincyf/huashu-douyin-kit": {
+   "first_seen": "2026-12-05",
+   "kind": "Skill",
+   "description": "An agent skill toolkit built on the Douyin open CLI.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-05",
+   "reported": {
+    "2026-12-05": 115
+   }
+  },
+  "pddamq/ReelFlow": {
+   "first_seen": "2026-12-05",
+   "kind": "MCP server",
+   "description": "A local-first AI short video studio with an MCP server.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-05",
+   "reported": {
+    "2026-12-05": 45
+   }
+  },
+  "alecharmon/rex-annotate": {
+   "first_seen": "2026-12-05",
+   "kind": "Dev tool",
+   "description": "A tool that annotates terminal output and sends the notes to a coding agent.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-05",
+   "reported": {
+    "2026-12-05": 33
+   }
+  },
+  "matheusmongarde/scroll-video": {
+   "first_seen": "2026-12-05",
+   "kind": "Skill",
+   "description": "A Claude Code skill that turns videos into scroll-driven landing pages.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-05",
+   "reported": {
+    "2026-12-05": 25
+   }
+  },
+  "dongtl/hivescope-agent": {
+   "first_seen": "2026-12-05",
+   "kind": "Agent framework",
+   "description": "A framework for hierarchical teams of agents.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-05",
+   "reported": {
+    "2026-12-05": 20
+   }
+  },
+  "minpeter/agent-iphone": {
+   "first_seen": "2026-12-05",
+   "kind": "MCP server",
+   "description": "A CLI and MCP server that controls iPhones from Linux.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-05",
+   "reported": {
+    "2026-12-05": 19
+   }
+  },
+  "LATINALU/BrainHUD": {
+   "first_seen": "2026-12-05",
+   "kind": "AI infra",
+   "description": "A local memory layer for AI coding agents.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-05",
+   "reported": {
+    "2026-12-05": 15
+   }
+  },
+  "847850277/shrimp-memory": {
+   "first_seen": "2026-12-05",
+   "kind": "MCP server",
+   "description": "A local-first MCP memory server for AI coding sessions.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-05",
+   "reported": {
+    "2026-12-05": 11
+   }
+  },
+  "dwisiswant0/cluede": {
+   "first_seen": "2026-12-05",
+   "kind": "Dev tool",
+   "description": "Searchable memory for Claude Code.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-05",
+   "reported": {
+    "2026-12-05": 9
+   }
   }
  }
 }

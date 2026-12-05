@@ -1,6 +1,11 @@
 {
  "editions": [
   {
+   "date": "2026-12-05",
+   "stories": 29,
+   "headline": "Alibaba releases open model Qwen4-35B-A3B with 1M context"
+  },
+  {
    "date": "2026-12-04",
    "stories": 31,
    "headline": "Eight companies issue joint post-quantum cryptography statement"

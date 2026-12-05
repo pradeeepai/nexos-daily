@@ -29,6 +29,20 @@
    "url": "https://techcrunch.com/2026/12/02/flock-to-lay-off-28-percent-of-its-staff/"
   },
   {
+   "date": "2026-12-02",
+   "company": "Business Insider",
+   "count": 25,
+   "count_text": "",
+   "pct": 25,
+   "location": "",
+   "country": "United States",
+   "industry": "Digital media",
+   "kind": "layoff",
+   "confirmed": true,
+   "source": "Exchange4media",
+   "url": "https://www.exchange4media.com/media-others-news/business-insider-to-cut-25-of-workforce-techcrunch-hit-by-fresh-layoffs-160918.html"
+  },
+  {
    "date": "2026-12-01",
    "company": "LinkedIn",
    "count": 70,
@@ -76,7 +90,7 @@
    "count": 95,
    "count_text": "",
    "pct": null,
-   "location": "",
+   "location": "Includes Seattle, Washington",
    "country": "Global",
    "industry": "Big Tech",
    "kind": "layoff",
@@ -2241,5 +2255,5 @@
    "url": "https://golayoffs.com/tech-layoff-tracker/"
   }
  ],
- "updated": "2026-12-04T02:51:31Z"
+ "updated": "2026-12-05T02:51:28Z"
 }

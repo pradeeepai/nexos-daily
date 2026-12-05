@@ -1,0 +1,339 @@
+{
+ "date": "2026-12-05",
+ "generated": "2026-12-05T02:51:28Z",
+ "headline": "xikhar/pixelcore, an agent skill for pixel art games, leads the selected repos created since yesterday with 260 stars.",
+ "periods": {
+  "daily": {
+   "topics": [
+    "Agent skills",
+    "MCP servers",
+    "Agent memory",
+    "Device control"
+   ],
+   "repos": [
+    {
+     "repo": "xikhar/pixelcore",
+     "url": "https://github.com/xikhar/pixelcore",
+     "description": "An agent skill that makes pixel art games and animations.",
+     "kind": "Skill",
+     "language": "JavaScript",
+     "stars": 260,
+     "gained": 260,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "alchaincyf/huashu-douyin-kit",
+     "url": "https://github.com/alchaincyf/huashu-douyin-kit",
+     "description": "An agent skill toolkit built on the Douyin open CLI.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 115,
+     "gained": 115,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "pddamq/ReelFlow",
+     "url": "https://github.com/pddamq/ReelFlow",
+     "description": "A local-first AI short video studio with an MCP server.",
+     "kind": "MCP server",
+     "language": "Python",
+     "stars": 45,
+     "gained": 45,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "alecharmon/rex-annotate",
+     "url": "https://github.com/alecharmon/rex-annotate",
+     "description": "A tool that annotates terminal output and sends the notes to a coding agent.",
+     "kind": "Dev tool",
+     "language": "Lua",
+     "stars": 33,
+     "gained": 33,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "matheusmongarde/scroll-video",
+     "url": "https://github.com/matheusmongarde/scroll-video",
+     "description": "A Claude Code skill that turns videos into scroll-driven landing pages.",
+     "kind": "Skill",
+     "language": "JavaScript",
+     "stars": 25,
+     "gained": 25,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "dongtl/hivescope-agent",
+     "url": "https://github.com/dongtl/hivescope-agent",
+     "description": "A framework for hierarchical teams of agents.",
+     "kind": "Agent framework",
+     "language": "JavaScript",
+     "stars": 20,
+     "gained": 20,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "minpeter/agent-iphone",
+     "url": "https://github.com/minpeter/agent-iphone",
+     "description": "A CLI and MCP server that controls iPhones from Linux.",
+     "kind": "MCP server",
+     "language": "",
+     "stars": 19,
+     "gained": 19,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "LATINALU/BrainHUD",
+     "url": "https://github.com/LATINALU/BrainHUD",
+     "description": "A local memory layer for AI coding agents.",
+     "kind": "AI infra",
+     "language": "Rust",
+     "stars": 15,
+     "gained": 15,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "847850277/shrimp-memory",
+     "url": "https://github.com/847850277/shrimp-memory",
+     "description": "A local-first MCP memory server for AI coding sessions.",
+     "kind": "MCP server",
+     "language": "Rust",
+     "stars": 11,
+     "gained": 11,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "dwisiswant0/cluede",
+     "url": "https://github.com/dwisiswant0/cluede",
+     "description": "Searchable memory for Claude Code.",
+     "kind": "Dev tool",
+     "language": "Go",
+     "stars": 9,
+     "gained": 9,
+     "source": "GitHub search"
+    }
+   ]
+  },
+  "weekly": {
+   "topics": [
+    "Agent infrastructure",
+    "Agent skills",
+    "Guardrails for coding agents",
+    "Agent security",
+    "MCP servers"
+   ],
+   "repos": [
+    {
+     "repo": "wrong-nebula/forma",
+     "url": "https://github.com/wrong-nebula/forma",
+     "description": "A headless Rust 3D modeling engine with a CLI and MCP server for agents.",
+     "kind": "AI infra",
+     "language": "Rust",
+     "stars": 7821,
+     "gained": 7821,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "finiteloop/truss",
+     "url": "https://github.com/finiteloop/truss",
+     "description": "A programming language for software that agents write.",
+     "kind": "Dev tool",
+     "language": "Rust",
+     "stars": 826,
+     "gained": 826,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "NebuSec/ArtexPot",
+     "url": "https://github.com/NebuSec/ArtexPot",
+     "description": "Honeypots that counter an autonomous AI penetration test agent.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 783,
+     "gained": 783,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "mocasus/unprompted",
+     "url": "https://github.com/mocasus/unprompted",
+     "description": "A web design engine and quality filter for coding agents.",
+     "kind": "Dev tool",
+     "language": "JavaScript",
+     "stars": 651,
+     "gained": 651,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "JamesDimachkie/make-the-film",
+     "url": "https://github.com/JamesDimachkie/make-the-film",
+     "description": "An agent skill that makes short films with synchronized sound.",
+     "kind": "Skill",
+     "language": "",
+     "stars": 509,
+     "gained": 509,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "itsthecsguy/ratchet",
+     "url": "https://github.com/itsthecsguy/ratchet",
+     "description": "A tool that turns agent guidance files into deterministic rules.",
+     "kind": "Dev tool",
+     "language": "Rust",
+     "stars": 393,
+     "gained": 393,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "andylizf/open-daytona",
+     "url": "https://github.com/andylizf/open-daytona",
+     "description": "Self-hosted rootless sandboxes for agent reinforcement learning on Slurm.",
+     "kind": "AI infra",
+     "language": "Python",
+     "stars": 267,
+     "gained": 267,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "xikhar/pixelcore",
+     "url": "https://github.com/xikhar/pixelcore",
+     "description": "An agent skill that makes pixel art games and animations.",
+     "kind": "Skill",
+     "language": "JavaScript",
+     "stars": 260,
+     "gained": 260,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "openai/mcpfs",
+     "url": "https://github.com/openai/mcpfs",
+     "description": "Filesystem tools for the Model Context Protocol.",
+     "kind": "MCP server",
+     "language": "Rust",
+     "stars": 255,
+     "gained": 255,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "kasonye/browser-pilot",
+     "url": "https://github.com/kasonye/browser-pilot",
+     "description": "A browser QA engine and MCP server for coding agents.",
+     "kind": "MCP server",
+     "language": "TypeScript",
+     "stars": 161,
+     "gained": 161,
+     "source": "GitHub search"
+    }
+   ]
+  },
+  "monthly": {
+   "topics": [
+    "Rust rewrites",
+    "Personal agents",
+    "Mobile device agents",
+    "Local-first AI",
+    "Agent skills"
+   ],
+   "repos": [
+    {
+     "repo": "erkamyaman/rust-anything",
+     "url": "https://github.com/erkamyaman/rust-anything",
+     "description": "A method that rewrites an app in Rust step by step and checks each step.",
+     "kind": "Skill",
+     "language": "Rust",
+     "stars": 14051,
+     "gained": 14051,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "wrong-nebula/forma",
+     "url": "https://github.com/wrong-nebula/forma",
+     "description": "A headless Rust 3D modeling engine for agents.",
+     "kind": "AI infra",
+     "language": "Rust",
+     "stars": 7821,
+     "gained": 7821,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "EL4CTEO/fast-anything",
+     "url": "https://github.com/EL4CTEO/fast-anything",
+     "description": "A workflow that ports only the slow parts of an app to Rust with a coding agent.",
+     "kind": "Skill",
+     "language": "Rust",
+     "stars": 6479,
+     "gained": 6479,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "simplexai-labs/linger",
+     "url": "https://github.com/simplexai-labs/linger",
+     "description": "A personal agent that runs fully on a local PC.",
+     "kind": "Other",
+     "language": "TypeScript",
+     "stars": 6116,
+     "gained": 6116,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "nexu-io/opengame",
+     "url": "https://github.com/nexu-io/opengame",
+     "description": "An agent that builds games in Unity and Unreal.",
+     "kind": "Coding agent",
+     "language": "TypeScript",
+     "stars": 5475,
+     "gained": 5475,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "XinaTian/MROffice",
+     "url": "https://github.com/XinaTian/MROffice",
+     "description": "Open-source office editors with AI and MCP support.",
+     "kind": "Other",
+     "language": "TypeScript",
+     "stars": 5046,
+     "gained": 5046,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "FrigadeHQ/yogurt",
+     "url": "https://github.com/FrigadeHQ/yogurt",
+     "description": "Local AI meeting notes without a meeting bot.",
+     "kind": "Other",
+     "language": "TypeScript",
+     "stars": 4209,
+     "gained": 4209,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "INK-Q/agy-fast",
+     "url": "https://github.com/INK-Q/agy-fast",
+     "description": "An MCP plugin that reduces model turns and token use in Google Antigravity.",
+     "kind": "MCP server",
+     "language": "TypeScript",
+     "stars": 4007,
+     "gained": 4007,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "pierridotite/mobile-agent-testers",
+     "url": "https://github.com/pierridotite/mobile-agent-testers",
+     "description": "Agents that test mobile apps in parallel on simulated phones.",
+     "kind": "Dev tool",
+     "language": "Python",
+     "stars": 3519,
+     "gained": 3519,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "sybil-solutions/inference-optimisation-skill",
+     "url": "https://github.com/sybil-solutions/inference-optimisation-skill",
+     "description": "An agent skill that tunes local LLM serving speed.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 3228,
+     "gained": 3228,
+     "source": "GitHub search"
+    }
+   ]
+  }
+ }
+}
