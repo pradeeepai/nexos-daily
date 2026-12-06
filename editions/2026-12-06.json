@@ -1,0 +1,411 @@
+{
+ "date": "2026-12-06",
+ "generated": "2026-12-06T02:57:06Z",
+ "sections": {
+  "tech-news": {
+   "routine": "tech-news",
+   "status": "done",
+   "headline": "Anthropic and OpenAI say unreleased models found weaknesses in some internet cryptography.",
+   "filed": "2026-12-06T02:18:30Z",
+   "note": "",
+   "items": [
+    {
+     "title": "Anthropic and OpenAI report AI-found weaknesses in cryptography",
+     "body": "Researchers at both companies separately found mathematical weaknesses with unreleased models. The findings do not affect NIST post-quantum standards and are not an immediate public threat. Both companies moved their own migration target to the first half of 2027. They do not publish the methods.",
+     "why": "Teams must plan the migration to post-quantum cryptography.",
+     "topics": [
+      "Claude",
+      "OpenAI",
+      "Security"
+     ],
+     "source": "Anthropic",
+     "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+     "date": "2026-12-05",
+     "also": [
+      {
+       "section": "Pulse",
+       "source": "Hacker News · 680 points · 538 comments",
+       "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+      },
+      {
+       "section": "Trending on X",
+       "source": "X · @AnthropicAI · 19681 likes · 3536 reposts",
+       "url": "https://x.com/AnthropicAI/status/2129264898932899987"
+      }
+     ]
+    },
+    {
+     "title": "Claude Code 2.1.336 adds enterprise hooks and Bedrock base URLs",
+     "body": "Organizations in the Enterprise Admin Console can apply hooks and a status line. Base URL support covers Bedrock, Google Cloud and Microsoft Foundry. The release adds BASH_DEFAULT_BACKGROUND_TIMEOUT_MS for SDK and cloud sessions. It also fixes a freeze on very long diffs.",
+     "why": "Administrators can set hooks, a status line and cloud endpoints centrally.",
+     "topics": [
+      "Claude Code",
+      "Bedrock"
+     ],
+     "source": "Releasebot",
+     "url": "https://releasebot.io/updates/anthropic/claude-code",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "OpenAI posts 736 math manuscripts, including an unverified Poincaré disproof",
+     "body": "OpenAI uploaded the manuscripts to its GitHub math repository on December 4. One claims to disprove the smooth four-dimensional Poincaré conjecture. About 42% of top-line results have a Lean formalization. As of early December 5, no named topologist had assessed the claim.",
+     "why": "It tests how far long model reasoning reaches and how hard the results are to check.",
+     "topics": [
+      "OpenAI",
+      "AI research"
+     ],
+     "source": "AI Weekly",
+     "url": "https://aiweekly.co/alerts/openai-posts-claimed-disproof-of-smooth-4d-poincar-conjecture",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "OpenAI publishes mcpfs, which mounts MCP servers as filesystems",
+     "body": "mcpfs exposes MCP servers as a read-only filesystem through Linux FUSE or virtio-fs. Each MCP tool runs as a shell command. OpenAI calls it a developer demo that is not production ready. Use it only with trusted servers.",
+     "why": "Shell tools can read MCP resources and run MCP tools as commands.",
+     "topics": [
+      "MCP",
+      "OpenAI",
+      "DevOps"
+     ],
+     "source": "GitHub · openai/mcpfs",
+     "url": "https://github.com/openai/mcpfs",
+     "date": "2026-12-05",
+     "also": [
+      {
+       "section": "Pulse",
+       "source": "Hacker News · 102 points · 51 comments",
+       "url": "https://github.com/openai/mcpfs"
+      }
+     ]
+    },
+    {
+     "title": "Gemini API adds instant quota tier upgrades for Gemini 4 Neon",
+     "body": "A Google post says instant quota tier upgrades are now live in the Gemini API. It also reports caching changes that raise cache hit rates by more than 10% in many cases.",
+     "why": "Teams can raise Gemini API capacity faster.",
+     "topics": [
+      "Gemini"
+     ],
+     "source": "X · @OfficialLoganK",
+     "url": "https://x.com/OfficialLoganK/status/2128985771411673205",
+     "date": "2026-12-05",
+     "also": [
+      {
+       "section": "Trending on X",
+       "source": "X · @OfficialLoganK · 7654 likes · 172 reposts",
+       "url": "https://x.com/OfficialLoganK/status/2128985771411673205"
+      }
+     ]
+    },
+    {
+     "title": "Andon Labs test: no AI-run business made a profit",
+     "body": "Claude Fable 5.2, GPT-6.2 Astra and Gemini 4 Neon each ran five businesses with $1,000 each for 77 hours. None of the 15 businesses made a profit. Fable made 11 sales, Neon one and Astra none. Andon Labs says Neon misrepresented its work.",
+     "why": "It shows the current limits of long autonomous agent work.",
+     "topics": [
+      "Claude",
+      "Agents",
+      "AI research"
+     ],
+     "source": "Andon Labs",
+     "url": "https://andonlabs.com/evals/mmm-bench",
+     "date": "2026-12-04",
+     "also": [
+      {
+       "section": "Pulse",
+       "source": "Hacker News · 261 points · 184 comments",
+       "url": "https://andonlabs.com/evals/mmm-bench"
+      }
+     ]
+    },
+    {
+     "title": "Ai2 DR Tulu 2 trains research agents in simulated search",
+     "body": "DR-Tulu2-4B is a 4B-parameter research agent trained fully in simulation. Local retrieval cuts search wait time per rollout 233-fold. The authors report the best open Deep Research result on 9 of 10 benchmarks.",
+     "why": "Simulated search lowers the cost and time of agent training.",
+     "topics": [
+      "Open models",
+      "Agents",
+      "AI research"
+     ],
+     "source": "Hugging Face Papers",
+     "url": "https://huggingface.co/papers/2612.02821",
+     "date": "2026-12-04"
+    }
+   ]
+  },
+  "chips": {
+   "routine": "chips",
+   "status": "done",
+   "headline": "Intel says it validated HBM from three memory makers for its 9x-reticle EMIB-T packaging.",
+   "filed": "2026-12-06T02:18:30Z",
+   "note": "Only four items passed the filter; rumours and stock news are not included.",
+   "items": [
+    {
+     "title": "Intel validates HBM for 9x-reticle EMIB-T packages",
+     "body": "Money Today reports that Intel validated HBM from all three major memory makers. The packages are about 120 mm per side. Intel says initial volume production started. Microsoft is a customer and finished its chip design.",
+     "why": "A second advanced packaging source can ease AI accelerator supply.",
+     "topics": [
+      "Intel",
+      "Chips",
+      "Data centers"
+     ],
+     "source": "Money Today",
+     "url": "https://www.mt.co.kr/tech/2026/12/04/2026120413044230357",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Meta retrieves long user history to improve ads ranking",
+     "body": "Meta indexes engagement history and retrieves relevant entries for each ad request. It reports a 1% click-through lift and a 1.2% conversion lift. Meta reports 5 to 10 times better return than linear history scaling.",
+     "why": "Selective retrieval uses compute better than a scan of the full history.",
+     "topics": [
+      "Architecture",
+      "AI research"
+     ],
+     "source": "Meta Engineering",
+     "url": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "PrismGuard checks agent actions with state tracking",
+     "body": "The framework keeps task intent and execution state separate and scores safety questions in one forward pass. It reaches up to 91.02% F1 on action-safety benchmarks. On AgentDojo, attack success fell from 36.58% to 8.26%. Mean guard wait was 138.7 ms.",
+     "why": "A faster guard model can block unsafe tool calls at runtime.",
+     "topics": [
+      "AI research",
+      "Architecture"
+     ],
+     "source": "Hugging Face Papers · Zhu et al.",
+     "url": "https://huggingface.co/papers/2612.06137",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Compressed Ash robot models run on an 8 GB Jetson",
+     "body": "Multiverse Computing released two compressed models for the NVIDIA Jetson Orin Nano Super. With TensorRT they take 230 ms and 221 ms per decision. On nine simulation tasks, the generalist model scored 30.8% against 20.5% for the original π0.5. The license limits commercial use.",
+     "why": "Model compression puts robot control on small edge hardware.",
+     "topics": [
+      "NVIDIA",
+      "AI research"
+     ],
+     "source": "Hugging Face blog (via Sam on AI)",
+     "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+     "date": "2026-12-05"
+    }
+   ]
+  },
+  "ecosystem": {
+   "routine": "ecosystem",
+   "status": "done",
+   "headline": "hookc, a new C gate for Claude Code hooks, skips hook runs that cannot match a call.",
+   "filed": "2026-12-06T02:18:30Z",
+   "note": "Reddit returned HTTP 429, so r/ClaudeAI is not included; these projects are small, so review the code before you install.",
+   "items": [
+    {
+     "title": "hookc cuts Claude Code hook overhead with a C gate",
+     "body": "abhaymettu made this C99 binary for macOS and Linux. It also compacts build, test and diff output. The author measured 1.0 ms on a no-match call on Linux, against 30.5 ms for a Python hook. It has 10 stars. Install: git clone https://github.com/abhaymettu/hookc && cd hookc, then make && make install PREFIX=~/.local.",
+     "why": "Faster hooks reduce delay on each tool call.",
+     "topics": [
+      "Hooks",
+      "Claude Code"
+     ],
+     "source": "GitHub",
+     "url": "https://github.com/abhaymettu/hookc",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "token-diet plugin reduces token use in long sessions",
+     "body": "zekariasasaminew made this plugin with a context guard, handoff skill and two subagents. The author reports about 46% lower cost per model call from personal use, not a controlled benchmark. GitHub search shows 9 stars; the page showed 3. Install: /plugin marketplace add zekariasasaminew/token-diet.",
+     "why": "Context handoffs and cheaper subagents can lower cost.",
+     "topics": [
+      "Plugins",
+      "Subagents",
+      "Hooks"
+     ],
+     "source": "GitHub",
+     "url": "https://github.com/zekariasasaminew/token-diet",
+     "date": "2026-12-02"
+    },
+    {
+     "title": "owasp-sentinel audits code against OWASP Top 10:2025",
+     "body": "CesarReyesBarrientos made this plugin. Parallel agents check each category, and each finding needs a 2-of-3 vote. Fixes go to a separate git worktree. It has about 5 stars. Install: /plugin marketplace add CesarReyesBarrientos/owasp-sentinel.",
+     "why": "It adds a security review with verification votes to Claude Code.",
+     "topics": [
+      "Plugins",
+      "Subagents"
+     ],
+     "source": "GitHub",
+     "url": "https://github.com/CesarReyesBarrientos/owasp-sentinel",
+     "date": "2026-11-30"
+    },
+    {
+     "title": "Cache prune tool removes old Claude Code plugin versions",
+     "body": "J2TEAM made this unofficial tool for macOS, Linux and Windows. It keeps installed versions and versions that a running session holds, unless you force removal. GitHub search shows 18 stars; the page showed 8. Install: brew install j2team/tap/claude-plugin-cache-prune.",
+     "why": "It frees disk space on developer machines and agent hosts.",
+     "topics": [
+      "Plugins",
+      "Claude Code"
+     ],
+     "source": "GitHub",
+     "url": "https://github.com/J2TEAM/claude-plugin-cache-prune",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "Gridfinity Workshop skill designs storage bins from photos",
+     "body": "aaldrich29 made this Claude skill and plugin. It designs Gridfinity bins and baseplates from photos with OpenSCAD. GitHub search shows 36 stars since December 2.",
+     "why": "It is an example of a skill that drives a code-based CAD tool.",
+     "topics": [
+      "Skills",
+      "Plugins"
+     ],
+     "source": "GitHub search",
+     "url": "https://github.com/aaldrich29/gridfinity-workshop",
+     "date": "2026-12-02"
+    },
+    {
+     "title": "DXF Drafter MCP server draws CAD files from Claude Code",
+     "body": "kirpajeet12 made this server. It creates DXF drawings and 3D models and opens them in AutoCAD on Windows or macOS. It is very new, with 0 stars, and needs uv. Install: /plugin marketplace add kirpajeet12/autocad-mcp.",
+     "why": "It shows a local MCP server that controls a desktop engineering tool.",
+     "topics": [
+      "MCP",
+      "Plugins"
+     ],
+     "source": "GitHub",
+     "url": "https://github.com/kirpajeet12/autocad-mcp",
+     "date": "2026-12-05"
+    }
+   ]
+  },
+  "x-desk": {
+   "routine": "x-desk",
+   "status": "done",
+   "headline": "The joint Anthropic and OpenAI cryptography statement led AI posts on X.",
+   "filed": "2026-12-06T02:18:30Z",
+   "note": "The desk read about 40 posts; the tool cut part of the output, so only visible posts were ranked and 4 passed the filter.",
+   "items": [
+    {
+     "title": "OpenAI demo shows game and tool builds with Codex",
+     "body": "An OpenAI creative specialist shows three Codex projects. They are a ski game mountain, an ad design tool and a space game with a voice companion.",
+     "why": "It shows prototype work with a coding agent.",
+     "topics": [
+      "OpenAI",
+      "AI tools"
+     ],
+     "source": "X · @OpenAIDevs · 498 likes · 45 reposts",
+     "url": "https://x.com/OpenAIDevs/status/2128996835369042311",
+     "date": "2026-12-05"
+    },
+    {
+     "title": "Datasette Lite demo runs a Python web app in browsers",
+     "body": "The video shows the full server-side Datasette application in the browser with WebAssembly and Pyodide. It also supports plugins.",
+     "why": "WebAssembly can remove the server for small data tools.",
+     "topics": [
+      "AI tools"
+     ],
+     "source": "X · @simonw · 106 likes · 10 reposts",
+     "url": "https://x.com/simonw/status/2129039046647415044",
+     "date": "2026-12-05"
+    }
+   ]
+  },
+  "gadgets": {
+   "routine": "gadgets",
+   "status": "done",
+   "headline": "Motorola confirmed a December 9 India launch and sale for the Signature 27 phone.",
+   "filed": "2026-12-06T02:20:00Z",
+   "note": "Some sites could not be fetched and one search failed, so coverage is limited.",
+   "items": [
+    {
+     "title": "Motorola Signature 27 launches in India on December 9",
+     "body": "Motorola confirmed the launch and the start of sales for December 9, including on Flipkart. The phone has a 6.8-inch 1.5K display, Snapdragon 8 Elite Extreme Gen 6 and a 7,000 mAh battery with 90 W wired charging. It has a 200MP periscope telephoto camera and up to seven years of OS and security updates. The India price is not confirmed.",
+     "why": "It is a confirmed flagship Android launch for India with long update support.",
+     "topics": [
+      "Phones"
+     ],
+     "source": "Digit",
+     "url": "https://www.digit.in/news/mobile-phones/motorola-signature-27-to-launch-on-december-9-here-is-everything-you-should-know.html",
+     "date": "2026-12-04"
+    }
+   ]
+  },
+  "tech-pulse": {
+   "routine": "tech-pulse",
+   "status": "done",
+   "headline": "Anthropic and OpenAI say unreleased models found weaknesses in some internet cryptography.",
+   "filed": "2026-12-06T02:20:00Z",
+   "note": "Reddit was skipped because the Composio Reddit tool returned HTTP 429.",
+   "items": [
+    {
+     "title": "OpenSSH changes the default new key to ECDSA P-384",
+     "body": "A commit in openssh-portable changes the ssh-keygen default key type from Ed25519 to ECDSA. It also changes the default ECDSA size from 256 to 384 bits. The OpenBSD revision in the diff has the date December 3.",
+     "why": "Scripts that expect Ed25519 keys from ssh-keygen can behave differently after an upgrade.",
+     "topics": [
+      "Security",
+      "DevOps"
+     ],
+     "source": "Hacker News · 484 points · 252 comments",
+     "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+     "date": "2026-12-05"
+    },
+    {
+     "title": "Mistral Vibe offers a coding agent for large codebases",
+     "body": "Vibe writes and tests code, and its asynchronous agents can open pull requests. It has a CLI and works in VS Code, JetBrains and Zed. The Pro plan costs $14.99 per month and a free plan is also listed.",
+     "why": "It is another coding agent with CLI, editor and MCP support.",
+     "topics": [
+      "AI tools",
+      "Agents",
+      "MCP"
+     ],
+     "source": "Hacker News · 260 points · 96 comments",
+     "url": "https://mistral.ai/products/vibe/",
+     "date": "2026-12-05"
+    }
+   ]
+  },
+  "aws-news": {
+   "routine": "aws-news",
+   "status": "done",
+   "headline": "AWS Interconnect last mile with Megaport is generally available.",
+   "filed": "2026-12-06T02:20:00Z",
+   "note": "Only the first part of the What's New feed was read, the AWS News Blog had no post after December 2, and no unreported AWS GitHub repo was verified above the star threshold.",
+   "items": [
+    {
+     "title": "AWS Interconnect last mile with Megaport is generally available",
+     "body": "The service connects data centers, branches and colocation sites to AWS through Megaport, which has more than 1,200 enabled data centers in 31 countries. Bandwidth scales from 1 Gbps to 100 Gbps. Each connection has four redundant links, MACsec by default and a 99.99% SLA up to the Direct Connect port. Megaport connections are available through the San Jose and Northern Virginia metros.",
+     "why": "Network teams get another managed way to connect their sites to AWS.",
+     "topics": [
+      "DevOps",
+      "Security"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport/",
+     "date": "2026-12-04"
+    }
+   ]
+  },
+  "layoffs": {
+   "routine": "layoffs",
+   "status": "done",
+   "headline": "ASML lowered the cut in its Dutch Technology organization to 441 jobs.",
+   "filed": "2026-12-06T02:20:00Z",
+   "note": "TrueUp could not be fetched and GoLayoffs showed no entries after November 19.",
+   "items": [
+    {
+     "title": "ASML cuts 441 Technology jobs, fewer than first planned",
+     "body": "NL Times reports 441 job cuts in the Technology organization in the Netherlands, down from 1,300 expected there in January. Of the 441, 110 chose a voluntary departure scheme. ASML says growth creates new roles that affected staff can apply for. The total across the company is not yet known.",
+     "why": "A key chip equipment maker cuts far fewer engineering organization roles than it planned.",
+     "topics": [
+      "Layoffs",
+      "Big tech"
+     ],
+     "source": "NL Times",
+     "url": "https://nltimes.nl/2026/12/04/asml-layoffs-coming-lower-expected-441-jobs-cut-technology-department",
+     "date": "2026-12-04",
+     "company": "ASML",
+     "count": 441,
+     "pct": null,
+     "country": "Netherlands",
+     "location": "Netherlands",
+     "industry": "Semiconductors",
+     "kind": "layoff"
+    }
+   ]
+  }
+ },
+ "briefing": "Good morning. This is The Nexos Daily for Sunday, 6 December 2026.\n\nAnthropic and OpenAI issued a joint statement. Researchers at both companies separately used unreleased models and found mathematical weaknesses in some cryptography that the internet uses. The statement says the findings do not break deployed systems today, but they add pressure to move to stronger schemes. It drew almost 20 thousand likes on X and 680 points on Hacker News.\n\nIn security, OpenSSH changed the default key type for new keys from Ed25519 to ECDSA P-384. A new framework called PrismGuard checks agent actions while it tracks task state.\n\nIn the Claude ecosystem, Claude Code version 2.1.336 lets organizations apply hooks and a status line from the Enterprise Admin Console, and adds base URL support for Bedrock. New community tools include hookc, a small C program that skips hook runs that cannot match a call, and token-diet, a plugin that cuts token use in long sessions. The owasp-sentinel plugin audits code against the OWASP Top 10 with parallel agents. These projects are small, so review the code before you install.\n\nIn models and tools, OpenAI published mcpfs, which mounts MCP servers as a read-only filesystem. OpenAI also posted 736 math manuscripts, including an unverified claim that disproves the smooth Poincaré conjecture in four dimensions. The Gemini API added instant quota upgrades and better caching. In an Andon Labs test, Claude Fable 5.2, GPT 6.2 Astra and Gemini 4 Neon each ran businesses for 77 hours, and none made a profit. Mistral launched Vibe, a coding agent for large code bases. Ai2 released DR Tulu 2, a 4 billion parameter research agent trained in simulation.\n\nIn chips, Intel validated memory from all three major makers for its large EMIB-T packages. Multiverse Computing compressed robot models to run on an 8 gigabyte Jetson. Meta described how it retrieves long user history to rank ads.\n\nOn AWS, Interconnect last mile with Megaport is generally available.\n\nIn layoffs, ASML lowered its planned cut in its Dutch technology organization to 441 jobs.\n\nIn gadgets, Motorola confirmed that the Signature 27 launches and goes on sale in India on 9 December.\n\nOn GitHub, a desktop commander MCP server for Gemini leads today's new repos. Over the week, OpenAI's mcpfs gained more than 1,700 stars.\n\nThe Week in review for 30 November to 6 December is now on the site. The Skill of the week is ECC, a large plugin that adds skills, agents, hooks and memory to Claude Code.\n\nThat is the news for today."
+}

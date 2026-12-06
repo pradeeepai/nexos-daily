@@ -1,0 +1,273 @@
+{
+ "week_start": "2026-11-30",
+ "week_end": "2026-12-06",
+ "intro": "Cryptography dominated the week: Anthropic published lattice papers, the NSA and eight large companies pushed post-quantum migration, and Anthropic and OpenAI reported AI-found weaknesses in internet cryptography. AWS re:Invent also landed Amazon Ergo, Claude Managed Agents on Bedrock, OpenAI models on Bedrock and a long list of agent infrastructure.",
+ "top": [
+  {
+   "title": "Anthropic and OpenAI report AI-found weaknesses in cryptography",
+   "body": "Researchers at both companies separately found mathematical weaknesses with unreleased models. The findings do not affect NIST post-quantum standards and are not an immediate public threat.",
+   "section": "AI",
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "date": "2026-12-06"
+  },
+  {
+   "title": "Eight companies issue joint post-quantum cryptography statement",
+   "body": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle signed the statement. They support US government guidance to move to the NIST algorithms.",
+   "section": "AI",
+   "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Anthropic publishes four lattice-cryptography papers; says no real-world effect yet",
+   "body": "Anthropic released four theoretical papers on lattice cryptography. Lattice problems protect data against quantum attacks.",
+   "section": "AI",
+   "url": "https://x.com/AnthropicAI/status/2127538548119339339",
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Anthropic delays next frontier model by six weeks",
+   "body": "Anthropic delayed pretraining of its next frontier model from November to January. The aim is to make model weights harder to steal and to improve alignment.",
+   "section": "AI",
+   "url": "https://madrobot.blog/2026/11/30/anthropic-delays-next-model-amodei-pace-frontier/",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "OpenAI models arrive on Amazon Bedrock and AWS AI Factories",
+   "body": "OpenAI announced an expanded AWS partnership on 1 December. GPT-6 Cyber (Daybreak Red) and GPT-6 Sol and Luna (Daybreak Blue) are available now to eligible AWS customers.",
+   "section": "AI",
+   "url": "https://openai.com/index/openai-aws-reinvent-2026/",
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Claude Managed Agents for Amazon Bedrock enters preview",
+   "body": "This is a managed service for Claude agents. Agents plan, write and run code, and call tools.",
+   "section": "Cloud",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/",
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Amazon releases Ergo, a 1.1T-parameter open-weights model, on Bedrock",
+   "body": "Amazon Ergo has 1.1 trillion parameters in a sparse mixture-of-experts design, with about 55 billion active per token. It has a 1M-token context and up to 128K output tokens.",
+   "section": "AI",
+   "url": "https://venturebeat.com/technology/amazon-debuts-open-weights-ai-model-ergo-running-at-up-to-2-200-tokens-per-second-on-its-trainium-chips",
+   "date": "2026-12-02"
+  },
+  {
+   "title": "NSA advises immediate move to post-quantum cryptography",
+   "body": "The NSA advisory (dated Dec 1) asks owners and vendors of National Security Systems to accelerate the move to post-quantum cryptography. It asks them to inventory algorithms that CNSA 1.0 and 2.0 do not approve, such as EdDSA and curves other than P-384 and P-521.",
+   "section": "Pulse",
+   "url": "https://news.ycombinator.com/item?id=50730738",
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Claude API retires Sonnet 4.5 and removes Opus 4.8 fast mode",
+   "body": "Requests to claude-sonnet-4-5-20250929 and claude-sonnet-4-5 now return an error. Anthropic recommends Claude Sonnet 5.5.",
+   "section": "AI",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Alibaba releases open model Qwen4-35B-A3B with 1M context",
+   "body": "The model has 35B parameters and activates 3B per token. The card also lists a 20B n-gram embedding and a 2B MTP component.",
+   "section": "AI",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "date": "2026-12-05"
+  }
+ ],
+ "models": [
+  {
+   "name": "Step 5",
+   "lab": "StepFun",
+   "date": "2026-12-01",
+   "url": "https://www.digitalapplied.com/blog/ai-model-releases-november-2026-tracker",
+   "what": "The production API of Step 5 from StepFun is listed as available by 30 November."
+  },
+  {
+   "name": "Clipstral",
+   "lab": "Mistral",
+   "date": "2026-12-01",
+   "url": "https://www.digitalapplied.com/blog/ai-model-releases-november-2026-tracker",
+   "what": "Mistral published Clipstral, a multimodal embedding model, on 30 November."
+  },
+  {
+   "name": "Olmicro (275M to 2.7B)",
+   "lab": "Ai2",
+   "date": "2026-12-01",
+   "url": "https://www.digitalapplied.com/blog/ai-model-releases-november-2026-tracker",
+   "what": "Ai2 released five Olmicro base models: 275M, 450M, 810M, 1.4B and 2.7B parameters."
+  },
+  {
+   "name": "Ergo (1.1T open weights)",
+   "lab": "Amazon",
+   "date": "2026-12-02",
+   "url": "https://venturebeat.com/technology/amazon-debuts-open-weights-ai-model-ergo-running-at-up-to-2-200-tokens-per-second-on-its-trainium-chips",
+   "what": "Amazon Ergo has 1.1 trillion parameters in a sparse mixture-of-experts design, with about 55 billion active per token."
+  },
+  {
+   "name": "CellGemma",
+   "lab": "Google DeepMind",
+   "date": "2026-12-02",
+   "url": "https://x.com/GoogleDeepMind/status/2127810443485851867",
+   "what": "Google DeepMind released CellGemma, built on Gemma 4."
+  },
+  {
+   "name": "Clairic and Clairic-flash (open weights)",
+   "lab": "Cloudflare",
+   "date": "2026-12-02",
+   "url": "https://blog.cloudflare.com/open-clairic/",
+   "what": "Cloudflare released an updated Clairic with 27 billion parameters and Clairic-flash with 9 billion."
+  },
+  {
+   "name": "Gemini 4 Live and Live Translate",
+   "lab": "Google",
+   "date": "2026-12-03",
+   "url": "https://x.com/GoogleDeepMind/status/2128176059686248660",
+   "what": "Google released two audio models."
+  },
+  {
+   "name": "MiniMax M4",
+   "lab": "MiniMax",
+   "date": "2026-12-04",
+   "url": "https://www.testingcatalog.com/minimax-rolls-out-3t-parameter-m4-model-on-apis-and-code/",
+   "what": "MiniMax M4 is a mixture-of-experts model for long coding and agent tasks."
+  },
+  {
+   "name": "MedGemma 2",
+   "lab": "Google",
+   "date": "2026-12-04",
+   "url": "https://www.neoteo.com/en/google-launches-medgemma-2-for-healthcare-ai-developers",
+   "what": "MedGemma 2 is built on Gemma 4."
+  },
+  {
+   "name": "Prelude 9B",
+   "lab": "OpenEuroLLM",
+   "date": "2026-12-04",
+   "url": "https://openeurollm.eu/blog/prelude-announcement",
+   "what": "Prelude 9B is a text base model trained on about 10 trillion tokens on 1,024 GPUs."
+  },
+  {
+   "name": "Qwen4-35B-A3B",
+   "lab": "Alibaba",
+   "date": "2026-12-05",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "what": "The model has 35B parameters and activates 3B per token."
+  },
+  {
+   "name": "MAI Transcribe 2.5",
+   "lab": "Microsoft",
+   "date": "2026-12-05",
+   "url": "https://opper.ai/microsoft/mai-transcribe-2-5",
+   "what": "The model recognizes speech in 65 languages and separates speakers."
+  },
+  {
+   "name": "Alpamayo 2 Edge",
+   "lab": "NVIDIA",
+   "date": "2026-12-05",
+   "url": "https://opper.ai/nvidia/alpamayo-2-edge-for-robotics",
+   "what": "The model predicts waypoints from camera frames and a goal, indoors and outdoors."
+  },
+  {
+   "name": "Crashtral (preview)",
+   "lab": "Mistral",
+   "date": "2026-12-05",
+   "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+   "what": "Sizes are 29M, 358M and 1.5B parameters, trained on 40,000 full-vehicle simulations."
+  }
+ ],
+ "chips": [
+  {
+   "title": "AWS Trainium4: 10x FP4 compute and 5x memory bandwidth versus Trainium3",
+   "body": "AWS CEO Matt Garman claims 10x FP4 compute, 5x memory bandwidth, 2x memory capacity and 2x power efficiency over Trainium3.",
+   "url": "https://www.theregister.com/systems/2026/12/01/the-trainium4-choo-choo-is-still-rolling-down-the-track-with-bigger-promises-than-before/5313830",
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Vera Rubin reaches general availability on Amazon EC2",
+   "body": "NVIDIA and AWS announced EC2 P7-VeraRubin UltraServers (Vera Rubin NVL72) and P7-Rubin instances on 1 December.",
+   "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+   "date": "2026-12-03"
+  },
+  {
+   "title": "748B DeepSeek-V4.1-Flash runs on a single RTX 4090",
+   "body": "Axel Labs used its Axel Engine, one 24 GB RTX 4090 and one AMD EPYC 9534 socket, with no re-quantization.",
+   "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+   "date": "2026-12-05"
+  }
+ ],
+ "skills": [
+  {
+   "repo": "janestreet/agent_skills",
+   "url": "https://github.com/janestreet/agent_skills",
+   "kind": "Skill",
+   "description": "Agent skills",
+   "stars": 16309,
+   "gained": 3884
+  },
+  {
+   "repo": "affaan-m/ECC",
+   "url": "https://github.com/affaan-m/ECC",
+   "kind": "Skill",
+   "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+   "stars": 316806,
+   "gained": 3434
+  },
+  {
+   "repo": "heygen-com/hyperframes",
+   "url": "https://github.com/heygen-com/hyperframes",
+   "kind": "Plugin",
+   "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+   "stars": 96065,
+   "gained": 2977
+  },
+  {
+   "repo": "lemomo-ai/lemo-opuscar",
+   "url": "https://github.com/lemomo-ai/lemo-opuscar",
+   "kind": "Skill",
+   "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
+   "stars": 25726,
+   "gained": 2629
+  },
+  {
+   "repo": "heydamir/unslop",
+   "url": "https://github.com/heydamir/unslop",
+   "kind": "Skill",
+   "description": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
+   "stars": 26350,
+   "gained": 2424
+  },
+  {
+   "repo": "Graphify-Labs/graphify",
+   "url": "https://github.com/Graphify-Labs/graphify",
+   "kind": "Skill",
+   "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+   "stars": 157260,
+   "gained": 1985
+  },
+  {
+   "repo": "anthropics/skills",
+   "url": "https://github.com/anthropics/skills",
+   "kind": "Skill",
+   "description": "Public repository for Agent Skills",
+   "stars": 204572,
+   "gained": 1953
+  },
+  {
+   "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+   "kind": "Skill",
+   "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+   "stars": 159048,
+   "gained": 1366
+  }
+ ],
+ "skill_of_week": {
+  "name": "ECC (Everything Claude Code)",
+  "kind": "Plugin (skills, agents, hooks, memory)",
+  "url": "https://github.com/affaan-m/ECC",
+  "stars": 316806,
+  "what": "ECC calls itself an agent harness operating system. It gives a coding agent a fixed workflow of plan, test, implement, review, verify and remember, with 72 subagents, 328 on-demand skills, hooks for runtime checks, session memory, and AgentShield, which scans prompts, hooks, MCP config, permissions and secrets. Claude Code is the main target, with native plugins for Codex and Qoder and beta adapters for about 13 other harnesses.",
+  "install": "/plugin marketplace add https://github.com/affaan-m/ECC then /plugin install ecc@ecc (or npx ecc-universal@2.2.3 setup)",
+  "verdict": "Take the parts you need",
+  "note": "It gained about 3,400 stars this week. It is MIT licensed with a test suite and a release gate on Linux, macOS and Windows, but one maintainer ships it weekly across seven harnesses. Rules load in every session, so start with the common rules and one language pack to limit token use. Use one install path only, because two paths duplicate skills and hooks. Memory entries are unreviewed context, and /astra-review sends your diff to OpenAI. Review the release source before you run it on work code."
+ }
+}

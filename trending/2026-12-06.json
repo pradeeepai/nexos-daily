@@ -1,0 +1,337 @@
+{
+ "date": "2026-12-06",
+ "generated": "2026-12-06T02:57:06Z",
+ "headline": "kuraneko1/gemini-desktop-commander-mcp leads the selected repos created since yesterday with 39 stars.",
+ "periods": {
+  "daily": {
+   "topics": [
+    "MCP servers",
+    "Agent skills",
+    "Creative agent tools",
+    "Multi-agent control"
+   ],
+   "repos": [
+    {
+     "repo": "kuraneko1/gemini-desktop-commander-mcp",
+     "url": "https://github.com/kuraneko1/gemini-desktop-commander-mcp",
+     "description": "An OAuth proxy and guide that connect Desktop Commander to Gemini through MCP.",
+     "kind": "MCP server",
+     "language": "Python",
+     "stars": 39,
+     "gained": 39,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "729-chazi/web-ai-local-mcp",
+     "url": "https://github.com/729-chazi/web-ai-local-mcp",
+     "description": "An HTTP MCP bridge from web AI tools to a local Mac.",
+     "kind": "MCP server",
+     "language": "Python",
+     "stars": 25,
+     "gained": 25,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "Frio99/muse-ugc-skills",
+     "url": "https://github.com/Frio99/muse-ugc-skills",
+     "description": "Agent skills that make user-style AI videos with Muse.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 25,
+     "gained": 25,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "manfye/blender-film-making",
+     "url": "https://github.com/manfye/blender-film-making",
+     "description": "Claude Code skills that make animated shorts in headless Blender.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 20,
+     "gained": 20,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "DrCintas/quantum-safe",
+     "url": "https://github.com/DrCintas/quantum-safe",
+     "description": "An agent skill that migrates code to post-quantum cryptography and checks the changes.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 18,
+     "gained": 18,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "hellokaton/y2k-agent-themes",
+     "url": "https://github.com/hellokaton/y2k-agent-themes",
+     "description": "Retro themes for the T3 Code coding agent.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 18,
+     "gained": 18,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "sakuraoxo-clio/weiyu-vibevideo-skills",
+     "url": "https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills",
+     "description": "AI video editing skills that add text and relationship diagrams.",
+     "kind": "Skill",
+     "language": "TypeScript",
+     "stars": 15,
+     "gained": 15,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "fangyan428/antigravity-leads-codex",
+     "url": "https://github.com/fangyan428/antigravity-leads-codex",
+     "description": "Antigravity skills that use the Codex CLI as a worker or reviewer.",
+     "kind": "Skill",
+     "language": "Shell",
+     "stars": 15,
+     "gained": 15,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "agnogad/ohmyrust",
+     "url": "https://github.com/agnogad/ohmyrust",
+     "description": "An agent skill and CLI for Rust build caching, linting and porting.",
+     "kind": "Skill",
+     "language": "JavaScript",
+     "stars": 12,
+     "gained": 12,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "ddalcu/mote",
+     "url": "https://github.com/ddalcu/mote",
+     "description": "An inference engine with a terminal coding agent for Apple Silicon.",
+     "kind": "AI infra",
+     "language": "Zig",
+     "stars": 10,
+     "gained": 10,
+     "source": "GitHub search"
+    }
+   ]
+  },
+  "weekly": {
+   "topics": [
+    "Agent infrastructure",
+    "Agent security",
+    "Agent skills",
+    "MCP servers"
+   ],
+   "repos": [
+    {
+     "repo": "wrong-nebula/forma",
+     "url": "https://github.com/wrong-nebula/forma",
+     "description": "A headless Rust 3D modeling engine with a CLI and MCP server for agents.",
+     "kind": "AI infra",
+     "language": "Rust",
+     "stars": 9900,
+     "gained": 9900,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "openai/mcpfs",
+     "url": "https://github.com/openai/mcpfs",
+     "description": "Filesystem tools for the Model Context Protocol.",
+     "kind": "MCP server",
+     "language": "Rust",
+     "stars": 1749,
+     "gained": 1749,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "NebuSec/ArtexPot",
+     "url": "https://github.com/NebuSec/ArtexPot",
+     "description": "Honeypots that act against attacking AI agents.",
+     "kind": "Dev tool",
+     "language": "Python",
+     "stars": 893,
+     "gained": 893,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "finiteloop/truss",
+     "url": "https://github.com/finiteloop/truss",
+     "description": "A programming language for software that agents write.",
+     "kind": "Dev tool",
+     "language": "Rust",
+     "stars": 844,
+     "gained": 844,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "mocasus/unprompted",
+     "url": "https://github.com/mocasus/unprompted",
+     "description": "A web design engine and quality filter for coding agents.",
+     "kind": "Dev tool",
+     "language": "JavaScript",
+     "stars": 684,
+     "gained": 684,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "JamesDimachkie/make-the-film",
+     "url": "https://github.com/JamesDimachkie/make-the-film",
+     "description": "An agent skill that makes short films with synchronized sound.",
+     "kind": "Skill",
+     "language": "",
+     "stars": 584,
+     "gained": 584,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "ibelick/skills",
+     "url": "https://github.com/ibelick/skills",
+     "description": "A collection of agent skills.",
+     "kind": "Skill",
+     "language": "Markdown",
+     "stars": 481,
+     "gained": 481,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "xikhar/pixelcore",
+     "url": "https://github.com/xikhar/pixelcore",
+     "description": "An agent skill that makes pixel art games and animations.",
+     "kind": "Skill",
+     "language": "JavaScript",
+     "stars": 412,
+     "gained": 412,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "andylizf/open-daytona",
+     "url": "https://github.com/andylizf/open-daytona",
+     "description": "Self-hosted rootless sandboxes for agent reinforcement learning on Slurm.",
+     "kind": "AI infra",
+     "language": "Python",
+     "stars": 281,
+     "gained": 281,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "MitchStares/drawio-design",
+     "url": "https://github.com/MitchStares/drawio-design",
+     "description": "An agent skill that creates editable draw.io diagrams.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 227,
+     "gained": 227,
+     "source": "GitHub search"
+    }
+   ]
+  },
+  "monthly": {
+   "topics": [
+    "Rust rewrites",
+    "Personal agents",
+    "Mobile device agents",
+    "Agent skills"
+   ],
+   "repos": [
+    {
+     "repo": "erkamyaman/rust-anything",
+     "url": "https://github.com/erkamyaman/rust-anything",
+     "description": "A method that rewrites an app in Rust step by step and checks each step.",
+     "kind": "Skill",
+     "language": "Rust",
+     "stars": 14419,
+     "gained": 14419,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "wrong-nebula/forma",
+     "url": "https://github.com/wrong-nebula/forma",
+     "description": "A headless Rust 3D modeling engine for agents.",
+     "kind": "AI infra",
+     "language": "Rust",
+     "stars": 9900,
+     "gained": 9900,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "EL4CTEO/fast-anything",
+     "url": "https://github.com/EL4CTEO/fast-anything",
+     "description": "A workflow that ports only the slow functions of an app to a faster language.",
+     "kind": "Skill",
+     "language": "Rust",
+     "stars": 6665,
+     "gained": 6665,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "simplexai-labs/linger",
+     "url": "https://github.com/simplexai-labs/linger",
+     "description": "A personal agent that runs fully on a local PC.",
+     "kind": "Other",
+     "language": "TypeScript",
+     "stars": 6203,
+     "gained": 6203,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "nexu-io/opengame",
+     "url": "https://github.com/nexu-io/opengame",
+     "description": "An agent that builds games in Unity and Unreal.",
+     "kind": "Coding agent",
+     "language": "TypeScript",
+     "stars": 5644,
+     "gained": 5644,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "XinaTian/MROffice",
+     "url": "https://github.com/XinaTian/MROffice",
+     "description": "Open-source office editors with AI tools.",
+     "kind": "Other",
+     "language": "TypeScript",
+     "stars": 5068,
+     "gained": 5068,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "FrigadeHQ/yogurt",
+     "url": "https://github.com/FrigadeHQ/yogurt",
+     "description": "Local AI meeting notes without a meeting bot.",
+     "kind": "Other",
+     "language": "TypeScript",
+     "stars": 4237,
+     "gained": 4237,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "INK-Q/agy-fast",
+     "url": "https://github.com/INK-Q/agy-fast",
+     "description": "An MCP plugin that reduces model turns and token use in Google Antigravity.",
+     "kind": "MCP server",
+     "language": "TypeScript",
+     "stars": 4190,
+     "gained": 4190,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "pierridotite/mobile-agent-testers",
+     "url": "https://github.com/pierridotite/mobile-agent-testers",
+     "description": "Agents that test mobile apps in parallel on simulators and emulators.",
+     "kind": "Dev tool",
+     "language": "Python",
+     "stars": 3707,
+     "gained": 3707,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "sybil-solutions/inference-optimisation-skill",
+     "url": "https://github.com/sybil-solutions/inference-optimisation-skill",
+     "description": "An agent skill that improves local LLM serving speed.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 3250,
+     "gained": 3250,
+     "source": "GitHub search"
+    }
+   ]
+  }
+ }
+}

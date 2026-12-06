@@ -3755,7 +3755,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "reported": {
     "2026-11-12": 435,
     "2026-11-13": 967,
@@ -3765,7 +3765,8 @@
     "2026-11-17": 1884,
     "2026-12-01": 3957,
     "2026-12-02": 4022,
-    "2026-12-05": 4209
+    "2026-12-05": 4209,
+    "2026-12-06": 4237
    }
   },
   "vzroslieigry/maxagent": {
@@ -4556,7 +4557,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "reported": {
     "2026-11-17": 146,
     "2026-11-18": 934,
@@ -4566,7 +4567,8 @@
     "2026-11-22": 1693,
     "2026-11-23": 1966,
     "2026-12-04": 3201,
-    "2026-12-05": 3228
+    "2026-12-05": 3228,
+    "2026-12-06": 3250
    }
   },
   "simplexai-labs/linger": {
@@ -4576,7 +4578,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "reported": {
     "2026-11-17": 397,
     "2026-11-29": 5289,
@@ -4585,7 +4587,8 @@
     "2026-12-02": 5747,
     "2026-12-03": 5883,
     "2026-12-04": 6015,
-    "2026-12-05": 6116
+    "2026-12-05": 6116,
+    "2026-12-06": 6203
    }
   },
   "erkamyaman/rust-anything": {
@@ -4596,7 +4599,7 @@
     "Trending",
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "reported": {
     "2026-11-18": 1447,
     "2026-11-19": 3449,
@@ -4614,7 +4617,8 @@
     "2026-12-01": 12086,
     "2026-12-02": 12693,
     "2026-12-03": 13151,
-    "2026-12-05": 14051
+    "2026-12-05": 14051,
+    "2026-12-06": 14419
    }
   },
   "staryone/motlab": {
@@ -5008,7 +5012,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "reported": {
     "2026-11-20": 30,
     "2026-11-21": 180,
@@ -5018,7 +5022,8 @@
     "2026-11-25": 1204,
     "2026-11-26": 1524,
     "2026-12-03": 3316,
-    "2026-12-05": 4007
+    "2026-12-05": 4007,
+    "2026-12-06": 4190
    }
   },
   "tracebit-com/turingpot": {
@@ -5336,7 +5341,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "reported": {
     "2026-11-22": 127,
     "2026-11-23": 1987,
@@ -5350,7 +5355,8 @@
     "2026-12-02": 5330,
     "2026-12-03": 5565,
     "2026-12-04": 5890,
-    "2026-12-05": 6479
+    "2026-12-05": 6479,
+    "2026-12-06": 6665
    }
   },
   "xikhar/papercraft": {
@@ -5567,12 +5573,13 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "reported": {
     "2026-11-23": 592,
     "2026-12-03": 3225,
     "2026-12-04": 3442,
-    "2026-12-05": 3519
+    "2026-12-05": 3519,
+    "2026-12-06": 3707
    }
   },
   "JimLiu/open-artifact": {
@@ -5707,7 +5714,7 @@
     "Claude Ecosystem",
     "Trending"
    ],
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "reported": {
     "2026-11-29": 5525,
     "2026-11-30": 5855,
@@ -5715,7 +5722,8 @@
     "2026-12-02": 4911,
     "2026-12-03": 4993,
     "2026-12-04": 5024,
-    "2026-12-05": 5046
+    "2026-12-05": 5046,
+    "2026-12-06": 5068
    }
   },
   "Allencake/mit-trader-skill": {
@@ -6162,7 +6170,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "reported": {
     "2026-11-27": 1045,
     "2026-11-28": 2302,
@@ -6172,7 +6180,8 @@
     "2026-12-02": 4585,
     "2026-12-03": 4960,
     "2026-12-04": 5227,
-    "2026-12-05": 5475
+    "2026-12-05": 5475,
+    "2026-12-06": 5644
    }
   },
   "Emirborovac/phone-connector-for-claude": {
@@ -6669,13 +6678,14 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "reported": {
     "2026-12-01": 254,
     "2026-12-02": 440,
     "2026-12-03": 598,
     "2026-12-04": 740,
-    "2026-12-05": 826
+    "2026-12-05": 826,
+    "2026-12-06": 844
    }
   },
   "suki052/unspoken-heart": {
@@ -6773,13 +6783,14 @@
     "Trending",
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "reported": {
     "2026-12-01": 468,
     "2026-12-02": 504,
     "2026-12-03": 528,
     "2026-12-04": 607,
-    "2026-12-05": 651
+    "2026-12-05": 651,
+    "2026-12-06": 684
    }
   },
   "itsthecsguy/ratchet": {
@@ -6838,12 +6849,13 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "reported": {
     "2026-12-02": 307,
     "2026-12-03": 441,
     "2026-12-04": 578,
-    "2026-12-05": 783
+    "2026-12-05": 783,
+    "2026-12-06": 893
    }
   },
   "xintu1314/screenbench": {
@@ -6899,13 +6911,15 @@
    "kind": "MCP server",
    "description": "MCP filesystem tools from OpenAI.",
    "seen_in": [
-    "Trending"
+    "Trending",
+    "AI"
    ],
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "reported": {
     "2026-12-02": 17,
     "2026-12-04": 138,
-    "2026-12-05": 255
+    "2026-12-05": 255,
+    "2026-12-06": 1749
    }
   },
   "Root0ne/gguf-radar": {
@@ -6975,10 +6989,11 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "reported": {
     "2026-12-03": 1029,
-    "2026-12-05": 7821
+    "2026-12-05": 7821,
+    "2026-12-06": 9900
    }
   },
   "matheusmongarde/zapflow": {
@@ -7059,9 +7074,10 @@
    "kind": "Skill",
    "description": "Claude skill and Claude Code plugin that designs Gridfinity bins in OpenSCAD from a photo.",
    "seen_in": [
-    "Trending"
+    "Trending",
+    "Claude Ecosystem"
    ],
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-06",
    "reported": {
     "2026-12-03": 6
    }
@@ -7097,11 +7113,12 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "reported": {
     "2026-12-03": 334,
     "2026-12-04": 389,
-    "2026-12-05": 509
+    "2026-12-05": 509,
+    "2026-12-06": 584
    }
   },
   "nextlevelbuilder/ui-ux-pro-max-skill": {
@@ -7226,10 +7243,11 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "reported": {
     "2026-12-04": 242,
-    "2026-12-05": 267
+    "2026-12-05": 267,
+    "2026-12-06": 281
    }
   },
   "erkamyaman/unslop-anything": {
@@ -7300,9 +7318,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "reported": {
-    "2026-12-05": 260
+    "2026-12-05": 260,
+    "2026-12-06": 412
    }
   },
   "alchaincyf/huashu-douyin-kit": {
@@ -7412,6 +7431,204 @@
    "reported": {
     "2026-12-05": 9
    }
+  },
+  "kuraneko1/gemini-desktop-commander-mcp": {
+   "first_seen": "2026-12-06",
+   "kind": "MCP server",
+   "description": "An OAuth proxy and guide that connect Desktop Commander to Gemini through MCP.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-06",
+   "reported": {
+    "2026-12-06": 39
+   }
+  },
+  "729-chazi/web-ai-local-mcp": {
+   "first_seen": "2026-12-06",
+   "kind": "MCP server",
+   "description": "An HTTP MCP bridge from web AI tools to a local Mac.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-06",
+   "reported": {
+    "2026-12-06": 25
+   }
+  },
+  "Frio99/muse-ugc-skills": {
+   "first_seen": "2026-12-06",
+   "kind": "Skill",
+   "description": "Agent skills that make user-style AI videos with Muse.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-06",
+   "reported": {
+    "2026-12-06": 25
+   }
+  },
+  "manfye/blender-film-making": {
+   "first_seen": "2026-12-06",
+   "kind": "Skill",
+   "description": "Claude Code skills that make animated shorts in headless Blender.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-06",
+   "reported": {
+    "2026-12-06": 20
+   }
+  },
+  "DrCintas/quantum-safe": {
+   "first_seen": "2026-12-06",
+   "kind": "Skill",
+   "description": "An agent skill that migrates code to post-quantum cryptography and checks the changes.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-06",
+   "reported": {
+    "2026-12-06": 18
+   }
+  },
+  "hellokaton/y2k-agent-themes": {
+   "first_seen": "2026-12-06",
+   "kind": "Other",
+   "description": "Retro themes for the T3 Code coding agent.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-06",
+   "reported": {
+    "2026-12-06": 18
+   }
+  },
+  "sakuraoxo-clio/weiyu-vibevideo-skills": {
+   "first_seen": "2026-12-06",
+   "kind": "Skill",
+   "description": "AI video editing skills that add text and relationship diagrams.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-06",
+   "reported": {
+    "2026-12-06": 15
+   }
+  },
+  "fangyan428/antigravity-leads-codex": {
+   "first_seen": "2026-12-06",
+   "kind": "Skill",
+   "description": "Antigravity skills that use the Codex CLI as a worker or reviewer.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-06",
+   "reported": {
+    "2026-12-06": 15
+   }
+  },
+  "agnogad/ohmyrust": {
+   "first_seen": "2026-12-06",
+   "kind": "Skill",
+   "description": "An agent skill and CLI for Rust build caching, linting and porting.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-06",
+   "reported": {
+    "2026-12-06": 12
+   }
+  },
+  "ddalcu/mote": {
+   "first_seen": "2026-12-06",
+   "kind": "AI infra",
+   "description": "An inference engine with a terminal coding agent for Apple Silicon.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-06",
+   "reported": {
+    "2026-12-06": 10
+   }
+  },
+  "ibelick/skills": {
+   "first_seen": "2026-12-06",
+   "kind": "Skill",
+   "description": "A collection of agent skills.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-06",
+   "reported": {
+    "2026-12-06": 481
+   }
+  },
+  "MitchStares/drawio-design": {
+   "first_seen": "2026-12-06",
+   "kind": "Skill",
+   "description": "An agent skill that creates editable draw.io diagrams.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-06",
+   "reported": {
+    "2026-12-06": 227
+   }
+  },
+  "abhaymettu/hookc": {
+   "first_seen": "2026-12-06",
+   "kind": "Hook",
+   "description": "hookc cuts Claude Code hook overhead with a C gate",
+   "seen_in": [
+    "Claude Ecosystem"
+   ],
+   "last_seen": "2026-12-06"
+  },
+  "zekariasasaminew/token-diet": {
+   "first_seen": "2026-12-06",
+   "kind": "Plugin",
+   "description": "token-diet plugin reduces token use in long sessions",
+   "seen_in": [
+    "Claude Ecosystem"
+   ],
+   "last_seen": "2026-12-06"
+  },
+  "CesarReyesBarrientos/owasp-sentinel": {
+   "first_seen": "2026-12-06",
+   "kind": "Plugin",
+   "description": "owasp-sentinel audits code against OWASP Top 10:2025",
+   "seen_in": [
+    "Claude Ecosystem"
+   ],
+   "last_seen": "2026-12-06"
+  },
+  "J2TEAM/claude-plugin-cache-prune": {
+   "first_seen": "2026-12-06",
+   "kind": "Plugin",
+   "description": "Cache prune tool removes old Claude Code plugin versions",
+   "seen_in": [
+    "Claude Ecosystem"
+   ],
+   "last_seen": "2026-12-06"
+  },
+  "kirpajeet12/autocad-mcp": {
+   "first_seen": "2026-12-06",
+   "kind": "MCP server",
+   "description": "DXF Drafter MCP server draws CAD files from Claude Code",
+   "seen_in": [
+    "Claude Ecosystem"
+   ],
+   "last_seen": "2026-12-06"
+  },
+  "openssh/openssh-portable": {
+   "first_seen": "2026-12-06",
+   "kind": "Other",
+   "description": "OpenSSH changes the default new key to ECDSA P-384",
+   "seen_in": [
+    "Pulse"
+   ],
+   "last_seen": "2026-12-06"
   }
  }
 }
