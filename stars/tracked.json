@@ -3924,12 +3924,13 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-12-07",
    "reported": {
     "2026-11-13": 1192,
     "2026-11-14": 1345,
     "2026-11-15": 1405,
-    "2026-11-16": 1570
+    "2026-11-16": 1570,
+    "2026-12-07": 2229
    }
   },
   "gogoymh/auto-ontology-mcp": {
@@ -4226,10 +4227,11 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-11-17",
+   "last_seen": "2026-12-07",
    "reported": {
     "2026-11-15": 288,
-    "2026-11-17": 354
+    "2026-11-17": 354,
+    "2026-12-07": 2060
    }
   },
   "ScottDuncanAI/PID-to-Knowledge-Graph": {
@@ -5573,13 +5575,14 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "reported": {
     "2026-11-23": 592,
     "2026-12-03": 3225,
     "2026-12-04": 3442,
     "2026-12-05": 3519,
-    "2026-12-06": 3707
+    "2026-12-06": 3707,
+    "2026-12-07": 3867
    }
   },
   "JimLiu/open-artifact": {
@@ -5714,7 +5717,7 @@
     "Claude Ecosystem",
     "Trending"
    ],
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "reported": {
     "2026-11-29": 5525,
     "2026-11-30": 5855,
@@ -5723,7 +5726,8 @@
     "2026-12-03": 4993,
     "2026-12-04": 5024,
     "2026-12-05": 5046,
-    "2026-12-06": 5068
+    "2026-12-06": 5068,
+    "2026-12-07": 5090
    }
   },
   "Allencake/mit-trader-skill": {
@@ -6170,7 +6174,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "reported": {
     "2026-11-27": 1045,
     "2026-11-28": 2302,
@@ -6181,7 +6185,8 @@
     "2026-12-03": 4960,
     "2026-12-04": 5227,
     "2026-12-05": 5475,
-    "2026-12-06": 5644
+    "2026-12-06": 5644,
+    "2026-12-07": 5843
    }
   },
   "Emirborovac/phone-connector-for-claude": {
@@ -6424,14 +6429,15 @@
   },
   "clipy-recorder/clipy": {
    "first_seen": "2026-11-29",
-   "kind": "Other",
+   "kind": "Dev tool",
    "description": "Screen recorder that lets you record and talk, then share with the viewer.",
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-07",
    "reported": {
-    "2026-11-29": 589
+    "2026-11-29": 589,
+    "2026-12-07": 2045
    }
   },
   "agentnativeinc/v2": {
@@ -6678,14 +6684,15 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "reported": {
     "2026-12-01": 254,
     "2026-12-02": 440,
     "2026-12-03": 598,
     "2026-12-04": 740,
     "2026-12-05": 826,
-    "2026-12-06": 844
+    "2026-12-06": 844,
+    "2026-12-07": 859
    }
   },
   "suki052/unspoken-heart": {
@@ -6849,13 +6856,14 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "reported": {
     "2026-12-02": 307,
     "2026-12-03": 441,
     "2026-12-04": 578,
     "2026-12-05": 783,
-    "2026-12-06": 893
+    "2026-12-06": 893,
+    "2026-12-07": 1060
    }
   },
   "xintu1314/screenbench": {
@@ -6877,9 +6885,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-07",
    "reported": {
-    "2026-12-02": 120
+    "2026-12-02": 120,
+    "2026-12-07": 491
    }
   },
   "ScienceGradient/shoal": {
@@ -6914,12 +6923,13 @@
     "Trending",
     "AI"
    ],
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "reported": {
     "2026-12-02": 17,
     "2026-12-04": 138,
     "2026-12-05": 255,
-    "2026-12-06": 1749
+    "2026-12-06": 1749,
+    "2026-12-07": 2588
    }
   },
   "Root0ne/gguf-radar": {
@@ -6989,11 +6999,12 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "reported": {
     "2026-12-03": 1029,
     "2026-12-05": 7821,
-    "2026-12-06": 9900
+    "2026-12-06": 9900,
+    "2026-12-07": 11334
    }
   },
   "matheusmongarde/zapflow": {
@@ -7258,9 +7269,10 @@
     "Trending",
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-07",
    "reported": {
-    "2026-12-04": 2663
+    "2026-12-04": 2663,
+    "2026-12-07": 3197
    }
   },
   "microsoft/FreeHand": {
@@ -7270,9 +7282,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "reported": {
-    "2026-12-04": 1184
+    "2026-12-04": 1184,
+    "2026-12-07": 3641
    }
   },
   "elementalsouls/Claude-BugHunter": {
@@ -7318,10 +7331,11 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "reported": {
     "2026-12-05": 260,
-    "2026-12-06": 412
+    "2026-12-06": 412,
+    "2026-12-07": 850
    }
   },
   "alchaincyf/huashu-douyin-kit": {
@@ -7559,9 +7573,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "reported": {
-    "2026-12-06": 481
+    "2026-12-06": 481,
+    "2026-12-07": 1824
    }
   },
   "MitchStares/drawio-design": {
@@ -7628,7 +7643,172 @@
    "seen_in": [
     "Pulse"
    ],
-   "last_seen": "2026-12-06"
+   "last_seen": "2026-12-07"
+  },
+  "Eas00000n/persona-loop": {
+   "first_seen": "2026-12-07",
+   "kind": "Skill",
+   "description": "Skill that tunes an AI character persona with sample generation, blind review and revision loops.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-07",
+   "reported": {
+    "2026-12-07": 94
+   }
+  },
+  "chingswy/unrender": {
+   "first_seen": "2026-12-07",
+   "kind": "Skill",
+   "description": "Agent skill that turns a photo into Blender Python code and renders it in Cycles.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-07",
+   "reported": {
+    "2026-12-07": 47
+   }
+  },
+  "dominikmaye5/gh-star-audit": {
+   "first_seen": "2026-12-07",
+   "kind": "Dev tool",
+   "description": "Auditor for GitHub star credibility and fork-to-star skew.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-07",
+   "reported": {
+    "2026-12-07": 44
+   }
+  },
+  "ahang008/orca-review-board": {
+   "first_seen": "2026-12-07",
+   "kind": "Plugin",
+   "description": "Orca plugin that keeps a review queue across agents and workspaces.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-07",
+   "reported": {
+    "2026-12-07": 41
+   }
+  },
+  "wuh44515-byte/one-click-site-agent": {
+   "first_seen": "2026-12-07",
+   "kind": "Coding agent",
+   "description": "Agent that builds a portfolio website from one sentence, with section edits and rollback.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-07",
+   "reported": {
+    "2026-12-07": 35
+   }
+  },
+  "appeeky/open-slideshow": {
+   "first_seen": "2026-12-07",
+   "kind": "Other",
+   "description": "Makes TikTok slideshows and Instagram carousels that a coding agent writes.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-07",
+   "reported": {
+    "2026-12-07": 32
+   }
+  },
+  "kangyou04/qwen4-local-ko-patch": {
+   "first_seen": "2026-12-07",
+   "kind": "Model",
+   "description": "Windows launcher and Korean UI patch for a local Qwen4-35B-A3B model.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-07",
+   "reported": {
+    "2026-12-07": 31
+   }
+  },
+  "YujxZJCN/HiDesign": {
+   "first_seen": "2026-12-07",
+   "kind": "Dev tool",
+   "description": "Prototyping workspace that turns rough ideas into live HTML for product teams.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-07",
+   "reported": {
+    "2026-12-07": 27
+   }
+  },
+  "facebookresearch/Mini-Frontier-Lab": {
+   "first_seen": "2026-12-07",
+   "kind": "Other",
+   "description": "Tests whether agents can automate AI research and train language models from scratch.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-07",
+   "reported": {
+    "2026-12-07": 22
+   }
+  },
+  "QwinkleTee/fastsh": {
+   "first_seen": "2026-12-07",
+   "kind": "MCP server",
+   "description": "Command runner, web distiller and MCP server in one Windows executable.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-07",
+   "reported": {
+    "2026-12-07": 19
+   }
+  },
+  "okimesem1983/blender-ai-mcp-addon": {
+   "first_seen": "2026-12-07",
+   "kind": "MCP server",
+   "description": "Blender add-on and MCP server with AI chat, scene tools and multi-agent workflows.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-07",
+   "reported": {
+    "2026-12-07": 1576
+   }
+  },
+  "sarvarbekabdupattoyev/dictator-win": {
+   "first_seen": "2026-12-07",
+   "kind": "Other",
+   "description": "Windows AI agent that types dictated speech into any app, with Telegram support.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-07",
+   "reported": {
+    "2026-12-07": 756
+   }
+  },
+  "sidharthrajaram/walle": {
+   "first_seen": "2026-12-07",
+   "kind": "Dev tool",
+   "description": "macOS menu bar tool that cleans storage left by coding agents such as Claude Code and Codex.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-07",
+   "reported": {
+    "2026-12-07": 315
+   }
+  },
+  "baidu/Unlimited-SVG": {
+   "first_seen": "2026-12-07",
+   "kind": "Other",
+   "description": "Baidu releases Unlimited-SVG, an MIT-licensed image-to-SVG model",
+   "seen_in": [
+    "AI"
+   ],
+   "last_seen": "2026-12-07"
   }
  }
 }

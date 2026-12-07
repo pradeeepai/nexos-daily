@@ -1,0 +1,253 @@
+{
+ "date": "2026-12-07",
+ "generated": "2026-12-07T02:52:52Z",
+ "sections": {
+  "tech-news": {
+   "routine": "tech-news",
+   "status": "done",
+   "headline": "Baidu released Unlimited-SVG, an MIT-licensed model that turns images into SVG code.",
+   "filed": "2026-12-07T02:40:00Z",
+   "note": "Few lab model launches found for 6 Dec. Several items are from 3 to 5 Dec because they were still the main discussion. Claude Code releases after 1 Dec were not visible.",
+   "items": [
+    {
+     "title": "Baidu releases Unlimited-SVG, an MIT-licensed image-to-SVG model",
+     "body": "Unlimited-SVG is a mixture-of-experts model built on DeepSeek-OCR. It activates about 0.5B parameters per token. Its encoder compresses a 2048 x 2048 image into 1024 vision tokens. It sustains generation past 10,000 tokens. Weights are on Hugging Face (baidu/Unlimited-SVG) and ModelScope. The repository has about 3.0k stars. The page gives no benchmark scores.",
+     "why": "A small local model that outputs editable SVG helps teams that generate diagrams and icons in pipelines.",
+     "topics": [
+      "Open models",
+      "AI tools"
+     ],
+     "source": "GitHub baidu/Unlimited-SVG · Hacker News",
+     "url": "https://github.com/baidu/Unlimited-SVG/",
+     "date": "2026-12-06"
+    }
+   ]
+  },
+  "chips": {
+   "routine": "chips",
+   "status": "done",
+   "headline": "Stanford Hazy Research maps facts between different LLMs with one rotation.",
+   "filed": "2026-12-07T02:40:00Z",
+   "note": "Only 4 to 5 December sources were readable. NVIDIA, AMD and TPU pages showed no newer AI hardware posts. The Dec 4 week-in-review items may be slightly older than 48 hours.",
+   "items": [
+    {
+     "title": "Plato's Key: one rotation maps facts between different LLMs",
+     "body": "Stanford Hazy Research maps a donor model's hidden state into a recipient model with one orthogonal rotation and one global scale. The map is fit on fewer than 5,000 facts. Across 20 model pairs from 12 LLMs (1.5B to 27B parameters), median transfer accuracy is 41%, against 55% for the recipient's own key. Chained rotations keep 99% of direct accuracy. The tests cover single-token factual recall on base models only. It had 109 points on Hacker News.",
+     "why": "It shows that hidden states of different models share structure, which could allow cheaper model-to-model knowledge transfer.",
+     "topics": [
+      "AI research",
+      "Architecture"
+     ],
+     "source": "Stanford Hazy Research blog",
+     "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+     "date": "2026-11-25"
+    },
+    {
+     "title": "Rapidus delays mass production of some 2nm chips",
+     "body": "Rapidus delays mass production of some 2nm chips to the fiscal year that ends in March 2029 or later. It still targets mass production in the second half of fiscal 2027.",
+     "why": "A slip at a new foundry limits the number of 2nm suppliers for future AI chips.",
+     "topics": [
+      "Chips"
+     ],
+     "source": "Semiconductor Engineering, Chip Industry Week in Review",
+     "url": "https://semiengineering.com/chip-industry-week-in-review-166/",
+     "date": "2026-12-04"
+    }
+   ]
+  },
+  "x-desk": {
+   "routine": "x-desk",
+   "status": "done",
+   "headline": "Simon Willison released Datasette Agent, an AI assistant plugin that analyzes SQLite data and builds charts.",
+   "filed": "2026-12-07T02:40:00Z",
+   "note": "24 posts read (searches 1 to 3 returned 4, 10 and 10). 3 passed the filter. Part of the result was cut off in transit, and the Reddit read failed with HTTP 429.",
+   "items": [
+    {
+     "title": "Datasette Agent: AI assistant plugin for analyzing SQLite data",
+     "body": "Simon Willison covered Datasette Agent in his Datasette Advent calendar. The plugin lets an AI assistant analyze data in SQLite. It works with other plugins to generate and annotate charts.",
+     "why": "It gives engineers an agent that queries and charts data in SQLite without custom code.",
+     "topics": [
+      "AI tools",
+      "Agents"
+     ],
+     "source": "X · @simonw · 101 likes · 9 reposts",
+     "url": "https://x.com/simonw/status/2129367277577662902",
+     "date": "2026-12-06"
+    },
+    {
+     "title": "Datasette advent calendar goes live with four videos",
+     "body": "Simon Willison announced that the Datasette advent calendar is on the Datasette homepage. Four videos were live on 5 December. He planned to post another video later that day.",
+     "why": "It is a free set of short videos on Datasette features that also feed agent workflows.",
+     "topics": [
+      "AI tools"
+     ],
+     "source": "X · @simonw · 58 likes · 3 reposts",
+     "url": "https://x.com/simonw/status/2129297278758486401",
+     "date": "2026-12-05"
+    },
+    {
+     "title": "Map links 34 free Anthropic courses, from Claude 101 to Cowork",
+     "body": "The post collects 34 free Anthropic courses on one map with links. The start list includes Claude 101, Claude Code 101 and Introduction to Claude Cowork.",
+     "why": "It lists free Anthropic training in one place for engineers who study Claude and Claude Code.",
+     "topics": [
+      "Claude",
+      "Claude Code"
+     ],
+     "source": "X · @kobaHUB · 70 likes · 9 reposts",
+     "url": "https://x.com/kobaHUB/status/2129537246097219777",
+     "date": "2026-12-06"
+    }
+   ]
+  },
+  "gadgets": {
+   "routine": "gadgets",
+   "status": "done",
+   "headline": "Xiaomi will launch the Xiaomi 18 in China in December with two 200MP Leica cameras.",
+   "filed": "2026-12-07T02:42:00Z",
+   "note": "Gadgets 360, GSMArena and gizmochina pages could not be read. No India prices were found. Motorola Signature 27 was filed in the previous edition.",
+   "items": [
+    {
+     "title": "Xiaomi teases Xiaomi 18 with two 200MP Leica cameras",
+     "body": "Xiaomi says the Xiaomi 18 will launch in China in December 2026. It has a 200MP Leica main camera and a 200MP Leica periscope telephoto camera. Xiaomi calls it the strongest standard-version imaging system in its history. Xiaomi has not announced an exact date, a chip or a price. The Snapdragon 8 Elite Gen 6 chip comes from leaks.",
+     "why": "Xiaomi confirms a December China launch with a 200MP periscope camera on the standard model.",
+     "topics": [
+      "Phones"
+     ],
+     "source": "Beebom",
+     "url": "https://gadgets.beebom.com/news/xiaomi-18-dual-200-mp-cameras-launch-confirmed",
+     "date": "2026-12-03"
+    }
+   ]
+  },
+  "tech-pulse": {
+   "routine": "tech-pulse",
+   "status": "done",
+   "headline": "OpenSSH added composite ML-DSA 87 and ECDSA P-384 signatures, an early step to post-quantum SSH keys.",
+   "filed": "2026-12-07T02:40:00Z",
+   "note": "Reddit returned HTTP 429 for all five subreddits, so this edition uses Hacker News only. GitHub Trending gave no repo names.",
+   "items": [
+    {
+     "title": "LLM UI smells: a checklist to audit AI-built interfaces",
+     "body": "The gist lists recurring flaws in AI-generated interfaces. Examples are monospace eyebrow labels, pulsing badges on static content, default purple gradients, nested bordered cards, emoji headers and buzzword copy. It gives an audit checklist for each screen. Its main rule: remove a design choice that only shows the creator knew how to build it.",
+     "why": "You can run the checklist on screens from coding agents before you ship them.",
+     "topics": [
+      "AI tools"
+     ],
+     "source": "Hacker News · 545 points · 251 comments",
+     "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+     "date": "2026-12-06"
+    },
+    {
+     "title": "Claude flew a $100 drone through a guarded tool harness",
+     "body": "The author gave Claude a Ryze Tello drone and asked it to centre a wall picture in the camera view. Claude called tools and never sent raw commands. The harness used Depth Anything V2 for distance, refused moves that ended within 0.35 m of an obstacle, and checked success with a frame matcher. Each step took about 9 seconds, mostly Claude thinking time.",
+     "why": "It is a concrete pattern for safe tool use: the model proposes moves and the harness checks them.",
+     "topics": [
+      "Claude",
+      "Agents"
+     ],
+     "source": "Hacker News · 316 points · 119 comments",
+     "url": "https://oleksgorpynich.com/blog/claude-drone",
+     "date": "2026-12-06"
+    },
+    {
+     "title": "OpenSSH adds composite ML-DSA 87 and ECDSA P-384 signatures",
+     "body": "The commit adds composite signatures based on draft-ietf-sshm-composite-sigs-01. The new key type is ssh-mldsa87-p384, with a matching certificate type. It is not enabled by default. The change touches 19 files, including sshkey.c, ssh-keygen.c and sshd.c.",
+     "why": "It is an early step to post-quantum SSH keys and host certificates.",
+     "topics": [
+      "Security"
+     ],
+     "source": "Hacker News · 399 points · 152 comments",
+     "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+     "date": "2026-12-06"
+    }
+   ]
+  },
+  "aws-news": {
+   "routine": "aws-news",
+   "status": "done",
+   "headline": "Z.ai GLM 5.4, a 1M-token model with three reasoning levels, is now generally available on Amazon Bedrock.",
+   "filed": "2026-12-07T02:43:00Z",
+   "note": "The What's New feed copy ended on December 4, so three items are December 1 launches that the paper had not filed. No new AWS GitHub repo met the star thresholds; aws-emulator, ai-eval-studio, codekb, uaef and credential-daemon were already reported.",
+   "items": [
+    {
+     "title": "Z.ai GLM 5.4 is generally available on Amazon Bedrock",
+     "body": "GLM 5.4 is Z.ai's first model built on a Loop Transformer architecture. It has a 1-million-token context window and up to 128K output tokens. Reasoning levels are Low, High and Highest. Eligible enterprise customers reach it through the US and Global cross-Region inference profiles. The page gives no price.",
+     "why": "It adds a 1M-token model with adjustable reasoning to compare with Claude for long agent tasks.",
+     "topics": [
+      "Bedrock",
+      "Agents"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "AWS Assurance reaches general availability for compliance evidence",
+     "body": "AWS Assurance finds AWS resources, collects evidence and maps it to controls. It scans more than 600 resource types, including AI agents on Bedrock AgentCore. It supports more than 15 frameworks and 4,000 controls. It has an MCP server for AI assistants. A 60-day free trial is available in N. Virginia, Oregon, Sydney, Tokyo and Ireland.",
+     "why": "It automates audit evidence for teams that run SOC 2, PCI DSS or FedRAMP programs on AWS.",
+     "topics": [
+      "Security",
+      "Agents"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assurance-ga/",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "Agent Registry adds fleet view with one-click quarantine",
+     "body": "Fleet view shows agents on AgentCore Runtime and Gateway, Amazon Quick, Amazon EKS and AWS DevOps Agent. An admin can quarantine an AgentCore Runtime agent with one click or an API call. This ends its running sessions and blocks new ones. Discovery policies control which teams find which agents. Preview features detect unregistered agents on EKS and show per-agent cost.",
+     "why": "Platform teams can see all agents in an organization and stop a faulty agent quickly.",
+     "topics": [
+      "Agents",
+      "Security"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-agent-registry-fleet-view-governance/",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "AgentCore Runtime runs agents in Strands Box microVM sandboxes",
+     "body": "Strands Box is an open-source sandbox with policies written in Dogwood, an open-source policy language. Each session runs in its own microVM. The box checks every file path, command, HTTP request and MCP tool call. The AgentCore gateway injects tool credentials, so the agent never holds them. CloudWatch Logs records each allow and deny decision.",
+     "why": "Each agent session gets its own isolation and a policy check on every action.",
+     "topics": [
+      "Agents",
+      "Containers",
+      "Security"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-runtime-strands-box/",
+     "date": "2026-12-01"
+    }
+   ]
+  },
+  "layoffs": {
+   "routine": "layoffs",
+   "status": "done",
+   "headline": "Scale AI cut dozens of roles on its frontier data team.",
+   "filed": "2026-12-07T02:44:00Z",
+   "note": "TrueUp could not be fetched. GoLayoffs and Daily Job Cuts showed no new tech entries after November 19.",
+   "items": [
+    {
+     "title": "Scale AI cuts dozens of roles on frontier data team",
+     "body": "Scale AI confirmed to Business Insider on December 4 that it cut roles on its frontier data team. A person familiar with the matter said dozens of people were affected. The company gave no exact number and no percent. A spokesperson said Scale AI continues to invest in its frontier data business.",
+     "why": "A major AI data vendor trims the team that serves frontier model labs.",
+     "topics": [
+      "Layoffs",
+      "AI companies"
+     ],
+     "source": "US Layoff Radar · cites Business Insider",
+     "url": "https://uslayoffradar.com/news/2026-12-05-scale-ai",
+     "date": "2026-12-04",
+     "company": "Scale AI",
+     "count": null,
+     "pct": null,
+     "country": "United States",
+     "location": "",
+     "industry": "AI companies",
+     "kind": "layoff"
+    }
+   ]
+  }
+ },
+ "briefing": "Good morning. This is The Nexos Daily for Monday, 7 December 2026.\n\nBaidu released Unlimited SVG, an open model that turns an image into SVG vector code. It is a mixture of experts built on DeepSeek OCR, and it activates about half a billion parameters per token. Its encoder compresses a 2048 by 2048 image into 1,024 vision tokens, and it can generate more than 10 thousand tokens of output. The weights are on Hugging Face under the MIT license. Baidu gives no benchmark scores yet.\n\nIn security, OpenSSH added composite signatures that join ML DSA 87 with ECDSA P 384. The new key type is not enabled by default. It is an early step to post-quantum SSH keys and host certificates. On AWS, AgentCore Runtime can now run agents in Strands Box, an open-source microVM sandbox. Each session runs in its own microVM, and a policy checks every file path, command, HTTP request and MCP tool call. The gateway injects tool credentials, so the agent never holds them.\n\nIn the Claude ecosystem, a developer gave Claude a 100 dollar drone and a guarded tool harness. Claude only called tools, and the harness refused any move that ended closer than 35 centimeters to an obstacle. Simon Willison showed Datasette Agent, a plugin that lets an AI assistant analyze SQLite data and make charts. A popular checklist lists common flaws in AI-built interfaces, for example default purple gradients and emoji headers.\n\nIn research, Stanford Hazy Research showed that one rotation can map facts from the hidden state of one model into another. Across 20 model pairs, median transfer accuracy was 41 percent. In chips, Rapidus delayed mass production of some 2 nanometer chips to its fiscal year that ends in March 2029 or later.\n\nOn AWS, Z dot ai GLM 5.4 is generally available on Amazon Bedrock, with a 1 million token context. AWS Assurance is generally available. It collects compliance evidence from more than 600 resource types and maps it to more than 4 thousand controls. It has a 60 day free trial. Agent Registry adds a fleet view. An admin can quarantine an AgentCore agent with one click, which ends its sessions and blocks new ones.\n\nIn layoffs, Scale AI cut dozens of roles on its frontier data team.\n\nIn gadgets, Xiaomi will launch the Xiaomi 18 in China this month, with two 200 megapixel Leica cameras.\n\nOn GitHub, forma, a headless Blender in Rust for AI agents, passed 11 thousand stars in about five days.\n\nThat is the news for today."
+}

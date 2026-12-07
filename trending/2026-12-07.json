@@ -1,0 +1,340 @@
+{
+ "date": "2026-12-07",
+ "generated": "2026-12-07T02:52:52Z",
+ "headline": "wrong-nebula/forma, a Rust headless Blender for AI agents, reached 11,334 stars in about five days.",
+ "periods": {
+  "daily": {
+   "topics": [
+    "Agent skills",
+    "MCP servers",
+    "Agent plugins",
+    "Local models",
+    "Dev tool audits"
+   ],
+   "repos": [
+    {
+     "repo": "Eas00000n/persona-loop",
+     "url": "https://github.com/Eas00000n/persona-loop",
+     "description": "Skill that tunes an AI character persona with sample generation, blind review and revision loops.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 94,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "chingswy/unrender",
+     "url": "https://github.com/chingswy/unrender",
+     "description": "Agent skill that turns a photo into Blender Python code and renders it in Cycles.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 47,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "dominikmaye5/gh-star-audit",
+     "url": "https://github.com/dominikmaye5/gh-star-audit",
+     "description": "Auditor for GitHub star credibility and fork-to-star skew.",
+     "kind": "Dev tool",
+     "language": "TypeScript",
+     "stars": 44,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "ahang008/orca-review-board",
+     "url": "https://github.com/ahang008/orca-review-board",
+     "description": "Orca plugin that keeps a review queue across agents and workspaces.",
+     "kind": "Plugin",
+     "language": "TypeScript",
+     "stars": 41,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "wuh44515-byte/one-click-site-agent",
+     "url": "https://github.com/wuh44515-byte/one-click-site-agent",
+     "description": "Agent that builds a portfolio website from one sentence, with section edits and rollback.",
+     "kind": "Coding agent",
+     "language": "Python",
+     "stars": 35,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "appeeky/open-slideshow",
+     "url": "https://github.com/appeeky/open-slideshow",
+     "description": "Makes TikTok slideshows and Instagram carousels that a coding agent writes.",
+     "kind": "Other",
+     "language": "TypeScript",
+     "stars": 32,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "kangyou04/qwen4-local-ko-patch",
+     "url": "https://github.com/kangyou04/qwen4-local-ko-patch",
+     "description": "Windows launcher and Korean UI patch for a local Qwen4-35B-A3B model.",
+     "kind": "Model",
+     "language": "JavaScript",
+     "stars": 31,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "YujxZJCN/HiDesign",
+     "url": "https://github.com/YujxZJCN/HiDesign",
+     "description": "Prototyping workspace that turns rough ideas into live HTML for product teams.",
+     "kind": "Dev tool",
+     "language": "TypeScript",
+     "stars": 27,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "facebookresearch/Mini-Frontier-Lab",
+     "url": "https://github.com/facebookresearch/Mini-Frontier-Lab",
+     "description": "Tests whether agents can automate AI research and train language models from scratch.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 22,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "QwinkleTee/fastsh",
+     "url": "https://github.com/QwinkleTee/fastsh",
+     "description": "Command runner, web distiller and MCP server in one Windows executable.",
+     "kind": "MCP server",
+     "language": "Rust",
+     "stars": 19,
+     "gained": null,
+     "source": "GitHub search"
+    }
+   ]
+  },
+  "weekly": {
+   "topics": [
+    "Blender MCP servers",
+    "Agent skills",
+    "Agent security",
+    "Agent-first languages",
+    "Coding agent utilities"
+   ],
+   "repos": [
+    {
+     "repo": "wrong-nebula/forma",
+     "url": "https://github.com/wrong-nebula/forma",
+     "description": "Rust rewrite of headless Blender for AI agents, with a B-rep engine, CLI and MCP server.",
+     "kind": "MCP server",
+     "language": "Rust",
+     "stars": 11334,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "openai/mcpfs",
+     "url": "https://github.com/openai/mcpfs",
+     "description": "MCP filesystem tools written in Rust.",
+     "kind": "MCP server",
+     "language": "Rust",
+     "stars": 2588,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "ibelick/skills",
+     "url": "https://github.com/ibelick/skills",
+     "description": "Collection of agent skills.",
+     "kind": "Skill",
+     "language": "Markdown",
+     "stars": 1824,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "okimesem1983/blender-ai-mcp-addon",
+     "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+     "description": "Blender add-on and MCP server with AI chat, scene tools and multi-agent workflows.",
+     "kind": "MCP server",
+     "language": "",
+     "stars": 1576,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "NebuSec/ArtexPot",
+     "url": "https://github.com/NebuSec/ArtexPot",
+     "description": "Honeypots that turn an attacking agent against itself.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 1060,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "finiteloop/truss",
+     "url": "https://github.com/finiteloop/truss",
+     "description": "Programming language designed for software that agents write.",
+     "kind": "Dev tool",
+     "language": "Rust",
+     "stars": 859,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "xikhar/pixelcore",
+     "url": "https://github.com/xikhar/pixelcore",
+     "description": "Agent skill for pixel art games and animations.",
+     "kind": "Skill",
+     "language": "JavaScript",
+     "stars": 850,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "sarvarbekabdupattoyev/dictator-win",
+     "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
+     "description": "Windows AI agent that types dictated speech into any app, with Telegram support.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 756,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "xuliang2024/wechat-notify-agent",
+     "url": "https://github.com/xuliang2024/wechat-notify-agent",
+     "description": "Self-hosted WeChat and WeCom gateway that AI agents call over HTTP.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 491,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "sidharthrajaram/walle",
+     "url": "https://github.com/sidharthrajaram/walle",
+     "description": "macOS menu bar tool that cleans storage left by coding agents such as Claude Code and Codex.",
+     "kind": "Dev tool",
+     "language": "Swift",
+     "stars": 315,
+     "gained": null,
+     "source": "GitHub search"
+    }
+   ]
+  },
+  "monthly": {
+   "topics": [
+    "MCP servers",
+    "Agent skills",
+    "Agent harnesses",
+    "AI app builders",
+    "Agent testing"
+   ],
+   "repos": [
+    {
+     "repo": "wrong-nebula/forma",
+     "url": "https://github.com/wrong-nebula/forma",
+     "description": "Rust rewrite of headless Blender for AI agents, with a B-rep engine, CLI and MCP server.",
+     "kind": "MCP server",
+     "language": "Rust",
+     "stars": 11334,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "nexu-io/opengame",
+     "url": "https://github.com/nexu-io/opengame",
+     "description": "AI agent that builds and publishes games.",
+     "kind": "Coding agent",
+     "language": "TypeScript",
+     "stars": 5843,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "XinaTian/MROffice",
+     "url": "https://github.com/XinaTian/MROffice",
+     "description": "Open-source Office-style editors with AI features.",
+     "kind": "Other",
+     "language": "TypeScript",
+     "stars": 5090,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "pierridotite/mobile-agent-testers",
+     "url": "https://github.com/pierridotite/mobile-agent-testers",
+     "description": "AI agents that test mobile apps on emulators and simulators.",
+     "kind": "Agent framework",
+     "language": "Python",
+     "stars": 3867,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "microsoft/FreeHand",
+     "url": "https://github.com/microsoft/FreeHand",
+     "description": "Minimal agent harness that leaves decisions to the model.",
+     "kind": "Agent framework",
+     "language": "Python",
+     "stars": 3641,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "erkamyaman/unslop-anything",
+     "url": "https://github.com/erkamyaman/unslop-anything",
+     "description": "Agent skill that finds and fixes AI-looking UI and UX.",
+     "kind": "Skill",
+     "language": "JavaScript",
+     "stars": 3197,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "openai/mcpfs",
+     "url": "https://github.com/openai/mcpfs",
+     "description": "MCP filesystem tools written in Rust.",
+     "kind": "MCP server",
+     "language": "Rust",
+     "stars": 2588,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "agentes-chat/agentes-chat",
+     "url": "https://github.com/agentes-chat/agentes-chat",
+     "description": "Self-hosted team chat in which AI agents take part.",
+     "kind": "Other",
+     "language": "TypeScript",
+     "stars": 2229,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "fengyiqicoder/awesome-fable-5.2",
+     "url": "https://github.com/fengyiqicoder/awesome-fable-5.2",
+     "description": "Curated list of games and web works built with Claude Fable 5.2.",
+     "kind": "Other",
+     "language": "",
+     "stars": 2060,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "clipy-recorder/clipy",
+     "url": "https://github.com/clipy-recorder/clipy",
+     "description": "Open-source screen recorder that feeds transcripts to AI agents.",
+     "kind": "Dev tool",
+     "language": "Rust",
+     "stars": 2045,
+     "gained": null,
+     "source": "GitHub search"
+    }
+   ]
+  }
+ }
+}
