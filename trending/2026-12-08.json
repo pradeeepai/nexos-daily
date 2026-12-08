@@ -1,0 +1,339 @@
+{
+ "date": "2026-12-08",
+ "generated": "2026-12-08T02:51:17Z",
+ "headline": "sai2fast/zword, a reverse engineering engine for AI agents, leads the selected new repos from yesterday with 396 stars.",
+ "periods": {
+  "daily": {
+   "topics": [
+    "Agent skills",
+    "Reverse engineering",
+    "Agent dev tools",
+    "AI content tools"
+   ],
+   "repos": [
+    {
+     "repo": "sai2fast/zword",
+     "url": "https://github.com/sai2fast/zword",
+     "description": "Reverse engineering engine that lets AI agents decompile whole binaries.",
+     "kind": "Dev tool",
+     "language": "Rust",
+     "stars": 396,
+     "gained": 396,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "chengqing198-lang/paper-ai-detector",
+     "url": "https://github.com/chengqing198-lang/paper-ai-detector",
+     "description": "Detector for AI-written text in scientific papers.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 131,
+     "gained": 131,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "machina-exm/machinas-ugc-studio",
+     "url": "https://github.com/machina-exm/machinas-ugc-studio",
+     "description": "Local studio and four agent skills to produce AI user-style videos.",
+     "kind": "Skill",
+     "language": "TypeScript",
+     "stars": 79,
+     "gained": 79,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "georgi/dsp-for-vibecoders",
+     "url": "https://github.com/georgi/dsp-for-vibecoders",
+     "description": "Manual about real-time audio software built with AI coding agents.",
+     "kind": "Other",
+     "language": "TeX",
+     "stars": 76,
+     "gained": 76,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "felipebossolani/roadmap-engenharia-ia",
+     "url": "https://github.com/felipebossolani/roadmap-engenharia-ia",
+     "description": "AI engineering roadmap in Portuguese, from backend to production.",
+     "kind": "Other",
+     "language": "",
+     "stars": 59,
+     "gained": 59,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "Justin-sky/experience-engine-skill",
+     "url": "https://github.com/Justin-sky/experience-engine-skill",
+     "description": "Game design rules packaged as a skill for coding agents.",
+     "kind": "Skill",
+     "language": "PowerShell",
+     "stars": 43,
+     "gained": 43,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "egoist/gostash",
+     "url": "https://github.com/egoist/gostash",
+     "description": "Size-limited Go build cache for git worktrees and AI agents.",
+     "kind": "Dev tool",
+     "language": "Go",
+     "stars": 42,
+     "gained": 42,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "rafael-fu2025/ux-journey",
+     "url": "https://github.com/rafael-fu2025/ux-journey",
+     "description": "Agent skill that maps and reviews user journeys.",
+     "kind": "Skill",
+     "language": "",
+     "stars": 33,
+     "gained": 33,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "embeddedci-com/pcb-router",
+     "url": "https://github.com/embeddedci-com/pcb-router",
+     "description": "Agent-driven PCB layout loop for KiCad with design rule checks.",
+     "kind": "Dev tool",
+     "language": "Python",
+     "stars": 17,
+     "gained": 17,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "tornikegomareli/airbridge",
+     "url": "https://github.com/tornikegomareli/airbridge",
+     "description": "Tool to build and run iOS apps on an iPhone over the air with a coding agent.",
+     "kind": "Dev tool",
+     "language": "Swift",
+     "stars": 17,
+     "gained": 17,
+     "source": "GitHub search"
+    }
+   ]
+  },
+  "weekly": {
+   "topics": [
+    "Agent-native 3D tools",
+    "MCP servers",
+    "Agent skills",
+    "Learning to build agents",
+    "Small models"
+   ],
+   "repos": [
+    {
+     "repo": "wrong-nebula/sculta",
+     "url": "https://github.com/wrong-nebula/sculta",
+     "description": "Rust rewrite of headless Blender for AI agents, with a CLI and MCP server.",
+     "kind": "MCP server",
+     "language": "Rust",
+     "stars": 12829,
+     "gained": 12829,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "openai/mcpfs",
+     "url": "https://github.com/openai/mcpfs",
+     "description": "OpenAI tool that exposes MCP servers as a filesystem.",
+     "kind": "Dev tool",
+     "language": "Rust",
+     "stars": 3003,
+     "gained": 3003,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "HKUDS/Game-Anything",
+     "url": "https://github.com/HKUDS/Game-Anything",
+     "description": "Project that turns learning topics into games.",
+     "kind": "Other",
+     "language": "JavaScript",
+     "stars": 2497,
+     "gained": 2497,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "luka0x12/Lyra",
+     "url": "https://github.com/luka0x12/Lyra",
+     "description": "326M-parameter transformer trained from scratch on one RTX 3060 Ti.",
+     "kind": "Model",
+     "language": "Python",
+     "stars": 1823,
+     "gained": 1823,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "xikhar/pixelcore",
+     "url": "https://github.com/xikhar/pixelcore",
+     "description": "Agent skill to make pixel art games and animations.",
+     "kind": "Skill",
+     "language": "JavaScript",
+     "stars": 1505,
+     "gained": 1505,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "google-deepmind/formal-papers",
+     "url": "https://github.com/google-deepmind/formal-papers",
+     "description": "Machine-checked Lean 4 formalizations of mathematics and computer science.",
+     "kind": "Other",
+     "language": "Lean",
+     "stars": 1287,
+     "gained": 1287,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "DimitriFourny/vibeOS",
+     "url": "https://github.com/DimitriFourny/vibeOS",
+     "description": "Small arm64 operating system in Rust that LLMs wrote.",
+     "kind": "Other",
+     "language": "Rust",
+     "stars": 868,
+     "gained": 868,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "datawhalechina/how-agentic",
+     "url": "https://github.com/datawhalechina/how-agentic",
+     "description": "Chinese course on how to design AI agents from zero.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 836,
+     "gained": 836,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "EL4CTEO/rust-blender-mcp",
+     "url": "https://github.com/EL4CTEO/rust-blender-mcp",
+     "description": "Blender MCP server written in Rust for faster tool calls.",
+     "kind": "MCP server",
+     "language": "Rust",
+     "stars": 771,
+     "gained": 771,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "sidharthrajaram/walle",
+     "url": "https://github.com/sidharthrajaram/walle",
+     "description": "Local utility that cleans up files left by coding agents.",
+     "kind": "Dev tool",
+     "language": "Swift",
+     "stars": 533,
+     "gained": 533,
+     "source": "GitHub search"
+    }
+   ]
+  },
+  "monthly": {
+   "topics": [
+    "Rewrite skills",
+    "Local agents",
+    "Agent harnesses",
+    "Agent testing",
+    "Agent skills"
+   ],
+   "repos": [
+    {
+     "repo": "erkamyaman/rust-anything",
+     "url": "https://github.com/erkamyaman/rust-anything",
+     "description": "Tool to rewrite an app in Rust in steps and check each step against the original.",
+     "kind": "Dev tool",
+     "language": "Rust",
+     "stars": 14987,
+     "gained": 14987,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "wrong-nebula/sculta",
+     "url": "https://github.com/wrong-nebula/sculta",
+     "description": "Rust rewrite of headless Blender for AI agents, with a CLI and MCP server.",
+     "kind": "MCP server",
+     "language": "Rust",
+     "stars": 12829,
+     "gained": 12829,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "EL4CTEO/fast-anything",
+     "url": "https://github.com/EL4CTEO/fast-anything",
+     "description": "Workflow to port only the slow functions of an app to Rust with a coding agent.",
+     "kind": "Dev tool",
+     "language": "Rust",
+     "stars": 6962,
+     "gained": 6962,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "alesha-pro/llm.asm",
+     "url": "https://github.com/alesha-pro/llm.asm",
+     "description": "Bare-metal assembly system that runs a Qwen model on one RTX 3090.",
+     "kind": "AI infra",
+     "language": "Assembly",
+     "stars": 6584,
+     "gained": 6584,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "simplexai-labs/linger",
+     "url": "https://github.com/simplexai-labs/linger",
+     "description": "Open-source personal agent that runs fully on your PC.",
+     "kind": "Agent framework",
+     "language": "TypeScript",
+     "stars": 6359,
+     "gained": 6359,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "nexu-io/opengame",
+     "url": "https://github.com/nexu-io/opengame",
+     "description": "Game-building agent layer for Unity and Unreal that works with many coding agents.",
+     "kind": "Coding agent",
+     "language": "TypeScript",
+     "stars": 6060,
+     "gained": 6060,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "microsoft/FreeHand",
+     "url": "https://github.com/microsoft/FreeHand",
+     "description": "Minimal agent harness with one bash tool and context that the model manages.",
+     "kind": "Agent framework",
+     "language": "Python",
+     "stars": 6049,
+     "gained": 6049,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "pierridotite/mobile-agent-testers",
+     "url": "https://github.com/pierridotite/mobile-agent-testers",
+     "description": "Claude Code agents that test mobile apps in parallel on simulators and emulators.",
+     "kind": "Dev tool",
+     "language": "Python",
+     "stars": 3993,
+     "gained": 3993,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "xikhar/papercraft",
+     "url": "https://github.com/xikhar/papercraft",
+     "description": "Agent skill to build games and web pages in a papercraft style.",
+     "kind": "Skill",
+     "language": "JavaScript",
+     "stars": 3739,
+     "gained": 3739,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "erkamyaman/unslop-anything",
+     "url": "https://github.com/erkamyaman/unslop-anything",
+     "description": "Agent skill that finds and fixes AI-looking user interfaces.",
+     "kind": "Skill",
+     "language": "JavaScript",
+     "stars": 3338,
+     "gained": 3338,
+     "source": "GitHub search"
+    }
+   ]
+  }
+ }
+}

@@ -16,6 +16,20 @@
   },
   {
    "date": "2026-12-04",
+   "company": "PLAYSTUDIOS",
+   "count": 22,
+   "count_text": "",
+   "pct": 22,
+   "location": "Tel Aviv",
+   "country": "Israel",
+   "industry": "Gaming",
+   "kind": "layoff",
+   "confirmed": true,
+   "source": "Business News Today",
+   "url": "https://business-news-today.com/playstudios-targets-22-workforce-reduction-in-tel-aviv-as-restructuring-costs-reach-13m/"
+  },
+  {
+   "date": "2026-12-04",
    "company": "ASML",
    "count": 441,
    "count_text": "",
@@ -27,6 +41,20 @@
    "confirmed": true,
    "source": "NL Times",
    "url": "https://nltimes.nl/2026/12/04/asml-layoffs-coming-lower-expected-441-jobs-cut-technology-department"
+  },
+  {
+   "date": "2026-12-02",
+   "company": "Spinny",
+   "count": 50,
+   "count_text": "",
+   "pct": null,
+   "location": "",
+   "country": "India",
+   "industry": "Online marketplaces",
+   "kind": "layoff",
+   "confirmed": true,
+   "source": "Inc42",
+   "url": "https://inc42.com/buzz/spinny-lays-off-50-employees-amid-automation-push/"
   },
   {
    "date": "2026-12-02",
@@ -2283,5 +2311,5 @@
    "url": "https://golayoffs.com/tech-layoff-tracker/"
   }
  ],
- "updated": "2026-12-07T02:52:52Z"
+ "updated": "2026-12-08T02:51:17Z"
 }

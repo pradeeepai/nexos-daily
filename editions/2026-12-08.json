@@ -1,0 +1,489 @@
+{
+ "date": "2026-12-08",
+ "generated": "2026-12-08T02:51:17Z",
+ "sections": {
+  "tech-news": {
+   "routine": "tech-news",
+   "status": "done",
+   "headline": "Google ended launch discounts, so Gemini 4 Carbon and Argon API prices double.",
+   "filed": "2026-12-08T02:19:30Z",
+   "note": "This desk found no new model from the listed major labs dated 7 December.",
+   "items": [
+    {
+     "title": "Gemini 4 Carbon and Argon API prices double",
+     "body": "Launch discounts ended. Carbon and Argon now cost US$4 per million input tokens and US$20 per million output tokens, up from US$2 and US$10. Gemini 3.8 Flash and 3.6 Flash prices double on 1 January 2027, to US$1.50 input and US$7.50 output.",
+     "why": "Cost forecasts and model routing rules that use Gemini need an update.",
+     "topics": [
+      "Gemini",
+      "AI tools"
+     ],
+     "source": "The Next Web",
+     "url": "https://thenextweb.com/news/gemini-api-prices-double-carbon-argon-flash",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "Claude Dispatch retirement starts on 7 December",
+     "body": "A third-party report of an Anthropic email says Dispatch turns off in stages from 7 December. Local scheduled tasks stop; cloud tasks continue. Dispatch memory and chats do not move automatically. The report names the new projects experience (beta) as the replacement. Remote Control for Claude Code does not change.",
+     "why": "Scheduled tasks that run on a local computer through Dispatch stop and need a new setup.",
+     "topics": [
+      "Claude",
+      "Agents"
+     ],
+     "source": "GrandLinux blog",
+     "url": "https://www.grandlinux.com/en/blogs/claude-dispatch-retirement.html",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "Cohere releases Transcribe 2 and a 450M Nano speech model",
+     "body": "Transcribe 2 has 2 billion parameters and adds word timestamps, language detection, and verbatim and clean modes. Nano has 450 million parameters. A digest reports an Apache 2.0 license and 14 languages. Cohere claims Transcribe 2 is the top open model on the OpenASR leaderboard.",
+     "why": "Open speech-to-text models can run in your own infrastructure or on consumer devices.",
+     "topics": [
+      "New models",
+      "Open models"
+     ],
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "Google releases A2UI 1.0 for agent-built interfaces",
+     "body": "A2UI 1.0 adds function calls in both directions between agent and renderer. Renderers ship for React, Angular, Lit, Flutter and SwiftUI. Agent SDKs exist for Python, TypeScript and Dart. InfoQ reports that critics raised security concerns.",
+     "why": "Agents can return forms and charts through an open protocol, with per-function caller controls to review.",
+     "topics": [
+      "Agents",
+      "Gemini",
+      "AI tools"
+     ],
+     "source": "InfoQ",
+     "url": "https://www.infoq.com/news/2026/12/google-a2ui-1",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "Google adds a Token Misuse detector for agents",
+     "body": "The detector flags token spikes, repeated rewrites and request loops. It is on by default in the private preview of Agent Anomaly Detection on Gemini Enterprise Agent Platform. It needs Agent Development Kit 2.1.0 or later. In Google's simulated tests, detection rose from 29% to 76%.",
+     "why": "Runaway token use is a direct cost and reliability risk for production agents.",
+     "topics": [
+      "Agents",
+      "Gemini",
+      "DevOps"
+     ],
+     "source": "Help Net Security",
+     "url": "https://www.helpnetsecurity.com/2026/12/07/google-token-misuse-detector-tool",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "ORGWorld benchmark: top agent solves 69.6% of workdays",
+     "body": "ORGWorld simulates nine-hour company workdays with 9 business systems and 15 simulated colleagues. Claude Fable 5.2 solved 69.6% of days and Gemini 4 Carbon solved 55.4%. Of 18 models, 13 solved less than 20%.",
+     "why": "It shows how far agents are from reliable unattended work across business systems.",
+     "topics": [
+      "AI research",
+      "Agents",
+      "Claude"
+     ],
+     "source": "Hugging Face Papers",
+     "url": "https://huggingface.co/papers/2612.04464",
+     "date": "2026-12-07"
+    }
+   ]
+  },
+  "chips": {
+   "routine": "chips",
+   "status": "done",
+   "headline": "MiniMax reports that M4 on Huawei Ascend 950DT comes close to Nvidia GB300 decode speed per chip.",
+   "filed": "2026-12-08T02:19:30Z",
+   "note": "Only four items passed the 48-hour and source checks.",
+   "items": [
+    {
+     "title": "Ascend 950DT nears GB300 decode speed on MiniMax M4",
+     "body": "MiniMax reports 1,589 tokens/s per chip at 100 tokens/s per user on Ascend 950DT. The comparison is 1,626 tokens/s for DeepSeek V4-Pro on GB300, so the models differ. The 950DT has half the HBM capacity and bandwidth (144 GB, 4 TB/s). Most of the key-value (KV) cache moves to SSDs. No independent party confirmed the figures.",
+     "why": "Model design that needs less high-bandwidth memory (HBM) can change which accelerators are usable for inference.",
+     "topics": [
+      "Chips",
+      "Architecture",
+      "NVIDIA"
+     ],
+     "source": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/huaweis-ascend-950dt-reportedly-matches-nvidia-gb300-decode-speeds-on-minimax-m4-new-chinese-ai-model-offloads-kv-cache-to-ssds-to-overcome-hbm-limits",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "MiniMax Sparse Attention 2 cuts KV cache four times",
+     "body": "The MiniMax paper designs sparse attention around GPU hardware limits. It reports a 4x smaller KV cache per token and layer than MiniMax-M3. It reports 4.48x the sparse attention throughput of the earlier method in FP8 prefill and 8.00x in FP8 decoding. MiniMax-M4 uses it in every attention layer.",
+     "why": "A smaller KV cache and faster attention kernels lower the cost of long-context inference.",
+     "topics": [
+      "Architecture",
+      "AI research"
+     ],
+     "source": "Hugging Face Papers",
+     "url": "https://huggingface.co/papers/2612.07395",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "Anonymous Lean proof claims resolution of singularities",
+     "body": "Mathematicians Bhargav Bhatt and János Kollár posted Lean code from an anonymous sender. The code claims resolution of singularities in positive and mixed characteristic. Checks that the Lean statements match the real problem are not complete. Nobody has said which model, if any, wrote it.",
+     "why": "It tests how machine-checked proofs can support very large results when the author is unknown.",
+     "topics": [
+      "AI research"
+     ],
+     "source": "MindPattern",
+     "url": "https://mindpattern.ai/s/2026-12-07-an-anonymous-sender-gave-two-ias-mathematicians-a-4-5-million-line-lean-proof-of-reso",
+     "date": "2026-12-06"
+    },
+    {
+     "title": "Vitalik Buterin explains AI-found sub-n-log-n multiplication",
+     "body": "Buterin published an essay on 7 December that explains an AI-discovered integer multiplication algorithm with a bound below n log n. The essay walks through the construction. It is not the original paper, and the summary this desk read reports no formal verification.",
+     "why": "It shows AI results in algorithm theory, although the practical effect on hardware is not shown.",
+     "topics": [
+      "AI research"
+     ],
+     "source": "Emergent",
+     "url": "https://emergent.sh/news/vitalik-explains-ai-s-sub-n-log-n",
+     "date": "2026-12-07"
+    }
+   ]
+  },
+  "ecosystem": {
+   "routine": "ecosystem",
+   "status": "done",
+   "headline": "The icm-architect skill gained 1,292 GitHub stars in a day.",
+   "filed": "2026-12-08T02:19:30Z",
+   "note": "Reddit returned HTTP 429 twice, so this run has no r/ClaudeAI posts.",
+   "items": [
+    {
+     "title": "icm-architect skill gains 1,292 GitHub stars in a day",
+     "body": "RinDig's skill turns a process or an existing repository into a workspace where folders define the agent's structure. It proposes a migration map for approval before it moves files. GitHub Trending showed 8,054 stars. Install: put the folder icm-architect in ~/.claude/skills/ or .claude/skills/.",
+     "why": "A clear folder structure gives agents predictable context for repeated processes.",
+     "topics": [
+      "Skills",
+      "Setups"
+     ],
+     "source": "GitHub",
+     "url": "https://github.com/RinDig/icm-architect",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "chrome-devtools-mcp trends with 432 new stars",
+     "body": "The Chrome DevTools team provides DevTools access for coding agents. GitHub Trending showed 61,623 stars. Install: /plugin marketplace add ChromeDevTools/chrome-devtools-mcp, then /plugin install chrome-devtools-mcp@chrome-devtools-plugins.",
+     "why": "Coding agents can debug and check web applications in a real browser.",
+     "topics": [
+      "MCP",
+      "Plugins",
+      "Claude Code"
+     ],
+     "source": "GitHub",
+     "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "walle cleans up files that coding agents leave behind",
+     "body": "Sidharth Rajaram's macOS utility and skill finds undo snapshots, scratch clones and old worktrees. It skips items that are in use, recently changed or not pushed. GitHub search showed 533 stars for a repository created on 1 December. The install method pipes a remote script to bash, so read the script first.",
+     "why": "Old worktrees, clones and snapshots can fill developer disks.",
+     "topics": [
+      "Skills",
+      "Claude Code"
+     ],
+     "source": "GitHub",
+     "url": "https://github.com/sidharthrajaram/walle",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "cockpit plugin shows cache time, context and agent runs",
+     "body": "The mortitech plugin shows prompt cache time left, context fill, plan usage and every agent run. It needs Claude Code 2.1.335 or later. GitHub search showed 21 stars. Install: /plugin install cockpit --marketplace mortitech/agent-plugins.",
+     "why": "Visible prompt cache and usage data help to control agent cost.",
+     "topics": [
+      "Plugins",
+      "Claude Code",
+      "Subagents"
+     ],
+     "source": "GitHub",
+     "url": "https://github.com/mortitech/agent-plugins",
+     "date": "2026-12-05"
+    },
+    {
+     "title": "archify turns codebases into interactive diagrams",
+     "body": "The tt-a1i skill turns ideas, plans or codebases into diagrams and one-page answers. GitHub Trending showed 104,958 stars and 713 new stars in a day.",
+     "why": "Generated diagrams can speed up architecture reviews and onboarding.",
+     "topics": [
+      "Skills"
+     ],
+     "source": "GitHub",
+     "url": "https://github.com/tt-a1i/archify",
+     "date": "2026-12-07"
+    }
+   ]
+  },
+  "x-desk": {
+   "routine": "x-desk",
+   "status": "done",
+   "headline": "Google AI Studio showed seven projects that Google staff built with Gemini 4 Neon.",
+   "filed": "2026-12-08T02:19:30Z",
+   "note": "This desk read 40 posts and 2 passed; the tool output cut off part of the results (including all of search 2), and the desk did not read them again because of the 40-post limit.",
+   "items": [
+    {
+     "title": "Seven demos built with Gemini 4 Neon",
+     "body": "Google AI Studio posted seven projects by Google staff. They include a ski simulation with no external assets, a 3D version of Alan Turing's 1936 study, and real-time computer vision in Google Sheets. The post links to AI Studio.",
+     "why": "The demos show what the model can build, including computer vision inside Google Sheets.",
+     "topics": [
+      "Gemini",
+      "AI tools"
+     ],
+     "source": "X · @GoogleAIStudio · 867 likes · 72 reposts",
+     "url": "https://x.com/GoogleAIStudio/status/2129977447986663483",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "swyx makes the case for AI systems engineering",
+     "body": "swyx published an article and a conference talk from AI Engineer Sydney. He argues that AI engineering needs a systems approach, as machine learning engineering developed over time.",
+     "why": "A systems approach to AI applications is close to how platform and DevOps teams already work.",
+     "topics": [
+      "Agents",
+      "AI tools"
+     ],
+     "source": "X · @swyx · 325 likes · 20 reposts",
+     "url": "https://x.com/swyx/status/2129719320594812968",
+     "date": "2026-12-07"
+    }
+   ]
+  },
+  "gadgets": {
+   "routine": "gadgets",
+   "status": "done",
+   "headline": "Xiaomi will launch the AI Glasses Pro with eye tracking and 4K video on December 10.",
+   "filed": "2026-12-08T02:34:00Z",
+   "note": "Several tech site pages and searches failed, and the Nothing Ear (note) event of December 8 had no new official details at run time.",
+   "items": [
+    {
+     "title": "Xiaomi AI Glasses Pro launch on December 10",
+     "body": "Xiaomi will show the glasses at a China event on December 10, together with the Xiaomi 18 and Watch 6. They add eye tracking, 4K video and a larger 1/2.75-inch camera sensor. Xiaomi has not given the price, battery life or sales outside China.",
+     "why": "Eye tracking lets the assistant connect its answers to the object that the wearer looks at.",
+     "topics": [
+      "AI gadgets",
+      "Wearables"
+     ],
+     "source": "iDevice",
+     "url": "https://idevice.com/xiaomi-ai-glasses-pro-launch-december-10-with-eye-tracking-and-4k-video",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "iQOO 16 and 16s launch in Malaysia on December 8",
+     "body": "iQOO confirmed the Malaysia launch for December 8, and pre-bookings are open. The China iQOO 16 has a Snapdragon 8 Elite Extreme Gen 6 chip and an 8,400 mAh battery with 100 W charging. The Malaysia specifications can differ. No India price is confirmed.",
+     "why": "iQOO has also confirmed an India launch for these phones.",
+     "topics": [
+      "Phones"
+     ],
+     "source": "Beebom",
+     "url": "https://gadgets.beebom.com/news/all-upcoming-phones-launching-this-week-december-7-december-13",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "Xiaomi Watch 6 gets titanium case, launches December 10",
+     "body": "The Watch 6 has a 46 mm titanium body and sapphire glass. It has continuous gesture control, a tennis mode, more than 150 sports modes and ECG analysis. Xiaomi has not given the price, chip or battery capacity.",
+     "why": "The watch adds gesture control and ECG analysis to Xiaomi's wearable line.",
+     "topics": [
+      "Wearables"
+     ],
+     "source": "Notebookcheck",
+     "url": "https://www.notebookcheck.net/Xiaomi-confirms-new-smartwatch-with-titanium-case-and-dedicated-tennis-mode.1470411.0.html",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "Lenovo releases ThinkBook 16 G10 with Intel Wildcat Lake",
+     "body": "The 16-inch laptop offers Core 5 320 to Core 7 350 chips and up to 32 GB of RAM. Lenovo claims more than 22 hours of local video playback. The base model costs £919 in the UK and SGD 1,429 in Singapore. No India price is given.",
+     "why": "Lenovo claims long battery life, and the memory and storage can be upgraded.",
+     "topics": [
+      "Laptops"
+     ],
+     "source": "Notebookcheck",
+     "url": "https://www.notebookcheck.net/Lenovo-releases-new-16-inch-laptop-with-Intel-Wildcat-Lake-and-over-22-hours-battery-life.1470929.0.html",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "Lenovo Lecoo Watch SE launches in China at ¥299",
+     "body": "Lenovo's Lecoo brand launched the watch with a 1.43-inch AMOLED display, Bluetooth calls and a 350 mAh battery. Lenovo rates it for up to 8 days of light use. Sales start on December 10 on JD.com. No price outside China is given.",
+     "why": "It is a low-cost AMOLED watch with calls and health tracking.",
+     "topics": [
+      "Wearables"
+     ],
+     "source": "Notebookcheck",
+     "url": "https://www.notebookcheck.net/Lenovo-launches-affordable-smartwatch-with-an-AMOLED-display-and-8-day-battery.1470831.0.html",
+     "date": "2026-12-07"
+    }
+   ]
+  },
+  "tech-pulse": {
+   "routine": "tech-pulse",
+   "status": "done",
+   "headline": "TeamViewer fixes a CVSS 10.0 vulnerability chain that permits code execution over the network.",
+   "filed": "2026-12-08T02:32:00Z",
+   "note": "Reddit returned HTTP 429, so this edition does not include Reddit posts.",
+   "items": [
+    {
+     "title": "TeamViewer patches a CVSS 10.0 remote code execution chain",
+     "body": "CVE-2026-125690 can let an attacker execute code on affected devices over a network. It affects TeamViewer Remote, Tensor and ONE. The fixed desktop version is 15.84.7. TeamViewer says it has no indication of exploitation.",
+     "why": "Remote support clients on engineer and user machines need an immediate update.",
+     "topics": [
+      "Security",
+      "DevOps"
+     ],
+     "source": "Hacker News · 501 points · 136 comments",
+     "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "Tencent Hy4 solves 52 of 140 open math problems",
+     "body": "Tencent tested its Hy4 model on HYM140, a set of 140 unsolved problems. Hy4 solved 52 across eight attempts per problem, and HyProver added 13. GPT-6.1 Sol had a higher pass rate per attempt (59.3% against 26.4%). Tencent released 416 Hy4 runs under Apache 2.0.",
+     "why": "It shows what an open model can do on research problems, and where closed models still lead.",
+     "topics": [
+      "Open models",
+      "AI research"
+     ],
+     "source": "Hacker News · 836 points · 304 comments",
+     "url": "https://i10x.ai/news/tencent-hy4-open-math-problems-hym140-gpt-6-1-sol-cost-checked",
+     "date": "2026-12-06"
+    },
+    {
+     "title": "NSA weighs limits on AI-powered cryptography research",
+     "body": "Reuters reports that the NSA is considering security clearance requirements for sensitive AI cryptography work. The agency could also get a first look at important code-breaking results. Google, OpenAI and Anthropic reportedly paused this research at the request of the NSA. No formal rule is confirmed.",
+     "why": "New rules could limit how commercial AI users test cryptographic algorithms.",
+     "topics": [
+      "Security",
+      "AI research"
+     ],
+     "source": "Hacker News · 471 points · 486 comments",
+     "url": "https://thenextweb.com/news/nsa-ai-cryptography-security-clearances-reuters",
+     "date": "2026-12-06"
+    },
+    {
+     "title": "Lynx verifies Erlang and Elixir code with Lean proofs",
+     "body": "José Valim introduced Lynx, a Hex package. You write laws in Erlang or Elixir, and Lynx translates them to Lean. Lean checks your proofs. Lynx is at an early stage and cannot reason about sockets or ports.",
+     "why": "Proofs run against the real code and cover all valid inputs, not only test samples.",
+     "topics": [
+      "AI tools",
+      "DevOps"
+     ],
+     "source": "Hacker News · 177 points · 39 comments",
+     "url": "https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "doubleAI reports 3x vLLM peak throughput on B200 GPUs",
+     "body": "doubleAI says its Maxwell system optimized DeepSeek-V4.1-Flash serving on NVIDIA B200 GPUs. On the AgentX benchmark it reports about 3 times the peak throughput of vLLM. At 128 concurrent agents it reports about 2 times the speed per user. These results are self-reported.",
+     "why": "Serving software can change GPU cost per agent without new hardware.",
+     "topics": [
+      "Open models",
+      "AI tools"
+     ],
+     "source": "Hacker News · 106 points · 34 comments",
+     "url": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
+     "date": "2026-12-07"
+    }
+   ]
+  },
+  "aws-news": {
+   "routine": "aws-news",
+   "status": "done",
+   "headline": "Amazon Bedrock Gateway and smart routing are in gated preview for model access control and cost reduction.",
+   "filed": "2026-12-08T02:35:00Z",
+   "note": "The What's New feed copy ended on December 4, so three items are earlier launches that the paper had not filed; no unreported AWS GitHub repo met the star thresholds.",
+   "items": [
+    {
+     "title": "Bedrock Gateway and smart routing enter gated preview",
+     "body": "Bedrock Gateway controls model access across Bedrock and supported external providers. It sets daily, weekly or monthly dollar limits and fallback models. Smart routing selects a model by request complexity and has a shadow mode. AWS cites early results of 40 to 50% lower inference cost; the page gives no price or Regions.",
+     "why": "Teams get per-user model access, spend limits and automatic model selection in one managed service.",
+     "topics": [
+      "Bedrock",
+      "Cost"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-gateway-smart-routing-gated-preview/",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "AgentCore Gateway guide: three auth methods, one MCP endpoint",
+     "body": "The post shows three-legged OAuth for GitHub, two-legged OAuth for CI/CD and IAM signing for an internal MCP server. The gateway needs MCP protocol version 2025-11-25. AWS notes that the gateway does not enforce OAuth scopes. Use resource server checks, Cedar policies or interceptors for tool-level control.",
+     "why": "Agents can use several services without direct access to credentials.",
+     "topics": [
+      "Agents",
+      "Bedrock",
+      "Security"
+     ],
+     "source": "AWS Machine Learning Blog",
+     "url": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "AWS Ops Agent adds AI workload and architecture skills",
+     "body": "For Bedrock, AgentCore and SageMaker, the agent checks configuration, permissions, token spend, guardrails and retrieval quality. It can make an operational readiness report. A second skill set assesses infrastructure and IaC templates against AWS best practices, in all commercial Regions.",
+     "why": "The agent can check Bedrock and AgentCore deployments for configuration and cost problems.",
+     "topics": [
+      "Agents",
+      "DevOps",
+      "Bedrock"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-adds-domain-expertise/",
+     "date": "2026-12-02"
+    },
+    {
+     "title": "Aurora MySQL cluster groups preview includes Mumbai",
+     "body": "The preview manages several Aurora MySQL 8.4 clusters as one group. A serverless routing layer sends each query to the cluster that holds the data. It runs in nine Regions, including Mumbai. The preview has no extra charge; clusters bill at standard Aurora rates.",
+     "why": "Teams can shard Aurora MySQL behind one endpoint with coordinated upgrades and backups.",
+     "topics": [
+      "Serverless",
+      "DevOps"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-database-cluster-groups-amazon-aurora-mysql-preview/",
+     "date": "2026-12-02"
+    }
+   ]
+  },
+  "layoffs": {
+   "routine": "layoffs",
+   "status": "done",
+   "headline": "PLAYSTUDIOS will cut about 22% of its global workforce, mainly in Tel Aviv.",
+   "filed": "2026-12-08T02:36:00Z",
+   "note": "No verified layoff from the last 48 hours was found, so these two older cuts that the paper had not filed are listed; GoLayoffs showed no December entries.",
+   "items": [
+    {
+     "title": "PLAYSTUDIOS to cut about 22% of staff",
+     "body": "A regulatory filing on December 4 discloses a plan to cut about 22% of the global workforce. The cuts are mainly at the Tel Aviv studio. The company also consolidates some international operations. The report gives no job count.",
+     "why": "A game company reduces staff, mainly at its Tel Aviv studio.",
+     "topics": [
+      "Layoffs"
+     ],
+     "source": "Business News Today",
+     "url": "https://business-news-today.com/playstudios-targets-22-workforce-reduction-in-tel-aviv-as-restructuring-costs-reach-13m/",
+     "date": "2026-12-04",
+     "company": "PLAYSTUDIOS",
+     "count": null,
+     "pct": 22,
+     "country": "Israel",
+     "location": "Tel Aviv",
+     "industry": "Gaming",
+     "kind": "layoff"
+    },
+    {
+     "title": "Spinny cuts 50 product and technology jobs",
+     "body": "Inc42 reported on December 2 that Spinny laid off 50 employees. The product and technology teams went from 225 to 175 people. A spokesperson said AI changed how the company builds software. Spinny offered severance and faster stock option vesting.",
+     "why": "The company links a smaller engineering team directly to AI coding agents.",
+     "topics": [
+      "Layoffs",
+      "Startups"
+     ],
+     "source": "Inc42",
+     "url": "https://inc42.com/buzz/spinny-lays-off-50-employees-amid-automation-push/",
+     "date": "2026-12-02",
+     "company": "Spinny",
+     "count": 50,
+     "pct": null,
+     "country": "India",
+     "location": "",
+     "industry": "Online marketplaces",
+     "kind": "layoff"
+    }
+   ]
+  }
+ },
+ "briefing": "Good morning. This is The Nexos Daily for Tuesday, 8 December 2026.\n\nGoogle ended the launch discounts for Gemini 4 Carbon and Argon. API prices doubled to 4 dollars per million input tokens and 20 dollars per million output tokens. Gemini 3.8 Flash and 3.6 Flash prices also double on 1 January 2027. If you use these models in production, check your budgets now.\n\nIn security, TeamViewer fixed a vulnerability chain with a CVSS score of 10. It can let an attacker run code over the network. Update the desktop client to version 15.84.7. Reuters reports that the NSA is considering security clearance rules for AI cryptography research. Google added a Token Misuse detector that flags loops and token spikes in agents.\n\nIn the Claude ecosystem, a third-party report says Anthropic is retiring Claude Dispatch in stages from 7 December. Local scheduled tasks stop, and cloud tasks continue. The icm-architect skill gained about 1,300 stars in one day. The walle utility removes old worktrees and scratch files that coding agents leave behind. Read its install script before you run it.\n\nIn models, Cohere released Transcribe 2 and a 450 million parameter Nano speech model with open weights. Google released A2UI 1.0, which lets agents build interfaces in React, Angular, Flutter and SwiftUI. On the new ORGWorld benchmark, Claude Fable 5.2 completed 69.6 percent of simulated workdays. Tencent says its Hy4 model solved 52 of 140 open math problems.\n\nIn chips, MiniMax reports that M4 on Huawei Ascend 950DT reaches about 1,589 tokens per second per chip, close to NVIDIA GB300. MiniMax Sparse Attention 2 makes the key-value cache 4 times smaller. In research, mathematicians posted an anonymous Lean proof that claims resolution of singularities. Experts have not finished their checks.\n\nOn AWS, Bedrock Gateway and smart routing are in gated preview. The gateway sets spending limits and fallback models, and smart routing picks a model by request complexity. AWS cites 40 to 50 percent lower inference cost. The AWS Ops Agent adds skills that check AI workloads on Bedrock, AgentCore and SageMaker. Aurora MySQL cluster groups are in preview, including in Mumbai.\n\nIn layoffs, PLAYSTUDIOS will cut about 22 percent of its staff, mainly in Tel Aviv. Spinny cut 50 product and technology jobs and said AI changed how it builds software.\n\nIn gadgets, Xiaomi launches the AI Glasses Pro with eye tracking and 4K video on 10 December.\n\nOn GitHub, zword, a reverse engineering engine for AI agents, leads the new repos with 396 stars.\n\nThat is the news for today."
+}

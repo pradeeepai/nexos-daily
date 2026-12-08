@@ -4580,7 +4580,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-08",
    "reported": {
     "2026-11-17": 397,
     "2026-11-29": 5289,
@@ -4590,7 +4590,8 @@
     "2026-12-03": 5883,
     "2026-12-04": 6015,
     "2026-12-05": 6116,
-    "2026-12-06": 6203
+    "2026-12-06": 6203,
+    "2026-12-08": 6359
    }
   },
   "erkamyaman/rust-anything": {
@@ -4601,7 +4602,7 @@
     "Trending",
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-08",
    "reported": {
     "2026-11-18": 1447,
     "2026-11-19": 3449,
@@ -4620,7 +4621,8 @@
     "2026-12-02": 12693,
     "2026-12-03": 13151,
     "2026-12-05": 14051,
-    "2026-12-06": 14419
+    "2026-12-06": 14419,
+    "2026-12-08": 14987
    }
   },
   "staryone/motlab": {
@@ -5343,7 +5345,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-08",
    "reported": {
     "2026-11-22": 127,
     "2026-11-23": 1987,
@@ -5358,7 +5360,8 @@
     "2026-12-03": 5565,
     "2026-12-04": 5890,
     "2026-12-05": 6479,
-    "2026-12-06": 6665
+    "2026-12-06": 6665,
+    "2026-12-08": 6962
    }
   },
   "xikhar/papercraft": {
@@ -5368,7 +5371,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-08",
    "reported": {
     "2026-11-22": 101,
     "2026-11-24": 462,
@@ -5376,7 +5379,8 @@
     "2026-11-26": 714,
     "2026-11-27": 819,
     "2026-11-28": 955,
-    "2026-12-04": 2779
+    "2026-12-04": 2779,
+    "2026-12-08": 3739
    }
   },
   "pritamux/gridlines": {
@@ -5575,14 +5579,15 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "reported": {
     "2026-11-23": 592,
     "2026-12-03": 3225,
     "2026-12-04": 3442,
     "2026-12-05": 3519,
     "2026-12-06": 3707,
-    "2026-12-07": 3867
+    "2026-12-07": 3867,
+    "2026-12-08": 3993
    }
   },
   "JimLiu/open-artifact": {
@@ -6174,7 +6179,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "reported": {
     "2026-11-27": 1045,
     "2026-11-28": 2302,
@@ -6186,7 +6191,8 @@
     "2026-12-04": 5227,
     "2026-12-05": 5475,
     "2026-12-06": 5644,
-    "2026-12-07": 5843
+    "2026-12-07": 5843,
+    "2026-12-08": 6060
    }
   },
   "Emirborovac/phone-connector-for-claude": {
@@ -6292,10 +6298,11 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-08",
    "reported": {
     "2026-11-28": 2247,
-    "2026-12-02": 4600
+    "2026-12-02": 4600,
+    "2026-12-08": 6584
    }
   },
   "convex/convex-backend-skill": {
@@ -6923,13 +6930,14 @@
     "Trending",
     "AI"
    ],
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "reported": {
     "2026-12-02": 17,
     "2026-12-04": 138,
     "2026-12-05": 255,
     "2026-12-06": 1749,
-    "2026-12-07": 2588
+    "2026-12-07": 2588,
+    "2026-12-08": 3003
    }
   },
   "Root0ne/gguf-radar": {
@@ -7230,9 +7238,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-08",
    "reported": {
-    "2026-12-04": 31
+    "2026-12-04": 31,
+    "2026-12-08": 771
    }
   },
   "lumtekvn/lumreels": {
@@ -7269,10 +7278,11 @@
     "Trending",
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "reported": {
     "2026-12-04": 2663,
-    "2026-12-07": 3197
+    "2026-12-07": 3197,
+    "2026-12-08": 3338
    }
   },
   "microsoft/FreeHand": {
@@ -7282,10 +7292,11 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "reported": {
     "2026-12-04": 1184,
-    "2026-12-07": 3641
+    "2026-12-07": 3641,
+    "2026-12-08": 6049
    }
   },
   "elementalsouls/Claude-BugHunter": {
@@ -7331,11 +7342,12 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "reported": {
     "2026-12-05": 260,
     "2026-12-06": 412,
-    "2026-12-07": 850
+    "2026-12-07": 850,
+    "2026-12-08": 1505
    }
   },
   "alchaincyf/huashu-douyin-kit": {
@@ -7794,11 +7806,13 @@
    "kind": "Dev tool",
    "description": "macOS menu bar tool that cleans storage left by coding agents such as Claude Code and Codex.",
    "seen_in": [
-    "Trending"
+    "Trending",
+    "Claude Ecosystem"
    ],
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "reported": {
-    "2026-12-07": 315
+    "2026-12-07": 315,
+    "2026-12-08": 533
    }
   },
   "baidu/Unlimited-SVG": {
@@ -7809,6 +7823,234 @@
     "AI"
    ],
    "last_seen": "2026-12-07"
+  },
+  "sai2fast/zword": {
+   "first_seen": "2026-12-08",
+   "kind": "Dev tool",
+   "description": "Reverse engineering engine that lets AI agents decompile whole binaries.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-08",
+   "reported": {
+    "2026-12-08": 396
+   }
+  },
+  "chengqing198-lang/paper-ai-detector": {
+   "first_seen": "2026-12-08",
+   "kind": "Other",
+   "description": "Detector for AI-written text in scientific papers.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-08",
+   "reported": {
+    "2026-12-08": 131
+   }
+  },
+  "machina-exm/machinas-ugc-studio": {
+   "first_seen": "2026-12-08",
+   "kind": "Skill",
+   "description": "Local studio and four agent skills to produce AI user-style videos.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-08",
+   "reported": {
+    "2026-12-08": 79
+   }
+  },
+  "georgi/dsp-for-vibecoders": {
+   "first_seen": "2026-12-08",
+   "kind": "Other",
+   "description": "Manual about real-time audio software built with AI coding agents.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-08",
+   "reported": {
+    "2026-12-08": 76
+   }
+  },
+  "felipebossolani/roadmap-engenharia-ia": {
+   "first_seen": "2026-12-08",
+   "kind": "Other",
+   "description": "AI engineering roadmap in Portuguese, from backend to production.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-08",
+   "reported": {
+    "2026-12-08": 59
+   }
+  },
+  "Justin-sky/experience-engine-skill": {
+   "first_seen": "2026-12-08",
+   "kind": "Skill",
+   "description": "Game design rules packaged as a skill for coding agents.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-08",
+   "reported": {
+    "2026-12-08": 43
+   }
+  },
+  "egoist/gostash": {
+   "first_seen": "2026-12-08",
+   "kind": "Dev tool",
+   "description": "Size-limited Go build cache for git worktrees and AI agents.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-08",
+   "reported": {
+    "2026-12-08": 42
+   }
+  },
+  "rafael-fu2025/ux-journey": {
+   "first_seen": "2026-12-08",
+   "kind": "Skill",
+   "description": "Agent skill that maps and reviews user journeys.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-08",
+   "reported": {
+    "2026-12-08": 33
+   }
+  },
+  "embeddedci-com/pcb-router": {
+   "first_seen": "2026-12-08",
+   "kind": "Dev tool",
+   "description": "Agent-driven PCB layout loop for KiCad with design rule checks.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-08",
+   "reported": {
+    "2026-12-08": 17
+   }
+  },
+  "tornikegomareli/airbridge": {
+   "first_seen": "2026-12-08",
+   "kind": "Dev tool",
+   "description": "Tool to build and run iOS apps on an iPhone over the air with a coding agent.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-08",
+   "reported": {
+    "2026-12-08": 17
+   }
+  },
+  "wrong-nebula/sculta": {
+   "first_seen": "2026-12-08",
+   "kind": "MCP server",
+   "description": "Rust rewrite of headless Blender for AI agents, with a CLI and MCP server.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-08",
+   "reported": {
+    "2026-12-08": 12829
+   }
+  },
+  "HKUDS/Game-Anything": {
+   "first_seen": "2026-12-08",
+   "kind": "Other",
+   "description": "Project that turns learning topics into games.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-08",
+   "reported": {
+    "2026-12-08": 2497
+   }
+  },
+  "luka0x12/Lyra": {
+   "first_seen": "2026-12-08",
+   "kind": "Model",
+   "description": "326M-parameter transformer trained from scratch on one RTX 3060 Ti.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-08",
+   "reported": {
+    "2026-12-08": 1823
+   }
+  },
+  "google-deepmind/formal-papers": {
+   "first_seen": "2026-12-08",
+   "kind": "Other",
+   "description": "Machine-checked Lean 4 formalizations of mathematics and computer science.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-08",
+   "reported": {
+    "2026-12-08": 1287
+   }
+  },
+  "DimitriFourny/vibeOS": {
+   "first_seen": "2026-12-08",
+   "kind": "Other",
+   "description": "Small arm64 operating system in Rust that LLMs wrote.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-08",
+   "reported": {
+    "2026-12-08": 868
+   }
+  },
+  "datawhalechina/how-agentic": {
+   "first_seen": "2026-12-08",
+   "kind": "Other",
+   "description": "Chinese course on how to design AI agents from zero.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-08",
+   "reported": {
+    "2026-12-08": 836
+   }
+  },
+  "RinDig/icm-architect": {
+   "first_seen": "2026-12-08",
+   "kind": "Skill",
+   "description": "icm-architect skill gains 1,292 GitHub stars in a day",
+   "seen_in": [
+    "Claude Ecosystem"
+   ],
+   "last_seen": "2026-12-08"
+  },
+  "ChromeDevTools/chrome-devtools-mcp": {
+   "first_seen": "2026-12-08",
+   "kind": "MCP server",
+   "description": "chrome-devtools-mcp trends with 432 new stars",
+   "seen_in": [
+    "Claude Ecosystem"
+   ],
+   "last_seen": "2026-12-08"
+  },
+  "mortitech/agent-plugins": {
+   "first_seen": "2026-12-08",
+   "kind": "Plugin",
+   "description": "cockpit plugin shows cache time, context and agent runs",
+   "seen_in": [
+    "Claude Ecosystem"
+   ],
+   "last_seen": "2026-12-08"
+  },
+  "tt-a1i/archify": {
+   "first_seen": "2026-12-08",
+   "kind": "Skill",
+   "description": "archify turns codebases into interactive diagrams",
+   "seen_in": [
+    "Claude Ecosystem"
+   ],
+   "last_seen": "2026-12-08"
   }
  }
 }

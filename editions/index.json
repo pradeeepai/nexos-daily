@@ -1,6 +1,11 @@
 {
  "editions": [
   {
+   "date": "2026-12-08",
+   "stories": 33,
+   "headline": "Gemini 4 Carbon and Argon API prices double"
+  },
+  {
    "date": "2026-12-07",
    "stories": 15,
    "headline": "Baidu releases Unlimited-SVG, an MIT-licensed image-to-SVG model"
