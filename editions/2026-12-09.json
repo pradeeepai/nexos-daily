@@ -1,0 +1,514 @@
+{
+ "date": "2026-12-09",
+ "generated": "2026-12-09T02:51:16Z",
+ "sections": {
+  "tech-news": {
+   "routine": "tech-news",
+   "status": "done",
+   "headline": "Anthropic now prohibits the use of Claude to develop new methods that break widely used cryptography.",
+   "filed": "2026-12-09T02:19:30Z",
+   "note": "This desk found two new models from the listed major labs for 8 December: Nano Banana 3 and Muse Ember 1.1.",
+   "items": [
+    {
+     "title": "Anthropic bans Claude use for new cryptography attacks",
+     "body": "The Usage Policy change started on 8 December. Expanded safeguards run on Claude Opus 5.5, Fable 5.2 and Mythos 5.2, and Anthropic expects an effect on less than 0.006% of Opus sessions. Adding encryption to an app and finding bugs in cryptography code stay permitted. Report false positives with /feedback in Claude Code.",
+     "why": "Security teams that test cryptography with Claude can get blocked requests.",
+     "topics": [
+      "Claude",
+      "Security",
+      "AI policy"
+     ],
+     "source": "Claude changelog",
+     "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+     "date": "2026-12-08"
+    },
+    {
+     "title": "Google launches Nano Banana 3 image model",
+     "body": "Google DeepMind made Nano Banana 3 available in the Gemini API paid tier, AI Studio, Antigravity and the Gemini app. It edits one object and keeps the rest of the scene. Google AI Studio states native 1K and 2K output, upscaling to 8K and a price from US$0.034 per 1K image, the same as Nano Banana 2.1. The sources give no context size.",
+     "why": "The Gemini API now gives layers, masks, transparency and SVG output for automated image pipelines.",
+     "topics": [
+      "New models",
+      "Gemini"
+     ],
+     "source": "Google blog",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+     "date": "2026-12-08",
+     "also": [
+      {
+       "section": "Pulse",
+       "source": "Hacker News · 725 points · 365 comments",
+       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+      },
+      {
+       "section": "Trending on X",
+       "source": "X · @GoogleDeepMind · 28282 likes · 2356 reposts",
+       "url": "https://x.com/GoogleDeepMind/status/2130347348953845824"
+      }
+     ]
+    },
+    {
+     "title": "Meta releases Muse Ember 1.1 at 30% lower token prices",
+     "body": "The proprietary model has a context of 1 million tokens. It costs US$0.07 per million input tokens and US$0.35 per million output tokens after a free period that ends on 15 December. It is available on the Meta Model API, Muse Code, Google Cloud, OpenRouter and other providers. The benchmark results are from Meta and are not independently verified.",
+     "why": "A cheaper small model can lower the cost of long agent loops.",
+     "topics": [
+      "New models",
+      "Agents"
+     ],
+     "source": "VentureBeat",
+     "url": "https://venturebeat.com/technology/meta-launches-updated-small-proprietary-model-muse-ember-1-1-cutting-per-task-costs-in-half",
+     "date": "2026-12-08",
+     "also": [
+      {
+       "section": "Trending on X",
+       "source": "X · @AIatMeta · 2434 likes · 204 reposts",
+       "url": "https://x.com/AIatMeta/status/2130332900449001661"
+      }
+     ]
+    },
+    {
+     "title": "Claude Code 2.1.339 adds Haiku 5.5 on Bedrock",
+     "body": "The release adds Haiku 5.5 to /model on Bedrock, Vertex and Foundry. It adds a prompt before a conversation continues on a different account or organization. It fixes the removal of worktrees after saved work and recurring scheduled tasks that skip or run twice. The self-hosted runner and Linux startup requirements have breaking changes.",
+     "why": "Bedrock users can select Haiku 5.5, and self-hosted runner users must check breaking changes.",
+     "topics": [
+      "Claude Code",
+      "Bedrock",
+      "DevOps"
+     ],
+     "source": "GitHub releases",
+     "url": "https://github.com/anthropics/claude-code/releases",
+     "date": "2026-12-08"
+    },
+    {
+     "title": "Claude Managed Agents get workload authorization grants in beta",
+     "body": "Anthropic signs a short-lived JWT grant that identifies the agent and the organization. The authorization server of the MCP server returns an access token. Access is by request and applies to Managed Agents on the Claude API. The same release notes move Centralized Management out of beta.",
+     "why": "An agent can call an OAuth-protected MCP server with its own identity and no stored secret.",
+     "topics": [
+      "MCP",
+      "Agents",
+      "Security"
+     ],
+     "source": "Claude Platform release notes",
+     "url": "https://platform.claude.com/docs/en/managed-agents/workload-authorization-grants",
+     "date": "2026-12-08"
+    },
+    {
+     "title": "GitHub Copilot Fusion routes each turn across several models",
+     "body": "Fusion selects models, workflow and reasoning effort for each turn and is available on all Copilot plans. GitHub reports a score of 60 on the Artificial Analysis Coding Agent Index at US$4.13 per task for Fusion Max. It reports 58 at US$12.61 for Claude Code with Opus 5.5 (max). Paid plans get 30% off model costs until 31 December.",
+     "why": "Model orchestration can change the cost per coding task.",
+     "topics": [
+      "AI tools",
+      "Agents"
+     ],
+     "source": "GitHub Blog",
+     "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "QuickBooks plugin for Claude reaches general availability in the US",
+     "body": "The plugin is available on all Claude plans in the US, on web and desktop. It can categorize transactions, reconcile accounts and manage bills. Users approve changes before QuickBooks saves them, unless they select Always allow. A log links each change to its conversation.",
+     "why": "It shows an agent with write access to a system of record behind per-tool approval and audit logs.",
+     "topics": [
+      "Claude",
+      "Agents"
+     ],
+     "source": "Data Studios",
+     "url": "https://www.datastudios.org/post/quickbooks-in-claude-generally-available-us-accountant-suite-beta",
+     "date": "2026-12-08",
+     "also": [
+      {
+       "section": "Trending on X",
+       "source": "X · @claudeai · 11314 likes · 646 reposts",
+       "url": "https://x.com/claudeai/status/2130290328305565878"
+      }
+     ]
+    }
+   ]
+  },
+  "chips": {
+   "routine": "chips",
+   "status": "done",
+   "headline": "imec, Samsung, ASML and Lam Research patterned 18 nm pitch ruthenium wires with one High-NA EUV exposure.",
+   "filed": "2026-12-09T02:19:30Z",
+   "note": "",
+   "items": [
+    {
+     "title": "One High-NA EUV exposure patterns 18 nm ruthenium interconnects",
+     "body": "The partners used 0.55 NA High-NA extreme ultraviolet (EUV) lithography with ruthenium in place of copper. They report defect-free electrical yield on 1.2 mm test structures. The paper is due at the IEDM conference on 15 December. This desk read one secondary report.",
+     "why": "Single-exposure patterning can make future AI chips with fewer process steps.",
+     "topics": [
+      "Chips",
+      "Architecture"
+     ],
+     "source": "TodayForAI",
+     "url": "https://todayforai.com/en/story/story-d2be4bdb-cea",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "LoopMax speeds looped transformer decoding 9.9 times on average",
+     "body": "Researchers at the National University of Singapore present a speculative decoding method for looped transformers. They report a 9.9x average speedup across three models and seven benchmarks. That speedup is 1.9 times that of DFlash.",
+     "why": "Faster speculative decoding lowers inference latency and cost for this model type.",
+     "topics": [
+      "AI research",
+      "Architecture"
+     ],
+     "source": "Hugging Face Papers",
+     "url": "https://huggingface.co/papers/2612.11533",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "Tuned JAX attention beats custom kernel on Ironwood TPU",
+     "body": "Google optimized Splash Attention with JAX and the XLA compiler on TPU v7x. The tuned version ran 1.10x faster than the custom kernel on the main test configuration. Across 20 causal-mask benchmarks, the geometric mean was 1.15x with tuning and 0.98x without it.",
+     "why": "Teams can get high TPU speed from compiler-friendly code instead of hand-written kernels.",
+     "topics": [
+      "Google TPU",
+      "Architecture"
+     ],
+     "source": "Google Developers Blog",
+     "url": "https://developers.googleblog.com/optimizing-splash-attention-with-jax-and-xla-on-ironwood-tpu-v7x/",
+     "date": "2026-12-08"
+    },
+    {
+     "title": "NVIDIA model gives 50x more energy-efficient global weather simulation",
+     "body": "The simulation uses about 25 million columns at 4.9 km. NVIDIA reports about 48 simulated days per MWh, compared with 0.78 for the SCREAM model. It reports 98.4% strong-scaling efficiency from 8 to 512 H100 GPUs.",
+     "why": "A learned model on GPUs can cut the energy cost of large simulations.",
+     "topics": [
+      "NVIDIA",
+      "AI research"
+     ],
+     "source": "NVIDIA Technical Blog",
+     "url": "https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency/",
+     "date": "2026-12-08"
+    },
+    {
+     "title": "Agents rewrite repositories to 45% less code in tokens",
+     "body": "The Nanolize paper uses agents to rewrite nine repositories while behavior checks stay fixed. The authors report 45.3% fewer code tokens on average, and all 715 checks passed. Agents then used 36.5% fewer tokens on Detectron2 tasks.",
+     "why": "A smaller codebase can reduce token cost for later coding agent tasks.",
+     "topics": [
+      "AI research"
+     ],
+     "source": "Hugging Face Papers",
+     "url": "https://huggingface.co/papers/2612.10354",
+     "date": "2026-12-07"
+    }
+   ]
+  },
+  "ecosystem": {
+   "routine": "ecosystem",
+   "status": "done",
+   "headline": "North Pole Security warns that two malware families commit Claude Code hooks to repositories.",
+   "filed": "2026-12-09T02:19:30Z",
+   "note": "Reddit returned HTTP 429 twice, so this run has no r/ClaudeAI posts; GitHub star quality is not verified.",
+   "items": [
+    {
+     "title": "Malware commits Claude Code hooks to repositories",
+     "body": "North Pole Security says that Mini Shai-Hulud and Miasma commit Claude Code hooks and VS Code tasks to repositories. It advises you to block node and python scripts in .github/, .claude/ or .vscode/ under coding agents. It also advises an alert when git writes agent configuration.",
+     "why": "A cloned repository can run code through agent or editor configuration files.",
+     "topics": [
+      "Hooks",
+      "Claude Code"
+     ],
+     "source": "X · @northpolesec",
+     "url": "https://x.com/northpolesec/status/2130299208682905971",
+     "date": "2026-12-08"
+    },
+    {
+     "title": "Anthropic publishes a guide to take agents to production",
+     "body": "The Decoder reports that Anthropic advises teams to check if simple code can do the job before they build an agent. The guide has five phases, from use case selection to long-term operation. It recommends early security reviews and a named operations owner.",
+     "why": "The guide gives a path from prototype to an operated service.",
+     "topics": [
+      "Setups"
+     ],
+     "source": "The Decoder",
+     "url": "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/",
+     "date": "2026-12-08"
+    },
+    {
+     "title": "Sculta 3D modeling MCP server passes 14,000 stars",
+     "body": "The wrong-nebula account offers a Rust 3D modeling engine with a CLI and an MCP server. GitHub search showed 14,051 stars, compared with 12,829 in the previous edition. Run the server with: npx -y -p sculta sculta-mcp. The license is GPL-3.0-or-later.",
+     "why": "It is a fast-growing example of a headless tool made for agents.",
+     "topics": [
+      "MCP"
+     ],
+     "source": "GitHub",
+     "url": "https://github.com/wrong-nebula/sculta",
+     "date": "2026-12-09"
+    },
+    {
+     "title": "mekiki checks packages before an agent installs them",
+     "body": "The sahenjp tool is a read-only MCP server, CLI and agent skill. It checks that a suggested open-source package exists and inspects it. GitHub search showed 66 stars for a repository created on 4 December. Install: cargo binstall mekiki.",
+     "why": "The check helps to stop fake and typosquatted dependencies.",
+     "topics": [
+      "MCP",
+      "Skills"
+     ],
+     "source": "GitHub",
+     "url": "https://github.com/sahenjp/mekiki",
+     "date": "2026-12-08"
+    },
+    {
+     "title": "good-mcp-server skill audits and tests MCP servers",
+     "body": "The Glassray skill checks 22 items and reports each with file and line references. It fixes items one at a time and tests the result with new agents. GitHub search showed 41 stars. Install: git clone https://github.com/glassray/good-mcp-server ~/.claude/skills/good-mcp-server",
+     "why": "Teams can review an MCP server against a checklist before release.",
+     "topics": [
+      "Skills",
+      "MCP"
+     ],
+     "source": "GitHub",
+     "url": "https://github.com/glassray/good-mcp-server",
+     "date": "2026-12-08"
+    },
+    {
+     "title": "claude-react-security plugin reviews front-end security",
+     "body": "The plugin reviews React, Next.js and Vite front ends. Checks include cross-site scripting sinks, redirects, token storage, secrets in the bundle, Server Actions and dependencies. The post that lists it gives no install command or maker.",
+     "why": "It adds a security check for web front ends inside Claude Code.",
+     "topics": [
+      "Plugins",
+      "Claude Code"
+     ],
+     "source": "X · @KitPloit · 17 likes · 2 reposts",
+     "url": "https://x.com/KitPloit/status/2130211024858939607",
+     "date": "2026-12-08"
+    }
+   ]
+  },
+  "x-desk": {
+   "routine": "x-desk",
+   "status": "done",
+   "headline": "Google DeepMind announced Nano Banana 3, its most precise image model for step-by-step editing.",
+   "filed": "2026-12-09T02:19:30Z",
+   "note": "This desk read 36 posts; 10 passed the filter, and 6 are listed after removal of duplicates and lower-ranked posts.",
+   "items": [
+    {
+     "title": "Codex Capture plugin records video walkthroughs of changes",
+     "body": "OpenAI Developers announced the Capture plugin for Codex. Codex records the app or project, edits the footage and makes a demo for reviewers and teammates.",
+     "why": "A video of a change can speed up pull request review.",
+     "topics": [
+      "OpenAI",
+      "AI tools"
+     ],
+     "source": "X · @OpenAIDevs · 6070 likes · 357 reposts",
+     "url": "https://x.com/OpenAIDevs/status/2130036423755780118",
+     "date": "2026-12-08"
+    },
+    {
+     "title": "Two new open weight speech models run on a Mac",
+     "body": "Simon Willison ran two new open weight models on his Mac. He had Claude build a user interface that includes a live transcription mode. His linked post gives the details.",
+     "why": "Open weight speech models can run locally without a hosted API.",
+     "topics": [
+      "Open models",
+      "AI tools"
+     ],
+     "source": "X · @simonw · 772 likes · 43 reposts",
+     "url": "https://x.com/simonw/status/2130056958887780487",
+     "date": "2026-12-08"
+    },
+    {
+     "title": "NeurIPS Sydney notes show a shift back to architectures",
+     "body": "swyx published field notes from AI Engineer and NeurIPS Sydney 2026. He reports 42% more NeurIPS submissions than in 2025. He also reports a large move from reinforcement learning papers to fundamentals such as architectures.",
+     "why": "The research direction gives an early signal about future model designs.",
+     "topics": [
+      "AI research"
+     ],
+     "source": "X · @swyx · 215 likes · 14 reposts",
+     "url": "https://x.com/swyx/status/2130021565748429019",
+     "date": "2026-12-08"
+    }
+   ]
+  },
+  "gadgets": {
+   "routine": "gadgets",
+   "status": "done",
+   "headline": "Nothing launched the Ear (note), $199 earbuds with an AI recording case.",
+   "filed": "2026-12-09T02:21:30Z",
+   "note": "Some tech site searches failed, and no India prices were found.",
+   "items": [
+    {
+     "title": "Nothing Ear (note) adds AI recording to earbuds",
+     "body": "The case has Talk and Record buttons and 512 MB of storage for up to 53 hours of audio. The earbuds have noise cancellation up to 45 dB and 300 free transcription minutes per month. The price is $199 or £179. Purchase invitations start on December 15, and no India date is announced.",
+     "why": "Buyers get a dedicated meeting recorder and transcription in an earbud case.",
+     "topics": [
+      "AI gadgets",
+      "Audio"
+     ],
+     "source": "The Open Press",
+     "url": "https://theopenpress.in/article/nothing-ear-note-launch-199-ai-notetaking-earbuds-recording-case",
+     "date": "2026-12-08"
+    },
+    {
+     "title": "Røde launches NTH-50 Wireless headphones at $249",
+     "body": "The headphones use Bluetooth 5.4 with aptX HD and 40 mm drivers. They also connect by USB-C or a 3.5 mm cable. Playback lasts 30 hours per charge. They have no active noise cancellation and are on sale now.",
+     "why": "The built-in solid-state microphones target voice capture for calls and creators.",
+     "topics": [
+      "Audio"
+     ],
+     "source": "TechRadar",
+     "url": "https://www.techradar.com/audio/wireless-headphones/rodes-first-wireless-headphones-promise-great-sound-for-creators-but-naturally-its-the-microphone-setup-you-might-really-be-interested-in",
+     "date": "2026-12-08"
+    }
+   ]
+  },
+  "tech-pulse": {
+   "routine": "tech-pulse",
+   "status": "done",
+   "headline": "HashiCorp is investigating malicious activity in its CI systems and advises users to pause automatic upgrades.",
+   "filed": "2026-12-09T02:21:30Z",
+   "note": "Reddit was skipped because the Composio Reddit tool returned HTTP 429.",
+   "items": [
+    {
+     "title": "HashiCorp investigates malicious activity in its CI systems",
+     "body": "HashiCorp detected the activity on December 5. It has found no evidence that published releases or the Signore1 signing key were compromised, but the investigation continues. It advises users to pin providers with dependency lock files, use only official channels and pause automatic upgrades. The bulletin lists IP and domain indicators of compromise.",
+     "why": "Terraform and Vault users must check logs and pin dependencies now.",
+     "topics": [
+      "Security",
+      "DevOps"
+     ],
+     "source": "Hacker News · 735 points · 323 comments",
+     "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+     "date": "2026-12-08"
+    },
+    {
+     "title": "Linux flaw lets local users hijack TCP ports",
+     "body": "CVE-2026-143532 has a CVSS score of 7.8. A local user without privileges can receive new connections that belong to another user's service. The flaw dates from kernel 4.11. Fixes are in 6.1.194, 6.6.164, 6.12.121, 6.18.67, 7.3.8 and 7.4-rc4.",
+     "why": "Shared Linux hosts and container nodes need a kernel update.",
+     "topics": [
+      "Security",
+      "DevOps"
+     ],
+     "source": "Hacker News · 661 points · 152 comments",
+     "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "OpenRouter report: agents now send 79% of tokens",
+     "body": "OpenRouter data runs through November 30. Agent API keys sent 79% of tokens in November, up from 19% in December 2025. The blended price per million paid tokens fell 84%, from $0.88 to $0.14. Open-weight models handled 78% of tokens, but closed models took nearly three quarters of spend.",
+     "why": "The data shows how agent traffic changes model cost and caching.",
+     "topics": [
+      "Agents",
+      "AI research",
+      "Open models"
+     ],
+     "source": "Hacker News · 241 points · 88 comments",
+     "url": "https://openrouter.ai/state-of-ai/2026",
+     "date": "2026-12-08"
+    }
+   ]
+  },
+  "aws-news": {
+   "routine": "aws-news",
+   "status": "done",
+   "headline": "Amazon Bedrock has a new console for the bedrock-runtime endpoint in all commercial Regions.",
+   "filed": "2026-12-09T02:21:30Z",
+   "note": "The What's New feed copy ended on December 7, and no new AWS GitHub repo met the star thresholds.",
+   "items": [
+    {
+     "title": "Amazon Bedrock gets a new console",
+     "body": "The console has a model catalog, a workbench for model comparison and an account usage dashboard. It supports Anthropic-compatible and OpenAI-compatible APIs, Converse and InvokeModel. It is available in all commercial Regions.",
+     "why": "Engineers can compare models and monitor use in one place.",
+     "topics": [
+      "Bedrock",
+      "DevOps"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-new-console-runtime/",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "Bedrock web search reaches bedrock-runtime for GPT models",
+     "body": "One tool entry in an OpenAI Responses API request turns on the search. Bedrock runs it and returns an answer with citations. Domain filtering and user location are supported. It works through US and Global cross-Region inference profiles.",
+     "why": "Agents get cited web results without a separate search service.",
+     "topics": [
+      "Bedrock",
+      "Agents"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-web-search-runtime/",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "Amazon Bedrock keeps Claude Sonnet inference inside Japan",
+     "body": "The Japan inference profile routes requests between Tokyo and Osaka. Inference and customer data stay in Japan. The profile ID is jp.anthropic.claude-sonnet-5-5.",
+     "why": "Teams with Japan data residency rules can use the model.",
+     "topics": [
+      "Claude",
+      "Bedrock",
+      "Security"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-5-5-japan-cris/",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "SageMaker Studio manages HyperPod EKS training and deployment",
+     "body": "Studio forms submit PyTorch and Ray jobs and deploy models. Workload pages show pods, metrics, events and CloudWatch logs. The features need HyperPod clusters with Amazon EKS and the listed add-ons.",
+     "why": "Data scientists can run jobs on EKS clusters without kubectl.",
+     "topics": [
+      "Kubernetes",
+      "DevOps"
+     ],
+     "source": "AWS Machine Learning Blog",
+     "url": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "MSK Express brokers support the DeleteRecords API",
+     "body": "Applications can delete records before a set offset in a partition. Existing tools such as kafka-delete-records.sh work. It applies to new and existing clusters at no extra cost.",
+     "why": "Teams can remove old Kafka data early and lower storage cost.",
+     "topics": [
+      "Cost",
+      "DevOps"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/msk-express-deleterecords-api/",
+     "date": "2026-12-07"
+    }
+   ]
+  },
+  "layoffs": {
+   "routine": "layoffs",
+   "status": "done",
+   "headline": "Merlin will cut about 100 jobs, half of its workforce.",
+   "filed": "2026-12-09T02:21:30Z",
+   "note": "TrueUp could not be fetched; the Broadcom notice is older than 48 hours and was not filed before.",
+   "items": [
+    {
+     "title": "Merlin cuts about 100 jobs, half its staff",
+     "body": "Merlin told employees on December 8 about the plan, according to an SEC filing. It affects about 100 people, about 50% of the global workforce. The company expects $9 million to $13 million in charges. The Boston Globe reports that it is consulting on closure of its New Zealand operations.",
+     "why": "An autonomous flight software company halves its team to extend its cash.",
+     "topics": [
+      "Layoffs"
+     ],
+     "source": "SEC 8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/2028707/000162828026077833/mrln-20261208.htm",
+     "date": "2026-12-08",
+     "company": "Merlin",
+     "count": 100,
+     "pct": 50,
+     "country": "Global",
+     "location": "New Zealand operations under consultation",
+     "industry": "Other tech",
+     "kind": "layoff"
+    },
+    {
+     "title": "Broadcom files to cut 122 California jobs",
+     "body": "A California WARN notice dated December 3 covers 122 workers in Santa Clara County. The cuts take effect on February 12, 2027. The data comes from the GoLayoffs tracker, which cites the state WARN list.",
+     "why": "A large chip and software vendor reduces staff in Silicon Valley.",
+     "topics": [
+      "Layoffs",
+      "Big tech"
+     ],
+     "source": "GoLayoffs · cites California WARN",
+     "url": "https://golayoffs.com/layoffs/broadcom/",
+     "date": "2026-12-03",
+     "company": "Broadcom",
+     "count": 122,
+     "pct": null,
+     "country": "United States",
+     "location": "Santa Clara County, California",
+     "industry": "Semiconductors",
+     "kind": "layoff"
+    }
+   ]
+  }
+ },
+ "briefing": "Good morning. This is The Nexos Daily for Wednesday, 9 December 2026.\n\nAnthropic changed its Usage Policy. From 8 December, you cannot use Claude to develop new methods that break widely used cryptography. Expanded safeguards run on Claude Opus 5.5, Fable 5.2 and Mythos 5.2. Anthropic expects them to affect less than 0.006 percent of Opus sessions. You can still add encryption to an app and find bugs in cryptography code.\n\nIn security, HashiCorp is investigating malicious activity in its CI systems. It found no evidence that releases or its signing key were compromised. Pin providers with lock files and pause automatic upgrades until the investigation ends. North Pole Security reports that two malware families commit Claude Code hooks and VS Code tasks to repositories. Alert when git writes agent configuration files. A Linux kernel flaw lets a local user take over TCP ports of another service. Fixed kernels are available.\n\nIn the Claude ecosystem, Claude Code version 2.1.339 adds Haiku 5.5 on Bedrock, Vertex and Foundry, and fixes scheduled tasks that ran twice. Claude Managed Agents can now get short-lived authorization grants for MCP servers, in beta. The QuickBooks plugin for Claude is generally available in the United States. Anthropic also published a guide to take agents to production.\n\nIn models, Google launched Nano Banana 3. It can edit one object and keep the rest of the scene, and it can split an image into layers. Meta released Muse Ember 1.1 with 30 percent lower token prices and a 1 million token context. GitHub Copilot Fusion now picks a model and reasoning effort for each turn. OpenRouter reports that agents sent 79 percent of its tokens in November.\n\nIn chips, imec, Samsung, ASML and Lam Research patterned 18 nanometer pitch ruthenium wires with one High NA EUV exposure. NVIDIA reports a global weather simulation that uses 50 times less energy. A new paper shows agents that rewrite code to 45 percent fewer tokens while all tests still pass.\n\nOn AWS, Amazon Bedrock has a new console with a model catalog, a workbench and a usage dashboard. Claude Sonnet 5.5 now supports inference that stays inside Japan. Bedrock web search works with GPT models, and MSK Express brokers support the DeleteRecords API.\n\nIn layoffs, Merlin will cut about 100 jobs, half of its staff. Broadcom filed to cut 122 jobs in California.\n\nIn gadgets, Nothing launched the Ear note earbuds at 199 dollars, with a case that records up to 53 hours of audio.\n\nOn GitHub, Strata, an engine that runs large AI models on consumer hardware, gained 2,847 stars in a day.\n\nThat is the news for today."
+}

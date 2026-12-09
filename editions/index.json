@@ -1,6 +1,11 @@
 {
  "editions": [
   {
+   "date": "2026-12-09",
+   "stories": 33,
+   "headline": "Anthropic bans Claude use for new cryptography attacks"
+  },
+  {
    "date": "2026-12-08",
    "stories": 33,
    "headline": "Gemini 4 Carbon and Argon API prices double"

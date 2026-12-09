@@ -1,0 +1,338 @@
+{
+ "date": "2026-12-09",
+ "generated": "2026-12-09T02:51:16Z",
+ "headline": "Niko1221/Strata, an engine to run large AI models on consumer hardware, leads GitHub Trending with 2,847 stars in a day.",
+ "periods": {
+  "daily": {
+   "topics": [
+    "Local inference",
+    "Agent skills",
+    "Generative UI",
+    "Agent security"
+   ],
+   "repos": [
+    {
+     "repo": "Niko1221/Strata",
+     "url": "https://github.com/Niko1221/Strata",
+     "description": "Installer and engine that run large AI models on consumer hardware.",
+     "kind": "AI infra",
+     "language": "C++",
+     "stars": 55581,
+     "gained": 2847,
+     "source": "GitHub Trending"
+    },
+    {
+     "repo": "thesysdev/openui",
+     "url": "https://github.com/thesysdev/openui",
+     "description": "Open standard for user interfaces that AI generates.",
+     "kind": "Dev tool",
+     "language": "TypeScript",
+     "stars": 20129,
+     "gained": 1306,
+     "source": "GitHub Trending"
+    },
+    {
+     "repo": "RinDig/icm-architect",
+     "url": "https://github.com/RinDig/icm-architect",
+     "description": "Agent skill that turns a process into a folder-based workspace.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 8054,
+     "gained": 1292,
+     "source": "GitHub Trending"
+    },
+    {
+     "repo": "magnitudedev/magnitude",
+     "url": "https://github.com/magnitudedev/magnitude",
+     "description": "Inference engine that spreads a model across GPU, RAM and SSD.",
+     "kind": "AI infra",
+     "language": "Rust",
+     "stars": 11168,
+     "gained": 1026,
+     "source": "GitHub Trending"
+    },
+    {
+     "repo": "BitterSecurity/Decepticon",
+     "url": "https://github.com/BitterSecurity/Decepticon",
+     "description": "Autonomous hacking agent for red team work.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 8257,
+     "gained": 751,
+     "source": "GitHub Trending"
+    },
+    {
+     "repo": "tt-a1i/archify",
+     "url": "https://github.com/tt-a1i/archify",
+     "description": "Agent skill that turns plans or codebases into interactive diagrams.",
+     "kind": "Skill",
+     "language": "JavaScript",
+     "stars": 104958,
+     "gained": 713,
+     "source": "GitHub Trending"
+    },
+    {
+     "repo": "Infisical/infisical",
+     "url": "https://github.com/Infisical/infisical",
+     "description": "Open-source platform for secrets, certificates and access for people and agents.",
+     "kind": "Dev tool",
+     "language": "TypeScript",
+     "stars": 32886,
+     "gained": 582,
+     "source": "GitHub Trending"
+    },
+    {
+     "repo": "unslothai/unsloth",
+     "url": "https://github.com/unslothai/unsloth",
+     "description": "Local interface to run and train LLMs and diffusion models.",
+     "kind": "AI infra",
+     "language": "Python",
+     "stars": 81936,
+     "gained": 483,
+     "source": "GitHub Trending"
+    },
+    {
+     "repo": "ChromeDevTools/chrome-devtools-mcp",
+     "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+     "description": "MCP server that gives coding agents Chrome DevTools.",
+     "kind": "MCP server",
+     "language": "TypeScript",
+     "stars": 61623,
+     "gained": 432,
+     "source": "GitHub Trending"
+    },
+    {
+     "repo": "jundot/omlx",
+     "url": "https://github.com/jundot/omlx",
+     "description": "LLM inference server for Apple Silicon with batching and SSD caching.",
+     "kind": "AI infra",
+     "language": "Python",
+     "stars": 24930,
+     "gained": 305,
+     "source": "GitHub Trending"
+    }
+   ]
+  },
+  "weekly": {
+   "topics": [
+    "Agent-native 3D tools",
+    "MCP servers",
+    "Agent skills",
+    "Rewrite tools"
+   ],
+   "repos": [
+    {
+     "repo": "wrong-nebula/sculta",
+     "url": "https://github.com/wrong-nebula/sculta",
+     "description": "Rust 3D modeling engine for AI agents with a CLI and MCP server.",
+     "kind": "MCP server",
+     "language": "Rust",
+     "stars": 14052,
+     "gained": 14052,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "xikhar/pixelcore",
+     "url": "https://github.com/xikhar/pixelcore",
+     "description": "Agent skill to make pixel art games and animations.",
+     "kind": "Skill",
+     "language": "JavaScript",
+     "stars": 1979,
+     "gained": 1979,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "sai2fast/zword",
+     "url": "https://github.com/sai2fast/zword",
+     "description": "Reverse engineering engine that lets AI agents decompile binaries.",
+     "kind": "Dev tool",
+     "language": "Rust",
+     "stars": 1326,
+     "gained": 1326,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "datawhalechina/how-agentic",
+     "url": "https://github.com/datawhalechina/how-agentic",
+     "description": "Chinese course on how to design AI agents from zero.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 1189,
+     "gained": 1189,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "EL4CTEO/rust-blender-mcp",
+     "url": "https://github.com/EL4CTEO/rust-blender-mcp",
+     "description": "Blender MCP server in Rust for faster tool calls.",
+     "kind": "MCP server",
+     "language": "Rust",
+     "stars": 1018,
+     "gained": 1018,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "QwinkleTee/fastsh",
+     "url": "https://github.com/QwinkleTee/fastsh",
+     "description": "Windows command runner and web distiller that is also an MCP server.",
+     "kind": "MCP server",
+     "language": "Rust",
+     "stars": 881,
+     "gained": 881,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "NVlabs/nanolize",
+     "url": "https://github.com/NVlabs/nanolize",
+     "description": "Tool that reduces a repository to half the code and keeps selected behaviors.",
+     "kind": "Dev tool",
+     "language": "Python",
+     "stars": 497,
+     "gained": 497,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "mrnote-ai/MRNote",
+     "url": "https://github.com/mrnote-ai/MRNote",
+     "description": "AI workspace for writing, drawing and planning.",
+     "kind": "Other",
+     "language": "TypeScript",
+     "stars": 364,
+     "gained": 364,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "boracomet/go-anything",
+     "url": "https://github.com/boracomet/go-anything",
+     "description": "Tool to rewrite an app in Go in steps and check each step.",
+     "kind": "Dev tool",
+     "language": "Go",
+     "stars": 316,
+     "gained": 316,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "agnogad/ohmyrust",
+     "url": "https://github.com/agnogad/ohmyrust",
+     "description": "Coding agent skill and CLI toolkit for fast Rust builds and strict lints.",
+     "kind": "Skill",
+     "language": "Rust",
+     "stars": 291,
+     "gained": 291,
+     "source": "GitHub search"
+    }
+   ]
+  },
+  "monthly": {
+   "topics": [
+    "Rewrite tools",
+    "Agent harnesses",
+    "Local agents",
+    "Agent skills",
+    "MCP tools"
+   ],
+   "repos": [
+    {
+     "repo": "erkamyaman/rust-anything",
+     "url": "https://github.com/erkamyaman/rust-anything",
+     "description": "Tool to rewrite an app in Rust in steps and check each step.",
+     "kind": "Dev tool",
+     "language": "Rust",
+     "stars": 15341,
+     "gained": 15341,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "wrong-nebula/sculta",
+     "url": "https://github.com/wrong-nebula/sculta",
+     "description": "Rust 3D modeling engine for AI agents with a CLI and MCP server.",
+     "kind": "MCP server",
+     "language": "Rust",
+     "stars": 14052,
+     "gained": 14052,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "microsoft/FreeHand",
+     "url": "https://github.com/microsoft/FreeHand",
+     "description": "Minimal agent harness with one bash tool and model-managed context.",
+     "kind": "Agent framework",
+     "language": "Python",
+     "stars": 8299,
+     "gained": 8299,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "EL4CTEO/fast-anything",
+     "url": "https://github.com/EL4CTEO/fast-anything",
+     "description": "Workflow to port only the slow functions of an app to Rust with a coding agent.",
+     "kind": "Dev tool",
+     "language": "Rust",
+     "stars": 7063,
+     "gained": 7063,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "simplexai-labs/linger",
+     "url": "https://github.com/simplexai-labs/linger",
+     "description": "Open-source personal agent that runs on your PC.",
+     "kind": "Agent framework",
+     "language": "TypeScript",
+     "stars": 6430,
+     "gained": 6430,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "nexu-io/opengame",
+     "url": "https://github.com/nexu-io/opengame",
+     "description": "Game-building agent for Unity and Unreal that works with many coding agents.",
+     "kind": "Coding agent",
+     "language": "TypeScript",
+     "stars": 6281,
+     "gained": 6281,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "pierridotite/mobile-agent-testers",
+     "url": "https://github.com/pierridotite/mobile-agent-testers",
+     "description": "Claude Code agents that test mobile apps in parallel on simulators.",
+     "kind": "Dev tool",
+     "language": "Python",
+     "stars": 4099,
+     "gained": 4099,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "xikhar/papercraft",
+     "url": "https://github.com/xikhar/papercraft",
+     "description": "Agent skill to build games and web pages in a papercraft style.",
+     "kind": "Skill",
+     "language": "JavaScript",
+     "stars": 3900,
+     "gained": 3900,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "erkamyaman/unslop-anything",
+     "url": "https://github.com/erkamyaman/unslop-anything",
+     "description": "Agent skill that finds and fixes AI-looking user interfaces.",
+     "kind": "Skill",
+     "language": "JavaScript",
+     "stars": 3414,
+     "gained": 3414,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "openai/mcpfs",
+     "url": "https://github.com/openai/mcpfs",
+     "description": "Tool that exposes MCP servers as a filesystem.",
+     "kind": "Dev tool",
+     "language": "Rust",
+     "stars": 3333,
+     "gained": 3333,
+     "source": "GitHub search"
+    }
+   ]
+  }
+ }
+}

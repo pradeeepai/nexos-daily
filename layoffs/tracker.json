@@ -1,6 +1,20 @@
 {
  "entries": [
   {
+   "date": "2026-12-08",
+   "company": "Merlin",
+   "count": 100,
+   "count_text": "",
+   "pct": 50,
+   "location": "New Zealand operations under consultation",
+   "country": "Global",
+   "industry": "Other tech",
+   "kind": "layoff",
+   "confirmed": true,
+   "source": "SEC 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/2028707/000162828026077833/mrln-20261208.htm"
+  },
+  {
    "date": "2026-12-04",
    "company": "Scale AI",
    "count": null,
@@ -41,6 +55,20 @@
    "confirmed": true,
    "source": "NL Times",
    "url": "https://nltimes.nl/2026/12/04/asml-layoffs-coming-lower-expected-441-jobs-cut-technology-department"
+  },
+  {
+   "date": "2026-12-03",
+   "company": "Broadcom",
+   "count": 122,
+   "count_text": "",
+   "pct": null,
+   "location": "Santa Clara County, California",
+   "country": "United States",
+   "industry": "Semiconductors",
+   "kind": "layoff",
+   "confirmed": true,
+   "source": "GoLayoffs",
+   "url": "https://golayoffs.com/layoffs/broadcom/"
   },
   {
    "date": "2026-12-02",
@@ -2311,5 +2339,5 @@
    "url": "https://golayoffs.com/tech-layoff-tracker/"
   }
  ],
- "updated": "2026-12-08T02:51:17Z"
+ "updated": "2026-12-09T02:51:16Z"
 }
