@@ -1,0 +1,338 @@
+{
+ "date": "2026-12-10",
+ "generated": "2026-12-10T02:51:27Z",
+ "headline": "Misakago/langcore-live2d-studio is the fastest-growing new repo, with 489 stars in its first day.",
+ "periods": {
+  "daily": {
+   "topics": [
+    "Agent skills",
+    "MCP servers",
+    "Device control",
+    "Usage monitors"
+   ],
+   "repos": [
+    {
+     "repo": "Misakago/langcore-live2d-studio",
+     "url": "https://github.com/Misakago/langcore-live2d-studio",
+     "description": "Browser studio for Live2D characters with local face tracking.",
+     "kind": "Dev tool",
+     "language": "TypeScript",
+     "stars": 489,
+     "gained": 489,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "higesho/jp-localization-skill",
+     "url": "https://github.com/higesho/jp-localization-skill",
+     "description": "Claude skill that guides Japanese translation patches for English PC games.",
+     "kind": "Skill",
+     "language": "",
+     "stars": 47,
+     "gained": 47,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "Genesius001/touchbar-layers",
+     "url": "https://github.com/Genesius001/touchbar-layers",
+     "description": "Shows Codex and Claude usage limits on the MacBook Pro Touch Bar.",
+     "kind": "Dev tool",
+     "language": "JavaScript",
+     "stars": 43,
+     "gained": 43,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "daugf2527/maiyulao-cad",
+     "url": "https://github.com/daugf2527/maiyulao-cad",
+     "description": "Rust DWG and DXF engine with an MCP server for agents.",
+     "kind": "MCP server",
+     "language": "Rust",
+     "stars": 27,
+     "gained": 27,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "SpaceZephyr/awesome-design-for-agents",
+     "url": "https://github.com/SpaceZephyr/awesome-design-for-agents",
+     "description": "Collection of design examples and design skills for agents.",
+     "kind": "Skill",
+     "language": "JavaScript",
+     "stars": 18,
+     "gained": 18,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "di-omics/autonomous-lab-instruments",
+     "url": "https://github.com/di-omics/autonomous-lab-instruments",
+     "description": "Map of 477 lab instruments that agents could drive, with drivers and software twins.",
+     "kind": "Other",
+     "language": "JavaScript",
+     "stars": 18,
+     "gained": 18,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "ailtonvivaz/trail",
+     "url": "https://github.com/ailtonvivaz/trail",
+     "description": "Mac app, CLI and MCP server to control iOS and Android devices and emulators.",
+     "kind": "MCP server",
+     "language": "Swift",
+     "stars": 17,
+     "gained": 17,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "justjavac/convert-anything",
+     "url": "https://github.com/justjavac/convert-anything",
+     "description": "Local file format conversion skill for AI agents.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 13,
+     "gained": 13,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "kyros-software/tandem",
+     "url": "https://github.com/kyros-software/tandem",
+     "description": "Shared Chrome browser for a person and Claude Code.",
+     "kind": "Dev tool",
+     "language": "JavaScript",
+     "stars": 10,
+     "gained": 10,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "subbieworld/launch-film-skill",
+     "url": "https://github.com/subbieworld/launch-film-skill",
+     "description": "Claude skill that produces a product launch video.",
+     "kind": "Skill",
+     "language": "HTML",
+     "stars": 10,
+     "gained": 10,
+     "source": "GitHub search"
+    }
+   ]
+  },
+  "weekly": {
+   "topics": [
+    "Agent skills",
+    "MCP servers",
+    "Reverse engineering",
+    "Rust tooling"
+   ],
+   "repos": [
+    {
+     "repo": "xikhar/pixelcore",
+     "url": "https://github.com/xikhar/pixelcore",
+     "description": "Agent skill to make pixel art games and animations.",
+     "kind": "Skill",
+     "language": "JavaScript",
+     "stars": 2274,
+     "gained": 2274,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "sai2fast/zword",
+     "url": "https://github.com/sai2fast/zword",
+     "description": "Reverse engineering engine that lets AI agents decompile binaries.",
+     "kind": "Dev tool",
+     "language": "Rust",
+     "stars": 1856,
+     "gained": 1856,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "QwinkleTee/fastsh",
+     "url": "https://github.com/QwinkleTee/fastsh",
+     "description": "Windows command runner and web distiller that is also an MCP server.",
+     "kind": "MCP server",
+     "language": "Rust",
+     "stars": 1642,
+     "gained": 1642,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "datawhalechina/how-agentic",
+     "url": "https://github.com/datawhalechina/how-agentic",
+     "description": "Chinese course on how to design AI agents from zero.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 1363,
+     "gained": 1363,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "EL4CTEO/rust-blender-mcp",
+     "url": "https://github.com/EL4CTEO/rust-blender-mcp",
+     "description": "Blender MCP server in Rust for faster tool calls.",
+     "kind": "MCP server",
+     "language": "Rust",
+     "stars": 1155,
+     "gained": 1155,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "NVlabs/nanolize",
+     "url": "https://github.com/NVlabs/nanolize",
+     "description": "Tool that reduces a repository to half the code and keeps selected behaviors.",
+     "kind": "Dev tool",
+     "language": "Python",
+     "stars": 710,
+     "gained": 710,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "sakuraoxo-clio/weiyu-vibevideo-skills",
+     "url": "https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills",
+     "description": "Video editing skills for Claude Code and Codex, free for personal use only.",
+     "kind": "Skill",
+     "language": "TypeScript",
+     "stars": 451,
+     "gained": 451,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "roboterax/Fast-RUA",
+     "url": "https://github.com/roboterax/Fast-RUA",
+     "description": "Post-training code for a real-time agent that controls robots.",
+     "kind": "Model",
+     "language": "Python",
+     "stars": 441,
+     "gained": 441,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "agnogad/ohmyrust",
+     "url": "https://github.com/agnogad/ohmyrust",
+     "description": "Coding agent skill and CLI for fast Rust builds and strict lints.",
+     "kind": "Skill",
+     "language": "Rust",
+     "stars": 347,
+     "gained": 347,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "DrCintas/quantum-safe",
+     "url": "https://github.com/DrCintas/quantum-safe",
+     "description": "Agent skill that moves a codebase to post-quantum cryptography.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 308,
+     "gained": 308,
+     "source": "GitHub search"
+    }
+   ]
+  },
+  "monthly": {
+   "topics": [
+    "Agent harnesses",
+    "Rewrite tools",
+    "Agent skills",
+    "MCP tools",
+    "Local inference"
+   ],
+   "repos": [
+    {
+     "repo": "wrong-nebula/sculta",
+     "url": "https://github.com/wrong-nebula/sculta",
+     "description": "Rust 3D modeling engine for AI agents.",
+     "kind": "MCP server",
+     "language": "Rust",
+     "stars": 16018,
+     "gained": 16018,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "erkamyaman/rust-anything",
+     "url": "https://github.com/erkamyaman/rust-anything",
+     "description": "Tool to rewrite an app in Rust in steps and check each step.",
+     "kind": "Dev tool",
+     "language": "Rust",
+     "stars": 15701,
+     "gained": 15701,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "microsoft/FreeHand",
+     "url": "https://github.com/microsoft/FreeHand",
+     "description": "Minimal agent harness with one bash tool and model-managed context.",
+     "kind": "Agent framework",
+     "language": "Python",
+     "stars": 9325,
+     "gained": 9325,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "EL4CTEO/fast-anything",
+     "url": "https://github.com/EL4CTEO/fast-anything",
+     "description": "Workflow to port only the slow functions of an app to Rust with a coding agent.",
+     "kind": "Dev tool",
+     "language": "Rust",
+     "stars": 7160,
+     "gained": 7160,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "nexu-io/opengame",
+     "url": "https://github.com/nexu-io/opengame",
+     "description": "Game-building agent for Unity and Unreal that works with many coding agents.",
+     "kind": "Coding agent",
+     "language": "TypeScript",
+     "stars": 6486,
+     "gained": 6486,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "simplexai-labs/linger",
+     "url": "https://github.com/simplexai-labs/linger",
+     "description": "Open-source personal agent that runs on your PC.",
+     "kind": "Agent framework",
+     "language": "TypeScript",
+     "stars": 6484,
+     "gained": 6484,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "pierridotite/mobile-agent-testers",
+     "url": "https://github.com/pierridotite/mobile-agent-testers",
+     "description": "Claude Code agents that test mobile apps in parallel on phones.",
+     "kind": "Dev tool",
+     "language": "Python",
+     "stars": 4211,
+     "gained": 4211,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "xikhar/papercraft",
+     "url": "https://github.com/xikhar/papercraft",
+     "description": "Agent skill to build games and web pages in a papercraft style.",
+     "kind": "Skill",
+     "language": "JavaScript",
+     "stars": 4020,
+     "gained": 4020,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "openai/mcpfs",
+     "url": "https://github.com/openai/mcpfs",
+     "description": "Filesystem tools for MCP.",
+     "kind": "Dev tool",
+     "language": "Rust",
+     "stars": 3577,
+     "gained": 3577,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "sybil-solutions/inference-optimisation-skill",
+     "url": "https://github.com/sybil-solutions/inference-optimisation-skill",
+     "description": "Agent skill that tunes the speed of local LLM serving.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 3332,
+     "gained": 3332,
+     "source": "GitHub search"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,470 @@
+{
+ "date": "2026-12-10",
+ "generated": "2026-12-10T02:51:27Z",
+ "sections": {
+  "tech-news": {
+   "routine": "tech-news",
+   "status": "done",
+   "headline": "Anthropic launched async tools, so Claude can continue to work while slow tool calls run.",
+   "filed": "2026-12-10T02:19:30Z",
+   "note": "",
+   "items": [
+    {
+     "title": "Claude API adds async tools for long-running calls",
+     "body": "An application can answer a slow tool call with a tool_result that has status \"running\" and send the final result later. The feature is generally available on the Messages API and in public beta on Claude Managed Agents. It supports Claude Opus 4.8 and newer models. Batch requests do not support it.",
+     "why": "Agents can start a slow build, deploy or query and continue other work.",
+     "topics": [
+      "Claude",
+      "Agents"
+     ],
+     "source": "Claude changelog",
+     "url": "https://claude.com/changelog/async-tools-keep-claude-working",
+     "date": "2026-12-09"
+    },
+    {
+     "title": "Claude Code 2.1.341 blocks sandbox access to saved logins",
+     "body": "Sandboxed commands no longer read saved SSH, cloud and similar logins by default. The release adds customHeadersHelper, which runs a command that adds HTTP headers to model requests for gateways. It also fixes Bedrock requests behind a proxy and scheduled tasks that ran in several sessions at once.",
+     "why": "Sandboxed commands that use SSH or cloud credentials can fail until you allow access.",
+     "topics": [
+      "Claude Code",
+      "Security",
+      "DevOps"
+     ],
+     "source": "GitHub · anthropics/claude-code",
+     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
+     "date": "2026-12-09"
+    },
+    {
+     "title": "UK institute: Kimi K3.1 Pro matches Mythos 5 on cyber ranges",
+     "body": "Kimi K3.1 Pro completed a 23-step network attack range in 3 of 10 attempts. Claude Mythos 5, with system safeguards off, completed it in 2 of 10. The four full Kimi solves cost about US$42 on average in API use. Neither model solved the hardest range.",
+     "why": "An open-weight model now has attack capability near a restricted frontier model.",
+     "topics": [
+      "Open models",
+      "Security",
+      "AI research"
+     ],
+     "source": "UK AI Security Institute",
+     "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+     "date": "2026-12-08",
+     "also": [
+      {
+       "section": "Pulse",
+       "source": "Hacker News · 239 points · 88 comments",
+       "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+      }
+     ]
+    },
+    {
+     "title": "Claude Managed Agents add permission policies and agent identity grants",
+     "body": "Custom tools now accept an auto or always_ask permission policy. Self-hosted agents can pause, which interrupts running sessions and refuses new work. Workload authorization grants in beta let a server get an OAuth access token for each agent.",
+     "why": "Teams can control custom tool calls and call OAuth MCP servers without stored secrets.",
+     "topics": [
+      "Agents",
+      "MCP",
+      "Security"
+     ],
+     "source": "Claude Platform release notes",
+     "url": "https://platform.claude.com/docs/en/release-notes/overview",
+     "date": "2026-12-09"
+    },
+    {
+     "title": "Microsoft 365 write tools turn on for Claude organizations",
+     "body": "The rollout covers eligible Team and Enterprise organizations that added the connector before November 9. The tools start as Always ask. A tool set to Always allow can run without a question, also in some scheduled tasks. Admins can block tools under Connectors.",
+     "why": "Claude can send email and Teams messages, so admins must review tool settings.",
+     "topics": [
+      "Claude",
+      "AI tools",
+      "Security"
+     ],
+     "source": "Claude changelog",
+     "url": "https://claude.com/changelog/microsoft-365-write-tools-turning-on",
+     "date": "2026-12-09"
+    }
+   ]
+  },
+  "chips": {
+   "routine": "chips",
+   "status": "done",
+   "headline": "NVIDIA reports up to 89,500 tokens per second per GPU for Amazon Ergo on Vera Rubin NVL72.",
+   "filed": "2026-12-10T02:19:30Z",
+   "note": "",
+   "items": [
+    {
+     "title": "NVIDIA reports 89,500 tokens per second per GPU on Rubin",
+     "body": "The test served the 1.1-trillion-parameter Amazon Ergo model on Vera Rubin NVL72 with coding-agent traces and SGLang. GB300 NVL72 reached 58,500 tokens per second per GPU in the same test. The count includes input, cached input and output tokens. The figures are peak values from the vendor, with an estimated 6x better tokens per dollar.",
+     "why": "It shows the throughput and cost step for large coding-agent inference.",
+     "topics": [
+      "NVIDIA",
+      "Data centers",
+      "Architecture"
+     ],
+     "source": "Wccftech (from NVIDIA developer blog)",
+     "url": "https://wccftech.com/nvidia-manages-to-squeeze-a-whopping-89500-tokens-sec-per-gpu-out-of-amazons-1-1t-ergo-on-vera-rubin-nvl72/",
+     "date": "2026-12-08"
+    },
+    {
+     "title": "Theta foundation model learns directly from neural network weights",
+     "body": "Weight Space Labs and the University of St. Gallen trained the 3-billion-parameter model on 50,000 curated networks, or 170 billion weight tokens. It encodes a network into an embedding and decodes it back into working weights. A small CIFAR-10 network reached 66% test accuracy in 2.8x fewer steps than with Adam.",
+     "why": "Models that read and write weights could change how teams search, compress and initialize networks.",
+     "topics": [
+      "AI research",
+      "Architecture"
+     ],
+     "source": "Weight Space Labs",
+     "url": "https://weightspacelabs.ai/theta/",
+     "date": "2026-12-08",
+     "also": [
+      {
+       "section": "Pulse",
+       "source": "Hacker News · 448 points · 155 comments",
+       "url": "https://weightspacelabs.ai/theta/"
+      }
+     ]
+    },
+    {
+     "title": "Paper cuts quantum key recovery on secp256k1 to 21 seconds",
+     "body": "Khattar, Zalcman, Ekerå, Babbush and Gidney describe an attack with at most 13 quantum-networked machines or 37 classically networked machines. The estimate assumes a fast-clock superconducting architecture. It raises the success rate of a Bitcoin on-spend attack from about 61% to about 96%. The result is theoretical.",
+     "why": "It adds pressure to plan the move to post-quantum cryptography.",
+     "topics": [
+      "Architecture"
+     ],
+     "source": "arXiv 2612.13694",
+     "url": "https://arxiv.org/abs/2612.13694",
+     "date": "2026-12-08"
+    },
+    {
+     "title": "imec advances 2D transistors on 300 mm wafers",
+     "body": "imec reports monolayer WSe2 transistors on 300 mm wafers with a 50 nm contacted gate pitch. EUV lithography gave channel lengths down to 28 nm. The work is paper 41.2 at IEDM 2026 on December 16.",
+     "why": "2D channel materials are a candidate path for chips after silicon scaling.",
+     "topics": [
+      "Chips",
+      "Architecture"
+     ],
+     "source": "BALD Engineering blog",
+     "url": "https://www.blog.baldengineering.com/2026/12/iedm-2026-imec-advances-300-mm.html",
+     "date": "2026-12-09"
+    },
+    {
+     "title": "ZGCM-1.5-27B paper shows limits of benchmark-driven post-training",
+     "body": "The authors post-trained an open 27B model from Qwen3.8-27B and turned model failures into executable training tasks. They report 3.23x faster training. They also report that higher scores can bring longer reasoning, redundant tool calls and exhausted context. The paper led the Hugging Face daily list.",
+     "why": "Higher benchmark scores can make an agent model worse to use.",
+     "topics": [
+      "AI research"
+     ],
+     "source": "Hugging Face Papers",
+     "url": "https://huggingface.co/papers/2612.09708",
+     "date": "2026-12-09"
+    }
+   ]
+  },
+  "ecosystem": {
+   "routine": "ecosystem",
+   "status": "done",
+   "headline": "Cloudflare released a new version of its open-source security-audit skill for coding agents.",
+   "filed": "2026-12-10T02:19:30Z",
+   "note": "Reddit returned HTTP 429, so r/ClaudeAI posts are not included.",
+   "items": [
+    {
+     "title": "Cloudflare releases a new open-source security-audit skill",
+     "body": "Code plans the audit and splits the codebase, read-only model reviewers check each unit, and a separate checker verifies each finding. Cloudflare estimates US$15 to US$100 of model cost for a full audit of a typical service. The company says the earlier version has more than 80,000 stars. Install: copy skills/security-audit from cloudflare/security-audit-skill into the skills directory.",
+     "why": "It can audit a service or review changes in CI.",
+     "topics": [
+      "Skills",
+      "Claude Code"
+     ],
+     "source": "Cloudflare blog",
+     "url": "https://blog.cloudflare.com/new-security-audit-skill",
+     "date": "2026-12-09"
+    },
+    {
+     "title": "Anthropic moves Enterprise skills and connectors to a Plugins page",
+     "body": "The Plugins page replaces Customize in the sidebar on Enterprise plans. If the Plugins and skills switch is off, synced plugins are blocked in Cowork and the Claude Desktop Code tab. Owners restore them with that switch and Cloud code execution and file creation.",
+     "why": "Admins must check the switch that blocks synced plugins.",
+     "topics": [
+      "Plugins",
+      "Skills"
+     ],
+     "source": "Claude changelog",
+     "url": "https://claude.com/changelog/plugins-page-on-enterprise-plans",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "Uber measures agent skills with blind with-and-without tests",
+     "body": "Uber runs the same prompts with and without a skill, and a judge compares the outputs blind. For one data warehouse skill, answers with the skill won 87% of comparisons. Runs without it made 13% more tool calls, had six times as many tool errors and took 31% longer.",
+     "why": "The method is a practical test gate for team skill libraries.",
+     "topics": [
+      "Skills",
+      "Setups"
+     ],
+     "source": "InfoQ",
+     "url": "https://www.infoq.com/news/2026/12/uber-agent-skills/",
+     "date": "2026-12-09"
+    }
+   ]
+  },
+  "x-desk": {
+   "routine": "x-desk",
+   "status": "done",
+   "headline": "Anthropic reports that Claude helped find a new dwarf planet candidate in public telescope data.",
+   "filed": "2026-12-10T02:19:30Z",
+   "note": "I read 35 posts in three searches, and 6 posts from the first two searches are in this list.",
+   "items": [
+    {
+     "title": "Claude helps find a dwarf planet candidate in telescope data",
+     "body": "A PhD student used Claude to search public telescope data. The search found a new dwarf planet candidate beyond Neptune. Anthropic says an MIT team found the same object in parallel.",
+     "why": "It shows an agent that writes and runs a large data search.",
+     "topics": [
+      "Claude",
+      "AI research"
+     ],
+     "source": "X · @AnthropicAI · 27383 likes · 2788 reposts",
+     "url": "https://x.com/AnthropicAI/status/2130380794904317956",
+     "date": "2026-12-08"
+    },
+    {
+     "title": "OpenAI and Mazda use agents to design car parts",
+     "body": "OpenAI shared research with Mazda on agent-driven design. Astra in Codex designed and simulated parts to reduce drag and absorb more crash energy. The agents used the tools that Mazda engineers already use.",
+     "why": "Agents operated existing engineering tools for design and simulation.",
+     "topics": [
+      "OpenAI",
+      "Agents",
+      "AI research"
+     ],
+     "source": "X · @OpenAI · 5482 likes · 525 reposts",
+     "url": "https://x.com/OpenAI/status/2130698932653363576",
+     "date": "2026-12-09"
+    },
+    {
+     "title": "Codex helps find a .NET Framework flaw that Microsoft patched",
+     "body": "Searchlight Cyber found the vulnerability with Codex and OpenAI Daybreak models. OpenAI and Searchlight traced the effect through Exchange and SharePoint, tested it in a lab and reported it to Microsoft. Microsoft has released a patch.",
+     "why": "Teams that run .NET, Exchange or SharePoint on Windows must check for the patch.",
+     "topics": [
+      "OpenAI",
+      "AI tools"
+     ],
+     "source": "X · @OpenAI · 2914 likes · 284 reposts",
+     "url": "https://x.com/OpenAI/status/2130429982266843333",
+     "date": "2026-12-08"
+    },
+    {
+     "title": "MCP server adds local video editing to coding agents",
+     "body": "The post links to an MCP server that edits video on the local machine. It works with Claude Code and Cursor.",
+     "why": "It shows how MCP extends a coding agent to local media work.",
+     "topics": [
+      "MCP",
+      "Claude Code",
+      "AI tools"
+     ],
+     "source": "X · @tom_doerr · 370 likes · 36 reposts",
+     "url": "https://x.com/tom_doerr/status/2130712109671432692",
+     "date": "2026-12-09"
+    }
+   ]
+  },
+  "gadgets": {
+   "routine": "gadgets",
+   "status": "done",
+   "headline": "Motorola launched the Signature 27 in India at ₹1,34,999, with sales from December 16.",
+   "filed": "2026-12-10T02:22:30Z",
+   "note": "Deccan Herald could not be fetched, and no new launch from Apple or Amazon was found.",
+   "items": [
+    {
+     "title": "Motorola Signature 27 launches in India at ₹1,34,999",
+     "body": "The phone has a Snapdragon 8 Elite Extreme Gen 6, a 6.8-inch tandem AMOLED display, a 200 MP periscope camera and a 7,000 mAh battery. It costs ₹1,34,999 for 12 GB and 256 GB, and ₹1,49,999 for 16 GB and 512 GB. Sales start on December 16. Motorola also announced the Moto Watch Ultra without a price.",
+     "why": "It is a new flagship with seven years of updates.",
+     "topics": [
+      "Phones",
+      "Wearables"
+     ],
+     "source": "VARINDIA",
+     "url": "https://www.varindia.com/news/motorola-launches-signature-27-flagship-and-moto-watch-ultra-in-india",
+     "date": "2026-12-09"
+    },
+    {
+     "title": "Google and Samsung AI glasses go on sale December 10",
+     "body": "The glasses start at $395 from Warby Parker and $449 from Gentle Monster. They have a 12 MP camera, a Snapdragon AR1 Gen 1 chip and no display. Sales start in the US, and Gentle Monster models also go on sale in Korea. No India date is given.",
+     "why": "Buyers can get Gemini voice glasses that work with Android phones and iPhones.",
+     "topics": [
+      "AI gadgets",
+      "Google",
+      "Samsung"
+     ],
+     "source": "iDevice",
+     "url": "https://idevice.com/google-samsung-intelligent-eyewear-395-ships-december-10",
+     "date": "2026-12-10"
+    },
+    {
+     "title": "OnePlus Pad Go 2r launches in India from ₹29,999",
+     "body": "The tablet has a 12.61-inch 2.4K LCD, a Helio G200 Ultra chip and an 11,000 mAh battery. The Lite Edition costs ₹29,999. The standard model costs ₹36,999 with Wi-Fi and ₹39,999 with LTE. Sales start on December 16.",
+     "why": "It is a low-cost large tablet with a stylus in the box.",
+     "topics": [
+      "Tablets"
+     ],
+     "source": "Smartprix",
+     "url": "https://us.smartprix.com/bytes/oneplus-pad-go-2r-launched-in-india-at-%E2%82%B936999-helio-g200-ultra-2-4k-display-and-stylus-included",
+     "date": "2026-12-09"
+    }
+   ]
+  },
+  "tech-pulse": {
+   "routine": "tech-pulse",
+   "status": "done",
+   "headline": "HashiCorp found unauthorized access in HCP Terraform and suspended the service to contain it.",
+   "filed": "2026-12-10T02:22:30Z",
+   "note": "Reddit was skipped because the Composio Reddit tool returned HTTP 429.",
+   "items": [
+    {
+     "title": "HashiCorp suspends HCP Terraform after unauthorized access",
+     "body": "The December 9 update reports unauthorized access in the HCP Terraform environment. Containment includes suspension of HCP Terraform services. HashiCorp says self-managed products are not affected and found no evidence of compromise in published releases. It still advises users to pin dependencies and pause automatic upgrades.",
+     "why": "Teams that run Terraform through HCP Terraform must plan for an outage and check their logs.",
+     "topics": [
+      "Security",
+      "DevOps"
+     ],
+     "source": "Hacker News · 343 points · 112 comments",
+     "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+     "date": "2026-12-09"
+    },
+    {
+     "title": "Google publishes Anneal, a formal verifier for Rust",
+     "body": "Anneal checks a Rust program, its specification and a Lean 4 proof against each other. The command is cargo anneal verify. The README says the tool is alpha software and is not yet a trustworthy oracle. You can use it under BSD-2-Clause, Apache-2.0 or MIT.",
+     "why": "Engineers can check unsafe Rust code against written specifications.",
+     "topics": [
+      "DevOps",
+      "AI research"
+     ],
+     "source": "Hacker News · 737 points · 206 comments",
+     "url": "https://github.com/google/anneal",
+     "date": "2026-12-09"
+    },
+    {
+     "title": "Cloudflare CLI cf 1.0 is generally available",
+     "body": "Install it with npm install --global cf@latest. It has more than 2,900 commands generated from the API schema. cf migrate converts Wrangler projects. cf build writes an artifact that you can build once and deploy later.",
+     "why": "CI pipelines get one CLI with JSON output and dry runs for the Cloudflare API.",
+     "topics": [
+      "DevOps"
+     ],
+     "source": "Hacker News · 262 points · 81 comments",
+     "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+     "date": "2026-12-08"
+    }
+   ]
+  },
+  "aws-news": {
+   "routine": "aws-news",
+   "status": "done",
+   "headline": "AWS STS adds claims that let an identity provider limit roles and sessions in OIDC federation.",
+   "filed": "2026-12-10T02:22:30Z",
+   "note": "The What's New and Machine Learning feed copies ended on December 8, and no unreported AWS GitHub repo met the star thresholds.",
+   "items": [
+    {
+     "title": "AWS STS adds identity provider controls for OIDC federation",
+     "body": "The identity provider adds AWS namespaced claims to its tokens. The claims can restrict assumable roles and set the session name and maximum duration. The claims are optional, so current integrations continue to work. It is available in all commercial, GovCloud, China and European Sovereign Cloud Regions.",
+     "why": "You can limit which roles an OIDC principal assumes, which matters for CI/CD and workload federation.",
+     "topics": [
+      "Security",
+      "DevOps"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/sts-oidc-federation-controls/",
+     "date": "2026-12-08"
+    },
+    {
+     "title": "Amazon Transcribe adds a synchronous API, including Mumbai",
+     "body": "The TranscribeAudio API accepts audio up to one hour in 11 languages. It supports speaker labels, custom vocabulary and PII redaction. The price is $0.0070 per minute. It runs in 13 Regions, including Mumbai.",
+     "why": "Applications get a transcript from one request without a batch job.",
+     "topics": [
+      "Serverless",
+      "Cost"
+     ],
+     "source": "AWS Machine Learning Blog",
+     "url": "https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/",
+     "date": "2026-12-08"
+    },
+    {
+     "title": "AWS Organizations adds passcode check for account invitations",
+     "body": "When an invitation requires verification, AWS sends a one-time passcode to the root user email of the invited account. The invitee enters it in the console or the AcceptHandshake API. The IAM permission alone is then not enough. The feature is available in US East (N. Virginia).",
+     "why": "It helps stop an unauthorized move of an account to another organization.",
+     "topics": [
+      "Security"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-orgs-one-time-passcode-verification/",
+     "date": "2026-12-08"
+    },
+    {
+     "title": "Aurora DSQL previews online major version upgrades",
+     "body": "Version MVR 2026.1 runs PostgreSQL 18. During an upgrade, both versions run on the same data while reads and writes continue. You can switch back until you remove the old version. The preview uses standard Aurora DSQL prices.",
+     "why": "Teams can test PostgreSQL 18 while the cluster stays online.",
+     "topics": [
+      "Serverless",
+      "DevOps"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-major-version-upgrades-preview/",
+     "date": "2026-12-08"
+    },
+    {
+     "title": "S3 Tables raises limit to 100,000 tables per bucket",
+     "body": "The previous limit was 10,000 tables per table bucket. The new limit applies by default to all accounts at no extra cost. With 100 buckets, an account can have 10 million tables per Region.",
+     "why": "Data lakes with one table per tenant need fewer table buckets.",
+     "topics": [
+      "Cost",
+      "DevOps"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/s3-tables-100k-per-bucket/",
+     "date": "2026-12-08"
+    }
+   ]
+  },
+  "layoffs": {
+   "routine": "layoffs",
+   "status": "done",
+   "headline": "Spotify will cut about 400 jobs, 5% of its workforce.",
+   "filed": "2026-12-10T02:22:30Z",
+   "note": "TrueUp could not be fetched; the Qualcomm item adds California counts to a cut that the paper reported before.",
+   "items": [
+    {
+     "title": "Spotify cuts about 400 jobs, 5% of staff",
+     "body": "Spotify announced the cuts on December 9. It will close its Netherlands office and cut engineering staff in Germany. Another 250 roles may be affected next year, subject to local rules.",
+     "why": "Platform and advertising teams shrink, and engineering roles in Germany are affected.",
+     "topics": [
+      "Layoffs",
+      "Big tech"
+     ],
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/09/spotify-lays-off-400-people-as-part-of-broad-restructuring-exercise/",
+     "date": "2026-12-09",
+     "company": "Spotify",
+     "count": 400,
+     "pct": 5,
+     "country": "Global",
+     "location": "Netherlands, Germany",
+     "industry": "Digital media",
+     "kind": "layoff"
+    },
+    {
+     "title": "Optimism reportedly cuts about half its staff",
+     "body": "Wisevoter, which credits The Block, reports cuts of roughly half the staff. The company has not confirmed the number. An earlier round in March removed about 20 employees.",
+     "why": "An Ethereum scaling network loses much of its team, which matters to teams that build on it.",
+     "topics": [
+      "Layoffs",
+      "Startups"
+     ],
+     "source": "Wisevoter · cites The Block",
+     "url": "https://wisevoter.com/world/2026/12/09/optimism-reported-layoffs-half-staff",
+     "date": "2026-12-09",
+     "company": "Optimism",
+     "count": null,
+     "pct": 50,
+     "country": "Global",
+     "location": "",
+     "industry": "Fintech",
+     "kind": "layoff"
+    }
+   ]
+  }
+ },
+ "briefing": "Good morning. This is The Nexos Daily for Thursday, 10 December 2026.\n\nAnthropic launched async tools in the Claude API. When a tool call is slow, an application can return a result with the status running and send the final result later. Claude can continue to work while the tool runs. The feature is generally available on the Messages API and in public beta on Claude Managed Agents.\n\nIn security, HashiCorp found unauthorized access in HCP Terraform and suspended the service to contain it. Self-managed products are not affected, and HashiCorp found no evidence that published releases were changed. Pin your providers with lock files and pause automatic upgrades. The UK AI Security Institute reports that Kimi K3.1 Pro completed a 23 step network attack range in 3 of 10 attempts, against 2 of 10 for Claude Mythos 5 with safeguards off. A new paper estimates quantum key recovery on secp256k1 in 21 seconds on future hardware.\n\nIn the Claude ecosystem, Claude Code version 2.1.341 stops sandboxed commands from reading saved SSH and cloud logins by default. Managed Agents add permission policies for custom tools. Microsoft 365 write tools are turning on for eligible Team and Enterprise organizations. Cloudflare released a new open-source security audit skill, and Uber showed how it tests skills with blind comparisons.\n\nIn models and research, Anthropic says Claude helped a PhD student find a new dwarf planet candidate in public telescope data. OpenAI and Mazda used agents to design car parts. Google published Anneal, an alpha verifier for Rust that uses Lean proofs.\n\nIn chips, NVIDIA reports up to 89,500 tokens per second per GPU for Amazon Ergo on Vera Rubin NVL72, against 58,500 on GB300. Theta is a new foundation model trained on the weights of 50 thousand neural networks. imec showed 2D transistors on 300 millimeter wafers.\n\nOn AWS, STS adds claims that let an identity provider limit roles and session length in OIDC federation. Amazon Transcribe adds a synchronous API for audio up to one hour, including in Mumbai. Aurora DSQL previews online major version upgrades to PostgreSQL 18. S3 Tables now allows 100 thousand tables per bucket.\n\nIn layoffs, Spotify will cut about 400 jobs, 5 percent of its staff, and close its Netherlands office. Optimism reportedly cut about half of its staff.\n\nIn gadgets, the Motorola Signature 27 costs 1 lakh 34 thousand 999 rupees in India, with sales from 16 December.\n\nOn GitHub, langcore live2d studio, a browser studio for animated characters, gained 489 stars on its first day.\n\nThat is the news for today."
+}

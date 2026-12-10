@@ -443,7 +443,7 @@
     "AI",
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-10"
   },
   "anthropics/single-agent-loop-kit": {
    "first_seen": "2026-10-25",
@@ -4559,7 +4559,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-10",
    "reported": {
     "2026-11-17": 146,
     "2026-11-18": 934,
@@ -4570,7 +4570,8 @@
     "2026-11-23": 1966,
     "2026-12-04": 3201,
     "2026-12-05": 3228,
-    "2026-12-06": 3250
+    "2026-12-06": 3250,
+    "2026-12-10": 3332
    }
   },
   "simplexai-labs/linger": {
@@ -4580,7 +4581,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "reported": {
     "2026-11-17": 397,
     "2026-11-29": 5289,
@@ -4592,7 +4593,8 @@
     "2026-12-05": 6116,
     "2026-12-06": 6203,
     "2026-12-08": 6359,
-    "2026-12-09": 6430
+    "2026-12-09": 6430,
+    "2026-12-10": 6484
    }
   },
   "erkamyaman/rust-anything": {
@@ -4603,7 +4605,7 @@
     "Trending",
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "reported": {
     "2026-11-18": 1447,
     "2026-11-19": 3449,
@@ -4624,7 +4626,8 @@
     "2026-12-05": 14051,
     "2026-12-06": 14419,
     "2026-12-08": 14987,
-    "2026-12-09": 15341
+    "2026-12-09": 15341,
+    "2026-12-10": 15701
    }
   },
   "staryone/motlab": {
@@ -5347,7 +5350,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "reported": {
     "2026-11-22": 127,
     "2026-11-23": 1987,
@@ -5364,7 +5367,8 @@
     "2026-12-05": 6479,
     "2026-12-06": 6665,
     "2026-12-08": 6962,
-    "2026-12-09": 7063
+    "2026-12-09": 7063,
+    "2026-12-10": 7160
    }
   },
   "xikhar/papercraft": {
@@ -5374,7 +5378,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "reported": {
     "2026-11-22": 101,
     "2026-11-24": 462,
@@ -5384,7 +5388,8 @@
     "2026-11-28": 955,
     "2026-12-04": 2779,
     "2026-12-08": 3739,
-    "2026-12-09": 3900
+    "2026-12-09": 3900,
+    "2026-12-10": 4020
    }
   },
   "pritamux/gridlines": {
@@ -5583,7 +5588,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "reported": {
     "2026-11-23": 592,
     "2026-12-03": 3225,
@@ -5592,7 +5597,8 @@
     "2026-12-06": 3707,
     "2026-12-07": 3867,
     "2026-12-08": 3993,
-    "2026-12-09": 4099
+    "2026-12-09": 4099,
+    "2026-12-10": 4211
    }
   },
   "JimLiu/open-artifact": {
@@ -6184,7 +6190,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "reported": {
     "2026-11-27": 1045,
     "2026-11-28": 2302,
@@ -6198,7 +6204,8 @@
     "2026-12-06": 5644,
     "2026-12-07": 5843,
     "2026-12-08": 6060,
-    "2026-12-09": 6281
+    "2026-12-09": 6281,
+    "2026-12-10": 6486
    }
   },
   "Emirborovac/phone-connector-for-claude": {
@@ -6936,7 +6943,7 @@
     "Trending",
     "AI"
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "reported": {
     "2026-12-02": 17,
     "2026-12-04": 138,
@@ -6944,7 +6951,8 @@
     "2026-12-06": 1749,
     "2026-12-07": 2588,
     "2026-12-08": 3003,
-    "2026-12-09": 3333
+    "2026-12-09": 3333,
+    "2026-12-10": 3577
    }
   },
   "Root0ne/gguf-radar": {
@@ -7245,11 +7253,12 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "reported": {
     "2026-12-04": 31,
     "2026-12-08": 771,
-    "2026-12-09": 1018
+    "2026-12-09": 1018,
+    "2026-12-10": 1155
    }
   },
   "lumtekvn/lumreels": {
@@ -7301,12 +7310,13 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "reported": {
     "2026-12-04": 1184,
     "2026-12-07": 3641,
     "2026-12-08": 6049,
-    "2026-12-09": 8299
+    "2026-12-09": 8299,
+    "2026-12-10": 9325
    }
   },
   "elementalsouls/Claude-BugHunter": {
@@ -7352,13 +7362,14 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "reported": {
     "2026-12-05": 260,
     "2026-12-06": 412,
     "2026-12-07": 850,
     "2026-12-08": 1505,
-    "2026-12-09": 1979
+    "2026-12-09": 1979,
+    "2026-12-10": 2274
    }
   },
   "alchaincyf/huashu-douyin-kit": {
@@ -7524,9 +7535,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-10",
    "reported": {
-    "2026-12-06": 18
+    "2026-12-06": 18,
+    "2026-12-10": 308
    }
   },
   "hellokaton/y2k-agent-themes": {
@@ -7548,9 +7560,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-10",
    "reported": {
-    "2026-12-06": 15
+    "2026-12-06": 15,
+    "2026-12-10": 451
    }
   },
   "fangyan428/antigravity-leads-codex": {
@@ -7572,10 +7585,11 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "reported": {
     "2026-12-06": 12,
-    "2026-12-09": 291
+    "2026-12-09": 291,
+    "2026-12-10": 347
    }
   },
   "ddalcu/mote": {
@@ -7784,10 +7798,11 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "reported": {
     "2026-12-07": 19,
-    "2026-12-09": 881
+    "2026-12-09": 881,
+    "2026-12-10": 1642
    }
   },
   "okimesem1983/blender-ai-mcp-addon": {
@@ -7844,10 +7859,11 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "reported": {
     "2026-12-08": 396,
-    "2026-12-09": 1326
+    "2026-12-09": 1326,
+    "2026-12-10": 1856
    }
   },
   "chengqing198-lang/paper-ai-detector": {
@@ -7966,10 +7982,11 @@
     "Trending",
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "reported": {
     "2026-12-08": 12829,
-    "2026-12-09": 14052
+    "2026-12-09": 14052,
+    "2026-12-10": 16018
    }
   },
   "HKUDS/Game-Anything": {
@@ -8027,10 +8044,11 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "reported": {
     "2026-12-08": 836,
-    "2026-12-09": 1189
+    "2026-12-09": 1189,
+    "2026-12-10": 1363
    }
   },
   "RinDig/icm-architect": {
@@ -8172,9 +8190,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "reported": {
-    "2026-12-09": 497
+    "2026-12-09": 497,
+    "2026-12-10": 710
    }
   },
   "mrnote-ai/MRNote": {
@@ -8218,6 +8237,147 @@
     "Claude Ecosystem"
    ],
    "last_seen": "2026-12-09"
+  },
+  "Misakago/langcore-live2d-studio": {
+   "first_seen": "2026-12-10",
+   "kind": "Dev tool",
+   "description": "Browser studio for Live2D characters with local face tracking.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-10",
+   "reported": {
+    "2026-12-10": 489
+   }
+  },
+  "higesho/jp-localization-skill": {
+   "first_seen": "2026-12-10",
+   "kind": "Skill",
+   "description": "Claude skill that guides Japanese translation patches for English PC games.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-10",
+   "reported": {
+    "2026-12-10": 47
+   }
+  },
+  "Genesius001/touchbar-layers": {
+   "first_seen": "2026-12-10",
+   "kind": "Dev tool",
+   "description": "Shows Codex and Claude usage limits on the MacBook Pro Touch Bar.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-10",
+   "reported": {
+    "2026-12-10": 43
+   }
+  },
+  "daugf2527/maiyulao-cad": {
+   "first_seen": "2026-12-10",
+   "kind": "MCP server",
+   "description": "Rust DWG and DXF engine with an MCP server for agents.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-10",
+   "reported": {
+    "2026-12-10": 27
+   }
+  },
+  "SpaceZephyr/awesome-design-for-agents": {
+   "first_seen": "2026-12-10",
+   "kind": "Skill",
+   "description": "Collection of design examples and design skills for agents.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-10",
+   "reported": {
+    "2026-12-10": 18
+   }
+  },
+  "di-omics/autonomous-lab-instruments": {
+   "first_seen": "2026-12-10",
+   "kind": "Other",
+   "description": "Map of 477 lab instruments that agents could drive, with drivers and software twins.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-10",
+   "reported": {
+    "2026-12-10": 18
+   }
+  },
+  "ailtonvivaz/trail": {
+   "first_seen": "2026-12-10",
+   "kind": "MCP server",
+   "description": "Mac app, CLI and MCP server to control iOS and Android devices and emulators.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-10",
+   "reported": {
+    "2026-12-10": 17
+   }
+  },
+  "justjavac/convert-anything": {
+   "first_seen": "2026-12-10",
+   "kind": "Skill",
+   "description": "Local file format conversion skill for AI agents.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-10",
+   "reported": {
+    "2026-12-10": 13
+   }
+  },
+  "kyros-software/tandem": {
+   "first_seen": "2026-12-10",
+   "kind": "Dev tool",
+   "description": "Shared Chrome browser for a person and Claude Code.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-10",
+   "reported": {
+    "2026-12-10": 10
+   }
+  },
+  "subbieworld/launch-film-skill": {
+   "first_seen": "2026-12-10",
+   "kind": "Skill",
+   "description": "Claude skill that produces a product launch video.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-10",
+   "reported": {
+    "2026-12-10": 10
+   }
+  },
+  "roboterax/Fast-RUA": {
+   "first_seen": "2026-12-10",
+   "kind": "Model",
+   "description": "Post-training code for a real-time agent that controls robots.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-10",
+   "reported": {
+    "2026-12-10": 441
+   }
+  },
+  "google/anneal": {
+   "first_seen": "2026-12-10",
+   "kind": "Other",
+   "description": "Google publishes Anneal, a formal verifier for Rust",
+   "seen_in": [
+    "Pulse"
+   ],
+   "last_seen": "2026-12-10"
   }
  }
 }

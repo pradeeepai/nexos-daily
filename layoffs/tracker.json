@@ -1,6 +1,34 @@
 {
  "entries": [
   {
+   "date": "2026-12-09",
+   "company": "Spotify",
+   "count": 400,
+   "count_text": "",
+   "pct": 5,
+   "location": "Netherlands, Germany",
+   "country": "Global",
+   "industry": "Digital media",
+   "kind": "layoff",
+   "confirmed": true,
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/09/spotify-lays-off-400-people-as-part-of-broad-restructuring-exercise/"
+  },
+  {
+   "date": "2026-12-09",
+   "company": "Optimism",
+   "count": null,
+   "count_text": "",
+   "pct": 50,
+   "location": "",
+   "country": "Global",
+   "industry": "Fintech",
+   "kind": "layoff",
+   "confirmed": true,
+   "source": "Wisevoter",
+   "url": "https://wisevoter.com/world/2026/12/09/optimism-reported-layoffs-half-staff"
+  },
+  {
    "date": "2026-12-08",
    "company": "Merlin",
    "count": 100,
@@ -2339,5 +2367,5 @@
    "url": "https://golayoffs.com/tech-layoff-tracker/"
   }
  ],
- "updated": "2026-12-09T02:51:16Z"
+ "updated": "2026-12-10T02:51:27Z"
 }
