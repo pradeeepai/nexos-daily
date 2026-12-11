@@ -29,6 +29,48 @@
    "url": "https://wisevoter.com/world/2026/12/09/optimism-reported-layoffs-half-staff"
   },
   {
+   "date": "2026-12-09",
+   "company": "Moon Active",
+   "count": 200,
+   "count_text": "",
+   "pct": 10,
+   "location": "",
+   "country": "Global",
+   "industry": "Gaming",
+   "kind": "layoff",
+   "confirmed": true,
+   "source": "Calcalist",
+   "url": "https://www.calcalistech.com/ctechnews/article/3k4g03qhm"
+  },
+  {
+   "date": "2026-12-09",
+   "company": "Magic",
+   "count": null,
+   "count_text": "",
+   "pct": 33,
+   "location": "",
+   "country": "Global",
+   "industry": "AI companies",
+   "kind": "layoff",
+   "confirmed": true,
+   "source": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/12/09/startup-magic-pivots-from-frontier-model-development-to-ai-safety-research-after-laying-off-a-third-of-its-staff"
+  },
+  {
+   "date": "2026-12-08",
+   "company": "Vevo",
+   "count": null,
+   "count_text": "",
+   "pct": null,
+   "location": "",
+   "country": "Global",
+   "industry": "Digital media",
+   "kind": "layoff",
+   "confirmed": true,
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/"
+  },
+  {
    "date": "2026-12-08",
    "company": "Merlin",
    "count": 100,
@@ -41,6 +83,20 @@
    "confirmed": true,
    "source": "SEC 8-K",
    "url": "https://www.sec.gov/Archives/edgar/data/2028707/000162828026077833/mrln-20261208.htm"
+  },
+  {
+   "date": "2026-12-08",
+   "company": "Archer Aviation",
+   "count": 432,
+   "count_text": "",
+   "pct": 20,
+   "location": "Mountain View and San Jose, California",
+   "country": "United States",
+   "industry": "Other tech",
+   "kind": "layoff",
+   "confirmed": true,
+   "source": "Aviation A2Z",
+   "url": "https://aviationa2z.com/index.php/2026/12/08/archer-aviation-targets-190-million-savings-with-432-job-cuts-after-boeing-acquisition/"
   },
   {
    "date": "2026-12-04",
@@ -2367,5 +2423,5 @@
    "url": "https://golayoffs.com/tech-layoff-tracker/"
   }
  ],
- "updated": "2026-12-10T02:51:27Z"
+ "updated": "2026-12-11T02:51:17Z"
 }

@@ -1,0 +1,338 @@
+{
+ "date": "2026-12-11",
+ "generated": "2026-12-11T02:51:17Z",
+ "headline": "wrong-nebula/sculta is the fastest-growing repo today, with 1,517 more stars since the last edition.",
+ "periods": {
+  "daily": {
+   "topics": [
+    "Agent harnesses",
+    "Agent tooling",
+    "MCP servers",
+    "Rust tooling"
+   ],
+   "repos": [
+    {
+     "repo": "wrong-nebula/sculta",
+     "url": "https://github.com/wrong-nebula/sculta",
+     "description": "Rust 3D modeling engine that AI agents drive through a CLI or MCP.",
+     "kind": "MCP server",
+     "language": "Rust",
+     "stars": 17535,
+     "gained": 1517,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "Misakago/langcore-live2d-studio",
+     "url": "https://github.com/Misakago/langcore-live2d-studio",
+     "description": "Browser studio for Live2D characters with local face tracking.",
+     "kind": "Dev tool",
+     "language": "TypeScript",
+     "stars": 1759,
+     "gained": 1270,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "microsoft/FreeHand",
+     "url": "https://github.com/microsoft/FreeHand",
+     "description": "Minimal agent harness that avoids preset workflows for strong models.",
+     "kind": "Agent framework",
+     "language": "Python",
+     "stars": 9848,
+     "gained": 523,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "sai2fast/zword",
+     "url": "https://github.com/sai2fast/zword",
+     "description": "Reverse engineering engine that lets AI agents decompile binaries.",
+     "kind": "Dev tool",
+     "language": "Rust",
+     "stars": 2198,
+     "gained": 342,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "erkamyaman/rust-anything",
+     "url": "https://github.com/erkamyaman/rust-anything",
+     "description": "Tool to rewrite an app in Rust in steps and check each step.",
+     "kind": "Dev tool",
+     "language": "Rust",
+     "stars": 15955,
+     "gained": 254,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "QwinkleTee/fastsh",
+     "url": "https://github.com/QwinkleTee/fastsh",
+     "description": "Windows command runner and web distiller that is also an MCP server.",
+     "kind": "MCP server",
+     "language": "Rust",
+     "stars": 1880,
+     "gained": 238,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "NVlabs/nanolize",
+     "url": "https://github.com/NVlabs/nanolize",
+     "description": "Tool that cuts a repository to half the code and keeps selected behaviors.",
+     "kind": "Dev tool",
+     "language": "Python",
+     "stars": 877,
+     "gained": 167,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "datawhalechina/how-agentic",
+     "url": "https://github.com/datawhalechina/how-agentic",
+     "description": "Chinese course on how to design AI agents from zero.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 1501,
+     "gained": 138,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "nexu-io/opengame",
+     "url": "https://github.com/nexu-io/opengame",
+     "description": "Game-building agent for Unity and Unreal that works with many coding agents.",
+     "kind": "Coding agent",
+     "language": "TypeScript",
+     "stars": 6616,
+     "gained": 130,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "xikhar/pixelcore",
+     "url": "https://github.com/xikhar/pixelcore",
+     "description": "Agent skill to make pixel art games and animations.",
+     "kind": "Skill",
+     "language": "JavaScript",
+     "stars": 2403,
+     "gained": 129,
+     "source": "GitHub search"
+    }
+   ]
+  },
+  "weekly": {
+   "topics": [
+    "Agent skills",
+    "AI infrastructure",
+    "Open models",
+    "MCP servers",
+    "Reverse engineering"
+   ],
+   "repos": [
+    {
+     "repo": "MiniMax-AI/MFlashKV",
+     "url": "https://github.com/MiniMax-AI/MFlashKV",
+     "description": "Lets GPU and Ascend accelerator code read NVMe drives directly in 4 KiB blocks.",
+     "kind": "AI infra",
+     "language": "C++",
+     "stars": 2878,
+     "gained": 2878,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "xikhar/pixelcore",
+     "url": "https://github.com/xikhar/pixelcore",
+     "description": "Agent skill to make pixel art games and animations.",
+     "kind": "Skill",
+     "language": "JavaScript",
+     "stars": 2403,
+     "gained": 2403,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "sai2fast/zword",
+     "url": "https://github.com/sai2fast/zword",
+     "description": "Reverse engineering engine that lets AI agents decompile binaries.",
+     "kind": "Dev tool",
+     "language": "Rust",
+     "stars": 2198,
+     "gained": 2198,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "QwinkleTee/fastsh",
+     "url": "https://github.com/QwinkleTee/fastsh",
+     "description": "Windows command runner and web distiller that is also an MCP server.",
+     "kind": "MCP server",
+     "language": "Rust",
+     "stars": 1880,
+     "gained": 1880,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "Misakago/langcore-live2d-studio",
+     "url": "https://github.com/Misakago/langcore-live2d-studio",
+     "description": "Browser studio for Live2D characters with local face tracking.",
+     "kind": "Dev tool",
+     "language": "TypeScript",
+     "stars": 1759,
+     "gained": 1759,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "QwenLM/Qwen-SVG",
+     "url": "https://github.com/QwenLM/Qwen-SVG",
+     "description": "Research release that writes images, text and audio as SVG code.",
+     "kind": "Model",
+     "language": "",
+     "stars": 1539,
+     "gained": 1539,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "datawhalechina/how-agentic",
+     "url": "https://github.com/datawhalechina/how-agentic",
+     "description": "Chinese course on how to design AI agents from zero.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 1501,
+     "gained": 1501,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "shengshu-ai/Vidu-S3",
+     "url": "https://github.com/shengshu-ai/Vidu-S3",
+     "description": "Open repository for a real-time interactive video and game model.",
+     "kind": "Model",
+     "language": "Python",
+     "stars": 1254,
+     "gained": 1254,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "facebookresearch/universal-brain",
+     "url": "https://github.com/facebookresearch/universal-brain",
+     "description": "One foundation model for five types of brain recording.",
+     "kind": "Model",
+     "language": "Jupyter Notebook",
+     "stars": 1113,
+     "gained": 1113,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "NVlabs/nanolize",
+     "url": "https://github.com/NVlabs/nanolize",
+     "description": "Tool that cuts a repository to half the code and keeps selected behaviors.",
+     "kind": "Dev tool",
+     "language": "Python",
+     "stars": 879,
+     "gained": 879,
+     "source": "GitHub search"
+    }
+   ]
+  },
+  "monthly": {
+   "topics": [
+    "Agent harnesses",
+    "Rewrite tools",
+    "Agent skills",
+    "MCP tools"
+   ],
+   "repos": [
+    {
+     "repo": "wrong-nebula/sculta",
+     "url": "https://github.com/wrong-nebula/sculta",
+     "description": "Rust 3D modeling engine that AI agents drive through a CLI or MCP.",
+     "kind": "MCP server",
+     "language": "Rust",
+     "stars": 17535,
+     "gained": 17535,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "erkamyaman/rust-anything",
+     "url": "https://github.com/erkamyaman/rust-anything",
+     "description": "Tool to rewrite an app in Rust in steps and check each step.",
+     "kind": "Dev tool",
+     "language": "Rust",
+     "stars": 15955,
+     "gained": 15955,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "microsoft/FreeHand",
+     "url": "https://github.com/microsoft/FreeHand",
+     "description": "Minimal agent harness that avoids preset workflows for strong models.",
+     "kind": "Agent framework",
+     "language": "Python",
+     "stars": 9848,
+     "gained": 9848,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "EL4CTEO/fast-anything",
+     "url": "https://github.com/EL4CTEO/fast-anything",
+     "description": "Workflow to port only the slow functions of an app to Rust with a coding agent.",
+     "kind": "Dev tool",
+     "language": "Rust",
+     "stars": 7224,
+     "gained": 7224,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "nexu-io/opengame",
+     "url": "https://github.com/nexu-io/opengame",
+     "description": "Game-building agent for Unity and Unreal that works with many coding agents.",
+     "kind": "Coding agent",
+     "language": "TypeScript",
+     "stars": 6616,
+     "gained": 6616,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "DeadInternetStudios/100x-engineer-skill",
+     "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+     "description": "Skill that aims to turn prompts into formally verified code.",
+     "kind": "Skill",
+     "language": "JavaScript",
+     "stars": 6053,
+     "gained": 6053,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "INK-Q/agy-fast",
+     "url": "https://github.com/INK-Q/agy-fast",
+     "description": "MCP plugin that reduces model turns and token use in Google Antigravity.",
+     "kind": "Plugin",
+     "language": "TypeScript",
+     "stars": 5276,
+     "gained": 5276,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "xikhar/papercraft",
+     "url": "https://github.com/xikhar/papercraft",
+     "description": "Agent skill to build games and web pages in a papercraft style.",
+     "kind": "Skill",
+     "language": "JavaScript",
+     "stars": 4307,
+     "gained": 4307,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "pierridotite/mobile-agent-testers",
+     "url": "https://github.com/pierridotite/mobile-agent-testers",
+     "description": "Claude Code agents that test mobile apps in parallel on phones.",
+     "kind": "Dev tool",
+     "language": "Python",
+     "stars": 4306,
+     "gained": 4306,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "openai/mcpfs",
+     "url": "https://github.com/openai/mcpfs",
+     "description": "Demo that exposes MCP servers as a filesystem.",
+     "kind": "Dev tool",
+     "language": "Rust",
+     "stars": 3699,
+     "gained": 3699,
+     "source": "GitHub search"
+    }
+   ]
+  }
+ }
+}

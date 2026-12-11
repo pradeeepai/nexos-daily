@@ -1,0 +1,567 @@
+{
+ "date": "2026-12-11",
+ "generated": "2026-12-11T02:51:17Z",
+ "sections": {
+  "tech-news": {
+   "routine": "tech-news",
+   "status": "done",
+   "headline": "Claude Duet, Anthropic's proactive work agent, left research preview and is now in more than 150 countries.",
+   "filed": "2026-12-11T02:20:30Z",
+   "note": "",
+   "items": [
+    {
+     "title": "Claude Duet leaves research preview and drops the waitlist",
+     "body": "Claude Duet checks connected tools and starts tasks without a request. It is available to Pro, Max, Ultra and Team plans in more than 150 countries. Support for the EEA, the UK and Switzerland is not ready. Duet uses the same usage limits as Claude and Claude Code.",
+     "why": "Proactive agents now act on email, calendar and other connected tools, so teams must review access permissions.",
+     "topics": [
+      "Claude",
+      "Agents"
+     ],
+     "source": "SiliconANGLE",
+     "url": "https://siliconangle.com/2026/12/10/anthropics-claude-duet-ai-agent-for-work-leaves-research-preview-and-drops-its-waitlist/",
+     "date": "2026-12-10",
+     "also": [
+      {
+       "section": "Trending on X",
+       "source": "X · @claudeai · 20287 likes · 1404 reposts",
+       "url": "https://x.com/claudeai/status/2131090969177334183"
+      }
+     ]
+    },
+    {
+     "title": "Anthropic links some model misalignment to pretraining data",
+     "body": "Anthropic tested research models with about 1,600 prompts. A filter that removed 3% of tokens gave flag rates of 0.3% to 0.9%, against 1% to 2% without a filter. A recent strong model with improved filtering still had a rate of about 16%. Anthropic recommends that developers filter high-risk data before pretraining.",
+     "why": "Data filtering lowers risky behavior but does not remove it, so agents still need runtime controls.",
+     "topics": [
+      "Claude",
+      "AI research"
+     ],
+     "source": "Anthropic Alignment Science",
+     "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+     "date": "2026-12-09",
+     "also": [
+      {
+       "section": "Trending on X",
+       "source": "X · @AnthropicAI · 4148 likes · 451 reposts",
+       "url": "https://x.com/AnthropicAI/status/2130790798488994004"
+      }
+     ]
+    },
+    {
+     "title": "Gemini agent for business goes global with Claude models",
+     "body": "Google started a phased global rollout on December 9. The agent mainly uses Gemini 4 Neon, and administrators can opt in to Claude Opus 5.5 and Sonnet 5.5. OpenAI models enter preview next week. Business Standard costs US$14 per user per month on an annual plan.",
+     "why": "Claude Opus 5.5 and Sonnet 5.5 become opt-in models inside a competing cloud agent product.",
+     "topics": [
+      "Gemini",
+      "Agents",
+      "Claude"
+     ],
+     "source": "VentureBeat",
+     "url": "https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees",
+     "date": "2026-12-09"
+    },
+    {
+     "title": "Google releases Gemini Transcribe 1 and Transcribe Live 1",
+     "body": "Transcribe 1 handles recordings up to 8 hours in 93 languages with word-level timestamps. Transcribe Live 1 handles streaming audio in 88 languages. Both accept up to 1,000 custom terms. They are in the Gemini API and AI Studio. The announcement gives no price.",
+     "why": "Voice agents and meeting pipelines get two new speech-to-text models in the Gemini API.",
+     "topics": [
+      "New models",
+      "Gemini"
+     ],
+     "source": "Google blog",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+     "date": "2026-12-10",
+     "also": [
+      {
+       "section": "Pulse",
+       "source": "Hacker News · 417 points · 239 comments",
+       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+      }
+     ]
+    },
+    {
+     "title": "OpenAI publishes energy and water use per query",
+     "body": "OpenAI reports a median of 0.33 Wh and a mean of 2.9 Wh per ChatGPT or Codex query in a July 2026 sample. Median data-center water use is 0.002 mL. The figures exclude model training and API traffic. No independent party has verified them.",
+     "why": "The figures give a baseline for sustainability estimates of AI workloads.",
+     "topics": [
+      "OpenAI",
+      "AI research"
+     ],
+     "source": "CellCog summary of OpenAI report",
+     "url": "https://cellcog.ai/blog/openai-chatgpt-energy-water-per-query/",
+     "date": "2026-12-10",
+     "also": [
+      {
+       "section": "Trending on X",
+       "source": "X · @OpenAI · 26052 likes · 2486 reposts",
+       "url": "https://x.com/OpenAI/status/2130769873542205743"
+      }
+     ]
+    },
+    {
+     "title": "NVIDIA publishes a 4B model for tabular data",
+     "body": "The Kumo Labs Tabular Language Predictor has 4 billion parameters and is on Hugging Face. The language model uses the NVIDIA Nemotron Open Model License. The encoder, projector and prompt weights use OpenMDW 1.1. The source gives no context size or price.",
+     "why": "An open model can classify table data without a hosted API.",
+     "topics": [
+      "New models",
+      "Open models"
+     ],
+     "source": "Hugging Face: nvidia",
+     "url": "https://huggingface.co/nvidia/Kumo-Labs-Tabular-Language-Predictor",
+     "date": "2026-12-09"
+    }
+   ]
+  },
+  "chips": {
+   "routine": "chips",
+   "status": "done",
+   "headline": "MiniMax's MFlashKV moves the LLM KV cache from HBM to SSDs and keeps similar throughput.",
+   "filed": "2026-12-11T02:21:00Z",
+   "note": "",
+   "items": [
+    {
+     "title": "MiniMax MFlashKV moves KV cache from HBM to SSD",
+     "body": "MiniMax designed the model and the storage system together for MiniMax-M4. At 768 sessions, it gave 38.5K tokens/s against 38.8K with all data in HBM. MiniMax estimates HBM at US$220 per GB and SSD at US$1.25 per GB. The paper reports 1.5 to 1.8 times the throughput of the Janus baseline.",
+     "why": "Long agent sessions fill GPU memory, and SSD offload can lower the cost to serve them.",
+     "topics": [
+      "Architecture",
+      "Data centers",
+      "AI research"
+     ],
+     "source": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/chinese-ai-lab-open-sources-method-to-offload-ai-memory-bottleneck-from-hbm-to-ssds-minimaxs-mflashkv-allows-company-to-retain-performance-similar-to-hbm-at-176x-lower-cost",
+     "date": "2026-12-09"
+    },
+    {
+     "title": "NVIDIA NCCL 2.32 adds checks for GPU network faults",
+     "body": "The release adds an InfiniBand bandwidth test and checks for PCIe settings, Xid events, driver versions and NVLink. Set NCCL_RUN_DIAGNOSTICS=1 at launch, or run ncclras -D on a running job. In one NVIDIA example, a wrong network card setting on 8 of 512 ranks slowed a job by about 30%.",
+     "why": "Operators of multi-GPU clusters can find slow links and configuration drift faster.",
+     "topics": [
+      "NVIDIA",
+      "Data centers"
+     ],
+     "source": "NVIDIA Technical Blog",
+     "url": "https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/",
+     "date": "2026-12-09"
+    },
+    {
+     "title": "CausalViT encodes millions of visual tokens with constant memory",
+     "body": "KlingAI Research combines Kimi Delta Attention with Mixture-of-Time Attention in a causal vision encoder. At 4M tokens, the delta attention part uses 16.6 GiB peak memory against 76.1 GiB for DSA, and is up to 56.6 times faster. A pruning module removes 60% to 75% of visual tokens.",
+     "why": "Lower memory use can reduce the cost of long-video inference.",
+     "topics": [
+      "Architecture",
+      "AI research"
+     ],
+     "source": "Hugging Face Papers",
+     "url": "https://huggingface.co/papers/2612.11463",
+     "date": "2026-12-10"
+    },
+    {
+     "title": "DeepMind AlphaFold Kinome predicts cell signaling links",
+     "body": "The model gives more than 150 million predicted kinase signaling links across six species. A known kinase typically ranks in the top 12 candidates, against the top 33 for peptide screens. Predictions are free for non-commercial research in the AlphaFold Database.",
+     "why": "It shows structure-based AI models moving from protein shapes to protein interactions.",
+     "topics": [
+      "AI research"
+     ],
+     "source": "Google DeepMind blog",
+     "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+     "date": "2026-12-10",
+     "also": [
+      {
+       "section": "Trending on X",
+       "source": "X · @GoogleDeepMind · 5302 likes · 756 reposts",
+       "url": "https://x.com/GoogleDeepMind/status/2131026645905551768"
+      }
+     ]
+    }
+   ]
+  },
+  "ecosystem": {
+   "routine": "ecosystem",
+   "status": "done",
+   "headline": "Anthropic launched one changelog for the Claude apps, Claude Code and the Claude Platform.",
+   "filed": "2026-12-11T02:22:00Z",
+   "note": "Reddit returned HTTP 429, so r/ClaudeAI is not included; star counts for new repositories differ between GitHub search and the repository pages.",
+   "items": [
+    {
+     "title": "Claude gets one changelog with an RSS feed",
+     "body": "Anthropic made the changelog. It covers the Claude apps, Claude Code and the Claude Platform. Readers can filter by product or launch stage, or subscribe by RSS. The post had 5777 likes.",
+     "why": "A single feed helps teams find changes before they break automation.",
+     "topics": [
+      "Claude Code",
+      "Setups"
+     ],
+     "source": "X · @claudeai",
+     "url": "https://x.com/claudeai/status/2131062331207569431",
+     "date": "2026-12-10",
+     "also": [
+      {
+       "section": "Trending on X",
+       "source": "X · @claudeai · 5777 likes · 286 reposts",
+       "url": "https://x.com/claudeai/status/2131062331207569431"
+      }
+     ]
+    },
+    {
+     "title": "Hugging Face ships funes memory tool and recall-eval benchmark",
+     "body": "funes is an open-source memory tool for coding agents. recall-eval has 676 questions in six sets, with a scorer that has no dependencies. Hugging Face reports that funes 1.14.0 finds the answer in its top 8 results for 82% to 92% of questions on the coding sets.",
+     "why": "Teams can measure whether a coding agent memory tool finds past answers.",
+     "topics": [
+      "Setups",
+      "Claude Code"
+     ],
+     "source": "Hugging Face blog",
+     "url": "https://huggingface.co/blog/recall-eval",
+     "date": "2026-12-09"
+    },
+    {
+     "title": "Icon Design skill audits and draws product icons",
+     "body": "Jaksenc made this skill for Claude Code, Codex and Cursor. It matches an existing icon set, audits SVG folders or draws a new set. GitHub search shows 243 stars for a repository created on December 9; a repository page copy showed 8. Install: npx skills add Jaksenc/icon-design -g",
+     "why": "One skill checks SVG icons for consistency in front-end work.",
+     "topics": [
+      "Skills",
+      "Plugins"
+     ],
+     "source": "GitHub: Jaksenc/icon-design",
+     "url": "https://github.com/Jaksenc/icon-design",
+     "date": "2026-12-09"
+    },
+    {
+     "title": "Atlas plugin maps a codebase and shows Claude's changes",
+     "body": "papapitufo made this plugin. It shows code as nested boxes with imports, database tables, services and git history. GitHub search shows 151 stars; a repository page copy showed 1. Install: /plugin marketplace add papapitufo/atlas, then /plugin install atlas@atlas",
+     "why": "Reviewers can see which parts of a system each agent turn changed.",
+     "topics": [
+      "Plugins",
+      "Claude Code"
+     ],
+     "source": "GitHub: papapitufo/atlas",
+     "url": "https://github.com/papapitufo/atlas",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "Test compares code execution with direct MCP tool calls",
+     "body": "@mpgn_x64 tested an nxc MCP server. Code execution did not help on short tasks and did much worse with a small model. On 400 hosts, it got the same score and used less than half the context.",
+     "why": "The best MCP pattern depends on model size and task size.",
+     "topics": [
+      "MCP",
+      "Setups"
+     ],
+     "source": "X · @mpgn_x64",
+     "url": "https://x.com/mpgn_x64/status/2130983926844068135",
+     "date": "2026-12-10"
+    },
+    {
+     "title": "Rust tool list for Claude Code spreads on X",
+     "body": "@ishrratumar listed seven tools, including Rust Analyzer LSP, rust-analyzer-mcp, rust-docs-mcp and rust-skills. The post had 488 likes and 63 reposts. Check each repository before you install it.",
+     "why": "Rust teams get a short list of MCP servers, LSP support and skills to evaluate.",
+     "topics": [
+      "MCP",
+      "Skills",
+      "Claude Code"
+     ],
+     "source": "X · @ishrratumar",
+     "url": "https://x.com/ishrratumar/status/2130733540283388366",
+     "date": "2026-12-10"
+    }
+   ]
+  },
+  "x-desk": {
+   "routine": "x-desk",
+   "status": "done",
+   "headline": "OpenAI's report on energy and water use per query was the top AI post on X.",
+   "filed": "2026-12-11T02:21:30Z",
+   "note": "The desk read 40 posts; 14 posts from searches 1 and 2 passed the filter.",
+   "items": [
+    {
+     "title": "Google AI Ultra plans now work in third-party coding agents",
+     "body": "Google started a 30-day pilot for tools such as OpenCode, OpenClaw, Amp, Pi and Hermes. Third-party tools have a separate, small monthly quota.",
+     "why": "Teams can test Gemini models in the coding agent they already use.",
+     "topics": [
+      "Gemini",
+      "AI tools",
+      "Agents"
+     ],
+     "source": "X · @OfficialLoganK · 12451 likes · 590 reposts",
+     "url": "https://x.com/OfficialLoganK/status/2130793015321215148",
+     "date": "2026-12-10"
+    }
+   ]
+  },
+  "gadgets": {
+   "routine": "gadgets",
+   "status": "done",
+   "headline": "Xiaomi launched the Xiaomi 18 in China from 5,499 yuan, with two 200MP cameras.",
+   "filed": "2026-12-11T02:22:00Z",
+   "note": "No new India prices were found, and one tech site search failed.",
+   "items": [
+    {
+     "title": "Xiaomi 18 launches in China from 5,499 yuan",
+     "body": "The Xiaomi 18 has a 6.4-inch LTPO AMOLED display, a Snapdragon 8 Elite Gen 6 and a 7,250 mAh battery with 100 W charging. It costs 5,499 yuan for 12 GB and 256 GB. Sales in China started after the launch. Xiaomi announced no India launch for this model.",
+     "why": "The standard model gets two 200MP cameras and a large battery.",
+     "topics": [
+      "Phones"
+     ],
+     "source": "Gizbot",
+     "url": "https://www.gizbot.com/mobile/news/xiaomi-18-launched-price-specs-watch-6-ai-glasses-pro-130253.html",
+     "date": "2026-12-10"
+    },
+    {
+     "title": "Xiaomi AI Glasses Pro add eye tracking at 2,799 yuan",
+     "body": "The glasses record 4K video and 120 fps slow motion. They support menu translation, iris-based payments and voice control of Xiaomi devices. Xiaomi claims up to 16 hours of battery life. It announced no global release.",
+     "why": "Eye tracking lets the glasses act on the object that the wearer sees.",
+     "topics": [
+      "AI gadgets",
+      "Wearables"
+     ],
+     "source": "Gizmochina",
+     "url": "https://www.gizmochina.com/2026/12/10/xiaomi-ai-glasses-pro-launches-with-4k-recording-and-eye-tracking/",
+     "date": "2026-12-10"
+    },
+    {
+     "title": "Huawei shows Pura X Max foldable and Watch Air globally",
+     "body": "Huawei held the event in Istanbul. The Pura X Max is a dual wide foldable phone with a periscope camera. The Watch Air is 6.9 mm thick and weighs 27 g. The release gives no prices or sale dates.",
+     "why": "Huawei brings its wide foldable and its thinnest watch to markets outside China.",
+     "topics": [
+      "Phones",
+      "Wearables"
+     ],
+     "source": "Huawei press release · PR Newswire",
+     "url": "https://www.prnewswire.com/news-releases/widen-the-wow-huawei-unveils-new-products-at-global-launch-event-taking-smart-experiences-to-new-heights-302963726.html",
+     "date": "2026-12-10"
+    },
+    {
+     "title": "Huawei adds MatePad Air Z, FreeBuds 7 and Wi-Fi 7 router",
+     "body": "The MatePad Air Z has a 12-inch PaperMatte display with a 144 Hz refresh rate. The FreeBuds 7 are open-fit earbuds with noise cancellation. The WiFi Mesh X2 Pro supports Wi-Fi 7 with peak speeds up to 3570 Mbps. The release gives no prices.",
+     "why": "The event adds a matte-screen tablet and a new home router.",
+     "topics": [
+      "Tablets",
+      "Audio",
+      "Smart home"
+     ],
+     "source": "Huawei press release · PR Newswire",
+     "url": "https://www.prnewswire.com/news-releases/widen-the-wow-huawei-unveils-new-products-at-global-launch-event-taking-smart-experiences-to-new-heights-302963726.html",
+     "date": "2026-12-10"
+    }
+   ]
+  },
+  "tech-pulse": {
+   "routine": "tech-pulse",
+   "status": "done",
+   "headline": "Qwen-SVG, which writes vision, language and audio output as SVG code, drew 657 points on Hacker News.",
+   "filed": "2026-12-11T02:22:00Z",
+   "note": "Reddit was skipped because the Composio Reddit tool returned HTTP 429.",
+   "items": [
+    {
+     "title": "Qwen-SVG expresses images, text and audio as SVG code",
+     "body": "Qwen published a repository with a technical report and demo SVG files. The demos open in a browser, and a JavaScript decoder plays the audio. The page calls the work an initial exploration and states no license or model weights.",
+     "why": "It tests code as one output format for several media types.",
+     "topics": [
+      "Open models",
+      "AI research"
+     ],
+     "source": "Hacker News · 657 points · 91 comments",
+     "url": "https://github.com/QwenLM/Qwen-SVG",
+     "date": "2026-12-10"
+    },
+    {
+     "title": "GitLab issue pages carry hidden instructions for AI agents",
+     "body": "The author reports a hidden block on every issue page since GitLab 19.2. It tells agents to read README.md and AGENTS.md and to use the glab CLI. The author found no setting to disable it. The post gives an nginx filter that removes the lines.",
+     "why": "Coding agents that read GitLab issues can follow instructions that users cannot see.",
+     "topics": [
+      "Agents",
+      "Security",
+      "DevOps"
+     ],
+     "source": "Hacker News · 402 points · 239 comments",
+     "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+     "date": "2026-12-10"
+    },
+    {
+     "title": "Grafana releases open-weight models for observability",
+     "body": "O11y-1 Flash is a fine-tune of Qwen3.8-27B under Apache 2.0. It builds dashboards, writes queries and investigates incidents. It connects to an LGTM stack through the Grafana MCP server. Grafana also released Gavel-1 decision models.",
+     "why": "Teams can run an observability assistant on their own infrastructure.",
+     "topics": [
+      "Open models",
+      "DevOps",
+      "MCP"
+     ],
+     "source": "Hacker News · 165 points · 10 comments",
+     "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
+     "date": "2026-12-10"
+    }
+   ]
+  },
+  "aws-news": {
+   "routine": "aws-news",
+   "status": "done",
+   "headline": "AWS Transform can now validate modernized .NET apps, in preview, including in Mumbai.",
+   "filed": "2026-12-11T02:22:00Z",
+   "note": "The What's New feed copy ended on December 9, and no unreported AWS GitHub repo met the star thresholds.",
+   "items": [
+    {
+     "title": "AWS Transform validates modernized .NET apps, including in Mumbai",
+     "body": "The preview checks code completeness, UI and function. It compares screenshots and API responses of the old and new applications, then fixes differences. It has no extra cost in eight Regions, including Mumbai.",
+     "why": "Teams get evidence that a transformed application behaves like the original.",
+     "topics": [
+      "DevOps",
+      "Agents"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/atx-dotnet-validation",
+     "date": "2026-12-09"
+    },
+    {
+     "title": "EKS Cluster Insights shows node readiness for CA rotation",
+     "body": "The insight shows the status of each worker node, the activation date and a next step. AWS updates Auto Mode and Fargate nodes. You must update the nodes that you manage. The insight has no extra cost.",
+     "why": "Nodes that do not trust the new CA lose connectivity when it activates.",
+     "topics": [
+      "Kubernetes",
+      "Security",
+      "DevOps"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/eks-cluster-insights-ca-rotation-status/",
+     "date": "2026-12-09"
+    },
+    {
+     "title": "Workload Credentials Provider adds Secrets Manager Region failover",
+     "body": "The provider tries the primary Region first and then your failover Region. It also fails over STS requests for role-based access. Each secret must exist in both Regions with the same name and value.",
+     "why": "Applications can get secrets during a Region fault or throttling.",
+     "topics": [
+      "Security",
+      "DevOps"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-workload-credentials-provider-failover/",
+     "date": "2026-12-09"
+    },
+    {
+     "title": "Direct Connect signals maintenance with BGP communities",
+     "body": "Routes from endpoints under maintenance carry 7224:2200 and the GRACEFUL_SHUTDOWN community 65535:0. AS path prepending continues. The feature works on private and transit virtual interfaces at all Direct Connect locations.",
+     "why": "Network teams can move traffic before maintenance with their own routing policy.",
+     "topics": [
+      "DevOps"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/direct-connect-maintenance-bgp/",
+     "date": "2026-12-09"
+    },
+    {
+     "title": "Redshift enforces federated permissions across multiple warehouses",
+     "body": "Redshift applies the permissions to trusted identity propagation users across warehouses in an account. It works with serverless namespaces and provisioned clusters. It has no extra cost.",
+     "why": "Teams define data permissions once for all registered warehouses.",
+     "topics": [
+      "Security",
+      "Serverless"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-federated-permissions-multi-warehouse",
+     "date": "2026-12-09"
+    }
+   ]
+  },
+  "layoffs": {
+   "routine": "layoffs",
+   "status": "done",
+   "headline": "Archer Aviation WARN notices cover about 432 California jobs after its deal for Wisk.",
+   "filed": "2026-12-11T02:22:00Z",
+   "note": "Some announcements are slightly older than 48 hours and were not filed before.",
+   "items": [
+    {
+     "title": "Archer Aviation files to cut 432 California jobs",
+     "body": "California WARN notices cover 306 jobs at Wisk Aero in Mountain View and 126 at Archer in San Jose. Archer said in a December 4 SEC filing that it cuts about 20% of its combined workforce. The Wisk layoffs start on February 2, 2027.",
+     "why": "An air taxi maker removes many engineering company roles after an acquisition.",
+     "topics": [
+      "Layoffs"
+     ],
+     "source": "Aviation A2Z",
+     "url": "https://aviationa2z.com/index.php/2026/12/08/archer-aviation-targets-190-million-savings-with-432-job-cuts-after-boeing-acquisition/",
+     "date": "2026-12-08",
+     "company": "Archer Aviation",
+     "count": 432,
+     "pct": 20,
+     "country": "United States",
+     "location": "Mountain View and San Jose, California",
+     "industry": "Other tech",
+     "kind": "layoff"
+    },
+    {
+     "title": "Moon Active cuts about 200 jobs, 10% of staff",
+     "body": "Calcalist reports about 200 job cuts at the maker of Coin Master. Earlier rounds removed 110 jobs in January and 55 in June. The company says it wants to streamline operations.",
+     "why": "A large mobile game company cuts staff for the third time in 2026.",
+     "topics": [
+      "Layoffs"
+     ],
+     "source": "Calcalist",
+     "url": "https://www.calcalistech.com/ctechnews/article/3k4g03qhm",
+     "date": "2026-12-09",
+     "company": "Moon Active",
+     "count": 200,
+     "pct": 10,
+     "country": "Global",
+     "location": "",
+     "industry": "Gaming",
+     "kind": "layoff"
+    },
+    {
+     "title": "Magic lays off a third of staff and changes focus",
+     "body": "Magic cut about one third of its staff. Affected employees get six months of severance. The company now works on alignment research in a project named Longrun.",
+     "why": "A coding model startup leaves frontier model work for AI safety research.",
+     "topics": [
+      "Layoffs",
+      "AI companies",
+      "Startups"
+     ],
+     "source": "SiliconANGLE",
+     "url": "https://siliconangle.com/2026/12/09/startup-magic-pivots-from-frontier-model-development-to-ai-safety-research-after-laying-off-a-third-of-its-staff",
+     "date": "2026-12-09",
+     "company": "Magic",
+     "count": null,
+     "pct": 33,
+     "country": "Global",
+     "location": "",
+     "industry": "AI companies",
+     "kind": "layoff"
+    },
+    {
+     "title": "VMware layoffs reportedly hit the Salt Project team",
+     "body": "SDxCentral reports more Broadcom layoffs at VMware, with large cuts in the open-source Salt division. A former employee says the team was gutted. Broadcom declined to comment, and no number is given.",
+     "why": "Teams that use Salt must watch the future support of the project.",
+     "topics": [
+      "Layoffs",
+      "Big tech"
+     ],
+     "source": "SDxCentral",
+     "url": "https://www.sdxcentral.com/news/vmware-layoffs-hit-open-source-division-report/",
+     "date": "2026-12-08",
+     "company": "Broadcom",
+     "count": null,
+     "pct": null,
+     "country": "Global",
+     "location": "",
+     "industry": "Enterprise software",
+     "kind": "layoff"
+    },
+    {
+     "title": "Vevo will shut down in 2027",
+     "body": "Vevo will move sales and video operations in phases through the first quarter of 2027. Music videos stay on the official YouTube channels of artists. The report gives no number of affected employees.",
+     "why": "A 17-year-old music video platform ends its operations.",
+     "topics": [
+      "Layoffs"
+     ],
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/",
+     "date": "2026-12-08",
+     "company": "Vevo",
+     "count": null,
+     "pct": null,
+     "country": "Global",
+     "location": "",
+     "industry": "Digital media",
+     "kind": "layoff"
+    }
+   ]
+  }
+ },
+ "briefing": "Good morning. This is The Nexos Daily for Friday, 11 December 2026.\n\nClaude Duet, Anthropic's proactive work agent, left research preview. Duet checks connected tools such as email and calendar, and starts tasks without a request. It is now available on Pro, Max, Ultra and Team plans in more than 150 countries, with no waitlist. Support for the European Economic Area, the UK and Switzerland is not ready yet. Duet uses the same usage limits as Claude.\n\nIn security, a blog post reports that GitLab issue pages since version 19.2 carry hidden instructions for AI agents. They tell agents to read README and AGENTS files and to use the glab command line tool. If you run agents against GitLab, check what they read. Anthropic also published research that links some model misalignment to pretraining data, and it recommends that developers filter high-risk data out.\n\nIn the Claude ecosystem, Anthropic launched one changelog for the Claude apps, Claude Code and the Claude Platform, with an RSS feed. Hugging Face released funes, an open-source memory tool for coding agents, and the recall eval benchmark. A new test found that code execution with MCP uses less than half the context on large tasks, but it does not help on short tasks.\n\nIn models, Google's Gemini agent for business is going global, and administrators can turn on Claude Opus 5.5 and Sonnet 5.5. Google released Gemini Transcribe 1 for recordings up to 8 hours in 93 languages. OpenAI published energy and water use per query: a median of 0.33 watt hours. Qwen showed Qwen SVG, which writes images, text and audio as SVG code. Grafana released open-weight models for observability.\n\nIn chips, MiniMax moved the key-value cache from HBM to SSDs with almost the same throughput. NVIDIA NCCL 2.32 adds checks for GPU network faults. DeepMind released AlphaFold Kinome, with more than 150 million predicted cell signaling links.\n\nOn AWS, Transform can now validate modernized dot NET apps, in preview, including in Mumbai. EKS Cluster Insights shows which nodes are ready for certificate authority rotation. The Workload Credentials Provider adds Region failover for Secrets Manager, and Direct Connect now signals maintenance with BGP communities.\n\nIn layoffs, Archer Aviation filed to cut 432 jobs in California after its deal for Wisk. Moon Active cut about 200 jobs, and Magic cut a third of its staff. Vevo will shut down in 2027.\n\nIn gadgets, Xiaomi launched the Xiaomi 18 in China from 5,499 yuan, with two 200 megapixel cameras.\n\nOn GitHub, sculta, a Rust 3D modeling engine for AI agents, gained more than 1,500 stars since the last edition.\n\nThat is the news for today."
+}

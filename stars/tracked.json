@@ -4605,7 +4605,7 @@
     "Trending",
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "reported": {
     "2026-11-18": 1447,
     "2026-11-19": 3449,
@@ -4627,7 +4627,8 @@
     "2026-12-06": 14419,
     "2026-12-08": 14987,
     "2026-12-09": 15341,
-    "2026-12-10": 15701
+    "2026-12-10": 15701,
+    "2026-12-11": 15955
    }
   },
   "staryone/motlab": {
@@ -5021,7 +5022,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-11",
    "reported": {
     "2026-11-20": 30,
     "2026-11-21": 180,
@@ -5032,7 +5033,8 @@
     "2026-11-26": 1524,
     "2026-12-03": 3316,
     "2026-12-05": 4007,
-    "2026-12-06": 4190
+    "2026-12-06": 4190,
+    "2026-12-11": 5276
    }
   },
   "tracebit-com/turingpot": {
@@ -5350,7 +5352,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "reported": {
     "2026-11-22": 127,
     "2026-11-23": 1987,
@@ -5368,7 +5370,8 @@
     "2026-12-06": 6665,
     "2026-12-08": 6962,
     "2026-12-09": 7063,
-    "2026-12-10": 7160
+    "2026-12-10": 7160,
+    "2026-12-11": 7224
    }
   },
   "xikhar/papercraft": {
@@ -5378,7 +5381,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "reported": {
     "2026-11-22": 101,
     "2026-11-24": 462,
@@ -5389,7 +5392,8 @@
     "2026-12-04": 2779,
     "2026-12-08": 3739,
     "2026-12-09": 3900,
-    "2026-12-10": 4020
+    "2026-12-10": 4020,
+    "2026-12-11": 4307
    }
   },
   "pritamux/gridlines": {
@@ -5588,7 +5592,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "reported": {
     "2026-11-23": 592,
     "2026-12-03": 3225,
@@ -5598,7 +5602,8 @@
     "2026-12-07": 3867,
     "2026-12-08": 3993,
     "2026-12-09": 4099,
-    "2026-12-10": 4211
+    "2026-12-10": 4211,
+    "2026-12-11": 4306
    }
   },
   "JimLiu/open-artifact": {
@@ -6190,7 +6195,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "reported": {
     "2026-11-27": 1045,
     "2026-11-28": 2302,
@@ -6205,7 +6210,8 @@
     "2026-12-07": 5843,
     "2026-12-08": 6060,
     "2026-12-09": 6281,
-    "2026-12-10": 6486
+    "2026-12-10": 6486,
+    "2026-12-11": 6616
    }
   },
   "Emirborovac/phone-connector-for-claude": {
@@ -6943,7 +6949,7 @@
     "Trending",
     "AI"
    ],
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "reported": {
     "2026-12-02": 17,
     "2026-12-04": 138,
@@ -6952,7 +6958,8 @@
     "2026-12-07": 2588,
     "2026-12-08": 3003,
     "2026-12-09": 3333,
-    "2026-12-10": 3577
+    "2026-12-10": 3577,
+    "2026-12-11": 3699
    }
   },
   "Root0ne/gguf-radar": {
@@ -7310,13 +7317,14 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "reported": {
     "2026-12-04": 1184,
     "2026-12-07": 3641,
     "2026-12-08": 6049,
     "2026-12-09": 8299,
-    "2026-12-10": 9325
+    "2026-12-10": 9325,
+    "2026-12-11": 9848
    }
   },
   "elementalsouls/Claude-BugHunter": {
@@ -7362,14 +7370,15 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "reported": {
     "2026-12-05": 260,
     "2026-12-06": 412,
     "2026-12-07": 850,
     "2026-12-08": 1505,
     "2026-12-09": 1979,
-    "2026-12-10": 2274
+    "2026-12-10": 2274,
+    "2026-12-11": 2403
    }
   },
   "alchaincyf/huashu-douyin-kit": {
@@ -7798,11 +7807,12 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "reported": {
     "2026-12-07": 19,
     "2026-12-09": 881,
-    "2026-12-10": 1642
+    "2026-12-10": 1642,
+    "2026-12-11": 1880
    }
   },
   "okimesem1983/blender-ai-mcp-addon": {
@@ -7859,11 +7869,12 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "reported": {
     "2026-12-08": 396,
     "2026-12-09": 1326,
-    "2026-12-10": 1856
+    "2026-12-10": 1856,
+    "2026-12-11": 2198
    }
   },
   "chengqing198-lang/paper-ai-detector": {
@@ -7982,11 +7993,12 @@
     "Trending",
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "reported": {
     "2026-12-08": 12829,
     "2026-12-09": 14052,
-    "2026-12-10": 16018
+    "2026-12-10": 16018,
+    "2026-12-11": 17535
    }
   },
   "HKUDS/Game-Anything": {
@@ -8044,11 +8056,12 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "reported": {
     "2026-12-08": 836,
     "2026-12-09": 1189,
-    "2026-12-10": 1363
+    "2026-12-10": 1363,
+    "2026-12-11": 1501
    }
   },
   "RinDig/icm-architect": {
@@ -8190,10 +8203,11 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "reported": {
     "2026-12-09": 497,
-    "2026-12-10": 710
+    "2026-12-10": 710,
+    "2026-12-11": 879
    }
   },
   "mrnote-ai/MRNote": {
@@ -8245,9 +8259,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "reported": {
-    "2026-12-10": 489
+    "2026-12-10": 489,
+    "2026-12-11": 1759
    }
   },
   "higesho/jp-localization-skill": {
@@ -8378,6 +8393,85 @@
     "Pulse"
    ],
    "last_seen": "2026-12-10"
+  },
+  "MiniMax-AI/MFlashKV": {
+   "first_seen": "2026-12-11",
+   "kind": "AI infra",
+   "description": "Lets GPU and Ascend accelerator code read NVMe drives directly in 4 KiB blocks.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-11",
+   "reported": {
+    "2026-12-11": 2878
+   }
+  },
+  "QwenLM/Qwen-SVG": {
+   "first_seen": "2026-12-11",
+   "kind": "Model",
+   "description": "Research release that writes images, text and audio as SVG code.",
+   "seen_in": [
+    "Trending",
+    "Pulse"
+   ],
+   "last_seen": "2026-12-11",
+   "reported": {
+    "2026-12-11": 1539
+   }
+  },
+  "shengshu-ai/Vidu-S3": {
+   "first_seen": "2026-12-11",
+   "kind": "Model",
+   "description": "Open repository for a real-time interactive video and game model.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-11",
+   "reported": {
+    "2026-12-11": 1254
+   }
+  },
+  "facebookresearch/universal-brain": {
+   "first_seen": "2026-12-11",
+   "kind": "Model",
+   "description": "One foundation model for five types of brain recording.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-11",
+   "reported": {
+    "2026-12-11": 1113
+   }
+  },
+  "DeadInternetStudios/100x-engineer-skill": {
+   "first_seen": "2026-12-11",
+   "kind": "Skill",
+   "description": "Skill that aims to turn prompts into formally verified code.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-11",
+   "reported": {
+    "2026-12-11": 6053
+   }
+  },
+  "Jaksenc/icon-design": {
+   "first_seen": "2026-12-11",
+   "kind": "Skill",
+   "description": "Icon Design skill audits and draws product icons",
+   "seen_in": [
+    "Claude Ecosystem"
+   ],
+   "last_seen": "2026-12-11"
+  },
+  "papapitufo/atlas": {
+   "first_seen": "2026-12-11",
+   "kind": "Plugin",
+   "description": "Atlas plugin maps a codebase and shows Claude's changes",
+   "seen_in": [
+    "Claude Ecosystem"
+   ],
+   "last_seen": "2026-12-11"
   }
  }
 }
