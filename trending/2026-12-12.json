@@ -1,0 +1,340 @@
+{
+ "date": "2026-12-12",
+ "generated": "2026-12-12T02:51:36Z",
+ "headline": "maobao-ai/banana3-3d-poster is the fastest-growing new repo today, with 121 stars in its first day.",
+ "periods": {
+  "daily": {
+   "topics": [
+    "Agent skills",
+    "Creative AI skills",
+    "Open-weight model archives",
+    "Multi-agent harnesses",
+    "MCP servers"
+   ],
+   "repos": [
+    {
+     "repo": "maobao-ai/banana3-3d-poster",
+     "url": "https://github.com/maobao-ai/banana3-3d-poster",
+     "description": "Turns one flat product photo or portrait into a 3D motion poster with Nano Banana 3.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 121,
+     "gained": 121,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "SaschaHeyer/model-bunker",
+     "url": "https://github.com/SaschaHeyer/model-bunker",
+     "description": "Archives the best open-weight AI models by hardware tier to a USB SSD, a home NAS or encrypted cloud storage.",
+     "kind": "Dev tool",
+     "language": "Shell",
+     "stars": 38,
+     "gained": 38,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "kvsdileep/company-brain-starter-kit",
+     "url": "https://github.com/kvsdileep/company-brain-starter-kit",
+     "description": "Gives an AI agent an interview flow to design and build a company knowledge base.",
+     "kind": "Other",
+     "language": "Unknown",
+     "stars": 28,
+     "gained": 28,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "Intelfy-Co/virality-skills",
+     "url": "https://github.com/Intelfy-Co/virality-skills",
+     "description": "Agent skills that make game thumbnails and promo content, based on a free game data API.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 26,
+     "gained": 26,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "fournarin/claymation",
+     "url": "https://github.com/fournarin/claymation",
+     "description": "Agent skill that builds stop-motion clay scenes, web pages and games in three.js.",
+     "kind": "Skill",
+     "language": "JavaScript",
+     "stars": 17,
+     "gained": 17,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "mvanhorn/panda-panda-panda",
+     "url": "https://github.com/mvanhorn/panda-panda-panda",
+     "description": "Toolkit that turns a prompt into a multi-color Bambu Lab 3D print.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 16,
+     "gained": 16,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "TheFreeIntelligenceCompany/modeltorrent",
+     "url": "https://github.com/TheFreeIntelligenceCompany/modeltorrent",
+     "description": "Rust BitTorrent CLI and seeding daemon for open-weight AI models, with an MCP server.",
+     "kind": "MCP server",
+     "language": "Rust",
+     "stars": 15,
+     "gained": 15,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "priyankavergadia/fde-cookbook",
+     "url": "https://github.com/priyankavergadia/fde-cookbook",
+     "description": "Thirty AI system design recipes with runnable apps for forward-deployed engineers.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 15,
+     "gained": 15,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "mayank953/multi-agent-harness",
+     "url": "https://github.com/mayank953/multi-agent-harness",
+     "description": "Builds a multi-agent system layer by layer with LangChain and related libraries.",
+     "kind": "Agent framework",
+     "language": "Python",
+     "stars": 13,
+     "gained": 13,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "SongqiZhou/WakeMe",
+     "url": "https://github.com/SongqiZhou/WakeMe",
+     "description": "Local-first agent that watches the web for a plain-English condition and alerts you.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 7,
+     "gained": 7,
+     "source": "GitHub search"
+    }
+   ]
+  },
+  "weekly": {
+   "topics": [
+    "Agent skills",
+    "MCP servers",
+    "Claude Code plugins",
+    "Reverse engineering for agents",
+    "Creative AI tools"
+   ],
+   "repos": [
+    {
+     "repo": "RitOnchain/awesome-claude-trading",
+     "url": "https://github.com/RitOnchain/awesome-claude-trading",
+     "description": "Curated list of Claude resources for trading.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 4357,
+     "gained": 4357,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "Misakago/langcore-live2d-studio",
+     "url": "https://github.com/Misakago/langcore-live2d-studio",
+     "description": "WebGL2 Live2D studio for LangCore with a 47-part rig and local face tracking.",
+     "kind": "Other",
+     "language": "TypeScript",
+     "stars": 2654,
+     "gained": 2654,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "sai2fast/zword",
+     "url": "https://github.com/sai2fast/zword",
+     "description": "Reverse engineering engine for AI agents that decompiles whole binaries in seconds.",
+     "kind": "Dev tool",
+     "language": "Rust",
+     "stars": 2523,
+     "gained": 2523,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "QwinkleTee/fastsh",
+     "url": "https://github.com/QwinkleTee/fastsh",
+     "description": "Native Windows command runner, web distiller and MCP server in one Rust executable.",
+     "kind": "MCP server",
+     "language": "Rust",
+     "stars": 1995,
+     "gained": 1995,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "liebridunin1973/meshmuse",
+     "url": "https://github.com/liebridunin1973/meshmuse",
+     "description": "AI assistant and MCP bridge that lets a local or cloud model build objects and materials in Blender.",
+     "kind": "MCP server",
+     "language": "Unknown",
+     "stars": 1434,
+     "gained": 1434,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "maobao-ai/banana3-25d-parallax",
+     "url": "https://github.com/maobao-ai/banana3-25d-parallax",
+     "description": "Turns one flat image into a 2.5D parallax video with Nano Banana 3 layer decomposition.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 906,
+     "gained": 906,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "papapitufo/atlas",
+     "url": "https://github.com/papapitufo/atlas",
+     "description": "Claude Code plugin that shows a codebase as nested boxes and marks what changed.",
+     "kind": "Plugin",
+     "language": "JavaScript",
+     "stars": 588,
+     "gained": 588,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "sakuraoxo-clio/weiyu-vibevideo-skills",
+     "url": "https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills",
+     "description": "Video-editing skills for Claude Code and Codex, free for personal use only.",
+     "kind": "Skill",
+     "language": "TypeScript",
+     "stars": 503,
+     "gained": 503,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "agnogad/ohmyrust",
+     "url": "https://github.com/agnogad/ohmyrust",
+     "description": "Agent skill and CLI toolkit for Rust build caching, fast iteration and strict Clippy lints.",
+     "kind": "Skill",
+     "language": "Rust",
+     "stars": 491,
+     "gained": 491,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "Jaksenc/icon-design",
+     "url": "https://github.com/Jaksenc/icon-design",
+     "description": "One icon skill for Claude Code, Codex and Cursor that matches your app icons or draws new sets.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 433,
+     "gained": 433,
+     "source": "GitHub search"
+    }
+   ]
+  },
+  "monthly": {
+   "topics": [
+    "Rewrite-in-Rust skills",
+    "Agent harnesses",
+    "MCP servers",
+    "Agent skills",
+    "Game-building agents"
+   ],
+   "repos": [
+    {
+     "repo": "wrong-nebula/sculta",
+     "url": "https://github.com/wrong-nebula/sculta",
+     "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, offered as an alternative to headless Blender.",
+     "kind": "Dev tool",
+     "language": "Rust",
+     "stars": 18532,
+     "gained": 18532,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "erkamyaman/rust-anything",
+     "url": "https://github.com/erkamyaman/rust-anything",
+     "description": "Rewrites an app in Rust piece by piece and checks each step against the original.",
+     "kind": "Dev tool",
+     "language": "Rust",
+     "stars": 16185,
+     "gained": 16185,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "microsoft/FreeHand",
+     "url": "https://github.com/microsoft/FreeHand",
+     "description": "Agent harness that argues preset workflows help weaker models but hold back frontier models.",
+     "kind": "Agent framework",
+     "language": "Python",
+     "stars": 10510,
+     "gained": 10510,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "EL4CTEO/fast-anything",
+     "url": "https://github.com/EL4CTEO/fast-anything",
+     "description": "Profiles an app and ports only the slow 5% of functions to Rust with a coding agent.",
+     "kind": "Dev tool",
+     "language": "Rust",
+     "stars": 7284,
+     "gained": 7284,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "nexu-io/opengame",
+     "url": "https://github.com/nexu-io/opengame",
+     "description": "Game-building agent that works with Unity and Unreal and with more than 20 coding agents.",
+     "kind": "Agent framework",
+     "language": "TypeScript",
+     "stars": 6715,
+     "gained": 6715,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "INK-Q/agy-fast",
+     "url": "https://github.com/INK-Q/agy-fast",
+     "description": "MCP accelerator plugin for Google Antigravity that reduces LLM turns and token use.",
+     "kind": "Plugin",
+     "language": "TypeScript",
+     "stars": 5445,
+     "gained": 5445,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "xikhar/papercraft",
+     "url": "https://github.com/xikhar/papercraft",
+     "description": "Agent skill that builds games, scenes and web pages in a pop-up papercraft style.",
+     "kind": "Skill",
+     "language": "JavaScript",
+     "stars": 4430,
+     "gained": 4430,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "pierridotite/mobile-agent-testers",
+     "url": "https://github.com/pierridotite/mobile-agent-testers",
+     "description": "Runs 20 Claude Code agents on 20 phones to test a mobile app like real users.",
+     "kind": "Coding agent",
+     "language": "Python",
+     "stars": 4361,
+     "gained": 4361,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "RitOnchain/awesome-claude-trading",
+     "url": "https://github.com/RitOnchain/awesome-claude-trading",
+     "description": "Curated list of Claude resources for trading.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 4357,
+     "gained": 4357,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "openai/mcpfs",
+     "url": "https://github.com/openai/mcpfs",
+     "description": "Filesystem tools for MCP, written in Rust.",
+     "kind": "MCP server",
+     "language": "Rust",
+     "stars": 3818,
+     "gained": 3818,
+     "source": "GitHub search"
+    }
+   ]
+  }
+ }
+}

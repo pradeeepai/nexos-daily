@@ -1,6 +1,11 @@
 {
  "editions": [
   {
+   "date": "2026-12-12",
+   "stories": 22,
+   "headline": "OpenAI releases GPT-6.3 Astra with audio and video input"
+  },
+  {
    "date": "2026-12-11",
    "stories": 34,
    "headline": "Claude Duet leaves research preview and drops the waitlist"

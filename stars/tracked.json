@@ -443,7 +443,7 @@
     "AI",
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-12"
   },
   "anthropics/single-agent-loop-kit": {
    "first_seen": "2026-10-25",
@@ -4605,7 +4605,7 @@
     "Trending",
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "reported": {
     "2026-11-18": 1447,
     "2026-11-19": 3449,
@@ -4628,7 +4628,8 @@
     "2026-12-08": 14987,
     "2026-12-09": 15341,
     "2026-12-10": 15701,
-    "2026-12-11": 15955
+    "2026-12-11": 15955,
+    "2026-12-12": 16185
    }
   },
   "staryone/motlab": {
@@ -5022,7 +5023,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "reported": {
     "2026-11-20": 30,
     "2026-11-21": 180,
@@ -5034,7 +5035,8 @@
     "2026-12-03": 3316,
     "2026-12-05": 4007,
     "2026-12-06": 4190,
-    "2026-12-11": 5276
+    "2026-12-11": 5276,
+    "2026-12-12": 5445
    }
   },
   "tracebit-com/turingpot": {
@@ -5352,7 +5354,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "reported": {
     "2026-11-22": 127,
     "2026-11-23": 1987,
@@ -5371,7 +5373,8 @@
     "2026-12-08": 6962,
     "2026-12-09": 7063,
     "2026-12-10": 7160,
-    "2026-12-11": 7224
+    "2026-12-11": 7224,
+    "2026-12-12": 7284
    }
   },
   "xikhar/papercraft": {
@@ -5381,7 +5384,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "reported": {
     "2026-11-22": 101,
     "2026-11-24": 462,
@@ -5393,7 +5396,8 @@
     "2026-12-08": 3739,
     "2026-12-09": 3900,
     "2026-12-10": 4020,
-    "2026-12-11": 4307
+    "2026-12-11": 4307,
+    "2026-12-12": 4430
    }
   },
   "pritamux/gridlines": {
@@ -5592,7 +5596,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "reported": {
     "2026-11-23": 592,
     "2026-12-03": 3225,
@@ -5603,7 +5607,8 @@
     "2026-12-08": 3993,
     "2026-12-09": 4099,
     "2026-12-10": 4211,
-    "2026-12-11": 4306
+    "2026-12-11": 4306,
+    "2026-12-12": 4361
    }
   },
   "JimLiu/open-artifact": {
@@ -6195,7 +6200,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "reported": {
     "2026-11-27": 1045,
     "2026-11-28": 2302,
@@ -6211,7 +6216,8 @@
     "2026-12-08": 6060,
     "2026-12-09": 6281,
     "2026-12-10": 6486,
-    "2026-12-11": 6616
+    "2026-12-11": 6616,
+    "2026-12-12": 6715
    }
   },
   "Emirborovac/phone-connector-for-claude": {
@@ -6949,7 +6955,7 @@
     "Trending",
     "AI"
    ],
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "reported": {
     "2026-12-02": 17,
     "2026-12-04": 138,
@@ -6959,7 +6965,8 @@
     "2026-12-08": 3003,
     "2026-12-09": 3333,
     "2026-12-10": 3577,
-    "2026-12-11": 3699
+    "2026-12-11": 3699,
+    "2026-12-12": 3818
    }
   },
   "Root0ne/gguf-radar": {
@@ -7317,14 +7324,15 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "reported": {
     "2026-12-04": 1184,
     "2026-12-07": 3641,
     "2026-12-08": 6049,
     "2026-12-09": 8299,
     "2026-12-10": 9325,
-    "2026-12-11": 9848
+    "2026-12-11": 9848,
+    "2026-12-12": 10510
    }
   },
   "elementalsouls/Claude-BugHunter": {
@@ -7446,9 +7454,10 @@
    "kind": "MCP server",
    "description": "A CLI and MCP server that controls iPhones from Linux.",
    "seen_in": [
-    "Trending"
+    "Trending",
+    "Claude Ecosystem"
    ],
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-12",
    "reported": {
     "2026-12-05": 19
    }
@@ -7569,10 +7578,11 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-12",
    "reported": {
     "2026-12-06": 15,
-    "2026-12-10": 451
+    "2026-12-10": 451,
+    "2026-12-12": 503
    }
   },
   "fangyan428/antigravity-leads-codex": {
@@ -7594,11 +7604,12 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-12",
    "reported": {
     "2026-12-06": 12,
     "2026-12-09": 291,
-    "2026-12-10": 347
+    "2026-12-10": 347,
+    "2026-12-12": 491
    }
   },
   "ddalcu/mote": {
@@ -7805,14 +7816,16 @@
    "kind": "MCP server",
    "description": "Command runner, web distiller and MCP server in one Windows executable.",
    "seen_in": [
-    "Trending"
+    "Trending",
+    "Claude Ecosystem"
    ],
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "reported": {
     "2026-12-07": 19,
     "2026-12-09": 881,
     "2026-12-10": 1642,
-    "2026-12-11": 1880
+    "2026-12-11": 1880,
+    "2026-12-12": 1995
    }
   },
   "okimesem1983/blender-ai-mcp-addon": {
@@ -7869,12 +7882,13 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "reported": {
     "2026-12-08": 396,
     "2026-12-09": 1326,
     "2026-12-10": 1856,
-    "2026-12-11": 2198
+    "2026-12-11": 2198,
+    "2026-12-12": 2523
    }
   },
   "chengqing198-lang/paper-ai-detector": {
@@ -7993,12 +8007,13 @@
     "Trending",
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "reported": {
     "2026-12-08": 12829,
     "2026-12-09": 14052,
     "2026-12-10": 16018,
-    "2026-12-11": 17535
+    "2026-12-11": 17535,
+    "2026-12-12": 18532
    }
   },
   "HKUDS/Game-Anything": {
@@ -8259,10 +8274,11 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "reported": {
     "2026-12-10": 489,
-    "2026-12-11": 1759
+    "2026-12-11": 1759,
+    "2026-12-12": 2654
    }
   },
   "higesho/jp-localization-skill": {
@@ -8460,18 +8476,191 @@
    "kind": "Skill",
    "description": "Icon Design skill audits and draws product icons",
    "seen_in": [
-    "Claude Ecosystem"
+    "Claude Ecosystem",
+    "Trending"
    ],
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-12",
+   "reported": {
+    "2026-12-12": 433
+   }
   },
   "papapitufo/atlas": {
    "first_seen": "2026-12-11",
    "kind": "Plugin",
    "description": "Atlas plugin maps a codebase and shows Claude's changes",
    "seen_in": [
-    "Claude Ecosystem"
+    "Claude Ecosystem",
+    "Trending"
    ],
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-12",
+   "reported": {
+    "2026-12-12": 588
+   }
+  },
+  "maobao-ai/banana3-3d-poster": {
+   "first_seen": "2026-12-12",
+   "kind": "Skill",
+   "description": "Turns one flat product photo or portrait into a 3D motion poster with Nano Banana 3.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-12",
+   "reported": {
+    "2026-12-12": 121
+   }
+  },
+  "SaschaHeyer/model-bunker": {
+   "first_seen": "2026-12-12",
+   "kind": "Dev tool",
+   "description": "Archives the best open-weight AI models by hardware tier to a USB SSD, a home NAS or encrypted cloud storage.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-12",
+   "reported": {
+    "2026-12-12": 38
+   }
+  },
+  "kvsdileep/company-brain-starter-kit": {
+   "first_seen": "2026-12-12",
+   "kind": "Other",
+   "description": "Gives an AI agent an interview flow to design and build a company knowledge base.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-12",
+   "reported": {
+    "2026-12-12": 28
+   }
+  },
+  "Intelfy-Co/virality-skills": {
+   "first_seen": "2026-12-12",
+   "kind": "Skill",
+   "description": "Agent skills that make game thumbnails and promo content, based on a free game data API.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-12",
+   "reported": {
+    "2026-12-12": 26
+   }
+  },
+  "fournarin/claymation": {
+   "first_seen": "2026-12-12",
+   "kind": "Skill",
+   "description": "Agent skill that builds stop-motion clay scenes, web pages and games in three.js.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-12",
+   "reported": {
+    "2026-12-12": 17
+   }
+  },
+  "mvanhorn/panda-panda-panda": {
+   "first_seen": "2026-12-12",
+   "kind": "Other",
+   "description": "Toolkit that turns a prompt into a multi-color Bambu Lab 3D print.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-12",
+   "reported": {
+    "2026-12-12": 16
+   }
+  },
+  "TheFreeIntelligenceCompany/modeltorrent": {
+   "first_seen": "2026-12-12",
+   "kind": "MCP server",
+   "description": "Rust BitTorrent CLI and seeding daemon for open-weight AI models, with an MCP server.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-12",
+   "reported": {
+    "2026-12-12": 15
+   }
+  },
+  "priyankavergadia/fde-cookbook": {
+   "first_seen": "2026-12-12",
+   "kind": "Other",
+   "description": "Thirty AI system design recipes with runnable apps for forward-deployed engineers.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-12",
+   "reported": {
+    "2026-12-12": 15
+   }
+  },
+  "mayank953/multi-agent-harness": {
+   "first_seen": "2026-12-12",
+   "kind": "Agent framework",
+   "description": "Builds a multi-agent system layer by layer with LangChain and related libraries.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-12",
+   "reported": {
+    "2026-12-12": 13
+   }
+  },
+  "SongqiZhou/WakeMe": {
+   "first_seen": "2026-12-12",
+   "kind": "Other",
+   "description": "Local-first agent that watches the web for a plain-English condition and alerts you.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-12",
+   "reported": {
+    "2026-12-12": 7
+   }
+  },
+  "RitOnchain/awesome-claude-trading": {
+   "first_seen": "2026-12-12",
+   "kind": "Other",
+   "description": "Curated list of Claude resources for trading.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-12",
+   "reported": {
+    "2026-12-12": 4357
+   }
+  },
+  "liebridunin1973/meshmuse": {
+   "first_seen": "2026-12-12",
+   "kind": "MCP server",
+   "description": "AI assistant and MCP bridge that lets a local or cloud model build objects and materials in Blender.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-12",
+   "reported": {
+    "2026-12-12": 1434
+   }
+  },
+  "maobao-ai/banana3-25d-parallax": {
+   "first_seen": "2026-12-12",
+   "kind": "Skill",
+   "description": "Turns one flat image into a 2.5D parallax video with Nano Banana 3 layer decomposition.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-12",
+   "reported": {
+    "2026-12-12": 906
+   }
+  },
+  "aws/neptune-memory": {
+   "first_seen": "2026-12-12",
+   "kind": "Other",
+   "description": "AWS releases NeptuneMemory, open-source graph memory for AI agents",
+   "seen_in": [
+    "Cloud"
+   ],
+   "last_seen": "2026-12-12"
   }
  }
 }

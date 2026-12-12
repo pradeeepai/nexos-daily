@@ -1,0 +1,352 @@
+{
+ "date": "2026-12-12",
+ "generated": "2026-12-12T02:51:36Z",
+ "sections": {
+  "tech-news": {
+   "routine": "tech-news",
+   "status": "done",
+   "headline": "OpenAI released GPT-6.3 Astra at $8 input and $40 output per million tokens.",
+   "filed": "2026-12-12T02:40:00Z",
+   "note": "No other major-lab model launch dated 2026-12-11 was found. Meta Muse Ember 1.1 shipped on 2026-12-08, outside the window.",
+   "items": [
+    {
+     "title": "OpenAI releases GPT-6.3 Astra with audio and video input",
+     "body": "OpenAI started to roll out GPT-6.3 Astra on 2026-12-11. The API name is gpt-6.3-astra. Price is $8 input, $0.40 cached input and $40 output per million tokens, the same as GPT-6.2 Astra. OpenAI reports 67.3% on Terminal-Bench 4.1, against 65.8% for Claude Opus 5.5 and Claude Fable 5.2. The model reads audio and video natively and has a persistent mode for tasks that run for hours. The source gives no context size. It is available in ChatGPT and Codex (Plus, Pro, Business, Edu, Enterprise) and in the API. All benchmark numbers come from OpenAI.",
+     "why": "A new frontier API model with the same price as GPT-6.2 Astra changes cost and quality choices for agent workloads on AWS.",
+     "topics": [
+      "OpenAI",
+      "New models"
+     ],
+     "source": "OpenAI",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+     "date": "2026-12-11",
+     "also": [
+      {
+       "section": "Pulse",
+       "source": "Hacker News · 1,071 points · 601 comments",
+       "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+      }
+     ]
+    },
+    {
+     "title": "Anthropic updates August Risk Report on AI research and misalignment",
+     "body": "Anthropic published two updates to its August 2026 Risk Report. The updates cover automated AI research and misalignment. Anthropic states that its latest internal models changed its assessment of these two risks. The post also describes how Anthropic works to reduce them.",
+     "why": "The update shows how Anthropic rates risk in its newest internal models, which affects safeguards in Claude products that teams deploy.",
+     "topics": [
+      "Claude",
+      "AI policy"
+     ],
+     "source": "Anthropic news",
+     "url": "https://www.anthropic.com/news",
+     "date": "2026-12-10",
+     "also": [
+      {
+       "section": "Trending on X",
+       "source": "X · @AnthropicAI · 4648 likes · 549 reposts",
+       "url": "https://x.com/AnthropicAI/status/2131186019987063040"
+      }
+     ]
+    },
+    {
+     "title": "Claude Code v2.1.345 adds workflow resume and model fallback",
+     "body": "Claude Code v2.1.345 came out on 2026-12-10. In /workflows, press p to resume failed or stopped workflows. Messages that safeguards flag as cryptanalysis switch to a fallback model (Fable 5.2 to Fable 5.1, Opus 5.5 to Opus 5). Hooks now receive the model and the context window size. OpenTelemetry adds canonical_model, per-request cost and context window size. Workforce Identity (Vertex AI) and Microsoft Entra ID (Foundry) sign-in are available in /login.",
+     "why": "Hook and telemetry changes help DevOps teams track cost and model use of Claude Code in CI and on shared machines.",
+     "topics": [
+      "Claude Code",
+      "Security"
+     ],
+     "source": "GitHub anthropics/claude-code releases",
+     "url": "https://github.com/anthropics/claude-code/releases",
+     "date": "2026-12-10",
+     "also": [
+      {
+       "section": "Claude Ecosystem",
+       "source": "GitHub · anthropics/claude-code releases",
+       "url": "https://github.com/anthropics/claude-code/releases"
+      }
+     ]
+    }
+   ]
+  },
+  "chips": {
+   "routine": "chips",
+   "status": "done",
+   "headline": "Nvidia launched NVHBM custom memory, and AWS Trainium4 is its first user.",
+   "filed": "2026-12-12T02:40:00Z",
+   "note": "Sources showed no AI hardware launch dated 2026-12-10 to 2026-12-12. Items below are 3 to 5 days old and are marked with their real dates.",
+   "items": [
+    {
+     "title": "Nvidia launches NVHBM custom memory; AWS Trainium4 is first user",
+     "body": "Nvidia states NVHBM raises per-stack bandwidth by up to 30% and cuts HBM power by 15%, compared with standard JEDEC HBM4E. Amazon's Annapurna Labs will use it first in Trainium4, planned for 2027-2028. Nvidia plans it for the Feynman GPU architecture. Samsung, SK Hynix and Micron are reported to prepare to adopt it. The source is a news flash, not an Nvidia page.",
+     "why": "Trainium4 is the next AWS training chip, and this memory sets its bandwidth and power profile.",
+     "topics": [
+      "Trainium",
+      "NVIDIA",
+      "Chips"
+     ],
+     "source": "Techub News",
+     "url": "https://www.techub.news/en/flash/2575dfa4-bf58-42a8-b67d-45e597b92869",
+     "date": "2026-11-30"
+    }
+   ]
+  },
+  "ecosystem": {
+   "routine": "ecosystem",
+   "status": "done",
+   "headline": "fastsh puts a Windows command runner, a web distiller and an MCP server in one Rust binary.",
+   "filed": "2026-12-12T02:50:00Z",
+   "note": "The Reddit read failed with HTTP 429, so r/ClaudeAI is not covered. Star counts come from the GitHub search API, and the dates are repository creation dates.",
+   "items": [
+    {
+     "title": "fastsh: one Rust binary for Windows commands, web distill and MCP",
+     "body": "fastsh is a Windows 10/11 command runner, web distiller and MCP server in one Rust .exe. It has 1,942 stars, 6 days after creation. The source gives no install command.",
+     "why": "It is a fast-growing MCP server that gives agents a shell and a web reader on Windows hosts.",
+     "topics": [
+      "MCP",
+      "Claude Code"
+     ],
+     "source": "GitHub · QwinkleTee/fastsh · 1942 stars",
+     "url": "https://github.com/QwinkleTee/fastsh",
+     "date": "2026-12-06"
+    },
+    {
+     "title": "agent-iphone lets AI agents control a real iPhone over MCP",
+     "body": "agent-iphone lets AI agents control a real iPhone from Linux over USB or Wi-Fi. You can use it from a CLI or through MCP. It has 207 stars. The source gives no install command.",
+     "why": "It gives test and automation agents a path to real mobile devices from a Linux host.",
+     "topics": [
+      "MCP"
+     ],
+     "source": "GitHub · minpeter/agent-iphone · 207 stars",
+     "url": "https://github.com/minpeter/agent-iphone",
+     "date": "2026-12-04"
+    }
+   ]
+  },
+  "x-desk": {
+   "routine": "x-desk",
+   "status": "done",
+   "headline": "OpenAI says GPT-6.2 Astra wrote its own software to turn cryo-EM images into a protein 3D map in hours.",
+   "filed": "2026-12-12T02:45:00Z",
+   "note": "I read 40 posts from three searches. The tool output was cut, so I could rank only part of searches 1 and 2. 6 posts passed the filter. Some author names were not in the visible data, so those sources show the author ID.",
+   "items": [
+    {
+     "title": "GPT-6.2 Astra builds its own software for cryo-EM protein maps",
+     "body": "OpenAI says GPT-6.2 Astra wrote its own software to analyze raw cryo-electron microscopy images into a 3D map of a protein. The job took hours. The same analysis usually takes weeks. OpenAI says the maps show fine molecular detail that can help study how drugs bind to proteins.",
+     "why": "It is a public demo of an agent that writes and runs its own analysis code for a task that normally takes weeks.",
+     "topics": [
+      "OpenAI",
+      "AI research"
+     ],
+     "source": "X · @OpenAI · 8629 likes · 974 reposts",
+     "url": "https://x.com/OpenAI/status/2131129311134650805",
+     "date": "2026-12-11"
+    },
+    {
+     "title": "Anthropic starts the Inside Anthropic podcast",
+     "body": "Anthropic announced a podcast named Inside Anthropic. Each episode presents people who research and build AI at Anthropic. The show covers discoveries and debates inside the company.",
+     "why": "It is a new official channel for research and product views from Anthropic staff.",
+     "topics": [
+      "Claude"
+     ],
+     "source": "X · @AnthropicAI · 5519 likes · 407 reposts",
+     "url": "https://x.com/AnthropicAI/status/2131398848014888976",
+     "date": "2026-12-11"
+    },
+    {
+     "title": "Two physics-based AI models cut power grid congestion in milliseconds",
+     "body": "The post introduces CANOS-PST and CANOS-Switch. These are physics-based AI models that reroute electricity around grid bottlenecks. They use hardware that the grid already has. The post says they work in milliseconds and faster than conventional tools.",
+     "why": "It is an applied AI model release for energy infrastructure, which affects data-center power planning.",
+     "topics": [
+      "AI research"
+     ],
+     "source": "X · author ID 4783690002 · 582 likes · 70 reposts",
+     "url": "https://x.com/i/status/2131403865073274908",
+     "date": "2026-12-11"
+    },
+    {
+     "title": "PSIVal: new benchmark for long-horizon personal agents",
+     "body": "The post introduces PSIVal, a measure for personal superintelligence and the Muse model over long horizons. It says most agent benchmarks grade a single task. PSIVal is built to measure goals that last weeks or months.",
+     "why": "It tests agents over weeks and months, not single tasks, which is how production agents run.",
+     "topics": [
+      "Agents",
+      "AI research"
+     ],
+     "source": "X · author ID 1034844617261248512 · 353 likes · 31 reposts",
+     "url": "https://x.com/i/status/2131450635992412449",
+     "date": "2026-12-11"
+    },
+    {
+     "title": "sqlite-utils adds database migrations with a CLI demo",
+     "body": "sqlite-utils now supports database migrations. You create a sequence of migrations and replay them against different databases. The post links a video demo of the CLI commands that record and run migrations.",
+     "why": "It gives a small, scriptable way to version SQLite schemas in tools and agent projects.",
+     "topics": [
+      "AI tools"
+     ],
+     "source": "X · @simonw · 88 likes · 4 reposts",
+     "url": "https://x.com/simonw/status/2131174526633599465",
+     "date": "2026-12-10"
+    }
+   ]
+  },
+  "gadgets": {
+   "routine": "gadgets",
+   "status": "done",
+   "headline": "The Xiaomi Watch 6 launched in China from CNY 2,499, with an eSIM option.",
+   "filed": "2026-12-12T02:33:00Z",
+   "note": "Only two confirmed launches from major brands were found for the last 48 hours. Both come from one launch event, and the source pages give no sale dates or India prices.",
+   "items": [
+    {
+     "title": "Xiaomi Watch 6 launches with eSIM option from CNY 2,499",
+     "body": "Xiaomi announced the Xiaomi Watch 6 in China with the Xiaomi 18. The Bluetooth model costs CNY 2,499 (about $375). The cellular eSIM model costs CNY 2,799 (about $420). A separate report names Xiaomi AI glasses as part of the same launch. The source gives no details on the glasses, no sale date and no India price.",
+     "why": "The Watch 6 arrives with the Xiaomi 18, so Xiaomi phone and watch buyers can compare the pair, though only China prices exist.",
+     "topics": [
+      "Wearables"
+     ],
+     "source": "Nokiamob",
+     "url": "https://nokiamob.net/2026/12/11/xiaomi-18-official-launched-here-are-full-specs-features-and-prices",
+     "date": "2026-12-10"
+    }
+   ]
+  },
+  "tech-pulse": {
+   "routine": "tech-pulse",
+   "status": "done",
+   "headline": "OpenAI released GPT-6.3 Astra, and attackers reportedly stole HashiCorp release-signing keys through hijacked GitHub bots.",
+   "filed": "2026-12-12T02:24:00Z",
+   "note": "Reddit returned HTTP 429 for all five subreddits, so this edition uses Hacker News only.",
+   "items": [
+    {
+     "title": "Attackers steal HashiCorp release-signing credentials through hijacked GitHub bot accounts",
+     "body": "Aikido Security reports that attackers used two HashiCorp bot accounts on 5 December to push branches to 12 repositories. The workflows stole CI/CD secrets, including release keys, signing service credentials and an Artifactory token. Aikido found no malicious code in default branches, releases or the production website. Aikido advises teams to pin versions, pause automatic upgrades and keep Terraform lock files. At the time of the BleepingComputer report, HashiCorp and IBM had made no public statement.",
+     "why": "Terraform, Vault and Packer users must not trust new signed releases until HashiCorp confirms key rotation.",
+     "topics": [
+      "DevOps",
+      "Security"
+     ],
+     "source": "Hacker News · 368 points · 132 comments",
+     "url": "https://bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software",
+     "date": "2026-12-11"
+    },
+    {
+     "title": "OpenFace archives open-weight AI models over BitTorrent",
+     "body": "OpenFace distributes open-weight models and datasets through BitTorrent v2 swarms and HTTP WebSeeds, with SHA-256 checks. Witness workers hash Hugging Face repositories and sign the results with Ed25519. The CLI command openface pull with the --seed flag fetches a model and seeds it. The code uses the MIT license. The page does not name the operators and shows no live archive totals.",
+     "why": "It gives teams a peer-to-peer copy of open models if a hosting site removes them.",
+     "topics": [
+      "Open models",
+      "AI tools"
+     ],
+     "source": "Hacker News · 861 points · 177 comments",
+     "url": "https://openface.co/",
+     "date": "2026-12-11"
+    },
+    {
+     "title": "Earendil launches Radius, paid model routing for the Pi coding harness",
+     "body": "Radius is now generally available, according to a post dated 10 December. Radius Inference lets Pi users choose from a curated set of language, decision and image models. Users can set virtual models, routing rules, analytics and budgets. Radius includes an MCP server for web search. Memberships cost $15 to $195 per month.",
+     "why": "Pi users get model routing, budgets and web search in one paid service, but the page names no license for Radius.",
+     "topics": [
+      "Agents",
+      "AI tools"
+     ],
+     "source": "Hacker News · 243 points · 180 comments",
+     "url": "https://earendil.com/posts/radius/",
+     "date": "2026-12-10"
+    }
+   ]
+  },
+  "aws-news": {
+   "routine": "aws-news",
+   "status": "done",
+   "headline": "AWS released NeptuneMemory, an open-source graph memory MCP server for coding agents such as Claude Code.",
+   "filed": "2026-12-12T02:31:00Z",
+   "note": "The What's New feed copy ended on 10 December. The AWS GitHub check found no new repo above the star limits; aws/neptune-memory has 16 stars and is listed because AWS announced it.",
+   "items": [
+    {
+     "title": "AWS releases NeptuneMemory, open-source graph memory for AI agents",
+     "body": "NeptuneMemory is an open-source MCP server that stores agent knowledge in a shared context graph on Amazon Neptune Analytics. It captures every turn, adds the project rules to each prompt, and stores decisions with their reasoning. AWS reports that graph retrieval used up to 80 times fewer context tokens than markdown files in internal tests. Ask your coding agent to run the get-started skill to set it up. It runs on a provisioned graph or on Neptune Graph Sessions, which scale to zero. The license is Apache 2.0, and you pay only for the Neptune Analytics resources.",
+     "why": "Claude Code, Kiro, Codex and Cursor can share one long-term memory in your own AWS account.",
+     "topics": [
+      "Agents",
+      "Claude",
+      "Cost"
+     ],
+     "source": "GitHub · aws/neptune-memory · 16 stars",
+     "url": "https://github.com/aws/neptune-memory",
+     "date": "2026-12-10"
+    },
+    {
+     "title": "Amazon SES Autonomous Replies lets AI agents run two-way email",
+     "body": "SES handles email receiving, message threading, conversation history and reply delivery. You supply the agent logic through Amazon Bedrock AgentCore or AWS Lambda. Recipients can ask questions and complete tasks from their inbox. A console setup wizard works on the SES Essentials, Pro and Enterprise plans. Accounts on a la carte pricing can use APIs only. The feature runs in all Regions where SES runs, and the wizard needs a Region with AgentCore.",
+     "why": "You can connect an AgentCore or Lambda agent to a support or booking address without building mail receiving and threading.",
+     "topics": [
+      "Agents",
+      "Serverless"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-autonomous-replies/",
+     "date": "2026-12-10"
+    },
+    {
+     "title": "AWS Quick now runs in Asia Pacific (Mumbai)",
+     "body": "Chat, research, agents and spaces are now available in Mumbai, next to the dashboards already offered there. Users can ask questions across business data and connected apps, run cited research and build custom agents. Admins manage access and can encrypt with customer managed keys. AWS also added the same features in Paris and Sao Paulo on 10 December. The page lists no price.",
+     "why": "Indian teams can use Quick chat, research and agents in the Mumbai Region, with customer managed keys for encryption.",
+     "topics": [
+      "Agents",
+      "Security"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-asia-pacific-mumbai-region/",
+     "date": "2026-12-10"
+    },
+    {
+     "title": "Aurora DSQL adds point-in-time recovery to any nanosecond",
+     "body": "You set a retention window of 1 to 35 days in the console, CLI or SDKs. To restore, you give a date and time, and Aurora DSQL creates a new cluster with the data as it was at that moment. Backups run continuously, so no gap remains between snapshots. Charges apply for storage, which includes journal writes held in the window, and for restore operations. The feature runs in all Regions that offer Aurora DSQL.",
+     "why": "You can undo a bad write by restoring a new cluster to the exact moment before it.",
+     "topics": [
+      "Serverless",
+      "Cost"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-point-in-time-recovery/",
+     "date": "2026-12-10"
+    },
+    {
+     "title": "AWS Advanced Rust Driver Wrapper is generally available",
+     "body": "The open-source wrapper supports RDS and Aurora PostgreSQL and MySQL. It lowers failover time for Blue/Green switchover, Aurora Global Database switchover and database failover. It supports token-based IAM authentication and Secrets Manager authentication. It builds on tokio-postgres and SQLx and keeps their APIs. It offers optional connection pooling through deadpool. The license is Apache 2.0, and the code is at github.com/aws/aws-advanced-rust-driver-wrapper.",
+     "why": "Rust services on Aurora and RDS get faster failover and IAM or Secrets Manager login with few code changes.",
+     "topics": [
+      "DevOps",
+      "Serverless"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-rust-driver-wrapper-ga/",
+     "date": "2026-12-10"
+    },
+    {
+     "title": "CloudFront VPC origins now support NLBs with TLS listeners",
+     "body": "Before this change, VPC origins supported only NLBs with TCP listeners. Now the NLB with a TLS listener can stay in private subnets and handle certificates and decryption for its targets. You add it as a VPC origin in the same way as any NLB. There is no additional cost. It works in the AWS commercial Regions that support VPC origins.",
+     "why": "A private Network Load Balancer can terminate TLS, and CloudFront stays the only entry point.",
+     "topics": [
+      "Containers",
+      "Security"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-cloudfront-vpc-origins-nlb-tls/",
+     "date": "2026-12-10"
+    },
+    {
+     "title": "OpenSearch Service ingests S3 data without a pipeline",
+     "body": "Intelligent ingestion reads JSON, NDJSON and JSON array objects from S3 into a managed OpenSearch domain. An ingestion job backfills existing data. An ingestion stream keeps an index in sync as new objects arrive. It can add sparse vector embeddings for semantic search. It uses the compute of the domain instances. It runs in N. Virginia, Ohio, Oregon, Ireland, Frankfurt, Stockholm and Tokyo. The page lists no price.",
+     "why": "You can backfill or sync JSON data from S3 into an index, with optional sparse vector embeddings, through one API call.",
+     "topics": [
+      "Serverless",
+      "Cost"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-opensearch-intelligent-ingestion-domain-structured-data-s3",
+     "date": "2026-12-10"
+    }
+   ]
+  }
+ },
+ "briefing": "Good morning. This is The Nexos Daily for Saturday, 12 December 2026.\n\nOpenAI released GPT 6.3 Astra in ChatGPT, Codex and the API. It accepts audio and video input and has a 24 hour persistent mode. The price is the same as GPT 6.2 Astra: 8 dollars per million input tokens and 40 dollars per million output tokens. OpenAI reports 67.3 percent on Terminal Bench 4.1, against 65.8 percent for Claude Opus 5.5 and Fable 5.2. OpenAI also says GPT 6.2 Astra wrote its own software to turn cryo electron microscopy images into a 3D protein map in hours.\n\nIn security, Aikido Security reports that attackers used two hijacked HashiCorp bot accounts on 5 December. Workflows in 12 repositories stole CI secrets, including release signing credentials. This explains the HashiCorp incident from earlier this week. Keep provider lock files and verify signatures before you upgrade.\n\nIn the Claude ecosystem, Anthropic updated its August Risk Report. It says its latest internal models changed its assessment of automated AI research and misalignment. Claude Code version 2.1.345 lets you resume failed workflows and gives hooks the model name and context window size. Messages that safeguards flag as cryptanalysis now switch to a fallback model. Anthropic also started a podcast named Inside Anthropic. New community tools include fastsh, a Windows command runner with an MCP server, and agent iphone, which lets agents control a real iPhone.\n\nIn models and tools, OpenFace archives open-weight models over BitTorrent with signed checksums. Earendil launched Radius, paid model routing for the Pi coding harness. A new benchmark named PSIVal measures personal agents over weeks or months.\n\nIn chips, Nvidia launched NVHBM custom memory. Nvidia says it gives up to 30 percent more bandwidth per stack and uses 15 percent less power than standard HBM4E. AWS Trainium4 is the first user.\n\nOn AWS, NeptuneMemory is a new open-source graph memory MCP server for coding agents such as Claude Code. SES Autonomous Replies lets AI agents run two-way email. AWS Quick chat, research and agents now run in Mumbai. Aurora DSQL adds point in time recovery, and CloudFront VPC origins now support Network Load Balancers with TLS listeners.\n\nThere were no new tech layoffs in the last 48 hours.\n\nIn gadgets, Xiaomi launched the Watch 6 in China from 2,499 yuan, with an eSIM option.\n\nOn GitHub, banana3 3d poster, which turns a product photo into a 3D motion poster with Nano Banana 3, leads the new repos.\n\nThat is the news for today."
+}
