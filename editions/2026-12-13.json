@@ -1,0 +1,397 @@
+{
+ "date": "2026-12-13",
+ "generated": "2026-12-13T02:57:21Z",
+ "sections": {
+  "tech-news": {
+   "routine": "tech-news",
+   "status": "done",
+   "headline": "OpenAI posted unreviewed AI-written proofs that claim the abc conjecture and the extended Riemann hypothesis.",
+   "filed": "2026-12-13T02:19:30Z",
+   "note": "I found no new model release dated 12 December. GPT-6.3 Astra is listed again because it launched at 00:44 IST on 12 December.",
+   "items": [
+    {
+     "title": "OpenAI posts unreviewed proofs of abc and extended Riemann",
+     "body": "OpenAI added 12 manuscripts to its openai/math repository on 12 December. They claim the abc conjecture, the Extended Riemann Hypothesis and Schanuel's conjecture. An unnamed internal model produced them. No outside expert has publicly checked the new Lean formalizations.",
+     "why": "It is a large test of AI reasoning, and formal verification is the main check on the result.",
+     "topics": [
+      "OpenAI",
+      "AI research"
+     ],
+     "source": "OfficeChai",
+     "url": "https://officechai.com/ai/openai-releases-its-own-proofs-of-the-riemann-hypothesis-and-abc-conjecture-days-after-claude-assisted-claims/",
+     "date": "2026-12-12",
+     "also": [
+      {
+       "section": "Pulse",
+       "source": "Hacker News · 427 points · 428 comments",
+       "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
+      }
+     ]
+    },
+    {
+     "title": "Claude Code 2.1.346 adds sandbox and OpenTelemetry changes",
+     "body": "The new macOS setting sandbox.allowNewRepositories lets sandboxed commands clone or create git repositories inside a project. OTEL_LOG_SYSTEM_PROMPTS puts custom system prompts on trace spans and is off by default. The release fixes subagents that ended early after they started a Monitor. On Linux, a breaking change makes the sandbox use the system bwrap and socat.",
+     "why": "Failed turns now show the status error in traces, so dashboards and alerts that count errors need a check.",
+     "topics": [
+      "Claude Code",
+      "DevOps",
+      "Security"
+     ],
+     "source": "GitHub anthropics/claude-code changelog",
+     "url": "https://github.com/anthropics/claude-code/releases",
+     "date": "2026-12-12",
+     "also": [
+      {
+       "section": "Claude Ecosystem",
+       "source": "GitHub · anthropics/claude-code changelog",
+       "url": "https://github.com/anthropics/claude-code/releases"
+      }
+     ]
+    },
+    {
+     "title": "Claude Compliance API can now delete projects and files",
+     "body": "The Compliance API can delete projects in the new projects experience, with their files. The deletion also removes the remote sessions of the project. This can affect chats that continue in those sessions. Anthropic tells users to export the data that they must keep before they delete.",
+     "why": "Compliance teams can automate data removal, but the deletion also removes linked remote sessions.",
+     "topics": [
+      "Claude",
+      "AI policy"
+     ],
+     "source": "Claude Developer Platform release notes",
+     "url": "https://platform.claude.com/docs/en/release-notes/overview",
+     "date": "2026-12-11"
+    },
+    {
+     "title": "Anthropic retires Dispatch in Claude Cowork",
+     "body": "Anthropic retired Dispatch in Claude Cowork on 11 December. Users can still save Dispatch data from the Claude Desktop app for a limited time. The changelog entry gives no end date in the text that was read.",
+     "why": "Teams that used Dispatch must save their data before the limited period ends.",
+     "topics": [
+      "Claude",
+      "AI tools"
+     ],
+     "source": "Claude changelog",
+     "url": "https://claude.com/changelog/dispatch-is-now-retired",
+     "date": "2026-12-11"
+    },
+    {
+     "title": "Gemini API will change Gemini 4 caching prices in January",
+     "body": "Google announced new caching and pricing rules for Gemini 4, effective 12 January 2027. A cache write will cost 1.25 times the base input rate. Discounted cache reads will have a default minimum TTL (time to live) of 5 minutes.",
+     "why": "Cost estimates for agents that use prompt caching on Gemini 4 need an update.",
+     "topics": [
+      "Gemini"
+     ],
+     "source": "Releasebot (Gemini API release notes)",
+     "url": "https://releasebot.io/updates/google/gemini-api",
+     "date": "2026-12-11"
+    },
+    {
+     "title": "Study: agents often search only to confirm their guesses",
+     "body": "Dan Shapiro tested 11 models in 1,075 runs with 13,248 web searches. More than half of the runs put a guessed price into a search query. The share rose from 32% at low thinking effort to 79% at XHigh. A prompt that gave a source link first reduced the problem to 0 of 190 queries.",
+     "why": "Research agents can return wrong numbers that look sourced, so their search queries need review.",
+     "topics": [
+      "Agents",
+      "AI research"
+     ],
+     "source": "danshapiro.com (Hacker News front page)",
+     "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+     "date": "2026-12-08",
+     "also": [
+      {
+       "section": "Pulse",
+       "source": "Hacker News · 690 points · 198 comments",
+       "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/"
+      }
+     ]
+    }
+   ]
+  },
+  "chips": {
+   "routine": "chips",
+   "status": "done",
+   "headline": "NVIDIA plans to keep ownership of the AI systems that it supplies to regional cloud providers, starting with Vera Rubin.",
+   "filed": "2026-12-13T02:19:30Z",
+   "note": "Few new hardware launches appeared in the last 48 hours. The NVIDIA item and the Nanolize paper are older than 48 hours and show their real dates.",
+   "items": [
+    {
+     "title": "NVIDIA will keep ownership of regional cloud AI systems",
+     "body": "Jensen Huang prepared these remarks for a House Intelligence Committee hearing on 10 December. NVIDIA would own the systems for their useful life and inspect them. NVIDIA Fleet Intelligence would verify GPU identity and location. Providers would get Vera Rubin only under this model and must disclose end users.",
+     "why": "GPU capacity from regional clouds can come with new ownership, inspection and end-user disclosure terms.",
+     "topics": [
+      "NVIDIA",
+      "Data centers"
+     ],
+     "source": "Let's Data Science",
+     "url": "https://letsdatascience.com/news/jensen-huang-tells-congress-nvidia-will-retain-ownership-of-1c9cc98c",
+     "date": "2026-12-10"
+    },
+    {
+     "title": "COVEX Neuron speeds up some vLLM models on AWS Trainium",
+     "body": "COVEX Neuron is an Apache 2.0 fork of vllm-neuron for Trainium. On Qwen3-ASR-1.7B with 2 chips, P90 latency fell from 565.9 ms to 403.4 ms. GLM-5.3-Flash gained only 0.3% in speed, and Ergo showed no gain. The repository has 1.3k stars and was listed as trending on 12 December.",
+     "why": "Teams that serve models on Trainium can test a faster engine against stock vllm-neuron.",
+     "topics": [
+      "Trainium",
+      "Chips"
+     ],
+     "source": "GitHub · Covex-Code/covex-neuron",
+     "url": "https://github.com/Covex-Code/covex-neuron",
+     "date": "2026-12-12"
+    },
+    {
+     "title": "Two-thirds of Texas data center requests have no customer",
+     "body": "ERCOT, the Texas grid operator, found that 286 of 429 data center projects that asked for a grid connection had no customer. This is about 67%. ERCOT reclassified 18 of 252 applications in its first audited batch. A 400 MW project paused construction after the change.",
+     "why": "Speculative grid requests make it harder to forecast power and capacity for AI regions.",
+     "topics": [
+      "Data centers"
+     ],
+     "source": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/tech-industry/data-centers/two-thirds-of-planned-texas-data-centers-dont-have-customers-yet-as-phantom-ai-projects-increase-power-requests-risk-driving-homeowners-utility-prices-much-higher",
+     "date": "2026-12-12"
+    },
+    {
+     "title": "SearchEvo improves agents by changing the harness only",
+     "body": "Researchers from Kling-Keye freeze the model and edit the agent harness one change at a time. They keep only the edits that pass a test gate. They report up to 10.1 more points on DRACO than the best external baseline. Tool calls fell by up to 6.9 times and end-to-end cost by up to 57%.",
+     "why": "Changes to tools, memory and loop control can cut agent cost without a new model.",
+     "topics": [
+      "AI research",
+      "Architecture"
+     ],
+     "source": "Hugging Face Papers · arXiv 2612.15230",
+     "url": "https://huggingface.co/papers/2612.15230",
+     "date": "2026-12-09"
+    }
+   ]
+  },
+  "ecosystem": {
+   "routine": "ecosystem",
+   "status": "done",
+   "headline": "Hindsight, an agent memory system with a Claude Code installer, gained 2,235 stars in one day on GitHub Trending.",
+   "filed": "2026-12-13T02:19:30Z",
+   "note": "The Reddit read failed with HTTP 429, and some repository pages and the Trending list are stored copies from 11 December or earlier, so star counts can differ.",
+   "items": [
+    {
+     "title": "Hindsight gives Claude Code a per-repository project memory",
+     "body": "Hindsight from Vectorize stores, searches and analyzes agent memories. It gained 2,235 stars in one day, and its repository page showed 64.4k stars on 1 December. Install: npx @vectorize-io/hindsight-coding-agents install claude-code.",
+     "why": "Coding agents can keep project knowledge between sessions.",
+     "topics": [
+      "Claude Code",
+      "Setups"
+     ],
+     "source": "GitHub Trending · hindsightai/hindsight",
+     "url": "https://github.com/hindsightai/hindsight",
+     "date": "2026-12-11"
+    },
+    {
+     "title": "Just Add Z adds a local 3D studio to Claude Code",
+     "body": "The MIT plugin by lurkar makes textured 3D models from pictures, adds animation and exports GLB, FBX or USDZ. The free engines need an NVIDIA GPU. The GitHub search shows 229 stars for a repository created on 7 December. Install: /plugin install just-add-z --marketplace lurkar/just-add-z.",
+     "why": "It shows how a plugin can add a full local application that Claude operates from chat.",
+     "topics": [
+      "Plugins",
+      "Claude Code"
+     ],
+     "source": "GitHub · lurkar/just-add-z · 229 stars",
+     "url": "https://github.com/lurkar/just-add-z",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "Weave Router sends Claude Code requests to selected models",
+     "body": "Weave Router is an Apache 2.0 proxy that picks a model for each request across Anthropic, OpenAI and Gemini APIs. The project claims 40 to 70% lower cost. A 12 December digest listed it as trending, and its page showed about 5.6k stars in November. Install: npx @weave-os/router --claude.",
+     "why": "A model router can lower inference cost for coding agents, but test its quality first.",
+     "topics": [
+      "Claude Code",
+      "Setups"
+     ],
+     "source": "GitHub · weave-os/router",
+     "url": "https://github.com/weave-os/router",
+     "date": "2026-12-12"
+    }
+   ]
+  },
+  "x-desk": {
+   "routine": "x-desk",
+   "status": "done",
+   "headline": "Simon Willison compared GPT-6.3 Astra reasoning levels with an SVG drawing test.",
+   "filed": "2026-12-13T02:19:30Z",
+   "note": "I requested 40 posts from three searches; the tool output was cut, so only part of search 1 and none of search 2 could be ranked, and 4 posts passed the filter.",
+   "items": [
+    {
+     "title": "Simon Willison tests Astra reasoning levels with SVG drawing",
+     "body": "The author asked GPT-6.3 Astra to draw a pelican on a bicycle. The xhigh result was very good. The max result put the back foot and pedal in front of the tire, not behind it.",
+     "why": "A simple repeatable test shows that the highest effort level does not always give the best output.",
+     "topics": [
+      "OpenAI"
+     ],
+     "source": "X · @simonw · 278 likes · 14 reposts",
+     "url": "https://x.com/simonw/status/2131497608992678109",
+     "date": "2026-12-11"
+    }
+   ]
+  },
+  "gadgets": {
+   "routine": "gadgets",
+   "status": "done",
+   "headline": "Huawei set global prices for the 6.9 mm Watch Air, from €429 in Europe.",
+   "filed": "2026-12-13T02:20:30Z",
+   "note": "No new India price was found, and the GSMArena news page could not be fetched.",
+   "items": [
+    {
+     "title": "Huawei Watch Air gets global price from €429",
+     "body": "The Huawei Watch Air is 6.9 mm thick, weighs about 27 g without the strap and has a 1.92-inch LTPO AMOLED display. Huawei rates battery life at up to 5 days. It starts at €429 in Europe and £379.99 in the UK. UK sales begin on 20 January 2027. No India price is given.",
+     "why": "It is a thin titanium watch with ECG, and it now has confirmed prices outside China.",
+     "topics": [
+      "Wearables"
+     ],
+     "source": "Notebookcheck",
+     "url": "https://www.notebookcheck.net/Huawei-s-ultra-thin-titanium-Watch-Air-gets-global-pricing-and-release-date.1475731.0.html",
+     "date": "2026-12-12"
+    },
+    {
+     "title": "Honor MagicBook 16 2027 goes on sale in China",
+     "body": "The Honor MagicBook 16 2027 has a 16-inch 2560×1600 display, an Intel Core Ultra 5 336H chip and a 92 Wh battery. The 16 GB and 512 GB model has a list price of CNY 9,399 (about $1,405). The 32 GB and 1 TB model has a list price of CNY 11,299. It is in stock in China and is not listed in other markets.",
+     "why": "The list price is much higher than the 2026 model, which buyers must compare before an upgrade.",
+     "topics": [
+      "Laptops"
+     ],
+     "source": "Notebookcheck",
+     "url": "https://www.notebookcheck.net/Honor-MagicBook-16-2027-same-chassis-weaker-graphics-and-a-much-higher-price.1476096.0.html",
+     "date": "2026-12-12"
+    },
+    {
+     "title": "Honor X10 Note compact 5G tablet opens reservations in China",
+     "body": "Honor has confirmed a 7.5-inch display and 5G support for the X10 Note. Reservations in China cost 1 yuan. Sales open on 30 December. Honor has not given a price or a full specification sheet.",
+     "why": "Small tablets with cellular support are uncommon.",
+     "topics": [
+      "Tablets"
+     ],
+     "source": "Notebookcheck",
+     "url": "https://www.notebookcheck.net/Compact-Snapdragon-tablet-with-5G-and-an-8-800-mAh-battery-opens-for-pre-order.1475719.0.html",
+     "date": "2026-12-12"
+    }
+   ]
+  },
+  "tech-pulse": {
+   "routine": "tech-pulse",
+   "status": "done",
+   "headline": "OpenAI posted AI-written preprints that claim a proof of the abc conjecture, with no independent verification yet.",
+   "filed": "2026-12-13T02:20:30Z",
+   "note": "Reddit returned HTTP 429, so this edition uses Hacker News only.",
+   "items": [
+    {
+     "title": "PostHog attacker took 329 AI provider keys through chained bugs",
+     "body": "An attacker had access from 6 to 8 December through a chain of bugs that started in the PostHog MCP server. The attacker took 329 third-party AI provider keys and viewed names and email addresses of 321 customers. PostHog says fewer than 0.5% of organizations were affected. It advises users to replace any AI provider key that reached PostHog in plain text.",
+     "why": "Attackers now target AI inference keys, and keys inside prompts or traces are exposed secrets.",
+     "topics": [
+      "Security",
+      "MCP",
+      "DevOps"
+     ],
+     "source": "Hacker News · 181 points · 108 comments",
+     "url": "https://posthog.com/blog/posthog-attack-dec-2026",
+     "date": "2026-12-11"
+    },
+    {
+     "title": "Researcher reports MediaTek Wi-Fi driver authentication bypass flaws",
+     "body": "The report describes WPA2 and WPA3 authentication bypass, key recovery and pre-authentication denial of service in the MediaTek mt_wifi driver. The author says the driver ships in stock firmware for GL.iNet, ASUS, Xiaomi, TP-Link and Cudy routers. The author found no fix for several issues and recommends OpenWrt with the open-source mt76 driver. The claims are unverified and were published without vendor coordination.",
+     "why": "Routers from several vendors can use this driver, so office and home networks can be at risk.",
+     "topics": [
+      "Security"
+     ],
+     "source": "Hacker News · 243 points · 59 comments",
+     "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+     "date": "2026-12-12"
+    },
+    {
+     "title": "Home Assistant ships critical fix for orjson library flaws",
+     "body": "Trail of Bits disclosed flaws in the orjson Python library on 10 December. The flaws can allow arbitrary code execution when software serializes untrusted data. Home Assistant 2026.12.2 fixes the issue, and Nabu Casa disabled remote access for older versions. Home Assistant reports no evidence of exploitation in its instances.",
+     "why": "Python services that use orjson must also check the advisory and update.",
+     "topics": [
+      "Security",
+      "DevOps"
+     ],
+     "source": "Hacker News · 123 points · 116 comments",
+     "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+     "date": "2026-12-11"
+    }
+   ]
+  },
+  "aws-news": {
+   "routine": "aws-news",
+   "status": "done",
+   "headline": "OpenAI GPT-6.3 Astra is now generally available on Amazon Bedrock.",
+   "filed": "2026-12-13T02:20:30Z",
+   "note": "Only the newest part of the What's New feed was read, and no unreported AWS GitHub repo met the star thresholds.",
+   "items": [
+    {
+     "title": "OpenAI GPT-6.3 Astra is generally available on Amazon Bedrock",
+     "body": "GPT-6.3 Astra is available in the Amazon Bedrock console and through supported Bedrock APIs. AWS describes it as a model for complex coding, visual design and professional work. The announcement gives no price or Region list and refers to the Bedrock documentation.",
+     "why": "Teams can use the new OpenAI flagship model under AWS access control, monitoring and audit.",
+     "topics": [
+      "Bedrock",
+      "Agents"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/",
+     "date": "2026-12-11"
+    },
+    {
+     "title": "IAM extends no-cost unused access analyzer to 120 days",
+     "body": "Each account that disables role manager now gets a no-cost unused access analyzer for 120 days, once per account. The earlier period was 90 days and applied only to some accounts. The analyzer changes no roles or permissions. After the period, AWS removes the analyzer and its findings. This applies in all commercial Regions.",
+     "why": "You can find unused permissions for four months without an analyzer charge.",
+     "topics": [
+      "Security",
+      "Cost"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-extends-no-cost-analyzer/",
+     "date": "2026-12-11"
+    },
+    {
+     "title": "S3 Vectors adds server access logging for buckets and indexes",
+     "body": "The logs record requests to vector buckets and indexes, including writes and queries. Each record has the requester, operation, index, response status and timing. Logs go to a general purpose bucket in the same account and Region. Log delivery has no extra charge, but you pay for storage. It runs in all Regions except AWS GovCloud (US).",
+     "why": "Teams with RAG systems can now audit who queries vector data.",
+     "topics": [
+      "Security",
+      "Bedrock"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-vectors-server-access-logging/",
+     "date": "2026-12-11"
+    },
+    {
+     "title": "Aurora DSQL change data streams get CloudFormation support",
+     "body": "The new AWS::DSQL::Stream resource creates change data capture streams in the same stack as the cluster and the Kinesis target. A stream sends committed changes as one JSON record per row. On a multi-Region cluster, one stream captures changes from every Region. Standard Aurora DSQL and Kinesis charges apply.",
+     "why": "You can manage database change streams to Kinesis as code.",
+     "topics": [
+      "Serverless",
+      "DevOps"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-cloudformation-cdc-streams/",
+     "date": "2026-12-11"
+    },
+    {
+     "title": "Network Load Balancer adds QUIC connection ID encryption",
+     "body": "You enable the feature when you create a target group. NLB generates the keys, stores them in Secrets Manager and rotates them every 7 days by default. The feature has no extra charge, but Secrets Manager pricing applies. It is available in commercial, GovCloud and China Regions where NLB supports QUIC.",
+     "why": "Observers can no longer use connection IDs to track sessions or map backends.",
+     "topics": [
+      "Security",
+      "DevOps"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/nlb-supports-quic-cid-encryption/",
+     "date": "2026-12-11"
+    },
+    {
+     "title": "RDS adds cross-Region backups for additional storage volumes",
+     "body": "RDS for SQL Server and Oracle now copies automated snapshots and transaction logs to a target Region for instances with additional storage volumes. An instance can have up to three extra volumes and up to 256 TiB of storage. It works in commercial and GovCloud (US) Regions that support cross-Region automated backup.",
+     "why": "Large SQL Server and Oracle databases can now use cross-Region recovery.",
+     "topics": [
+      "DevOps"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-additional-storage-volumes-cross-region-automated-backup/",
+     "date": "2026-12-11"
+    }
+   ]
+  }
+ },
+ "briefing": "Good morning. This is The Nexos Daily for Sunday, 13 December 2026.\n\nOpenAI added 12 manuscripts to its public math repository. They claim proofs of the abc conjecture, the extended Riemann hypothesis and Schanuel's conjecture, and an unnamed internal model wrote them. No outside expert has checked these proofs yet, so treat them as claims. A separate study tested 11 models in more than 1,000 runs and found that agents often search only to confirm a guess. The share rose from 32 percent at low thinking effort to 79 percent at the highest effort.\n\nIn security, PostHog reports that an attacker used a chain of bugs that started in its MCP server. The attacker took 329 third-party AI provider keys between 6 and 8 December. If you gave PostHog such keys, rotate them. Researchers also reported authentication bypass flaws in a MediaTek Wi-Fi driver used in many routers. Home Assistant shipped a critical fix for flaws in the orjson library.\n\nIn the Claude ecosystem, Claude Code version 2.1.346 lets sandboxed commands create git repositories on macOS and changes OpenTelemetry error status. Auto mode now checks edits to scripts that hooks run. The Compliance API can now delete projects and their files. Anthropic retired Dispatch in Claude Cowork on 11 December. Hindsight, an agent memory system with a Claude Code installer, gained more than 2,200 stars in one day.\n\nIn models, Google will change Gemini 4 caching prices on 12 January 2027. A cache write will cost 1.25 times the base input rate.\n\nIn chips, NVIDIA plans to keep ownership of the AI systems that it supplies to regional cloud providers, starting with Vera Rubin. In Texas, two thirds of data center requests for grid connections have no customer. A fork of vLLM for Trainium speeds up some models.\n\nOn AWS, OpenAI GPT 6.3 Astra is now generally available on Amazon Bedrock. S3 Vectors adds server access logging. Network Load Balancer adds QUIC connection ID encryption. IAM extends the free unused access analyzer to 120 days.\n\nThere were no new tech layoffs in the last 48 hours.\n\nIn gadgets, Huawei set global prices for the 6.9 millimeter Watch Air, from 429 euros in Europe.\n\nOn GitHub, Cloudflare's security audit skill gained more than 1,400 stars in one day.\n\nThe Week in review for 7 to 13 December is now on the site. The Skill of the week is context mode, a plugin that keeps large tool output out of the Claude Code context window.\n\nThat is the news for today."
+}

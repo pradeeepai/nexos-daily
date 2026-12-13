@@ -368,10 +368,11 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-10-26",
+   "last_seen": "2026-12-13",
    "reported": {
     "2026-10-25": 6671,
-    "2026-10-26": 7454
+    "2026-10-26": 7454,
+    "2026-12-13": 28931
    }
   },
   "Louis-CFM/coucou": {
@@ -443,7 +444,7 @@
     "AI",
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-12-12"
+   "last_seen": "2026-12-13"
   },
   "anthropics/single-agent-loop-kit": {
    "first_seen": "2026-10-25",
@@ -2290,9 +2291,13 @@
    "kind": "Hook",
    "description": "context-mode hooks cut tool-output context by up to 98%",
    "seen_in": [
-    "Claude Ecosystem"
+    "Claude Ecosystem",
+    "Trending"
    ],
-   "last_seen": "2026-11-30"
+   "last_seen": "2026-12-13",
+   "reported": {
+    "2026-12-13": 37860
+   }
   },
   "Dicklesworthstone/destructive_command_guard": {
    "first_seen": "2026-11-02",
@@ -4505,9 +4510,10 @@
     "Trending",
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-13",
    "reported": {
-    "2026-11-17": 196091
+    "2026-11-17": 196091,
+    "2026-12-13": 207411
    }
   },
   "ranxianglei/billion-context": {
@@ -4605,7 +4611,7 @@
     "Trending",
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "reported": {
     "2026-11-18": 1447,
     "2026-11-19": 3449,
@@ -4629,7 +4635,8 @@
     "2026-12-09": 15341,
     "2026-12-10": 15701,
     "2026-12-11": 15955,
-    "2026-12-12": 16185
+    "2026-12-12": 16185,
+    "2026-12-13": 16357
    }
   },
   "staryone/motlab": {
@@ -7340,18 +7347,26 @@
    "kind": "Skill",
    "description": "Claude-BugHunter skill bundle gains 1,590 stars in a day",
    "seen_in": [
-    "Claude Ecosystem"
+    "Claude Ecosystem",
+    "Trending"
    ],
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-13",
+   "reported": {
+    "2026-12-13": 37853
+   }
   },
   "obra/superpowers": {
    "first_seen": "2026-12-04",
    "kind": "Skill",
    "description": "Superpowers skills framework keeps growing fast",
    "seen_in": [
-    "Claude Ecosystem"
+    "Claude Ecosystem",
+    "Trending"
    ],
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-13",
+   "reported": {
+    "2026-12-13": 336861
+   }
   },
   "cathrynlavery/diagram-design": {
    "first_seen": "2026-12-04",
@@ -7367,9 +7382,13 @@
    "kind": "Skill",
    "description": "last30days skill researches recent discussion across many sources",
    "seen_in": [
-    "Claude Ecosystem"
+    "Claude Ecosystem",
+    "Trending"
    ],
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-13",
+   "reported": {
+    "2026-12-13": 83835
+   }
   },
   "xikhar/pixelcore": {
    "first_seen": "2026-12-05",
@@ -8007,13 +8026,14 @@
     "Trending",
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "reported": {
     "2026-12-08": 12829,
     "2026-12-09": 14052,
     "2026-12-10": 16018,
     "2026-12-11": 17535,
-    "2026-12-12": 18532
+    "2026-12-12": 18532,
+    "2026-12-13": 19848
    }
   },
   "HKUDS/Game-Anything": {
@@ -8134,9 +8154,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-13",
    "reported": {
-    "2026-12-09": 55581
+    "2026-12-09": 55581,
+    "2026-12-13": 61527
    }
   },
   "thesysdev/openui": {
@@ -8146,9 +8167,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-13",
    "reported": {
-    "2026-12-09": 20129
+    "2026-12-09": 20129,
+    "2026-12-13": 23101
    }
   },
   "magnitudedev/magnitude": {
@@ -8158,9 +8180,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-13",
    "reported": {
-    "2026-12-09": 11168
+    "2026-12-09": 11168,
+    "2026-12-13": 18364
    }
   },
   "BitterSecurity/Decepticon": {
@@ -8170,9 +8193,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-13",
    "reported": {
-    "2026-12-09": 8257
+    "2026-12-09": 8257,
+    "2026-12-13": 11270
    }
   },
   "Infisical/infisical": {
@@ -8661,6 +8685,226 @@
     "Cloud"
    ],
    "last_seen": "2026-12-12"
+  },
+  "cloudflare/security-audit-skill": {
+   "first_seen": "2026-12-13",
+   "kind": "Skill",
+   "description": "Skill that runs multi-phase security audits with a coding agent and returns verified findings.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-13",
+   "reported": {
+    "2026-12-13": 86258
+   }
+  },
+  "DietrichGebert/ponytail": {
+   "first_seen": "2026-12-13",
+   "kind": "Skill",
+   "description": "Pushes AI agents to write as little code as possible.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-13",
+   "reported": {
+    "2026-12-13": 210537
+   }
+  },
+  "BaaRai/ARTEX": {
+   "first_seen": "2026-12-13",
+   "kind": "Other",
+   "description": "Self-hosted AI penetration testing system that works with different models.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-13",
+   "reported": {
+    "2026-12-13": 39126
+   }
+  },
+  "langbot-app/LangBot": {
+   "first_seen": "2026-12-13",
+   "kind": "Agent framework",
+   "description": "Platform that puts AI agents into chat apps with workflows and knowledge bases.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-13",
+   "reported": {
+    "2026-12-13": 23876
+   }
+  },
+  "zed-industries/gpui": {
+   "first_seen": "2026-12-13",
+   "kind": "Dev tool",
+   "description": "GPU-accelerated user interface framework for Rust.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-13",
+   "reported": {
+    "2026-12-13": 5965
+   }
+  },
+  "koala73/worldmonitor": {
+   "first_seen": "2026-12-13",
+   "kind": "Other",
+   "description": "Real-time global intelligence dashboard with an API and an MCP server.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-13",
+   "reported": {
+    "2026-12-13": 93486
+   }
+  },
+  "hejingzhouai/geminidock": {
+   "first_seen": "2026-12-13",
+   "kind": "MCP server",
+   "description": "Turns the macOS Gemini app into a background CLI and MCP subagent for coding agents.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-13",
+   "reported": {
+    "2026-12-13": 474
+   }
+  },
+  "NousResearch/hermes-agent": {
+   "first_seen": "2026-12-13",
+   "kind": "Agent framework",
+   "description": "Agent that adapts to its user over time.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-13",
+   "reported": {
+    "2026-12-13": 271109
+   }
+  },
+  "weave-os/router": {
+   "first_seen": "2026-12-13",
+   "kind": "AI infra",
+   "description": "Model router for agent systems that claims sub-50 ms routing and lower cost.",
+   "seen_in": [
+    "Trending",
+    "Claude Ecosystem"
+   ],
+   "last_seen": "2026-12-13",
+   "reported": {
+    "2026-12-13": 6277
+   }
+  },
+  "stablyai/orca": {
+   "first_seen": "2026-12-13",
+   "kind": "Coding agent",
+   "description": "Runs a fleet of agents with your own AI subscriptions on desktop, mobile and remote hosts.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-13",
+   "reported": {
+    "2026-12-13": 177676
+   }
+  },
+  "VoltAgent/awesome-design-md": {
+   "first_seen": "2026-12-13",
+   "kind": "Other",
+   "description": "Collection of DESIGN.md files from brand design systems for coding agents.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-13",
+   "reported": {
+    "2026-12-13": 139644
+   }
+  },
+  "jesdga95/basalt": {
+   "first_seen": "2026-12-13",
+   "kind": "AI infra",
+   "description": "Local inference engine tuned for NVIDIA Blackwell GPUs.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-13",
+   "reported": {
+    "2026-12-13": 6432
+   }
+  },
+  "PurpleDoubleD/locally-uncensored": {
+   "first_seen": "2026-12-13",
+   "kind": "Other",
+   "description": "Local desktop AI app for chat, media generation and coding.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-13",
+   "reported": {
+    "2026-12-13": 8186
+   }
+  },
+  "andrewyng/openworker": {
+   "first_seen": "2026-12-13",
+   "kind": "Other",
+   "description": "Open agent project from Andrew Ng's account; the snapshot gives no description.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-13",
+   "reported": {
+    "2026-12-13": 23334
+   }
+  },
+  "pingdotgg/t3code": {
+   "first_seen": "2026-12-13",
+   "kind": "Coding agent",
+   "description": "Controls Claude Code, Codex and similar tools from any device.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-13",
+   "reported": {
+    "2026-12-13": 98123
+   }
+  },
+  "HKUDS/CLI-Anything": {
+   "first_seen": "2026-12-13",
+   "kind": "Dev tool",
+   "description": "Gives software a command-line interface that agents can use.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-13",
+   "reported": {
+    "2026-12-13": 72956
+   }
+  },
+  "Covex-Code/covex-neuron": {
+   "first_seen": "2026-12-13",
+   "kind": "Other",
+   "description": "COVEX Neuron speeds up some vLLM models on AWS Trainium",
+   "seen_in": [
+    "Chips & Research"
+   ],
+   "last_seen": "2026-12-13"
+  },
+  "hindsightai/hindsight": {
+   "first_seen": "2026-12-13",
+   "kind": "Other",
+   "description": "Hindsight gives Claude Code a per-repository project memory",
+   "seen_in": [
+    "Claude Ecosystem"
+   ],
+   "last_seen": "2026-12-13"
+  },
+  "lurkar/just-add-z": {
+   "first_seen": "2026-12-13",
+   "kind": "Plugin",
+   "description": "Just Add Z adds a local 3D studio to Claude Code",
+   "seen_in": [
+    "Claude Ecosystem"
+   ],
+   "last_seen": "2026-12-13"
   }
  }
 }

@@ -1,0 +1,245 @@
+{
+ "week_start": "2026-12-07",
+ "week_end": "2026-12-13",
+ "intro": "Anthropic barred Claude use for new cryptography attacks, OpenAI shipped GPT-6.3 Astra, and Claude Duet and async tools reached general availability. Supply chain security also led the week, with the HashiCorp signing key theft and the PostHog MCP breach.",
+ "top": [
+  {
+   "title": "Anthropic bans Claude use for new cryptography attacks",
+   "body": "The Usage Policy change started on 8 December. Expanded safeguards run on Claude Opus 5.5, Fable 5.2 and Mythos 5.2, and Anthropic expects an effect on less than 0.006% of Opus sessions.",
+   "section": "AI",
+   "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "OpenAI releases GPT-6.3 Astra with audio and video input",
+   "body": "OpenAI started to roll out GPT-6.3 Astra on 2026-12-11. The API name is gpt-6.3-astra.",
+   "section": "AI",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "Claude Duet leaves research preview and drops the waitlist",
+   "body": "Claude Duet checks connected tools and starts tasks without a request. It is available to Pro, Max, Ultra and Team plans in more than 150 countries.",
+   "section": "AI",
+   "url": "https://siliconangle.com/2026/12/10/anthropics-claude-duet-ai-agent-for-work-leaves-research-preview-and-drops-its-waitlist/",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Claude API adds async tools for long-running calls",
+   "body": "An application can answer a slow tool call with a tool_result that has status \"running\" and send the final result later. The feature is generally available on the Messages API and in public beta on Claude Managed Agents.",
+   "section": "AI",
+   "url": "https://claude.com/changelog/async-tools-keep-claude-working",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Attackers steal HashiCorp release-signing credentials through hijacked GitHub bot accounts",
+   "body": "Aikido Security reports that attackers used two HashiCorp bot accounts on 5 December to push branches to 12 repositories. The workflows stole CI/CD secrets, including release keys, signing service credentials and an Artifactory token.",
+   "section": "Pulse",
+   "url": "https://bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "OpenAI posts unreviewed proofs of abc and extended Riemann",
+   "body": "OpenAI added 12 manuscripts to its openai/math repository on 12 December. They claim the abc conjecture, the Extended Riemann Hypothesis and Schanuel's conjecture.",
+   "section": "AI",
+   "url": "https://officechai.com/ai/openai-releases-its-own-proofs-of-the-riemann-hypothesis-and-abc-conjecture-days-after-claude-assisted-claims/",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "Anthropic updates August Risk Report on AI research and misalignment",
+   "body": "Anthropic published two updates to its August 2026 Risk Report. The updates cover automated AI research and misalignment.",
+   "section": "AI",
+   "url": "https://www.anthropic.com/news",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "Gemini 4 Carbon and Argon API prices double",
+   "body": "Launch discounts ended. Carbon and Argon now cost US$4 per million input tokens and US$20 per million output tokens, up from US$2 and US$10.",
+   "section": "AI",
+   "url": "https://thenextweb.com/news/gemini-api-prices-double-carbon-argon-flash",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Bedrock Gateway and smart routing enter gated preview",
+   "body": "Bedrock Gateway controls model access across Bedrock and supported external providers. It sets daily, weekly or monthly dollar limits and fallback models.",
+   "section": "Cloud",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-gateway-smart-routing-gated-preview/",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "UK institute: Kimi K3.1 Pro matches Mythos 5 on cyber ranges",
+   "body": "Kimi K3.1 Pro completed a 23-step network attack range in 3 of 10 attempts. Claude Mythos 5, with system safeguards off, completed it in 2 of 10.",
+   "section": "AI",
+   "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+   "date": "2026-12-10"
+  }
+ ],
+ "models": [
+  {
+   "name": "Unlimited-SVG",
+   "lab": "Baidu",
+   "date": "2026-12-07",
+   "url": "https://github.com/baidu/Unlimited-SVG/",
+   "what": "Unlimited-SVG is a mixture-of-experts model built on DeepSeek-OCR."
+  },
+  {
+   "name": "Transcribe 2 and Nano (450M)",
+   "lab": "Cohere",
+   "date": "2026-12-08",
+   "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+   "what": "Transcribe 2 has 2 billion parameters and adds word timestamps, language detection, and verbatim and clean modes."
+  },
+  {
+   "name": "Nano Banana 3",
+   "lab": "Google",
+   "date": "2026-12-09",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+   "what": "Google DeepMind made Nano Banana 3 available in the Gemini API paid tier, AI Studio, Antigravity and the Gemini app."
+  },
+  {
+   "name": "Muse Ember 1.1",
+   "lab": "Meta",
+   "date": "2026-12-09",
+   "url": "https://venturebeat.com/technology/meta-launches-updated-small-proprietary-model-muse-ember-1-1-cutting-per-task-costs-in-half",
+   "what": "The proprietary model has a context of 1 million tokens."
+  },
+  {
+   "name": "Theta",
+   "lab": "Research",
+   "date": "2026-12-10",
+   "url": "https://weightspacelabs.ai/theta/",
+   "what": "Weight Space Labs and the University of St."
+  },
+  {
+   "name": "Gemini Transcribe 1 and Transcribe Live 1",
+   "lab": "Google",
+   "date": "2026-12-11",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+   "what": "Transcribe 1 handles recordings up to 8 hours in 93 languages with word-level timestamps."
+  },
+  {
+   "name": "Tabular Language Predictor (4B)",
+   "lab": "NVIDIA",
+   "date": "2026-12-11",
+   "url": "https://huggingface.co/nvidia/Kumo-Labs-Tabular-Language-Predictor",
+   "what": "The Kumo Labs Tabular Language Predictor has 4 billion parameters and is on Hugging Face."
+  },
+  {
+   "name": "O11y-1 Flash and Gavel-1",
+   "lab": "Grafana",
+   "date": "2026-12-11",
+   "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
+   "what": "O11y-1 Flash is a fine-tune of Qwen3.8-27B under Apache 2.0."
+  },
+  {
+   "name": "Qwen-SVG",
+   "lab": "Qwen",
+   "date": "2026-12-11",
+   "url": "https://github.com/QwenLM/Qwen-SVG",
+   "what": "Qwen published a repository with a technical report and demo SVG files."
+  },
+  {
+   "name": "GPT-6.3 Astra",
+   "lab": "OpenAI",
+   "date": "2026-12-12",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+   "what": "OpenAI started to roll out GPT-6.3 Astra on 2026-12-11."
+  }
+ ],
+ "chips": [
+  {
+   "title": "Nvidia launches NVHBM custom memory; AWS Trainium4 is first user",
+   "body": "Nvidia states NVHBM raises per-stack bandwidth by up to 30% and cuts HBM power by 15%, compared with standard JEDEC HBM4E.",
+   "url": "https://www.techub.news/en/flash/2575dfa4-bf58-42a8-b67d-45e597b92869",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "MiniMax MFlashKV moves KV cache from HBM to SSD",
+   "body": "MiniMax designed the model and the storage system together for MiniMax-M4.",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/chinese-ai-lab-open-sources-method-to-offload-ai-memory-bottleneck-from-hbm-to-ssds-minimaxs-mflashkv-allows-company-to-retain-performance-similar-to-hbm-at-176x-lower-cost",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "NVIDIA reports 89,500 tokens per second per GPU on Rubin",
+   "body": "The test served the 1.1-trillion-parameter Amazon Ergo model on Vera Rubin NVL72 with coding-agent traces and SGLang.",
+   "url": "https://wccftech.com/nvidia-manages-to-squeeze-a-whopping-89500-tokens-sec-per-gpu-out-of-amazons-1-1t-ergo-on-vera-rubin-nvl72/",
+   "date": "2026-12-10"
+  }
+ ],
+ "skills": [
+  {
+   "repo": "wrong-nebula/sculta",
+   "url": "https://github.com/wrong-nebula/sculta",
+   "kind": "Dev tool",
+   "description": "Small Rust 3D modeling engine for AI agents.",
+   "stars": 19202,
+   "gained": 5651
+  },
+  {
+   "repo": "affaan-m/ECC",
+   "url": "https://github.com/affaan-m/ECC",
+   "kind": "Skill",
+   "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+   "stars": 321720,
+   "gained": 3717
+  },
+  {
+   "repo": "mksglu/context-mode",
+   "url": "https://github.com/mksglu/context-mode",
+   "kind": "Plugin",
+   "description": "Local plugin that keeps tool output out of the context window of a coding agent.",
+   "stars": 37711,
+   "gained": 2719
+  },
+  {
+   "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+   "kind": "Skill",
+   "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+   "stars": 162908,
+   "gained": 2661
+  },
+  {
+   "repo": "obra/superpowers",
+   "url": "https://github.com/obra/superpowers",
+   "kind": "Skill",
+   "description": "Skills framework and software development method for coding agents.",
+   "stars": 336779,
+   "gained": 2530
+  },
+  {
+   "repo": "lemomo-ai/lemo-opuscar",
+   "url": "https://github.com/lemomo-ai/lemo-opuscar",
+   "kind": "Skill",
+   "description": "Toolbox of code-only film styles for Claude Code.",
+   "stars": 28869,
+   "gained": 2258
+  },
+  {
+   "repo": "heydamir/unslop",
+   "url": "https://github.com/heydamir/unslop",
+   "kind": "Skill",
+   "description": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
+   "stars": 29458,
+   "gained": 2252
+  },
+  {
+   "repo": "Graphify-Labs/graphify",
+   "url": "https://github.com/Graphify-Labs/graphify",
+   "kind": "Skill",
+   "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+   "stars": 160199,
+   "gained": 2162
+  }
+ ],
+ "skill_of_week": {
+  "name": "context-mode",
+  "kind": "Plugin (MCP server and hooks)",
+  "url": "https://github.com/mksglu/context-mode",
+  "stars": 37711,
+  "what": "context-mode keeps raw tool output out of the context window of a coding agent. Its sandbox runs code in 12 language runtimes and returns only stdout. It indexes large pages and files into SQLite full-text search, so the agent searches them instead of reading them whole. It also stores file edits, git actions, tasks and decisions in SQLite, and gets them back by search after compaction. On Claude Code, six hooks enforce the routing. The README covers about 17 harnesses.",
+  "install": "/plugin marketplace add mksglu/context-mode then /plugin install context-mode@context-mode, restart, and run /context-mode:ctx-doctor (MCP only: claude mcp add context-mode -- npx -y context-mode)",
+  "verdict": "Try it on long sessions",
+  "note": "It gained about 2,700 stars this week. The 98% context saving is the author's own figure. The license is Elastic License 2.0, not an OSI open-source license. The repository has more than 2,000 commits and a test suite. Hook support is full only on Claude Code, and on Cursor, Zed and Antigravity routing depends on instructions. It blocks the ninth and later direct tool calls and redirects them to batch runs, which can surprise you. It needs Node 22.5 or later on Linux. Session memory is stored locally, so review what it keeps on shared machines."
+ }
+}
