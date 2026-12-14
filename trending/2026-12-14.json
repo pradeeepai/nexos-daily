@@ -1,0 +1,340 @@
+{
+ "date": "2026-12-14",
+ "generated": "2026-12-14T02:51:16Z",
+ "headline": "DietrichGebert/ponytail is the fastest-growing developer repo today, with 1,323 stars gained.",
+ "periods": {
+  "daily": {
+   "topics": [
+    "Agent skills",
+    "Context management",
+    "Security audits",
+    "Agent frameworks",
+    "Creative AI skills"
+   ],
+   "repos": [
+    {
+     "repo": "DietrichGebert/ponytail",
+     "url": "https://github.com/DietrichGebert/ponytail",
+     "description": "Pushes AI agents to write as little code as possible.",
+     "kind": "Skill",
+     "language": "JavaScript",
+     "stars": 211771,
+     "gained": 1323,
+     "source": "GitHub Trending"
+    },
+    {
+     "repo": "mksglu/context-mode",
+     "url": "https://github.com/mksglu/context-mode",
+     "description": "Local plugin that keeps tool output out of the context window of a coding agent.",
+     "kind": "Plugin",
+     "language": "JavaScript",
+     "stars": 38891,
+     "gained": 1067,
+     "source": "GitHub Trending"
+    },
+    {
+     "repo": "cloudflare/security-audit-skill",
+     "url": "https://github.com/cloudflare/security-audit-skill",
+     "description": "Skill that runs multi-phase security audits with a coding agent and returns verified findings.",
+     "kind": "Skill",
+     "language": "JavaScript",
+     "stars": 86919,
+     "gained": 835,
+     "source": "GitHub Trending"
+    },
+    {
+     "repo": "koala73/worldmonitor",
+     "url": "https://github.com/koala73/worldmonitor",
+     "description": "Real-time global intelligence dashboard with a REST API and an MCP server.",
+     "kind": "Other",
+     "language": "TypeScript",
+     "stars": 94070,
+     "gained": 606,
+     "source": "GitHub Trending"
+    },
+    {
+     "repo": "NousResearch/hermes-agent",
+     "url": "https://github.com/NousResearch/hermes-agent",
+     "description": "Agent that adapts to its user over time.",
+     "kind": "Agent framework",
+     "language": "Python",
+     "stars": 271582,
+     "gained": 579,
+     "source": "GitHub Trending"
+    },
+    {
+     "repo": "abhinavxd/libredesk",
+     "url": "https://github.com/abhinavxd/libredesk",
+     "description": "Self-hosted customer support desk in one binary.",
+     "kind": "Other",
+     "language": "Go",
+     "stars": 4097,
+     "gained": 247,
+     "source": "GitHub Trending"
+    },
+    {
+     "repo": "cayden970207/nb3-pixel-character-craft",
+     "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
+     "description": "Agent skill that makes pixel-art character sprites for 2D games.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 241,
+     "gained": 241,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "AlexsJones/llmfit",
+     "url": "https://github.com/AlexsJones/llmfit",
+     "description": "Finds which models run on your hardware with one command.",
+     "kind": "Dev tool",
+     "language": "Rust",
+     "stars": 40129,
+     "gained": 193,
+     "source": "GitHub Trending"
+    },
+    {
+     "repo": "sahenjp/RustXNG",
+     "url": "https://github.com/sahenjp/RustXNG",
+     "description": "Self-hosted metasearch engine for AI agents, based on SearXNG.",
+     "kind": "AI infra",
+     "language": "Rust",
+     "stars": 163,
+     "gained": 163,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "KeygraphHQ/shannon",
+     "url": "https://github.com/KeygraphHQ/shannon",
+     "description": "AI penetration tester for web apps and APIs that reads source code and runs exploits.",
+     "kind": "Other",
+     "language": "TypeScript",
+     "stars": 53321,
+     "gained": 78,
+     "source": "GitHub Trending"
+    }
+   ]
+  },
+  "weekly": {
+   "topics": [
+    "Agent fleets",
+    "Local inference",
+    "Agent memory",
+    "Agent skills",
+    "Design for agents"
+   ],
+   "repos": [
+    {
+     "repo": "stablyai/orca",
+     "url": "https://github.com/stablyai/orca",
+     "description": "Runs a fleet of agents with your own AI subscriptions on desktop, mobile and remote hosts.",
+     "kind": "Coding agent",
+     "language": "TypeScript",
+     "stars": 179499,
+     "gained": 19818,
+     "source": "GitHub Trending"
+    },
+    {
+     "repo": "Niko1221/Strata",
+     "url": "https://github.com/Niko1221/Strata",
+     "description": "One-click local install of large AI models on consumer hardware.",
+     "kind": "AI infra",
+     "language": "C++",
+     "stars": 62480,
+     "gained": 9798,
+     "source": "GitHub Trending"
+    },
+    {
+     "repo": "magnitudedev/magnitude",
+     "url": "https://github.com/magnitudedev/magnitude",
+     "description": "Inference engine that splits models across GPU, RAM and SSD.",
+     "kind": "AI infra",
+     "language": "Rust",
+     "stars": 18967,
+     "gained": 8325,
+     "source": "GitHub Trending"
+    },
+    {
+     "repo": "hindsightai/hindsight",
+     "url": "https://github.com/hindsightai/hindsight",
+     "description": "Memory system for agents that learns over time.",
+     "kind": "AI infra",
+     "language": "Python",
+     "stars": 72540,
+     "gained": 7402,
+     "source": "GitHub Trending"
+    },
+    {
+     "repo": "RinDig/icm-architect",
+     "url": "https://github.com/RinDig/icm-architect",
+     "description": "Agent skill that turns processes into folder-based agent workspaces.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 11960,
+     "gained": 6557,
+     "source": "GitHub Trending"
+    },
+    {
+     "repo": "VoltAgent/awesome-design-md",
+     "url": "https://github.com/VoltAgent/awesome-design-md",
+     "description": "Collection of DESIGN.md files from brand design systems for coding agents.",
+     "kind": "Other",
+     "language": "Unknown",
+     "stars": 140102,
+     "gained": 5515,
+     "source": "GitHub Trending"
+    },
+    {
+     "repo": "thesysdev/openui",
+     "url": "https://github.com/thesysdev/openui",
+     "description": "Open standard for user interfaces that models generate.",
+     "kind": "Dev tool",
+     "language": "TypeScript",
+     "stars": 23375,
+     "gained": 5302,
+     "source": "GitHub Trending"
+    },
+    {
+     "repo": "tt-a1i/archify",
+     "url": "https://github.com/tt-a1i/archify",
+     "description": "Agent skill that turns ideas or codebases into interactive diagrams.",
+     "kind": "Skill",
+     "language": "JavaScript",
+     "stars": 109596,
+     "gained": 5224,
+     "source": "GitHub Trending"
+    },
+    {
+     "repo": "RitOnchain/awesome-claude-trading",
+     "url": "https://github.com/RitOnchain/awesome-claude-trading",
+     "description": "Curated list of Claude resources for trading.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 4520,
+     "gained": 4520,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "langbot-app/LangBot",
+     "url": "https://github.com/langbot-app/LangBot",
+     "description": "Platform that puts AI agents into chat apps with many model integrations.",
+     "kind": "Agent framework",
+     "language": "Python",
+     "stars": 24395,
+     "gained": 4248,
+     "source": "GitHub Trending"
+    }
+   ]
+  },
+  "monthly": {
+   "topics": [
+    "Coding-agent control",
+    "Security agents",
+    "Agent skills",
+    "Agent-ready CLIs",
+    "Tools for agents"
+   ],
+   "repos": [
+    {
+     "repo": "pingdotgg/t3code",
+     "url": "https://github.com/pingdotgg/t3code",
+     "description": "Controls Claude Code, Codex and similar tools from any computer or phone.",
+     "kind": "Coding agent",
+     "language": "TypeScript",
+     "stars": 98553,
+     "gained": 40661,
+     "source": "GitHub Trending"
+    },
+    {
+     "repo": "BaaRai/ARTEX",
+     "url": "https://github.com/BaaRai/ARTEX",
+     "description": "Self-hosted AI system for autonomous penetration testing.",
+     "kind": "Other",
+     "language": "Go",
+     "stars": 39669,
+     "gained": 36633,
+     "source": "GitHub Trending"
+    },
+    {
+     "repo": "elementalsouls/Claude-BugHunter",
+     "url": "https://github.com/elementalsouls/Claude-BugHunter",
+     "description": "Claude Code skill bundle for bug hunting and red-team work.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 37982,
+     "gained": 32560,
+     "source": "GitHub Trending"
+    },
+    {
+     "repo": "obra/superpowers",
+     "url": "https://github.com/obra/superpowers",
+     "description": "Skills framework and software development method for coding agents.",
+     "kind": "Skill",
+     "language": "Shell",
+     "stars": 337025,
+     "gained": 24298,
+     "source": "GitHub Trending"
+    },
+    {
+     "repo": "wrong-nebula/sculta",
+     "url": "https://github.com/wrong-nebula/sculta",
+     "description": "Pure-Rust 3D modeling engine for AI agents.",
+     "kind": "Dev tool",
+     "language": "Rust",
+     "stars": 23684,
+     "gained": 23684,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "mvanhorn/last30days-skill",
+     "url": "https://github.com/mvanhorn/last30days-skill",
+     "description": "Skill that researches a topic across social and other sources.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 83978,
+     "gained": 16702,
+     "source": "GitHub Trending"
+    },
+    {
+     "repo": "erkamyaman/rust-anything",
+     "url": "https://github.com/erkamyaman/rust-anything",
+     "description": "Rewrites an app in Rust step by step and checks it against the original.",
+     "kind": "Dev tool",
+     "language": "Rust",
+     "stars": 16561,
+     "gained": 16561,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "HKUDS/CLI-Anything",
+     "url": "https://github.com/HKUDS/CLI-Anything",
+     "description": "Gives software a command-line interface that agents can use.",
+     "kind": "Dev tool",
+     "language": "Python",
+     "stars": 73051,
+     "gained": 14533,
+     "source": "GitHub Trending"
+    },
+    {
+     "repo": "anthropics/skills",
+     "url": "https://github.com/anthropics/skills",
+     "description": "Public repository of Agent Skills from Anthropic.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 207575,
+     "gained": 14417,
+     "source": "GitHub Trending"
+    },
+    {
+     "repo": "jingyaogong/minimind",
+     "url": "https://github.com/jingyaogong/minimind",
+     "description": "Trains a small language model of about 64M parameters from zero.",
+     "kind": "Model",
+     "language": "Python",
+     "stars": 76757,
+     "gained": 11809,
+     "source": "GitHub Trending"
+    }
+   ]
+  }
+ }
+}

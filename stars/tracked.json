@@ -2294,9 +2294,10 @@
     "Claude Ecosystem",
     "Trending"
    ],
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "reported": {
-    "2026-12-13": 37860
+    "2026-12-13": 37860,
+    "2026-12-14": 38891
    }
   },
   "Dicklesworthstone/destructive_command_guard": {
@@ -4510,10 +4511,11 @@
     "Trending",
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "reported": {
     "2026-11-17": 196091,
-    "2026-12-13": 207411
+    "2026-12-13": 207411,
+    "2026-12-14": 207575
    }
   },
   "ranxianglei/billion-context": {
@@ -4611,7 +4613,7 @@
     "Trending",
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "reported": {
     "2026-11-18": 1447,
     "2026-11-19": 3449,
@@ -4636,7 +4638,8 @@
     "2026-12-10": 15701,
     "2026-12-11": 15955,
     "2026-12-12": 16185,
-    "2026-12-13": 16357
+    "2026-12-13": 16357,
+    "2026-12-14": 16561
    }
   },
   "staryone/motlab": {
@@ -7350,9 +7353,10 @@
     "Claude Ecosystem",
     "Trending"
    ],
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "reported": {
-    "2026-12-13": 37853
+    "2026-12-13": 37853,
+    "2026-12-14": 37982
    }
   },
   "obra/superpowers": {
@@ -7363,9 +7367,10 @@
     "Claude Ecosystem",
     "Trending"
    ],
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "reported": {
-    "2026-12-13": 336861
+    "2026-12-13": 336861,
+    "2026-12-14": 337025
    }
   },
   "cathrynlavery/diagram-design": {
@@ -7385,9 +7390,10 @@
     "Claude Ecosystem",
     "Trending"
    ],
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "reported": {
-    "2026-12-13": 83835
+    "2026-12-13": 83835,
+    "2026-12-14": 83978
    }
   },
   "xikhar/pixelcore": {
@@ -8026,14 +8032,15 @@
     "Trending",
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "reported": {
     "2026-12-08": 12829,
     "2026-12-09": 14052,
     "2026-12-10": 16018,
     "2026-12-11": 17535,
     "2026-12-12": 18532,
-    "2026-12-13": 19848
+    "2026-12-13": 19848,
+    "2026-12-14": 23684
    }
   },
   "HKUDS/Game-Anything": {
@@ -8107,9 +8114,10 @@
     "Claude Ecosystem",
     "Trending"
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-14",
    "reported": {
-    "2026-12-09": 8054
+    "2026-12-09": 8054,
+    "2026-12-14": 11960
    }
   },
   "ChromeDevTools/chrome-devtools-mcp": {
@@ -8142,9 +8150,10 @@
     "Claude Ecosystem",
     "Trending"
    ],
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-14",
    "reported": {
-    "2026-12-09": 104958
+    "2026-12-09": 104958,
+    "2026-12-14": 109596
    }
   },
   "Niko1221/Strata": {
@@ -8154,10 +8163,11 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "reported": {
     "2026-12-09": 55581,
-    "2026-12-13": 61527
+    "2026-12-13": 61527,
+    "2026-12-14": 62480
    }
   },
   "thesysdev/openui": {
@@ -8167,10 +8177,11 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "reported": {
     "2026-12-09": 20129,
-    "2026-12-13": 23101
+    "2026-12-13": 23101,
+    "2026-12-14": 23375
    }
   },
   "magnitudedev/magnitude": {
@@ -8180,10 +8191,11 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "reported": {
     "2026-12-09": 11168,
-    "2026-12-13": 18364
+    "2026-12-13": 18364,
+    "2026-12-14": 18967
    }
   },
   "BitterSecurity/Decepticon": {
@@ -8648,9 +8660,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-14",
    "reported": {
-    "2026-12-12": 4357
+    "2026-12-12": 4357,
+    "2026-12-14": 4520
    }
   },
   "liebridunin1973/meshmuse": {
@@ -8693,9 +8706,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "reported": {
-    "2026-12-13": 86258
+    "2026-12-13": 86258,
+    "2026-12-14": 86919
    }
   },
   "DietrichGebert/ponytail": {
@@ -8705,9 +8719,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "reported": {
-    "2026-12-13": 210537
+    "2026-12-13": 210537,
+    "2026-12-14": 211771
    }
   },
   "BaaRai/ARTEX": {
@@ -8717,9 +8732,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "reported": {
-    "2026-12-13": 39126
+    "2026-12-13": 39126,
+    "2026-12-14": 39669
    }
   },
   "langbot-app/LangBot": {
@@ -8729,9 +8745,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "reported": {
-    "2026-12-13": 23876
+    "2026-12-13": 23876,
+    "2026-12-14": 24395
    }
   },
   "zed-industries/gpui": {
@@ -8753,9 +8770,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "reported": {
-    "2026-12-13": 93486
+    "2026-12-13": 93486,
+    "2026-12-14": 94070
    }
   },
   "hejingzhouai/geminidock": {
@@ -8777,9 +8795,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "reported": {
-    "2026-12-13": 271109
+    "2026-12-13": 271109,
+    "2026-12-14": 271582
    }
   },
   "weave-os/router": {
@@ -8802,9 +8821,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "reported": {
-    "2026-12-13": 177676
+    "2026-12-13": 177676,
+    "2026-12-14": 179499
    }
   },
   "VoltAgent/awesome-design-md": {
@@ -8814,9 +8834,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "reported": {
-    "2026-12-13": 139644
+    "2026-12-13": 139644,
+    "2026-12-14": 140102
    }
   },
   "jesdga95/basalt": {
@@ -8862,9 +8883,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "reported": {
-    "2026-12-13": 98123
+    "2026-12-13": 98123,
+    "2026-12-14": 98553
    }
   },
   "HKUDS/CLI-Anything": {
@@ -8874,9 +8896,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "reported": {
-    "2026-12-13": 72956
+    "2026-12-13": 72956,
+    "2026-12-14": 73051
    }
   },
   "Covex-Code/covex-neuron": {
@@ -8890,12 +8913,16 @@
   },
   "hindsightai/hindsight": {
    "first_seen": "2026-12-13",
-   "kind": "Other",
+   "kind": "AI infra",
    "description": "Hindsight gives Claude Code a per-repository project memory",
    "seen_in": [
-    "Claude Ecosystem"
+    "Claude Ecosystem",
+    "Trending"
    ],
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-14",
+   "reported": {
+    "2026-12-14": 72540
+   }
   },
   "lurkar/just-add-z": {
    "first_seen": "2026-12-13",
@@ -8905,6 +8932,132 @@
     "Claude Ecosystem"
    ],
    "last_seen": "2026-12-13"
+  },
+  "abhinavxd/libredesk": {
+   "first_seen": "2026-12-14",
+   "kind": "Other",
+   "description": "Self-hosted customer support desk in one binary.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-14",
+   "reported": {
+    "2026-12-14": 4097
+   }
+  },
+  "cayden970207/nb3-pixel-character-craft": {
+   "first_seen": "2026-12-14",
+   "kind": "Skill",
+   "description": "Agent skill that makes pixel-art character sprites for 2D games.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-14",
+   "reported": {
+    "2026-12-14": 241
+   }
+  },
+  "AlexsJones/llmfit": {
+   "first_seen": "2026-12-14",
+   "kind": "Dev tool",
+   "description": "Finds which models run on your hardware with one command.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-14",
+   "reported": {
+    "2026-12-14": 40129
+   }
+  },
+  "sahenjp/RustXNG": {
+   "first_seen": "2026-12-14",
+   "kind": "AI infra",
+   "description": "Self-hosted metasearch engine for AI agents, based on SearXNG.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-14",
+   "reported": {
+    "2026-12-14": 163
+   }
+  },
+  "KeygraphHQ/shannon": {
+   "first_seen": "2026-12-14",
+   "kind": "Other",
+   "description": "AI penetration tester for web apps and APIs that reads source code and runs exploits.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-14",
+   "reported": {
+    "2026-12-14": 53321
+   }
+  },
+  "jingyaogong/minimind": {
+   "first_seen": "2026-12-14",
+   "kind": "Model",
+   "description": "Trains a small language model of about 64M parameters from zero.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-14",
+   "reported": {
+    "2026-12-14": 76757
+   }
+  },
+  "HyunSeob/droidpod": {
+   "first_seen": "2026-12-14",
+   "kind": "MCP server",
+   "description": "DroidPod turns a spare Android phone into an MCP server",
+   "seen_in": [
+    "Claude Ecosystem"
+   ],
+   "last_seen": "2026-12-14"
+  },
+  "zhenbai123/GPT-code-video-skills": {
+   "first_seen": "2026-12-14",
+   "kind": "Skill",
+   "description": "GPT-code-video-skills gets 465 stars in about two days",
+   "seen_in": [
+    "Claude Ecosystem"
+   ],
+   "last_seen": "2026-12-14"
+  },
+  "adam0307a/freemux": {
+   "first_seen": "2026-12-14",
+   "kind": "MCP server",
+   "description": "freemux sends routine tasks to cheaper coding agents",
+   "seen_in": [
+    "Claude Ecosystem"
+   ],
+   "last_seen": "2026-12-14"
+  },
+  "mikutyan4/P-Accept": {
+   "first_seen": "2026-12-14",
+   "kind": "Skill",
+   "description": "P-Accept skill estimates conference paper acceptance odds",
+   "seen_in": [
+    "Claude Ecosystem"
+   ],
+   "last_seen": "2026-12-14"
+  },
+  "Sh0oya/agent-secrets-hooks": {
+   "first_seen": "2026-12-14",
+   "kind": "Hook",
+   "description": "agent-secrets-hooks keeps secret values out of Claude transcripts",
+   "seen_in": [
+    "Claude Ecosystem"
+   ],
+   "last_seen": "2026-12-14"
+  },
+  "pirateface/pirateface_cli": {
+   "first_seen": "2026-12-14",
+   "kind": "Other",
+   "description": "Spec makes BitTorrent hashes of open models reproducible",
+   "seen_in": [
+    "Pulse"
+   ],
+   "last_seen": "2026-12-14"
   }
  }
 }
