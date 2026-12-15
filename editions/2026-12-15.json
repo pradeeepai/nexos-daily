@@ -1,0 +1,497 @@
+{
+ "date": "2026-12-15",
+ "generated": "2026-12-15T02:51:39Z",
+ "sections": {
+  "tech-news": {
+   "routine": "tech-news",
+   "status": "done",
+   "headline": "DeepSeek released V4.1-Flash-1214, an open-weight model with better long agent tasks and computer use.",
+   "filed": "2026-12-15T02:20:00Z",
+   "note": "The IIS item is older than yesterday but was still a main discussion.",
+   "items": [
+    {
+     "title": "DeepSeek releases open-weight V4.1-Flash-1214",
+     "body": "DeepSeek put the model on its web app, app and API on 14 December. It has a 1M token context and MIT open weights. It costs $0.15 input and $0.60 output per million tokens off-peak, and twice that at peak hours. DeepSeek reports 61.1 on Terminal-Bench 4.1, against 66.4 for Claude Opus 5.5.",
+     "why": "A low-cost MIT-licensed model is a new option for agent and coding workloads, including self-hosting.",
+     "topics": [
+      "New models",
+      "Open models",
+      "Agents"
+     ],
+     "source": "DeepSeek API updates; TestingCatalog",
+     "url": "https://api-docs.deepseek.com/updates/",
+     "date": "2026-12-14",
+     "also": [
+      {
+       "section": "Pulse",
+       "source": "Hacker News · 1,740 points · 753 comments",
+       "url": "https://api-docs.deepseek.com/updates/"
+      },
+      {
+       "section": "Trending on X",
+       "source": "X · @simonw · 263 likes · 10 reposts",
+       "url": "https://x.com/simonw/status/2132480399901364253"
+      }
+     ]
+    },
+    {
+     "title": "Claude can now build phone Home Screen widgets",
+     "body": "You describe the widget, and Claude builds it. A widget can read from a connected app and stay up to date. The feature is in beta on iOS and Android.",
+     "why": "A person can put live data from a connected app on a phone screen without app code.",
+     "topics": [
+      "Claude",
+      "AI tools"
+     ],
+     "source": "X · @claudeai",
+     "url": "https://x.com/claudeai/status/2132534213522149429",
+     "date": "2026-12-14",
+     "also": [
+      {
+       "section": "Trending on X",
+       "source": "X · @claudeai · 61184 likes · 3314 reposts",
+       "url": "https://x.com/claudeai/status/2132534213522149429"
+      }
+     ]
+    },
+    {
+     "title": "Claude Code 2.1.347 adds safety guards and breaking changes",
+     "body": "The release refuses rm on the home folder, the whole disk and top-level system folders. It adds /eval-builder (beta) to test /code-review against past pull requests. Bash rules such as Bash(rm *) no longer cover commands that run through xargs. CLAUDE_CONFIG_DIR now stops the load of ~/.claude instructions.",
+     "why": "Teams that run Claude Code in CI must check permission rules, certificates and config paths before they upgrade.",
+     "topics": [
+      "Claude Code",
+      "DevOps",
+      "Security"
+     ],
+     "source": "GitHub anthropics/claude-code changelog",
+     "url": "https://github.com/anthropics/claude-code/releases",
+     "date": "2026-12-14"
+    },
+    {
+     "title": "OpenAI Skydive controls the Mac desktop in real time",
+     "body": "Skydive is in the ChatGPT desktop app for macOS. It reads a live video of the screen and takes typed or spoken instructions. OpenAI reports that OSWorld 2.1 tasks took about 2 minutes instead of 11, with similar accuracy. It is rolling out to Pro users outside the EEA, UK and Switzerland, and to all Business Premium users.",
+     "why": "Faster computer use makes GUI automation more practical, so teams need rules for what an agent can touch.",
+     "topics": [
+      "OpenAI",
+      "Agents"
+     ],
+     "source": "OpenAI",
+     "url": "https://openai.com/index/meet-skydive/",
+     "date": "2026-12-14",
+     "also": [
+      {
+       "section": "Pulse",
+       "source": "Hacker News · 803 points · 771 comments",
+       "url": "https://openai.com/index/meet-skydive/"
+      },
+      {
+       "section": "Trending on X",
+       "source": "X · @OpenAI · 10958 likes · 675 reposts",
+       "url": "https://x.com/OpenAI/status/2132513502808182876"
+      }
+     ]
+    },
+    {
+     "title": "Claude Plugins API leaves beta",
+     "body": "The API no longer needs the beta header. Without the header, content_scan.reason values use underscores, for example credential_exposure. Check code that compares these values before you upgrade an SDK or the ant CLI. Only Claude Enterprise organizations can use the API.",
+     "why": "Enterprise teams can publish and control plugins from their own pipelines.",
+     "topics": [
+      "Claude",
+      "Skills",
+      "DevOps"
+     ],
+     "source": "Claude Developer Platform release notes",
+     "url": "https://platform.claude.com/docs/en/release-notes/overview",
+     "date": "2026-12-14",
+     "also": [
+      {
+       "section": "Claude Ecosystem",
+       "source": "Claude Developer Platform docs",
+       "url": "https://platform.claude.com/docs/en/manage-claude/plugins-api"
+      }
+     ]
+    },
+    {
+     "title": "Google starts a proactive Gemini agent in Gemini",
+     "body": "The agent runs in one continuous thread and works in the background. It connects to Gmail, Calendar and Drive, and asks before it sends, books or pays. It is rolling out to adults with personal accounts in the US, Canada, Australia and South Korea.",
+     "why": "It moves a mainstream assistant to background tasks with access to mail, calendar and files.",
+     "topics": [
+      "Gemini",
+      "Agents"
+     ],
+     "source": "Google Gemini",
+     "url": "https://gemini.google/overview/agent/",
+     "date": "2026-12-14",
+     "also": [
+      {
+       "section": "Pulse",
+       "source": "Hacker News · 337 points · 177 comments",
+       "url": "https://gemini.google/overview/agent/"
+      },
+      {
+       "section": "Trending on X",
+       "source": "X · @OfficialLoganK · 3973 likes · 165 reposts",
+       "url": "https://x.com/OfficialLoganK/status/2132529795909259707"
+      }
+     ]
+    },
+    {
+     "title": "Attackers use AI agents to exploit critical IIS flaw",
+     "body": "The flaw is NemesIIS (CVE-2026-142748, CVSS 9.8), patched on 8 December. One request gives remote code execution without authentication on classic ASP.NET applications. Attackers used ARTEX, an open-source agent framework, to automate the attack steps. Microsoft tells administrators to secure sensitive data and check for earlier compromise.",
+     "why": "Patch internet-facing IIS servers and then check them for compromise, because a patch alone does not remove an attacker.",
+     "topics": [
+      "Security",
+      "Agents",
+      "DevOps"
+     ],
+     "source": "Crypto Briefing (Microsoft findings)",
+     "url": "https://cryptobriefing.com/microsoft-artex-ai-nemesiis-iis-flaw/",
+     "date": "2026-12-12"
+    }
+   ]
+  },
+  "chips": {
+   "routine": "chips",
+   "status": "done",
+   "headline": "TSMC targets 830 times more AI memory bandwidth by 2029 with 3D-stacked SRAM.",
+   "filed": "2026-12-15T02:20:00Z",
+   "note": "Few hardware launches appeared in the last 48 hours, and the Lento paper is older than 48 hours.",
+   "items": [
+    {
+     "title": "TSMC targets 830x memory bandwidth with 3D SRAM",
+     "body": "TSMC showed the 2024 to 2029 roadmap at its OIP workshop. Per package, it expects 34x for HBM, 115x for 3D DRAM and 830x for 3D SRAM. The 2029 CoWoS package is over 12,000 mm² with 24 HBM5E stacks. The energy target for 3D SRAM is 0.32 pJ per bit.",
+     "why": "Memory bandwidth limits inference speed, and this roadmap shows what future accelerators can use.",
+     "topics": [
+      "Chips",
+      "Architecture"
+     ],
+     "source": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/tsmc-targets-830x-ai-memory-bandwidth-leap-by-2029-with-3d-stacked-sram-cowos-roadmap-scales-to-24-hbm5e-stacks-on-massive-interposers-over-12-000-mm2",
+     "date": "2026-12-14"
+    },
+    {
+     "title": "DeepSeek trains new model on NVIDIA and Ascend chips",
+     "body": "DeepSeek says that it trained V4.1-Flash-1214 jointly on NVIDIA GPUs and Huawei Ascend 950DT accelerators. On its internal Ascend kernel benchmark, the score rose from 50.0% to 65.3%. It reports a 3.57x geometric mean speedup over the previous version. These are DeepSeek's own figures.",
+     "why": "It shows that a frontier-class training run can use two accelerator families.",
+     "topics": [
+      "NVIDIA",
+      "Chips",
+      "AI research"
+     ],
+     "source": "TestingCatalog",
+     "url": "https://www.testingcatalog.com/deepseek-releases-v4-1-flash-1214-with-better-computer-use/",
+     "date": "2026-12-14"
+    },
+    {
+     "title": "VRAMShare links NVIDIA and AMD GPUs without system RAM",
+     "body": "Kamil Skowron's open-source Linux project lets an NVIDIA GPU and an AMD GPU share VRAM. A training step with an RTX 3080 and an RX 6800 XT took 71 ms instead of 88 ms. llama.cpp prompt reading was 14 to 22% faster. The AMD module is GPL and the project is MIT.",
+     "why": "Direct card-to-card transfer can speed up small mixed-GPU setups.",
+     "topics": [
+      "NVIDIA",
+      "AMD",
+      "Architecture"
+     ],
+     "source": "Tom's Hardware",
+     "url": "https://tomshardware.com/pc-components/gpus/devs-open-source-program-lets-nvidia-and-amd-gpus-share-vram-directly-in-one-pc-rtx-3080-and-radeon-rx-6800-xt-train-an-ai-model-20-percent-faster-by-skipping-system-ram-using-vramshare",
+     "date": "2026-12-14"
+    },
+    {
+     "title": "AMD FastFlowLM 1.0.16 adds Linux GPU back-end",
+     "body": "FastFlowLM is AMD's open-source LLM runtime, now part of ROCm. Version 1.0.16 adds the OGA-HIPEP GPU back-end to Linux as a preview. It was Windows-only before. The release also adds Qwen4-35B-A3B on more hardware and better speculative decoding.",
+     "why": "Linux users with Ryzen AI hardware can now try GPU inference as well as the NPU.",
+     "topics": [
+      "AMD",
+      "Chips"
+     ],
+     "source": "Phoronix",
+     "url": "https://www.phoronix.com/news/AMD-FastFlowLM-1.0.16",
+     "date": "2026-12-13"
+    },
+    {
+     "title": "Lento 1.0 robot agent runs from a 27B open model",
+     "body": "Lento 1.0 is an open-weight robot agent built on Qwen3.8-27B. It trains on 6,600 simulation trajectories, with no real robot data. The authors report performance near GPT-6 Astra and more than 10 times the speed. Real-world latency is 0.89 s without network time.",
+     "why": "It shows that a small open model with a good interface can come close to a frontier model at far lower latency.",
+     "topics": [
+      "AI research",
+      "Architecture"
+     ],
+     "source": "arXiv 2612.18627",
+     "url": "https://arxiv.org/abs/2612.18627",
+     "date": "2026-12-11"
+    }
+   ]
+  },
+  "ecosystem": {
+   "routine": "ecosystem",
+   "status": "done",
+   "headline": "Anthropic's Plugins API is out of beta, so Enterprise teams can publish and control plugins from pipelines.",
+   "filed": "2026-12-15T02:20:00Z",
+   "note": "The r/ClaudeAI read failed with HTTP 429, and star counts come from GitHub search results.",
+   "items": [
+    {
+     "title": "Benchmark: Superpowers plugin can lower strong-model results",
+     "body": "Ajay Chavda reports Randal Olson's test of 42 issues in Codex. With Superpowers, the Sol solve rate fell from 65.5% to 54.8%, and median cost per issue rose from $0.75 to $2.19. The smaller Luna model improved from 27.4% to 34.5%. The test did not run Claude models.",
+     "why": "Test a process-heavy plugin on your own tasks before you keep it with a strong model.",
+     "topics": [
+      "Plugins",
+      "Skills",
+      "Setups"
+     ],
+     "source": "ajaychavda.com (Hacker News · 293 points)",
+     "url": "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models",
+     "date": "2026-12-13",
+     "also": [
+      {
+       "section": "Pulse",
+       "source": "Hacker News · 293 points · 225 comments",
+       "url": "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models"
+      }
+     ]
+    },
+    {
+     "title": "Skill kit builds native Home Assistant apps",
+     "body": "The kit by distinctperspective has Claude Code skills for native Home Assistant apps on iPhone, Android, Mac, Apple TV and Apple Watch. GitHub search showed 66 stars one day after creation. Install: /plugin marketplace add distinctperspective/neos-home-assistant-dashboard-kit, then /plugin install neos-home-assistant-dashboard.",
+     "why": "It shows a plugin that covers one full build path, from dashboard design to device apps.",
+     "topics": [
+      "Skills",
+      "Plugins",
+      "Claude Code"
+     ],
+     "source": "GitHub · distinctperspective · 66 stars",
+     "url": "https://github.com/distinctperspective/neos-home-assistant-dashboard-kit",
+     "date": "2026-12-13"
+    },
+    {
+     "title": "hardfence adds guardrail hooks without token cost",
+     "body": "The MIT Python toolkit works with Claude Code, Cursor and Codex. It checks for token waste, large MCP tool lists, secret leaks and deleted test assertions. GitHub search showed 45 stars. Install: pip install hardfence, then hardfence autopsy --days 7. Review the code before you install it.",
+     "why": "Script checks can block secret leaks and large file reads in every session.",
+     "topics": [
+      "Hooks",
+      "MCP",
+      "Claude Code"
+     ],
+     "source": "GitHub · mikaozhao-dot/hardfence · 45 stars",
+     "url": "https://github.com/mikaozhao-dot/hardfence",
+     "date": "2026-12-09"
+    },
+    {
+     "title": "web2cli turns recorded website actions into MCP tools",
+     "body": "web2cli by warmsum records actions on a website and compiles them into a local CLI and MCP server. It uses no LLM tokens at run time. GitHub search showed 47 stars. Install: clone the repository, run pip install -e ., then playwright install chromium.",
+     "why": "Repeat web tasks can run without model tokens after you record them.",
+     "topics": [
+      "MCP",
+      "Setups"
+     ],
+     "source": "GitHub · warmsum/web2cli · 47 stars",
+     "url": "https://github.com/warmsum/web2cli",
+     "date": "2026-12-10"
+    },
+    {
+     "title": "paper-explainer makes narrated videos from research papers",
+     "body": "The plugin by kamal20122012 turns a paper into a narrated, animated video. It needs uv, ffmpeg, git and Cairo or Pango. GitHub search showed 34 stars. Install: /plugin marketplace add kamal20122012/paper-explainer, then /plugin install paper-explainer@paper-explainer.",
+     "why": "It is an example of a plugin that runs a long local media pipeline.",
+     "topics": [
+      "Plugins",
+      "Claude Code"
+     ],
+     "source": "GitHub · kamal20122012/paper-explainer · 34 stars",
+     "url": "https://github.com/kamal20122012/paper-explainer",
+     "date": "2026-12-14"
+    }
+   ]
+  },
+  "x-desk": {
+   "routine": "x-desk",
+   "status": "done",
+   "headline": "Claude's launch of phone Home Screen widgets led X with more than 61,000 likes.",
+   "filed": "2026-12-15T02:20:00Z",
+   "note": "I made 32 post reads, and 6 posts passed the value filter.",
+   "items": [
+    {
+     "title": "Gemini Decisions API accepts multimodal inputs at no cost",
+     "body": "Google AI Studio says that the API runs up to 1,000 yes/no, choice or score questions in one pass. It accepts text, images, audio, video and PDFs. You can prototype with it in AI Studio at no cost.",
+     "why": "One call can classify or score many inputs, which fits routing and check steps in pipelines.",
+     "topics": [
+      "Gemini",
+      "AI tools"
+     ],
+     "source": "X · @GoogleAIStudio · 863 likes · 59 reposts",
+     "url": "https://x.com/GoogleAIStudio/status/2132511379730964772",
+     "date": "2026-12-14"
+    },
+    {
+     "title": "shot-scraper video records web app demos from YAML",
+     "body": "Simon Willison published a video about his shot-scraper video command. The CLI tool reads a storyboard.yml file and makes a video demo of a web application. He designed the format so that agents can write it easily.",
+     "why": "Agents can write a storyboard file and record a demo of their own work.",
+     "topics": [
+      "Agents",
+      "AI tools"
+     ],
+     "source": "X · @simonw · 345 likes · 18 reposts",
+     "url": "https://x.com/simonw/status/2132277146353860683",
+     "date": "2026-12-14"
+    }
+   ]
+  },
+  "gadgets": {
+   "routine": "gadgets",
+   "status": "done",
+   "headline": "Lenovo launched the Yoga Tab Gen 2 in India at Rs 69,999, with sales from 18 December.",
+   "filed": "2026-12-15T02:23:00Z",
+   "note": "No new hardware launch from Apple, Google, Samsung or Amazon was found for the last 48 hours.",
+   "items": [
+    {
+     "title": "Lenovo launches Yoga Tab Gen 2 in India at Rs 69,999",
+     "body": "The Lenovo Yoga Tab Gen 2 has an 11.1-inch 4K 144Hz LCD, a Dimensity 9500s chip, an 11,000mAh battery and 45W charging. It runs Android 16. The 12GB and 256GB model costs Rs 69,999. Sales start on 18 December.",
+     "why": "It is a high-resolution tablet with seven years of software support.",
+     "topics": [
+      "Tablets"
+     ],
+     "source": "Beebom Gadgets",
+     "url": "https://gadgets.beebom.com/news/lenovo-yoga-tab-gen-2-launched-in-india-key-specs-price-availability",
+     "date": "2026-12-14"
+    },
+    {
+     "title": "Sonos brings Beam Ultra and Ace Ultra to India",
+     "body": "The Sonos Beam Ultra is a 7.1.2 Dolby Atmos soundbar with nine drivers. It costs Rs 69,999 and is on sale from 14 December. The Sonos Ace Ultra headphones have adaptive noise cancellation and up to 35 hours of battery life. They cost Rs 44,999 and arrive on 14 January 2027.",
+     "why": "Buyers get a new Dolby Atmos soundbar now and new noise-cancelling headphones next month.",
+     "topics": [
+      "Audio",
+      "Smart home"
+     ],
+     "source": "Times of India",
+     "url": "https://timesofindia.indiatimes.com/technology/audio/sonos-launches-beam-ultra-audio-system-and-ace-ultra-headphone-price-starts-at-rs-44999/articleshow/136725069.cms",
+     "date": "2026-12-14"
+    },
+    {
+     "title": "Vivo S70 series launches in China with 8,000mAh battery",
+     "body": "Vivo launched the S70 with a MediaTek chip and the S70 Flagship Edition with a Snapdragon chip. Both have a 6.59-inch 144Hz AMOLED screen, a 50MP selfie camera and Android 17-based OriginOS 7. Prices start at CNY 3,399 and CNY 3,999. Sales in China start on 18 December.",
+     "why": "It puts a very large battery and a 144Hz screen in a mid-range phone.",
+     "topics": [
+      "Phones"
+     ],
+     "source": "Gadgets 360",
+     "url": "https://gadgets360.com/mobiles/news/vivo-s70-flagship-edition-price-launch-sale-date-specifications-features-12462445",
+     "date": "2026-12-14"
+    }
+   ]
+  },
+  "aws-news": {
+   "routine": "aws-news",
+   "status": "done",
+   "headline": "Network Firewall managed rules now block known AI agent attack frameworks by default.",
+   "filed": "2026-12-15T02:23:00Z",
+   "note": "No unreported AWS GitHub repo met the star thresholds.",
+   "items": [
+    {
+     "title": "Network Firewall blocks AI agent attack frameworks",
+     "body": "Active threat defense managed rule groups now include indicators of compromise for agentic offensive frameworks. The list includes ARTEX, Cairn, HexStrike, PentAGI and Strix. The rule groups are on by default in Network Firewall policies. This applies in all Regions where Network Firewall is available.",
+     "why": "Teams that use the managed rule groups get protection from automated attack tools with no rule work.",
+     "topics": [
+      "Security",
+      "Agents"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-network-firewall-agentic-offensive-frameworks/",
+     "date": "2026-12-14"
+    },
+    {
+     "title": "CodeBuild adds Lambda MicroVM compute, including Mumbai",
+     "body": "CodeBuild can now run builds on Lambda MicroVMs. Configurations go up to 16 vCPUs, 32GB of memory and 128GB of disk, and builds can run for up to 8 hours. Existing buildspec files work without changes. Billing is per second.",
+     "why": "CI builds get fast start, Docker support and one isolated MicroVM for each build.",
+     "topics": [
+      "DevOps",
+      "Serverless",
+      "Containers"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/codebuild-lambda-microvm-support/",
+     "date": "2026-12-14"
+    },
+    {
+     "title": "Claude Sonnet 5.5 and Haiku 5.5 run in London",
+     "body": "Amazon Bedrock added in-Region inference for Claude Sonnet 5.5 and Claude Haiku 5.5 in eu-west-2. Bedrock processes the requests and data in the Region that you call. Claude Opus 5.5 is also available for in-Region use there.",
+     "why": "Regulated UK workloads can keep Claude inference in the United Kingdom.",
+     "topics": [
+      "Claude",
+      "Bedrock",
+      "Security"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-55-uk-london/",
+     "date": "2026-12-14"
+    },
+    {
+     "title": "DynamoDB converts tables with data to strong consistency",
+     "body": "You can convert a single-Region table that contains data into an MRSC global table. The original table continues to serve reads and writes during the copy. Latency rises to the MRSC level when the conversion starts. It works in 15 commercial Regions, including Mumbai.",
+     "why": "Existing applications can get multi-Region strong consistency without a data migration pipeline.",
+     "topics": [
+      "Serverless",
+      "DevOps"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/dynamodb-mrsc-convert-tables-data/",
+     "date": "2026-12-14"
+    },
+    {
+     "title": "Cognito releases version 10 of its JavaScript SDK",
+     "body": "The new Identity SDK supports passkeys, email one-time passwords, multi-factor authentication and failover between multi-Region replicas. Users who upgrade from version 6 stay signed in. The SDK does not depend on the AWS SDK or Amplify, and you install it from npm.",
+     "why": "Web, server and edge apps can use passkeys and newer sign-in features with one library.",
+     "topics": [
+      "Security",
+      "DevOps"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-js-sdk-v10/",
+     "date": "2026-12-14"
+    }
+   ]
+  },
+  "layoffs": {
+   "routine": "layoffs",
+   "status": "done",
+   "headline": "Nokia will cut 213 jobs in Finland, and XL Games reportedly plans about 175 cuts.",
+   "filed": "2026-12-15T02:23:00Z",
+   "note": "TrueUp blocked the fetch service and its stored copy showed no entry after 9 December; GoLayoffs showed none after 8 December.",
+   "items": [
+    {
+     "title": "Nokia to cut 213 jobs in Finland",
+     "body": "Nokia ended its change negotiations and will cut 213 jobs in Finland, fewer than the 253 first considered. The cuts fall in Espoo, Tampere and Oulu. A staff representative expects that only a few dozen people will get formal layoffs, and the rest will leave with support packages.",
+     "why": "A large network equipment supplier is reducing staff at three Finnish sites.",
+     "topics": [
+      "Layoffs",
+      "Big tech"
+     ],
+     "source": "Tampere Today (citing YLE)",
+     "url": "https://tamperetoday.fi/news/nokia-to-cut-213-jobs-in-finland-with-tampere-taking-about-40-percent",
+     "date": "2026-12-14",
+     "company": "Nokia",
+     "count": 213,
+     "pct": null,
+     "country": "Finland",
+     "location": "Espoo, Tampere, Oulu",
+     "industry": "Hardware & networking",
+     "kind": "layoff"
+    },
+    {
+     "title": "XL Games reportedly plans to cut about 175 jobs",
+     "body": "Korean outlet DealSite reports that XL Games plans to reduce its staff from about 210 to about 35. The studio takes voluntary retirement applications and negotiates rules for compulsory layoffs. The plan follows low early access sales of ArcheAge Chronicles.",
+     "why": "A weak game launch can remove most of a studio's staff within weeks.",
+     "topics": [
+      "Layoffs"
+     ],
+     "source": "US Layoff Radar (citing DealSite)",
+     "url": "https://uslayoffradar.com/news/2026-12-14-xl-games",
+     "date": "2026-12-14",
+     "company": "XL Games",
+     "count": 175,
+     "pct": 83,
+     "country": "South Korea",
+     "location": "Seongnam",
+     "industry": "Gaming",
+     "kind": "layoff"
+    }
+   ]
+  }
+ },
+ "briefing": "Good morning. This is The Nexos Daily for Tuesday, 15 December 2026.\n\nDeepSeek released V4.1 Flash 1214 with open weights under the MIT license. It has a 1 million token context, computer use and parallel tool calls. Off-peak prices are 15 cents per million input tokens and 60 cents per million output tokens. DeepSeek reports 61.1 on Terminal Bench 4.1, measured with the Claude Code harness. DeepSeek also says that it trained the model on both NVIDIA GPUs and Huawei Ascend chips.\n\nIn security, attackers used ARTEX, an open-source AI agent framework, to exploit a critical IIS flaw named NemesIIS. One request gives remote code execution on classic ASP dot NET applications. Microsoft patched it on 8 December, so apply the update now. AWS Network Firewall managed rules now block ARTEX, HexStrike, Strix and other agent attack frameworks by default.\n\nIn the Claude ecosystem, Claude can now build Home Screen widgets for phones from a description, in beta on iOS and Android. Claude Code version 2.1.347 refuses rm on the home folder and system folders, and it has breaking changes for Bash rules that run through xargs. The Plugins API left beta, and some content scan values now use underscores. A benchmark found that the Superpowers plugin lowered the solve rate of a strong model from 65.5 to 54.8 percent and almost tripled cost. A smaller model improved with it.\n\nIn models, OpenAI launched Skydive in the ChatGPT app for Mac. It controls the desktop from a live screen video and voice or text. Google started a proactive Gemini agent that runs in the background and asks before it sends, books or pays. The Gemini Decisions API answers up to 1,000 questions in one pass.\n\nIn chips, TSMC targets 830 times more memory bandwidth per package by 2029 with 3D stacked SRAM. VRAMShare lets an NVIDIA GPU and an AMD GPU share memory on Linux. AMD FastFlowLM adds a Linux GPU back-end.\n\nOn AWS, CodeBuild can run builds on Lambda MicroVMs, including in Mumbai. Claude Sonnet 5.5 and Haiku 5.5 now run in Region in London. DynamoDB can convert a table that has data into a strongly consistent global table. Cognito released version 10 of its JavaScript SDK with passkeys.\n\nIn layoffs, Nokia will cut 213 jobs in Finland. XL Games reportedly plans to cut about 175 of its 210 jobs.\n\nIn gadgets, Lenovo launched the Yoga Tab Gen 2 in India at 69,999 rupees.\n\nOn GitHub, context mode gained more than 1,500 stars in a day.\n\nThat is the news for today."
+}

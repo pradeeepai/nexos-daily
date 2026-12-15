@@ -444,7 +444,7 @@
     "AI",
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "anthropics/single-agent-loop-kit": {
    "first_seen": "2026-10-25",
@@ -1621,9 +1621,13 @@
    "kind": "Plugin",
    "description": "HyperFrames plugin lets Claude Code render HTML to MP4 video",
    "seen_in": [
-    "Claude Ecosystem"
+    "Claude Ecosystem",
+    "Trending"
    ],
-   "last_seen": "2026-10-30"
+   "last_seen": "2026-12-15",
+   "reported": {
+    "2026-12-15": 104438
+   }
   },
   "openai/codex-plugin-cc": {
    "first_seen": "2026-10-30",
@@ -2294,10 +2298,11 @@
     "Claude Ecosystem",
     "Trending"
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "reported": {
     "2026-12-13": 37860,
-    "2026-12-14": 38891
+    "2026-12-14": 38891,
+    "2026-12-15": 40379
    }
   },
   "Dicklesworthstone/destructive_command_guard": {
@@ -4511,11 +4516,12 @@
     "Trending",
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "reported": {
     "2026-11-17": 196091,
     "2026-12-13": 207411,
-    "2026-12-14": 207575
+    "2026-12-14": 207575,
+    "2026-12-15": 208124
    }
   },
   "ranxianglei/billion-context": {
@@ -4613,7 +4619,7 @@
     "Trending",
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "reported": {
     "2026-11-18": 1447,
     "2026-11-19": 3449,
@@ -4639,7 +4645,8 @@
     "2026-12-11": 15955,
     "2026-12-12": 16185,
     "2026-12-13": 16357,
-    "2026-12-14": 16561
+    "2026-12-14": 16561,
+    "2026-12-15": 16773
    }
   },
   "staryone/motlab": {
@@ -7353,10 +7360,11 @@
     "Claude Ecosystem",
     "Trending"
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "reported": {
     "2026-12-13": 37853,
-    "2026-12-14": 37982
+    "2026-12-14": 37982,
+    "2026-12-15": 38446
    }
   },
   "obra/superpowers": {
@@ -7367,10 +7375,11 @@
     "Claude Ecosystem",
     "Trending"
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "reported": {
     "2026-12-13": 336861,
-    "2026-12-14": 337025
+    "2026-12-14": 337025,
+    "2026-12-15": 337909
    }
   },
   "cathrynlavery/diagram-design": {
@@ -7390,10 +7399,11 @@
     "Claude Ecosystem",
     "Trending"
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "reported": {
     "2026-12-13": 83835,
-    "2026-12-14": 83978
+    "2026-12-14": 83978,
+    "2026-12-15": 84480
    }
   },
   "xikhar/pixelcore": {
@@ -8032,7 +8042,7 @@
     "Trending",
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "reported": {
     "2026-12-08": 12829,
     "2026-12-09": 14052,
@@ -8040,7 +8050,8 @@
     "2026-12-11": 17535,
     "2026-12-12": 18532,
     "2026-12-13": 19848,
-    "2026-12-14": 23684
+    "2026-12-14": 23684,
+    "2026-12-15": 26331
    }
   },
   "HKUDS/Game-Anything": {
@@ -8114,10 +8125,11 @@
     "Claude Ecosystem",
     "Trending"
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "reported": {
     "2026-12-09": 8054,
-    "2026-12-14": 11960
+    "2026-12-14": 11960,
+    "2026-12-15": 12423
    }
   },
   "ChromeDevTools/chrome-devtools-mcp": {
@@ -8150,10 +8162,11 @@
     "Claude Ecosystem",
     "Trending"
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "reported": {
     "2026-12-09": 104958,
-    "2026-12-14": 109596
+    "2026-12-14": 109596,
+    "2026-12-15": 110380
    }
   },
   "Niko1221/Strata": {
@@ -8163,11 +8176,12 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "reported": {
     "2026-12-09": 55581,
     "2026-12-13": 61527,
-    "2026-12-14": 62480
+    "2026-12-14": 62480,
+    "2026-12-15": 63570
    }
   },
   "thesysdev/openui": {
@@ -8191,11 +8205,12 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "reported": {
     "2026-12-09": 11168,
     "2026-12-13": 18364,
-    "2026-12-14": 18967
+    "2026-12-14": 18967,
+    "2026-12-15": 19685
    }
   },
   "BitterSecurity/Decepticon": {
@@ -8205,10 +8220,11 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-15",
    "reported": {
     "2026-12-09": 8257,
-    "2026-12-13": 11270
+    "2026-12-13": 11270,
+    "2026-12-15": 14036
    }
   },
   "Infisical/infisical": {
@@ -8660,10 +8676,11 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "reported": {
     "2026-12-12": 4357,
-    "2026-12-14": 4520
+    "2026-12-14": 4520,
+    "2026-12-15": 4589
    }
   },
   "liebridunin1973/meshmuse": {
@@ -8732,10 +8749,11 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "reported": {
     "2026-12-13": 39126,
-    "2026-12-14": 39669
+    "2026-12-14": 39669,
+    "2026-12-15": 41674
    }
   },
   "langbot-app/LangBot": {
@@ -8745,10 +8763,11 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "reported": {
     "2026-12-13": 23876,
-    "2026-12-14": 24395
+    "2026-12-14": 24395,
+    "2026-12-15": 24786
    }
   },
   "zed-industries/gpui": {
@@ -8795,10 +8814,11 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "reported": {
     "2026-12-13": 271109,
-    "2026-12-14": 271582
+    "2026-12-14": 271582,
+    "2026-12-15": 272339
    }
   },
   "weave-os/router": {
@@ -8821,10 +8841,11 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "reported": {
     "2026-12-13": 177676,
-    "2026-12-14": 179499
+    "2026-12-14": 179499,
+    "2026-12-15": 183189
    }
   },
   "VoltAgent/awesome-design-md": {
@@ -8883,10 +8904,11 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "reported": {
     "2026-12-13": 98123,
-    "2026-12-14": 98553
+    "2026-12-14": 98553,
+    "2026-12-15": 100747
    }
   },
   "HKUDS/CLI-Anything": {
@@ -8896,10 +8918,11 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "reported": {
     "2026-12-13": 72956,
-    "2026-12-14": 73051
+    "2026-12-14": 73051,
+    "2026-12-15": 73578
    }
   },
   "Covex-Code/covex-neuron": {
@@ -8919,9 +8942,10 @@
     "Claude Ecosystem",
     "Trending"
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "reported": {
-    "2026-12-14": 72540
+    "2026-12-14": 72540,
+    "2026-12-15": 73292
    }
   },
   "lurkar/just-add-z": {
@@ -8940,9 +8964,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "reported": {
-    "2026-12-14": 4097
+    "2026-12-14": 4097,
+    "2026-12-15": 5002
    }
   },
   "cayden970207/nb3-pixel-character-craft": {
@@ -8964,9 +8989,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "reported": {
-    "2026-12-14": 40129
+    "2026-12-14": 40129,
+    "2026-12-15": 40792
    }
   },
   "sahenjp/RustXNG": {
@@ -8988,9 +9014,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "reported": {
-    "2026-12-14": 53321
+    "2026-12-14": 53321,
+    "2026-12-15": 54107
    }
   },
   "jingyaogong/minimind": {
@@ -9058,6 +9085,90 @@
     "Pulse"
    ],
    "last_seen": "2026-12-14"
+  },
+  "Alishahryar1/free-claude-code": {
+   "first_seen": "2026-12-15",
+   "kind": "Dev tool",
+   "description": "Runs Claude Code, Codex and other agent tools on free model tokens.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-15",
+   "reported": {
+    "2026-12-15": 80058
+   }
+  },
+  "soflomart/proof-of-humanity": {
+   "first_seen": "2026-12-15",
+   "kind": "Other",
+   "description": "Web layer that checks personhood and shields content from AI crawlers.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-15",
+   "reported": {
+    "2026-12-15": 234
+   }
+  },
+  "openai/skills": {
+   "first_seen": "2026-12-15",
+   "kind": "Skill",
+   "description": "Catalog of skills for Codex.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-15",
+   "reported": {
+    "2026-12-15": 29898
+   }
+  },
+  "A7s-AI/a7s-builder": {
+   "first_seen": "2026-12-15",
+   "kind": "Coding agent",
+   "description": "Agent-driven full-stack builder for Cloudflare Workers and D1.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-15",
+   "reported": {
+    "2026-12-15": 57
+   }
+  },
+  "distinctperspective/neos-home-assistant-dashboard-kit": {
+   "first_seen": "2026-12-15",
+   "kind": "Skill",
+   "description": "Skill kit builds native Home Assistant apps",
+   "seen_in": [
+    "Claude Ecosystem"
+   ],
+   "last_seen": "2026-12-15"
+  },
+  "mikaozhao-dot/hardfence": {
+   "first_seen": "2026-12-15",
+   "kind": "Hook",
+   "description": "hardfence adds guardrail hooks without token cost",
+   "seen_in": [
+    "Claude Ecosystem"
+   ],
+   "last_seen": "2026-12-15"
+  },
+  "warmsum/web2cli": {
+   "first_seen": "2026-12-15",
+   "kind": "MCP server",
+   "description": "web2cli turns recorded website actions into MCP tools",
+   "seen_in": [
+    "Claude Ecosystem"
+   ],
+   "last_seen": "2026-12-15"
+  },
+  "kamal20122012/paper-explainer": {
+   "first_seen": "2026-12-15",
+   "kind": "Plugin",
+   "description": "paper-explainer makes narrated videos from research papers",
+   "seen_in": [
+    "Claude Ecosystem"
+   ],
+   "last_seen": "2026-12-15"
   }
  }
 }

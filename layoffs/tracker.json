@@ -1,6 +1,34 @@
 {
  "entries": [
   {
+   "date": "2026-12-14",
+   "company": "XL Games",
+   "count": 175,
+   "count_text": "",
+   "pct": 83,
+   "location": "Seongnam",
+   "country": "South Korea",
+   "industry": "Gaming",
+   "kind": "layoff",
+   "confirmed": true,
+   "source": "US Layoff Radar (citing DealSite)",
+   "url": "https://uslayoffradar.com/news/2026-12-14-xl-games"
+  },
+  {
+   "date": "2026-12-14",
+   "company": "Nokia",
+   "count": 213,
+   "count_text": "",
+   "pct": null,
+   "location": "Espoo, Tampere, Oulu",
+   "country": "Finland",
+   "industry": "Hardware & networking",
+   "kind": "layoff",
+   "confirmed": true,
+   "source": "Tampere Today (citing YLE)",
+   "url": "https://tamperetoday.fi/news/nokia-to-cut-213-jobs-in-finland-with-tampere-taking-about-40-percent"
+  },
+  {
    "date": "2026-12-09",
    "company": "Spotify",
    "count": 400,
@@ -2423,5 +2451,5 @@
    "url": "https://golayoffs.com/tech-layoff-tracker/"
   }
  ],
- "updated": "2026-12-11T02:51:17Z"
+ "updated": "2026-12-15T02:51:39Z"
 }

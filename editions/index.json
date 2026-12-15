@@ -1,6 +1,11 @@
 {
  "editions": [
   {
+   "date": "2026-12-15",
+   "stories": 29,
+   "headline": "DeepSeek releases open-weight V4.1-Flash-1214"
+  },
+  {
    "date": "2026-12-14",
    "stories": 28,
    "headline": "Claude reversed a user's memory edit without telling the user"
