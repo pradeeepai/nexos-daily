@@ -1,0 +1,413 @@
+{
+ "date": "2026-12-16",
+ "generated": "2026-12-16T02:51:36Z",
+ "sections": {
+  "tech-news": {
+   "routine": "tech-news",
+   "status": "done",
+   "headline": "Claude-credited Lean proofs of 41 number theory statements pass independent checks, and Google ships Lyria 4.",
+   "filed": "2026-12-16T02:18:00Z",
+   "note": "Two Anthropic items and the OpenAI preprint have title-level detail only, because the full pages did not load.",
+   "items": [
+    {
+     "title": "Lean proofs credited to Claude pass independent checks for 41 statements",
+     "body": "An MIT mathematician checked 15 Lean projects against 41 statements published on 7 December. All 41 statements pass every finished check. The projects hold 100,327 modules and about 14.6 million lines of Lean on Mathlib. The page says the verifier used Claude Code. It does not describe how Claude wrote the proofs.",
+     "why": "Shows that Claude Code can drive large machine-checked verification jobs, a pattern that also fits build and compliance pipelines.",
+     "topics": [
+      "Claude",
+      "Claude Code",
+      "AI research"
+     ],
+     "source": "MIT Mathematics (Sutherland), verification report",
+     "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+     "date": "2026-12-14",
+     "also": [
+      {
+       "section": "Pulse",
+       "source": "Hacker News · 146 points · 135 comments",
+       "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html"
+      }
+     ]
+    },
+    {
+     "title": "Anthropic reports it disrupted a Claude-based recruitment operation for Russia's war",
+     "body": "Anthropic published a Security post on 15 December about disrupting the use of Claude in a deceptive recruitment operation for Russia's war in Ukraine. This run could not open the full post. Only the title and date come from the Anthropic news index.",
+     "why": "Misuse reports show which abuse patterns providers block, which helps teams that build on the Claude API.",
+     "topics": [
+      "Claude",
+      "Security",
+      "AI policy"
+     ],
+     "source": "Anthropic news index",
+     "url": "https://www.anthropic.com/news",
+     "date": "2026-12-15"
+    },
+    {
+     "title": "Anthropic publishes principles for independent evaluators inside frontier AI labs",
+     "body": "Anthropic posted a Policy item on 15 December titled \"Policy principles for embedding independent evaluators in frontier AI companies\". This run read only the title and date from the Anthropic news index.",
+     "why": "Evaluator rules can shape how future model access and safety reviews work for enterprise customers.",
+     "topics": [
+      "Claude",
+      "AI policy"
+     ],
+     "source": "Anthropic news index",
+     "url": "https://www.anthropic.com/news",
+     "date": "2026-12-15"
+    },
+    {
+     "title": "Google releases Lyria 4 music model in the Gemini API and AI Studio",
+     "body": "Lyria 4 is a music model from Google DeepMind. It generates and extends songs up to 5 minutes at 48 kHz. It restyles a track into a new genre and translates lyrics across languages while it keeps the melody. Google lists audio references of 5 to 20 seconds, section editing and stem editing. It is available in the Gemini API and AI Studio. The posts give no price or context size.",
+     "why": "A new audio model in the Gemini API adds a media-generation endpoint that engineers can call from AWS-hosted services.",
+     "topics": [
+      "Gemini",
+      "New models"
+     ],
+     "source": "X posts by Google AI Studio, Google DeepMind and Logan Kilpatrick",
+     "url": "https://x.com/GoogleAIStudio/status/2132899664890343450",
+     "date": "2026-12-15",
+     "also": [
+      {
+       "section": "Trending on X",
+       "source": "X · @GoogleAIStudio · 4802 likes · 366 reposts",
+       "url": "https://x.com/GoogleAIStudio/status/2132899664890343450"
+      },
+      {
+       "section": "Trending on X",
+       "source": "X · @OfficialLoganK · 3605 likes · 176 reposts",
+       "url": "https://x.com/OfficialLoganK/status/2132899753675628698"
+      }
+     ]
+    },
+    {
+     "title": "Nubank announces an MCP server for AI agents",
+     "body": "The server lets an AI assistant read balances, transactions and card data. It can start Pix payments to online stores. The user must approve each payment in the Nubank app and sets per-payment and daily limits. It is for customers in Brazil and is not yet available. Users join a waitlist.",
+     "why": "A bank publishes an MCP server with per-payment approval, which is a useful design example for agent access to sensitive APIs.",
+     "topics": [
+      "MCP",
+      "Agents",
+      "Security"
+     ],
+     "source": "Nubank",
+     "url": "https://nu-mcp.nubank.com.br/?lang=en",
+     "date": "2026-12-15",
+     "also": [
+      {
+       "section": "Pulse",
+       "source": "Hacker News · 120 points · 59 comments",
+       "url": "https://nu-mcp.nubank.com.br/?lang=en"
+      }
+     ]
+    },
+    {
+     "title": "OpenAI posts a preprint on Beal's conjecture",
+     "body": "The openai/math repository holds a preprint titled \"Beal's conjecture and primes of order three\", dated 14 December. This run could not read the PDF text. It does not know the authors, the method or the full claim. The post reached 150 points on Hacker News.",
+     "why": "A lab publishes a math preprint in a public repository, which shows how labs now release research results with code-style versioning.",
+     "topics": [
+      "OpenAI",
+      "AI research"
+     ],
+     "source": "GitHub openai/math",
+     "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+     "date": "2026-12-14"
+    }
+   ]
+  },
+  "chips": {
+   "routine": "chips",
+   "status": "done",
+   "headline": "360°-JEPA, a new latent-prediction vision model, drew attention on Hacker News.",
+   "filed": "2026-12-16T02:18:00Z",
+   "note": "No confirmed AI hardware announcement in the last 48 hours was found in the pages opened. A Qualcomm packaging report (12 December) was left out because it is a leak.",
+   "items": [
+    {
+     "title": "360°-JEPA: latent prediction for panoramic images across many tasks",
+     "body": "The paper \"360°-JEPA: Latent Prediction Is All You Need\" comes from authors at Wuhan University, Zhongguancun Academy and DeepCybo. The demo page shows panoramic segmentation, pose estimation, detection, deraining, dehazing, denoising, depth and surface normal estimation. It compares against DINOv3 and other baselines. The paper is arXiv 2612.22573. This run did not read the paper, so it has no benchmark numbers.",
+     "why": "A single latent-prediction model for many vision tasks can cut the number of models that teams train, host and serve.",
+     "topics": [
+      "AI research",
+      "Architecture"
+     ],
+     "source": "360-JEPA project page, Hacker News (75 points)",
+     "url": "https://deepcybo-physai.github.io/360-JEPA/",
+     "date": "2026-12-15"
+    }
+   ]
+  },
+  "ecosystem": {
+   "routine": "ecosystem",
+   "status": "done",
+   "headline": "agent-offload, a zero-dependency MCP server, sends tasks to cheaper local agent CLIs.",
+   "filed": "2026-12-16T02:18:00Z",
+   "note": "Reddit returned HTTP 429 twice, so r/ClaudeAI is not covered. Star counts come from GitHub search results at fetch time.",
+   "items": [
+    {
+     "title": "agent-offload sends tasks to cheaper local agent CLIs through MCP",
+     "body": "agent-offload by JazzuLu is a zero-dependency MCP server and CLI. It offloads tasks to cheaper local agent CLIs. It was created on 10 December and had 87 stars at fetch time.",
+     "why": "Routing simple tasks to cheaper agents can lower token cost in agent workflows.",
+     "topics": [
+      "MCP",
+      "Subagents"
+     ],
+     "source": "GitHub · JazzuLu/agent-offload · 87 stars",
+     "url": "https://github.com/JazzuLu/agent-offload",
+     "date": "2026-12-10"
+    },
+    {
+     "title": "bimproxy-mcp connects AI assistants to Revit BIM models",
+     "body": "bimproxy-mcp by bimproxy is an open-source MCP server for Revit. It lets AI assistants work with BIM models. It was created on 10 December and had 95 stars at fetch time.",
+     "why": "It shows how teams wrap a desktop engineering tool as an MCP server.",
+     "topics": [
+      "MCP"
+     ],
+     "source": "GitHub · bimproxy/bimproxy-mcp · 95 stars",
+     "url": "https://github.com/bimproxy/bimproxy-mcp",
+     "date": "2026-12-10"
+    }
+   ]
+  },
+  "x-desk": {
+   "routine": "x-desk",
+   "status": "done",
+   "headline": "Google AI Studio's Lyria 4 launch post led X with 4,802 likes.",
+   "filed": "2026-12-16T02:18:00Z",
+   "note": "Read 40 posts. Part of the search output was cut off, so 6 posts passed the filter from the visible part.",
+   "items": [
+    {
+     "title": "OpenAI report: frontier firms use computer-use agents 7 times more",
+     "body": "OpenAI's Enterprise Signals report says teams at frontier firms are 7 times as likely as teams at typical firms to use AI agents for browser or computer use regularly. The report also covers how companies can prepare for 2027.",
+     "why": "The report gives a measured adoption signal for browser and computer-use agents in enterprises.",
+     "topics": [
+      "OpenAI",
+      "Agents"
+     ],
+     "source": "X · @OpenAI · 2851 likes · 161 reposts",
+     "url": "https://x.com/OpenAI/status/2132901997800239446",
+     "date": "2026-12-15"
+    },
+    {
+     "title": "NVIDIA explains how teams adapt open models to company tasks",
+     "body": "NVIDIA says teams adapt open models for searching company documents, reviewing code and researching legal cases. It reports gains in accuracy, response time and cost. The post links to a guide.",
+     "why": "The post covers tuning open models for document search, code review and legal research, with accuracy, speed and cost gains.",
+     "topics": [
+      "Open models",
+      "AI tools"
+     ],
+     "source": "X · @nvidia · 335 likes · 40 reposts",
+     "url": "https://x.com/nvidia/status/2132871032969023535",
+     "date": "2026-12-15"
+    },
+    {
+     "title": "Datasette adds an extract-columns tool for denormalized tables",
+     "body": "Simon Willison announced an \"extract columns\" tool in Datasette. It moves one or more columns out of a denormalized table into a new foreign key table. He posted a demo video.",
+     "why": "The tool moves repeated columns into a separate table, which helps with data cleanup before loading.",
+     "topics": [
+      "AI tools"
+     ],
+     "source": "X · @simonw · 85 likes · 5 reposts",
+     "url": "https://x.com/simonw/status/2132631889890713613",
+     "date": "2026-12-15"
+    }
+   ]
+  },
+  "gadgets": {
+   "routine": "gadgets",
+   "status": "done",
+   "headline": "Apple starts selling its Home Collection of LG and Schneider Electric smart home devices.",
+   "filed": "2026-12-16T02:20:00Z",
+   "note": "The Verge, GSMArena and Gadgets 360 did not load, so this list has one item. India prices are not known.",
+   "items": [
+    {
+     "title": "Apple Home Collection brings LG and Schneider devices to Apple stores",
+     "body": "Apple sells LG video doorbells from $250, LG outdoor cameras from $300, LG smart deadbolts from $350 and LG smart thermostats from $200. Schneider Electric thermostats cost about the same as the LG ones, and the collection also has indoor cameras and temperature sensors. Most devices ship in three to five days. The LG deadbolt and the Schneider thermostat will probably arrive in early 2027. The devices work with the Apple Home app, HomeView and Siri-powered home hub.",
+     "why": "Buyers can set up third-party cameras, locks and thermostats in the Apple Home app with one tap.",
+     "topics": [
+      "Smart home",
+      "Apple"
+     ],
+     "source": "Engadget",
+     "url": "https://www.engadget.com/2346239/apple-home-collection-available/",
+     "date": "2026-12-16"
+    }
+   ]
+  },
+  "tech-pulse": {
+   "routine": "tech-pulse",
+   "status": "done",
+   "headline": "GPT-6.3 Astra led developer talk after Simon Willison reported strong video and 3D modeling results.",
+   "filed": "2026-12-16T02:20:00Z",
+   "note": "Reddit was skipped: all five Reddit requests through Composio returned HTTP 429. Hacker News pages came from stored copies.",
+   "items": [
+    {
+     "title": "GPT-6.3 Astra shows strong video and 3D modeling results",
+     "body": "Simon Willison tested GPT-6.3 Astra on 2D animation and 3D modeling. It made a video from six image-model triptychs, animated by custom C++ code. It built a Blender kakapo model, but the facial movement did not match the body. He also lists community 3D projects, such as a Three.js garden and a Blender copy of the Sutro Baths.",
+     "why": "Engineers can see where a new OpenAI model works well and where it fails in animation and Blender work.",
+     "topics": [
+      "OpenAI",
+      "AI tools"
+     ],
+     "source": "Hacker News · 892 points · 417 comments",
+     "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+     "date": "2026-12-15"
+    },
+    {
+     "title": "Principles of Loop Engineering draws 319 comments",
+     "body": "A post on jonathannen.com sets out principles of loop engineering. It gained 479 points and 319 comments on Hacker News. This entry uses the front-page listing. The post itself was not opened.",
+     "why": "Agent builders can compare their own agent loop designs with the principles that developers discussed.",
+     "topics": [
+      "Agents"
+     ],
+     "source": "Hacker News · 479 points · 319 comments",
+     "url": "https://jonathannen.com/principles-of-loop-engineering/",
+     "date": "2026-12-15"
+    },
+    {
+     "title": "Researcher publishes iOS zero-day after Apple does not respond",
+     "body": "A researcher published an iOS zero-day repository on GitHub. The researcher says Apple did not respond. The post gained 1,432 points and 688 comments on Hacker News. This entry uses the front-page listing. The repository was not opened.",
+     "why": "iPhone owners and security teams must watch for an Apple patch and for use of the published code.",
+     "topics": [
+      "Security"
+     ],
+     "source": "Hacker News · 1,432 points · 688 comments",
+     "url": "https://github.com/lostfnm/hotd0g",
+     "date": "2026-12-15"
+    }
+   ]
+  },
+  "aws-news": {
+   "routine": "aws-news",
+   "status": "done",
+   "headline": "awslabs/ai-eval-studio, an open-source LLM evaluation platform on Bedrock, shows 548 stars on GitHub.",
+   "filed": "2026-12-16T02:20:00Z",
+   "note": "The What's New feed was a stored copy that ended on 2026-12-14, so items from 2026-12-15 may be missing. Star counts come from GitHub search. The README pages were stored copies and showed lower counts.",
+   "items": [
+    {
+     "title": "AWS Labs releases AI Eval Studio, an LLM evaluation platform on Bedrock",
+     "body": "You upload a dataset and describe your goal in chat. The tool runs evaluations across models, improves the prompt against failures and writes a standalone Python eval harness. All model calls use Amazon Bedrock. To run it, install Python 3.11+, uv, Node.js 22+ and git, run uv sync in backend and npm install in frontend, then run ./scripts/start.sh and open localhost:3100. The README calls it a prototype, and its local agent runs shell commands without confirmation. License: Apache-2.0.",
+     "why": "Teams can test models and prompts on their own data and get an eval harness for CI.",
+     "topics": [
+      "Bedrock",
+      "Agents",
+      "DevOps"
+     ],
+     "source": "GitHub · awslabs/ai-eval-studio · 548 stars",
+     "url": "https://github.com/awslabs/ai-eval-studio",
+     "date": "2026-10-27"
+    },
+    {
+     "title": "AWS Labs publishes CodeKB for code understanding across repositories",
+     "body": "CodeKB indexes codebases from a Git URL or zip file. It makes overviews, semantic search, a chat agent with an impact analysis mode, and MCP tools for IDEs such as Kiro and Claude Code. You can deploy it with CDK (ECS Fargate, CloudFront, WAF, Cognito) or run it locally. It needs Bedrock access to a supported Claude model and Titan Text Embeddings V2. License: Apache-2.0.",
+     "why": "Developers and coding agents can search many repos by intent and check the impact of a change.",
+     "topics": [
+      "Bedrock",
+      "Agents",
+      "Claude"
+     ],
+     "source": "GitHub · awslabs/codekb · 378 stars",
+     "url": "https://github.com/awslabs/codekb",
+     "date": "2026-11-12"
+    },
+    {
+     "title": "Amazon S3 Express One Zone is now in 6 more Regions, including Hyderabad",
+     "body": "AWS added Osaka, Milan, Tel Aviv, Hyderabad, Melbourne and Thailand. The storage class is now in 25 Regions. It keeps data in one Availability Zone and gives single-digit millisecond access. AWS claims up to 10 times faster access and request costs up to 80% lower than S3 Standard.",
+     "why": "Indian teams can use low-latency storage for ML training and analytics in the Hyderabad Region.",
+     "topics": [
+      "Cost",
+      "Serverless"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/s3-express-one-zone-6-additional-regions/",
+     "date": "2026-12-14"
+    },
+    {
+     "title": "AWS Transit Gateway adds policy-based routing in GovCloud",
+     "body": "Transit Gateway can now choose a route by source IP, destination IP, port and protocol, not only by destination IP. The feature is available in AWS GovCloud (US-East) and AWS GovCloud (US-West). It has no charge beyond standard Transit Gateway fees.",
+     "why": "Network teams can route by source, port and protocol, for example to send traffic through inspection.",
+     "topics": [
+      "Security",
+      "DevOps"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-transit-gateway-policy-based-routing/",
+     "date": "2026-12-14"
+    },
+    {
+     "title": "Managed Service for Apache Flink cuts update downtime by 70%",
+     "body": "Apps on Apache Flink 2.2 or later now use blue/green deployments for updates, maintenance and scaling. AWS starts a new job on new infrastructure while the current job runs. The current job then hands its state to the new job, with exactly-once semantics. AWS says downtime is at least 70% lower than open-source Flink. The change applies in all Regions that offer the service.",
+     "why": "Streaming teams get less lag during updates and scaling with no code change.",
+     "topics": [
+      "Serverless",
+      "DevOps"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/managed-flink-reduces-downtime/",
+     "date": "2026-12-14"
+    }
+   ]
+  },
+  "layoffs": {
+   "routine": "layoffs",
+   "status": "done",
+   "headline": "GoPro will lay off 75 employees in the second phase of its restructuring.",
+   "filed": "2026-12-16T02:20:00Z",
+   "note": "The MarketWatch page was blocked. Vanta and Trellix are employee reports on TrueUp, not company statements.",
+   "items": [
+    {
+     "title": "GoPro lays off 75 employees in second restructuring phase",
+     "body": "MarketWatch reports that GoPro will lay off 75 employees in the second phase of its restructuring. TrueUp lists the cut with a date of 2026-12-14. The sources give no percentage and no location. The MarketWatch page could not be opened.",
+     "why": "It shows more cuts at a hardware maker that already announced a 23% workforce cut in April 2026.",
+     "topics": [
+      "Layoffs"
+     ],
+     "source": "MarketWatch via TrueUp",
+     "url": "https://www.marketwatch.com/story/gopro-to-lay-off-75-employees-in-second-phase-of-restructuring-d81d6f9d",
+     "date": "2026-12-14",
+     "company": "GoPro",
+     "count": 75,
+     "pct": null,
+     "country": "United States",
+     "location": "",
+     "industry": "Hardware & networking",
+     "kind": "layoff"
+    },
+    {
+     "title": "Vanta reportedly cuts 16% of staff",
+     "body": "TrueUp lists a Vanta layoff of 16% of staff on 2026-12-15. The source is an employee report. No headcount or location is given. Vanta has not confirmed the cut in the sources that were read.",
+     "why": "A large compliance-software vendor is cutting staff, which matters to teams that use it for audits.",
+     "topics": [
+      "Layoffs",
+      "Startups"
+     ],
+     "source": "TrueUp · employee report",
+     "url": "https://www.trueup.io/co/vanta",
+     "date": "2026-12-15",
+     "company": "Vanta",
+     "count": null,
+     "pct": 16,
+     "country": "United States",
+     "location": "",
+     "industry": "Enterprise software",
+     "kind": "layoff"
+    },
+    {
+     "title": "Trellix layoffs reportedly hit longtime staff",
+     "body": "TrueUp lists a Trellix layoff dated 2026-12-15 from employee reports. A Channel Futures article says the cuts hit longtime employees and that top executives left. No headcount or percentage is given. The article was not opened.",
+     "why": "A security vendor is cutting staff, and customers may see support changes.",
+     "topics": [
+      "Layoffs"
+     ],
+     "source": "Channel Futures via TrueUp",
+     "url": "https://www.channelfutures.com/business-models/trellix-layoffs-hit-longtime-vets-top-execs-depart-as-companys-in-trouble",
+     "date": "2026-12-15",
+     "company": "Trellix",
+     "count": null,
+     "pct": null,
+     "country": "United States",
+     "location": "",
+     "industry": "Cybersecurity & cloud",
+     "kind": "layoff"
+    }
+   ]
+  }
+ },
+ "briefing": "Good morning. This is The Nexos Daily for Wednesday, 16 December 2026.\n\nAn MIT mathematician checked 15 Lean projects that prove 41 number theory statements credited to a mathematician, an anonymous author and Claude. All 41 statements pass every finished check. The projects hold about 14.6 million lines of Lean on Mathlib. Lean is a proof language that a computer can check line by line. OpenAI also posted a preprint on Beal's conjecture, but its claim is not reviewed yet.\n\nIn security, a researcher published an iOS zero-day exploit after Apple did not respond, and the post drew more than 1,400 points on Hacker News. Anthropic reported that it disrupted the use of Claude in a deceptive recruitment operation for Russia's war in Ukraine. Anthropic also published policy principles for independent evaluators inside frontier AI labs.\n\nIn the Claude ecosystem, agent offload is a zero-dependency MCP server that sends tasks to cheaper local agent command-line tools. bimproxy MCP connects AI assistants to Revit building models. Nubank announced an MCP server that lets agents read balances and start Pix payments in Brazil. The user must approve each payment in the Nubank app.\n\nIn models, Google released Lyria 4 in the Gemini API and AI Studio. It generates and extends songs up to 5 minutes, edits stems and translates lyrics while it keeps the melody. Simon Willison tested GPT 6.3 Astra on animation and 3D modeling, with strong but uneven results. OpenAI reports that teams at frontier firms use computer use agents 7 times more than teams at typical firms.\n\nIn research, 360 JEPA predicts in latent space for panoramic images and handles many vision tasks with one model.\n\nOn AWS, AWS Labs released AI Eval Studio, an open-source platform that evaluates prompts and models on Bedrock and writes a Python eval harness. CodeKB indexes code across repositories and gives MCP tools to IDEs such as Claude Code. S3 Express One Zone is now in 6 more Regions, including Hyderabad. Managed Service for Apache Flink cuts update downtime by 70 percent with blue green deployments.\n\nIn layoffs, GoPro will cut 75 jobs in the second phase of its restructuring. Vanta reportedly cut 16 percent of its staff, and Trellix cuts reportedly hit longtime staff.\n\nIn gadgets, Apple started to sell a Home Collection of LG and Schneider Electric smart home devices.\n\nOn GitHub, freefall, an open-source voice and screen agent for macOS, reached more than 7,500 stars on its first day.\n\nThat is the news for today."
+}

@@ -4555,7 +4555,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-12-16",
    "reported": {
     "2026-11-17": 161,
     "2026-11-18": 540,
@@ -4563,7 +4563,8 @@
     "2026-11-20": 719,
     "2026-11-21": 745,
     "2026-11-22": 777,
-    "2026-11-23": 796
+    "2026-11-23": 796,
+    "2026-12-16": 796
    }
   },
   "sybil-solutions/inference-optimisation-skill": {
@@ -4573,7 +4574,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-16",
    "reported": {
     "2026-11-17": 146,
     "2026-11-18": 934,
@@ -4585,7 +4586,8 @@
     "2026-12-04": 3201,
     "2026-12-05": 3228,
     "2026-12-06": 3250,
-    "2026-12-10": 3332
+    "2026-12-10": 3332,
+    "2026-12-16": 1966
    }
   },
   "simplexai-labs/linger": {
@@ -4619,7 +4621,7 @@
     "Trending",
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "reported": {
     "2026-11-18": 1447,
     "2026-11-19": 3449,
@@ -4646,7 +4648,8 @@
     "2026-12-12": 16185,
     "2026-12-13": 16357,
     "2026-12-14": 16561,
-    "2026-12-15": 16773
+    "2026-12-15": 16773,
+    "2026-12-16": 8039
    }
   },
   "staryone/motlab": {
@@ -4995,7 +4998,7 @@
    "seen_in": [
     "Cloud"
    ],
-   "last_seen": "2026-11-19"
+   "last_seen": "2026-12-16"
   },
   "setyamickala/airdrop-agent": {
    "first_seen": "2026-11-20",
@@ -5292,10 +5295,11 @@
     "Trending",
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-12-16",
    "reported": {
     "2026-11-21": 1796,
-    "2026-11-23": 2749
+    "2026-11-23": 2749,
+    "2026-12-16": 2749
    }
   },
   "oriliz/agent-crop": {
@@ -5371,7 +5375,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-16",
    "reported": {
     "2026-11-22": 127,
     "2026-11-23": 1987,
@@ -5391,7 +5395,8 @@
     "2026-12-09": 7063,
     "2026-12-10": 7160,
     "2026-12-11": 7224,
-    "2026-12-12": 7284
+    "2026-12-12": 7284,
+    "2026-12-16": 1987
    }
   },
   "xikhar/papercraft": {
@@ -6053,9 +6058,10 @@
    "kind": "Other",
    "description": "OpenAI preprint claims matrix multiplication exponent is nine fourths",
    "seen_in": [
-    "Chips & Research"
+    "Chips & Research",
+    "AI"
    ],
-   "last_seen": "2026-11-26"
+   "last_seen": "2026-12-16"
   },
   "google-research/google-research": {
    "first_seen": "2026-11-26",
@@ -8531,9 +8537,10 @@
     "Claude Ecosystem",
     "Trending"
    ],
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-16",
    "reported": {
-    "2026-12-12": 433
+    "2026-12-12": 433,
+    "2026-12-16": 878
    }
   },
   "papapitufo/atlas": {
@@ -8592,9 +8599,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-16",
    "reported": {
-    "2026-12-12": 26
+    "2026-12-12": 26,
+    "2026-12-16": 550
    }
   },
   "fournarin/claymation": {
@@ -8802,9 +8810,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-16",
    "reported": {
-    "2026-12-13": 474
+    "2026-12-13": 474,
+    "2026-12-16": 806
    }
   },
   "NousResearch/hermes-agent": {
@@ -8977,9 +8986,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "reported": {
-    "2026-12-14": 241
+    "2026-12-14": 241,
+    "2026-12-16": 839
    }
   },
   "AlexsJones/llmfit": {
@@ -9037,18 +9047,26 @@
    "kind": "MCP server",
    "description": "DroidPod turns a spare Android phone into an MCP server",
    "seen_in": [
-    "Claude Ecosystem"
+    "Claude Ecosystem",
+    "Trending"
    ],
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-16",
+   "reported": {
+    "2026-12-16": 385
+   }
   },
   "zhenbai123/GPT-code-video-skills": {
    "first_seen": "2026-12-14",
    "kind": "Skill",
    "description": "GPT-code-video-skills gets 465 stars in about two days",
    "seen_in": [
-    "Claude Ecosystem"
+    "Claude Ecosystem",
+    "Trending"
    ],
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-16",
+   "reported": {
+    "2026-12-16": 943
+   }
   },
   "adam0307a/freemux": {
    "first_seen": "2026-12-14",
@@ -9169,6 +9187,198 @@
     "Claude Ecosystem"
    ],
    "last_seen": "2026-12-15"
+  },
+  "walidboulanouar/freefall": {
+   "first_seen": "2026-12-16",
+   "kind": "Other",
+   "description": "Open-source voice and screen agent for macOS that works with any model.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-16",
+   "reported": {
+    "2026-12-16": 7532
+   }
+  },
+  "current/matter": {
+   "first_seen": "2026-12-16",
+   "kind": "Dev tool",
+   "description": "Lets you control Claude Code, Codex and similar tools from any device.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-16",
+   "reported": {
+    "2026-12-16": 215
+   }
+  },
+  "EschatiaLabs/localdive": {
+   "first_seen": "2026-12-16",
+   "kind": "Other",
+   "description": "Local, open-source voice-driven computer use for Mac, Windows and Linux.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-16",
+   "reported": {
+    "2026-12-16": 188
+   }
+  },
+  "RitOnchain/awesome-claude-certifications": {
+   "first_seen": "2026-12-16",
+   "kind": "Other",
+   "description": "Guide to Claude certifications and badges.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-16",
+   "reported": {
+    "2026-12-16": 107
+   }
+  },
+  "lymvista/DeskDive": {
+   "first_seen": "2026-12-16",
+   "kind": "Coding agent",
+   "description": "Lightweight computer-use agent written in Rust for Linux, Windows and macOS.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-16",
+   "reported": {
+    "2026-12-16": 89
+   }
+  },
+  "kendrekaran/freefall": {
+   "first_seen": "2026-12-16",
+   "kind": "Other",
+   "description": "Open-source voice or text control of a Mac that supports many models.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-16",
+   "reported": {
+    "2026-12-16": 41
+   }
+  },
+  "VII-Cae/souffleur--sp-replace": {
+   "first_seen": "2026-12-16",
+   "kind": "Plugin",
+   "description": "Replaces the main body of the Claude Code system prompt.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-16",
+   "reported": {
+    "2026-12-16": 33
+   }
+  },
+  "n4wmachine/creator-distill": {
+   "first_seen": "2026-12-16",
+   "kind": "Other",
+   "description": "Turns a YouTube channel into a reusable 'Creator Brain'.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-16",
+   "reported": {
+    "2026-12-16": 24
+   }
+  },
+  "Envious-Labs-LLC/skydive-skill": {
+   "first_seen": "2026-12-16",
+   "kind": "Skill",
+   "description": "Claude Code skill that hands tasks to OpenAI Skydive.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-16",
+   "reported": {
+    "2026-12-16": 21
+   }
+  },
+  "67lisalinale-netizen/Video-Skills": {
+   "first_seen": "2026-12-16",
+   "kind": "Skill",
+   "description": "Video production skills for Claude Code and Codex.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-16",
+   "reported": {
+    "2026-12-16": 20
+   }
+  },
+  "future-agi/omega": {
+   "first_seen": "2026-12-16",
+   "kind": "Agent framework",
+   "description": "Framework for long-running, self-improving teams of autonomous agents.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-16",
+   "reported": {
+    "2026-12-16": 892
+   }
+  },
+  "O2eg/prompt-and-agent-engineering": {
+   "first_seen": "2026-12-16",
+   "kind": "Other",
+   "description": "Guide to prompt engineering and agentic software development.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-16",
+   "reported": {
+    "2026-12-16": 774
+   }
+  },
+  "xsser/agx": {
+   "first_seen": "2026-12-16",
+   "kind": "MCP server",
+   "description": "Bridges a Gemini web agent into Antigravity subagents, with MCP and a terminal UI.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-16",
+   "reported": {
+    "2026-12-16": 661
+   }
+  },
+  "JazzuLu/agent-offload": {
+   "first_seen": "2026-12-16",
+   "kind": "MCP server",
+   "description": "agent-offload sends tasks to cheaper local agent CLIs through MCP",
+   "seen_in": [
+    "Claude Ecosystem"
+   ],
+   "last_seen": "2026-12-16"
+  },
+  "bimproxy/bimproxy-mcp": {
+   "first_seen": "2026-12-16",
+   "kind": "MCP server",
+   "description": "bimproxy-mcp connects AI assistants to Revit BIM models",
+   "seen_in": [
+    "Claude Ecosystem"
+   ],
+   "last_seen": "2026-12-16"
+  },
+  "lostfnm/hotd0g": {
+   "first_seen": "2026-12-16",
+   "kind": "Other",
+   "description": "Researcher publishes iOS zero-day after Apple does not respond",
+   "seen_in": [
+    "Pulse"
+   ],
+   "last_seen": "2026-12-16"
+  },
+  "awslabs/codekb": {
+   "first_seen": "2026-12-16",
+   "kind": "Other",
+   "description": "AWS Labs publishes CodeKB for code understanding across repositories",
+   "seen_in": [
+    "Cloud"
+   ],
+   "last_seen": "2026-12-16"
   }
  }
 }

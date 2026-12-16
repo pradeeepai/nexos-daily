@@ -1,0 +1,339 @@
+{
+ "date": "2026-12-16",
+ "generated": "2026-12-16T02:51:36Z",
+ "headline": "walidboulanouar/freefall, a macOS voice and screen agent, reached 7,532 stars in its first day.",
+ "periods": {
+  "daily": {
+   "topics": [
+    "Voice and screen agents",
+    "Claude Code remote control",
+    "Claude Code skills",
+    "Claude learning guides"
+   ],
+   "repos": [
+    {
+     "repo": "walidboulanouar/freefall",
+     "url": "https://github.com/walidboulanouar/freefall",
+     "description": "Open-source voice and screen agent for macOS that works with any model.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 7532,
+     "gained": 7532,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "current/matter",
+     "url": "https://github.com/current/matter",
+     "description": "Lets you control Claude Code, Codex and similar tools from any device.",
+     "kind": "Dev tool",
+     "language": "TypeScript",
+     "stars": 215,
+     "gained": 215,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "EschatiaLabs/localdive",
+     "url": "https://github.com/EschatiaLabs/localdive",
+     "description": "Local, open-source voice-driven computer use for Mac, Windows and Linux.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 188,
+     "gained": 188,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "RitOnchain/awesome-claude-certifications",
+     "url": "https://github.com/RitOnchain/awesome-claude-certifications",
+     "description": "Guide to Claude certifications and badges.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 107,
+     "gained": 107,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "lymvista/DeskDive",
+     "url": "https://github.com/lymvista/DeskDive",
+     "description": "Lightweight computer-use agent written in Rust for Linux, Windows and macOS.",
+     "kind": "Coding agent",
+     "language": "Rust",
+     "stars": 89,
+     "gained": 89,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "kendrekaran/freefall",
+     "url": "https://github.com/kendrekaran/freefall",
+     "description": "Open-source voice or text control of a Mac that supports many models.",
+     "kind": "Other",
+     "language": "Swift",
+     "stars": 41,
+     "gained": 41,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "VII-Cae/souffleur--sp-replace",
+     "url": "https://github.com/VII-Cae/souffleur--sp-replace",
+     "description": "Replaces the main body of the Claude Code system prompt.",
+     "kind": "Plugin",
+     "language": "Go",
+     "stars": 33,
+     "gained": 33,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "n4wmachine/creator-distill",
+     "url": "https://github.com/n4wmachine/creator-distill",
+     "description": "Turns a YouTube channel into a reusable 'Creator Brain'.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 24,
+     "gained": 24,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "Envious-Labs-LLC/skydive-skill",
+     "url": "https://github.com/Envious-Labs-LLC/skydive-skill",
+     "description": "Claude Code skill that hands tasks to OpenAI Skydive.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 21,
+     "gained": 21,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "67lisalinale-netizen/Video-Skills",
+     "url": "https://github.com/67lisalinale-netizen/Video-Skills",
+     "description": "Video production skills for Claude Code and Codex.",
+     "kind": "Skill",
+     "language": "Not listed",
+     "stars": 20,
+     "gained": 20,
+     "source": "GitHub search"
+    }
+   ]
+  },
+  "weekly": {
+   "topics": [
+    "Agent skills",
+    "Voice and screen agents",
+    "Gemini subagent bridges",
+    "Autonomous agent teams",
+    "Prompt and agent guides"
+   ],
+   "repos": [
+    {
+     "repo": "walidboulanouar/freefall",
+     "url": "https://github.com/walidboulanouar/freefall",
+     "description": "Open-source voice and screen agent for macOS that works with any model.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 7532,
+     "gained": 7532,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "zhenbai123/GPT-code-video-skills",
+     "url": "https://github.com/zhenbai123/GPT-code-video-skills",
+     "description": "Skill pack that makes code-based videos with several AI models.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 943,
+     "gained": 943,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "future-agi/omega",
+     "url": "https://github.com/future-agi/omega",
+     "description": "Framework for long-running, self-improving teams of autonomous agents.",
+     "kind": "Agent framework",
+     "language": "TypeScript",
+     "stars": 892,
+     "gained": 892,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "Jaksenc/icon-design",
+     "url": "https://github.com/Jaksenc/icon-design",
+     "description": "Icon design skill for Claude Code, Codex and Cursor.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 878,
+     "gained": 878,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "cayden970207/nb3-pixel-character-craft",
+     "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
+     "description": "Agent skill that makes pixel-art sprites for 2D game characters.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 839,
+     "gained": 839,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "hejingzhouai/geminidock",
+     "url": "https://github.com/hejingzhouai/geminidock",
+     "description": "Runs the macOS Gemini app as a background subagent through a CLI and MCP.",
+     "kind": "MCP server",
+     "language": "Python",
+     "stars": 806,
+     "gained": 806,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "O2eg/prompt-and-agent-engineering",
+     "url": "https://github.com/O2eg/prompt-and-agent-engineering",
+     "description": "Guide to prompt engineering and agentic software development.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 774,
+     "gained": 774,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "xsser/agx",
+     "url": "https://github.com/xsser/agx",
+     "description": "Bridges a Gemini web agent into Antigravity subagents, with MCP and a terminal UI.",
+     "kind": "MCP server",
+     "language": "Python",
+     "stars": 661,
+     "gained": 661,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "Intelfy-Co/virality-skills",
+     "url": "https://github.com/Intelfy-Co/virality-skills",
+     "description": "Agent skills that make game thumbnails, starting with Roblox.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 550,
+     "gained": 550,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "HyunSeob/droidpod",
+     "url": "https://github.com/HyunSeob/droidpod",
+     "description": "Turns a spare Android phone into a remote MCP server.",
+     "kind": "MCP server",
+     "language": "Java",
+     "stars": 385,
+     "gained": 385,
+     "source": "GitHub search"
+    }
+   ]
+  },
+  "monthly": {
+   "topics": [
+    "Agent skills",
+    "MCP servers",
+    "Rust rewrite tools",
+    "Voice and screen agents",
+    "Agent frameworks"
+   ],
+   "repos": [
+    {
+     "repo": "erkamyaman/rust-anything",
+     "url": "https://github.com/erkamyaman/rust-anything",
+     "description": "Rewrites apps in Rust step by step and checks each step against recorded behavior.",
+     "kind": "Dev tool",
+     "language": "Rust",
+     "stars": 8039,
+     "gained": 8039,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "walidboulanouar/freefall",
+     "url": "https://github.com/walidboulanouar/freefall",
+     "description": "Open-source voice and screen agent for macOS that works with any model.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 7532,
+     "gained": 7532,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "bookwjitchieni1986/blender-ai-mcp-addon",
+     "url": "https://github.com/bookwjitchieni1986/blender-ai-mcp-addon",
+     "description": "AI assistant and MCP server for Blender.",
+     "kind": "MCP server",
+     "language": "Not listed",
+     "stars": 2749,
+     "gained": 2749,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "EL4CTEO/fast-anything",
+     "url": "https://github.com/EL4CTEO/fast-anything",
+     "description": "Ports the slow hot functions of Python, Node or Ruby apps to Rust.",
+     "kind": "Dev tool",
+     "language": "Rust",
+     "stars": 1987,
+     "gained": 1987,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "sybil-solutions/inference-optimisation-skill",
+     "url": "https://github.com/sybil-solutions/inference-optimisation-skill",
+     "description": "Agent skill that tunes the serving speed of local LLMs.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 1966,
+     "gained": 1966,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "zhenbai123/GPT-code-video-skills",
+     "url": "https://github.com/zhenbai123/GPT-code-video-skills",
+     "description": "Skill pack that makes code-based videos with several AI models.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 943,
+     "gained": 943,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "future-agi/omega",
+     "url": "https://github.com/future-agi/omega",
+     "description": "Framework for long-running, self-improving teams of autonomous agents.",
+     "kind": "Agent framework",
+     "language": "TypeScript",
+     "stars": 892,
+     "gained": 892,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "Jaksenc/icon-design",
+     "url": "https://github.com/Jaksenc/icon-design",
+     "description": "Icon design skill for Claude Code, Codex and Cursor.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 878,
+     "gained": 878,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "hejingzhouai/geminidock",
+     "url": "https://github.com/hejingzhouai/geminidock",
+     "description": "Runs the macOS Gemini app as a background subagent through a CLI and MCP.",
+     "kind": "MCP server",
+     "language": "Python",
+     "stars": 806,
+     "gained": 806,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "boringmarketer/boring-marketing-skills",
+     "url": "https://github.com/boringmarketer/boring-marketing-skills",
+     "description": "Set of 32 marketing skills for AI agents.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 796,
+     "gained": 796,
+     "source": "GitHub search"
+    }
+   ]
+  }
+ }
+}
