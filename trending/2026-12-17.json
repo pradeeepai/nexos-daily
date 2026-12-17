@@ -1,0 +1,340 @@
+{
+ "date": "2026-12-17",
+ "generated": "2026-12-17T02:51:23Z",
+ "headline": "walidboulanouar/freefall, a voice and screen agent, gained about 11,500 stars since yesterday's edition.",
+ "periods": {
+  "daily": {
+   "topics": [
+    "Voice and screen agents",
+    "Local voice models",
+    "Blender agent skills",
+    "Agent identity and access",
+    "Claude Code skills"
+   ],
+   "repos": [
+    {
+     "repo": "walidboulanouar/freefall",
+     "url": "https://github.com/walidboulanouar/freefall",
+     "description": "Voice and screen agent for macOS that works with any model.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 19043,
+     "gained": 11511,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "lymvista/DeskDive",
+     "url": "https://github.com/lymvista/DeskDive",
+     "description": "Small Rust computer-use agent for Linux, Windows and macOS with MCP support.",
+     "kind": "Other",
+     "language": "Rust",
+     "stars": 1237,
+     "gained": 1148,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "naklecha/caramel-2",
+     "url": "https://github.com/naklecha/caramel-2",
+     "description": "Voice model that runs on a MacBook.",
+     "kind": "Model",
+     "language": "Python",
+     "stars": 464,
+     "gained": 464,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "SirilLM/siri-llm",
+     "url": "https://github.com/SirilLM/siri-llm",
+     "description": "Connects Siri answers and image requests to your own model.",
+     "kind": "Other",
+     "language": "JavaScript",
+     "stars": 318,
+     "gained": 318,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "TiElixir/blender-anything",
+     "url": "https://github.com/TiElixir/blender-anything",
+     "description": "Agent skill that turns a phone video of a place into a Blender scene at real size.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 273,
+     "gained": 273,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "huizhi-ai/AI-IAM",
+     "url": "https://github.com/huizhi-ai/AI-IAM",
+     "description": "Identity, role-based access and gateway control for people and AI agents.",
+     "kind": "AI infra",
+     "language": "Java",
+     "stars": 231,
+     "gained": 231,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "RitOnchain/awesome-claude-certifications",
+     "url": "https://github.com/RitOnchain/awesome-claude-certifications",
+     "description": "Free guide to Claude certifications, badges and courses.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 305,
+     "gained": 198,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "EschatiaLabs/localdive",
+     "url": "https://github.com/EschatiaLabs/localdive",
+     "description": "Fully local voice computer use for Mac, Windows and Linux.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 320,
+     "gained": 132,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "witnesstodark/broken-sky",
+     "url": "https://github.com/witnesstodark/broken-sky",
+     "description": "Online game in Unreal Engine that AI agents helped build.",
+     "kind": "Other",
+     "language": "C++",
+     "stars": 119,
+     "gained": 119,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "deonmenezes/hinge-skillAll",
+     "url": "https://github.com/deonmenezes/hinge-skillAll",
+     "description": "Writing skill for Claude Code and Codex that drafts dating app comments and replies.",
+     "kind": "Skill",
+     "language": "Not listed",
+     "stars": 117,
+     "gained": 117,
+     "source": "GitHub search"
+    }
+   ]
+  },
+  "weekly": {
+   "topics": [
+    "Voice and screen agents",
+    "Open-source model lists",
+    "Music models",
+    "Software testing tools",
+    "Agent frameworks"
+   ],
+   "repos": [
+    {
+     "repo": "walidboulanouar/freefall",
+     "url": "https://github.com/walidboulanouar/freefall",
+     "description": "Voice and screen agent for macOS that works with any model.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 19043,
+     "gained": 19043,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "saadkamal/opensky",
+     "url": "https://github.com/saadkamal/opensky",
+     "description": "Open-source desktop control by voice or text.",
+     "kind": "Other",
+     "language": "JavaScript",
+     "stars": 3063,
+     "gained": 3063,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "RitOnchain/awesome-free-ai-apis",
+     "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+     "description": "List of free AI APIs, providers and models.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 3044,
+     "gained": 3044,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "ACE-Music/ACE-Music-V1-Flash",
+     "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+     "description": "Model that turns text into whole songs on your own computer.",
+     "kind": "Model",
+     "language": "Python",
+     "stars": 2956,
+     "gained": 2956,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "anomalyco/blood",
+     "url": "https://github.com/anomalyco/blood",
+     "description": "Safe systems programming language with a self-hosting compiler.",
+     "kind": "Dev tool",
+     "language": "Not listed",
+     "stars": 2271,
+     "gained": 2271,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "petergpt/cpp-3d-styles",
+     "url": "https://github.com/petergpt/cpp-3d-styles",
+     "description": "Collection of 3D animation styles in C++ that you can adapt to new scenes.",
+     "kind": "Other",
+     "language": "C++",
+     "stars": 2112,
+     "gained": 2112,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "anomalyco/tear",
+     "url": "https://github.com/anomalyco/tear",
+     "description": "Deterministic simulation and model-based testing to verify code.",
+     "kind": "Dev tool",
+     "language": "TypeScript",
+     "stars": 1966,
+     "gained": 1966,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "future-agi/omega",
+     "url": "https://github.com/future-agi/omega",
+     "description": "Framework for long-running, self-improving agent teams.",
+     "kind": "Agent framework",
+     "language": "TypeScript",
+     "stars": 1477,
+     "gained": 1477,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "lymvista/DeskDive",
+     "url": "https://github.com/lymvista/DeskDive",
+     "description": "Small Rust computer-use agent with MCP support.",
+     "kind": "Other",
+     "language": "Rust",
+     "stars": 1237,
+     "gained": 1237,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "51bodila/awesome-chatgpt-trading",
+     "url": "https://github.com/51bodila/awesome-chatgpt-trading",
+     "description": "Guide to trading with AI agents, with lessons for beginners.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 1153,
+     "gained": 1153,
+     "source": "GitHub search"
+    }
+   ]
+  },
+  "monthly": {
+   "topics": [
+    "Agent-first 3D tools",
+    "Agent harnesses",
+    "Voice and screen agents",
+    "MCP servers",
+    "Agent skills"
+   ],
+   "repos": [
+    {
+     "repo": "wrong-nebula/sculta",
+     "url": "https://github.com/wrong-nebula/sculta",
+     "description": "Small Rust 3D modeling engine for AI agents with a CLI and an MCP server.",
+     "kind": "MCP server",
+     "language": "Rust",
+     "stars": 30046,
+     "gained": 30046,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "walidboulanouar/freefall",
+     "url": "https://github.com/walidboulanouar/freefall",
+     "description": "Voice and screen agent for macOS that works with any model.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 19043,
+     "gained": 19043,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "tiann/iDroid",
+     "url": "https://github.com/tiann/iDroid",
+     "description": "Lets you open an app and use iOS inside it.",
+     "kind": "Other",
+     "language": "C++",
+     "stars": 14790,
+     "gained": 14790,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "microsoft/FreeHand",
+     "url": "https://github.com/microsoft/FreeHand",
+     "description": "Minimal agent harness that gives frontier models one bash tool.",
+     "kind": "Agent framework",
+     "language": "Python",
+     "stars": 12606,
+     "gained": 12606,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "rokartur/rscode",
+     "url": "https://github.com/rokartur/rscode",
+     "description": "Visual Studio Code rebuilt in Rust.",
+     "kind": "Dev tool",
+     "language": "Rust",
+     "stars": 11890,
+     "gained": 11890,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "EL4CTEO/fast-anything",
+     "url": "https://github.com/EL4CTEO/fast-anything",
+     "description": "Profiles a slow command, tries fixes in a copy and measures the time saved.",
+     "kind": "Dev tool",
+     "language": "Rust",
+     "stars": 7686,
+     "gained": 7686,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "nexu-io/opengame",
+     "url": "https://github.com/nexu-io/opengame",
+     "description": "Game building agent for Unity and Unreal that works with many coding agents.",
+     "kind": "Coding agent",
+     "language": "TypeScript",
+     "stars": 7063,
+     "gained": 7063,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "INK-Q/agy-fast",
+     "url": "https://github.com/INK-Q/agy-fast",
+     "description": "MCP plugin that cuts turns and token use in Google Antigravity.",
+     "kind": "MCP server",
+     "language": "TypeScript",
+     "stars": 5823,
+     "gained": 5823,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "xikhar/papercraft",
+     "url": "https://github.com/xikhar/papercraft",
+     "description": "Agent skill that builds games and web pages in a pop-up paper style.",
+     "kind": "Skill",
+     "language": "JavaScript",
+     "stars": 4775,
+     "gained": 4775,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "openai/mcpfs",
+     "url": "https://github.com/openai/mcpfs",
+     "description": "Filesystem tools for MCP.",
+     "kind": "MCP server",
+     "language": "Rust",
+     "stars": 4038,
+     "gained": 4038,
+     "source": "GitHub search"
+    }
+   ]
+  }
+ }
+}

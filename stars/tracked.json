@@ -444,7 +444,7 @@
     "AI",
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-17"
   },
   "anthropics/single-agent-loop-kit": {
    "first_seen": "2026-10-25",
@@ -4458,7 +4458,7 @@
    "seen_in": [
     "Cloud"
    ],
-   "last_seen": "2026-11-16"
+   "last_seen": "2026-12-17"
   },
   "sherlock-project/sherlock": {
    "first_seen": "2026-11-17",
@@ -5043,7 +5043,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-17",
    "reported": {
     "2026-11-20": 30,
     "2026-11-21": 180,
@@ -5056,7 +5056,8 @@
     "2026-12-05": 4007,
     "2026-12-06": 4190,
     "2026-12-11": 5276,
-    "2026-12-12": 5445
+    "2026-12-12": 5445,
+    "2026-12-17": 5823
    }
   },
   "tracebit-com/turingpot": {
@@ -5375,7 +5376,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "reported": {
     "2026-11-22": 127,
     "2026-11-23": 1987,
@@ -5396,7 +5397,8 @@
     "2026-12-10": 7160,
     "2026-12-11": 7224,
     "2026-12-12": 7284,
-    "2026-12-16": 1987
+    "2026-12-16": 1987,
+    "2026-12-17": 7686
    }
   },
   "xikhar/papercraft": {
@@ -5406,7 +5408,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-17",
    "reported": {
     "2026-11-22": 101,
     "2026-11-24": 462,
@@ -5419,7 +5421,8 @@
     "2026-12-09": 3900,
     "2026-12-10": 4020,
     "2026-12-11": 4307,
-    "2026-12-12": 4430
+    "2026-12-12": 4430,
+    "2026-12-17": 4775
    }
   },
   "pritamux/gridlines": {
@@ -6223,7 +6226,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-17",
    "reported": {
     "2026-11-27": 1045,
     "2026-11-28": 2302,
@@ -6240,7 +6243,8 @@
     "2026-12-09": 6281,
     "2026-12-10": 6486,
     "2026-12-11": 6616,
-    "2026-12-12": 6715
+    "2026-12-12": 6715,
+    "2026-12-17": 7063
    }
   },
   "Emirborovac/phone-connector-for-claude": {
@@ -6978,7 +6982,7 @@
     "Trending",
     "AI"
    ],
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-17",
    "reported": {
     "2026-12-02": 17,
     "2026-12-04": 138,
@@ -6989,7 +6993,8 @@
     "2026-12-09": 3333,
     "2026-12-10": 3577,
     "2026-12-11": 3699,
-    "2026-12-12": 3818
+    "2026-12-12": 3818,
+    "2026-12-17": 4038
    }
   },
   "Root0ne/gguf-radar": {
@@ -7347,7 +7352,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-17",
    "reported": {
     "2026-12-04": 1184,
     "2026-12-07": 3641,
@@ -7355,7 +7360,8 @@
     "2026-12-09": 8299,
     "2026-12-10": 9325,
     "2026-12-11": 9848,
-    "2026-12-12": 10510
+    "2026-12-12": 10510,
+    "2026-12-17": 12606
    }
   },
   "elementalsouls/Claude-BugHunter": {
@@ -8048,7 +8054,7 @@
     "Trending",
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-17",
    "reported": {
     "2026-12-08": 12829,
     "2026-12-09": 14052,
@@ -8057,7 +8063,8 @@
     "2026-12-12": 18532,
     "2026-12-13": 19848,
     "2026-12-14": 23684,
-    "2026-12-15": 26331
+    "2026-12-15": 26331,
+    "2026-12-17": 30046
    }
   },
   "HKUDS/Game-Anything": {
@@ -8643,12 +8650,13 @@
   },
   "priyankavergadia/fde-cookbook": {
    "first_seen": "2026-12-12",
-   "kind": "Other",
+   "kind": "Skill",
    "description": "Thirty AI system design recipes with runnable apps for forward-deployed engineers.",
    "seen_in": [
-    "Trending"
+    "Trending",
+    "Claude Ecosystem"
    ],
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-17",
    "reported": {
     "2026-12-12": 15
    }
@@ -9195,9 +9203,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "reported": {
-    "2026-12-16": 7532
+    "2026-12-16": 7532,
+    "2026-12-17": 19043
    }
   },
   "current/matter": {
@@ -9219,9 +9228,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "reported": {
-    "2026-12-16": 188
+    "2026-12-16": 188,
+    "2026-12-17": 320
    }
   },
   "RitOnchain/awesome-claude-certifications": {
@@ -9231,9 +9241,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "reported": {
-    "2026-12-16": 107
+    "2026-12-16": 107,
+    "2026-12-17": 305
    }
   },
   "lymvista/DeskDive": {
@@ -9243,9 +9254,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "reported": {
-    "2026-12-16": 89
+    "2026-12-16": 89,
+    "2026-12-17": 1237
    }
   },
   "kendrekaran/freefall": {
@@ -9315,9 +9327,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "reported": {
-    "2026-12-16": 892
+    "2026-12-16": 892,
+    "2026-12-17": 1477
    }
   },
   "O2eg/prompt-and-agent-engineering": {
@@ -9379,6 +9392,223 @@
     "Cloud"
    ],
    "last_seen": "2026-12-16"
+  },
+  "naklecha/caramel-2": {
+   "first_seen": "2026-12-17",
+   "kind": "Model",
+   "description": "Voice model that runs on a MacBook.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-17",
+   "reported": {
+    "2026-12-17": 464
+   }
+  },
+  "SirilLM/siri-llm": {
+   "first_seen": "2026-12-17",
+   "kind": "Other",
+   "description": "Connects Siri answers and image requests to your own model.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-17",
+   "reported": {
+    "2026-12-17": 318
+   }
+  },
+  "TiElixir/blender-anything": {
+   "first_seen": "2026-12-17",
+   "kind": "Skill",
+   "description": "Agent skill that turns a phone video of a place into a Blender scene at real size.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-17",
+   "reported": {
+    "2026-12-17": 273
+   }
+  },
+  "huizhi-ai/AI-IAM": {
+   "first_seen": "2026-12-17",
+   "kind": "AI infra",
+   "description": "Identity, role-based access and gateway control for people and AI agents.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-17",
+   "reported": {
+    "2026-12-17": 231
+   }
+  },
+  "witnesstodark/broken-sky": {
+   "first_seen": "2026-12-17",
+   "kind": "Other",
+   "description": "Online game in Unreal Engine that AI agents helped build.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-17",
+   "reported": {
+    "2026-12-17": 119
+   }
+  },
+  "deonmenezes/hinge-skillAll": {
+   "first_seen": "2026-12-17",
+   "kind": "Skill",
+   "description": "Writing skill for Claude Code and Codex that drafts dating app comments and replies.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-17",
+   "reported": {
+    "2026-12-17": 117
+   }
+  },
+  "saadkamal/opensky": {
+   "first_seen": "2026-12-17",
+   "kind": "Other",
+   "description": "Open-source desktop control by voice or text.",
+   "seen_in": [
+    "Trending",
+    "Pulse"
+   ],
+   "last_seen": "2026-12-17",
+   "reported": {
+    "2026-12-17": 3063
+   }
+  },
+  "RitOnchain/awesome-free-ai-apis": {
+   "first_seen": "2026-12-17",
+   "kind": "Other",
+   "description": "List of free AI APIs, providers and models.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-17",
+   "reported": {
+    "2026-12-17": 3044
+   }
+  },
+  "ACE-Music/ACE-Music-V1-Flash": {
+   "first_seen": "2026-12-17",
+   "kind": "Model",
+   "description": "Model that turns text into whole songs on your own computer.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-17",
+   "reported": {
+    "2026-12-17": 2956
+   }
+  },
+  "anomalyco/blood": {
+   "first_seen": "2026-12-17",
+   "kind": "Dev tool",
+   "description": "Safe systems programming language with a self-hosting compiler.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-17",
+   "reported": {
+    "2026-12-17": 2271
+   }
+  },
+  "petergpt/cpp-3d-styles": {
+   "first_seen": "2026-12-17",
+   "kind": "Other",
+   "description": "Collection of 3D animation styles in C++ that you can adapt to new scenes.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-17",
+   "reported": {
+    "2026-12-17": 2112
+   }
+  },
+  "anomalyco/tear": {
+   "first_seen": "2026-12-17",
+   "kind": "Dev tool",
+   "description": "Deterministic simulation and model-based testing to verify code.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-17",
+   "reported": {
+    "2026-12-17": 1966
+   }
+  },
+  "51bodila/awesome-chatgpt-trading": {
+   "first_seen": "2026-12-17",
+   "kind": "Other",
+   "description": "Guide to trading with AI agents, with lessons for beginners.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-17",
+   "reported": {
+    "2026-12-17": 1153
+   }
+  },
+  "tiann/iDroid": {
+   "first_seen": "2026-12-17",
+   "kind": "Other",
+   "description": "Lets you open an app and use iOS inside it.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-17",
+   "reported": {
+    "2026-12-17": 14790
+   }
+  },
+  "rokartur/rscode": {
+   "first_seen": "2026-12-17",
+   "kind": "Dev tool",
+   "description": "Visual Studio Code rebuilt in Rust.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-17",
+   "reported": {
+    "2026-12-17": 11890
+   }
+  },
+  "cleett/amda": {
+   "first_seen": "2026-12-17",
+   "kind": "Other",
+   "description": "AMDA runs CUDA binaries on AMD GPUs without ROCm",
+   "seen_in": [
+    "Chips & Research"
+   ],
+   "last_seen": "2026-12-17"
+  },
+  "WinkLore/cartoon-shorts-kit": {
+   "first_seen": "2026-12-17",
+   "kind": "Skill",
+   "description": "cartoon-shorts-kit skill makes vertical animated shorts",
+   "seen_in": [
+    "Claude Ecosystem"
+   ],
+   "last_seen": "2026-12-17"
+  },
+  "LambdaTest/embody": {
+   "first_seen": "2026-12-17",
+   "kind": "MCP server",
+   "description": "LambdaTest embody gives agents real phones and browsers",
+   "seen_in": [
+    "Claude Ecosystem"
+   ],
+   "last_seen": "2026-12-17"
+  },
+  "an80sPWNstar/homer-loop": {
+   "first_seen": "2026-12-17",
+   "kind": "Hook",
+   "description": "homer-loop Stop hook makes Claude finish incomplete replies",
+   "seen_in": [
+    "Claude Ecosystem"
+   ],
+   "last_seen": "2026-12-17"
   }
  }
 }

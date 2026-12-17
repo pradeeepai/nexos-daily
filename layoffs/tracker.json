@@ -6,7 +6,7 @@
    "count": 16,
    "count_text": "",
    "pct": 16,
-   "location": "",
+   "location": "San Francisco, California",
    "country": "United States",
    "industry": "Enterprise software",
    "kind": "layoff",
@@ -2493,5 +2493,5 @@
    "url": "https://golayoffs.com/tech-layoff-tracker/"
   }
  ],
- "updated": "2026-12-16T02:51:36Z"
+ "updated": "2026-12-17T02:51:23Z"
 }
