@@ -1,0 +1,347 @@
+{
+ "date": "2026-12-18",
+ "generated": "2026-12-18T02:51:32Z",
+ "sections": {
+  "tech-news": {
+   "routine": "tech-news",
+   "status": "done",
+   "headline": "Mistral releases open-weight Mistral 5 Nano and Flash, and Anthropic opens the Claude Conjectures catalog with $100M in grants.",
+   "filed": "2026-12-18T02:17:30Z",
+   "note": "Window: 2026-12-17 IST. Claude Code had no new release in the window. Meta details for Muse models come from its X posts only.",
+   "items": [
+    {
+     "title": "Mistral 5 Nano and Flash launch as open-weight preview models",
+     "body": "Mistral released Mistral 5 Nano (95B total, 7B active parameters) and Mistral 5 Flash (422B total, 24B active) as a preview on 17 December. Nano runs on one NVIDIA Hopper GPU. API price per million tokens: Flash $0.21 input and $0.60 output; Nano $0.105 input and $0.30 output. Weights are on Hugging Face. The models are also on OpenRouter, the Mistral platform and Mistral Vibe (paid users). The page gives no context size.",
+     "why": "Cheap open-weight models with Hopper-class hosting can lower inference cost for self-hosted AWS workloads.",
+     "topics": [
+      "Open models",
+      "New models"
+     ],
+     "source": "Mistral AI blog",
+     "url": "https://mistral.ai/news/mistral-5/",
+     "date": "2026-12-17",
+     "also": [
+      {
+       "section": "Pulse",
+       "source": "Hacker News · 848 points · 228 comments",
+       "url": "https://mistral.ai/news/mistral-5/"
+      }
+     ]
+    },
+    {
+     "title": "Anthropic publishes Claude Conjectures: biology leads and $100M grants",
+     "body": "Thousands of Claude agents analysed public genome and protein-structure data. They produced tens of thousands of candidate discoveries. Anthropic published several hundred in an open catalog. Each accepted grant gives $120,000 cash and $100,000 in Claude credits. Applicants need an academic or nonprofit institution and a Claude Enterprise or Team plan. Review starts in the first week of January.",
+     "why": "It shows Claude agent teams running at large scale on public data, a pattern DevOps teams can reuse for batch agent jobs.",
+     "topics": [
+      "Claude",
+      "Agents",
+      "AI research"
+     ],
+     "source": "Anthropic",
+     "url": "https://www.anthropic.com/conjectures",
+     "date": "2026-12-17",
+     "also": [
+      {
+       "section": "Pulse",
+       "source": "Hacker News · 439 points · 251 comments",
+       "url": "https://www.anthropic.com/conjectures"
+      },
+      {
+       "section": "Trending on X",
+       "source": "X · @AnthropicAI · 19243 likes · 2523 reposts",
+       "url": "https://x.com/AnthropicAI/status/2133613460378243115"
+      }
+     ]
+    },
+    {
+     "title": "Claude desktop app adds quick write voice dictation in beta",
+     "body": "Anthropic announced quick write for the Claude desktop app on 17 December. The user holds a shortcut and speaks, or asks Claude to draft a reply. It works in almost any app on the computer. It is in beta on Free, Pro, Max and Ultra plans. The user turns it on in the desktop app.",
+     "why": "Voice input in any desktop app changes how engineers draft tickets and replies.",
+     "topics": [
+      "Claude",
+      "AI tools"
+     ],
+     "source": "X · @claudeai · 18101 likes · 938 reposts",
+     "url": "https://x.com/claudeai/status/2133624240683589660",
+     "date": "2026-12-17",
+     "also": [
+      {
+       "section": "Trending on X",
+       "source": "X · @claudeai · 18101 likes · 938 reposts",
+       "url": "https://x.com/claudeai/status/2133624240683589660"
+      }
+     ]
+    },
+    {
+     "title": "Anthropic and Arm extend the Model Hardware Standard for AI-operated devices",
+     "body": "Anthropic posted on 16 December about work with Arm and HHMI Janelia to expand the devices that AI agents can operate. The Model Hardware Standard (MHS) is a shared specification for agents that control microscopes, liquid handlers and robotic arms. Any agent harness can use it through protocols such as MCP. Anthropic says integration time falls from weeks to hours or minutes. The standard will be open-sourced later.",
+     "why": "The standard uses MCP to let agents control lab and factory hardware, which widens the scope of agent infrastructure.",
+     "topics": [
+      "Claude",
+      "MCP",
+      "Agents"
+     ],
+     "source": "Anthropic news",
+     "url": "https://www.anthropic.com/news",
+     "date": "2026-12-16"
+    },
+    {
+     "title": "Meta launches Muse Video 2 and Muse Image 2 media models",
+     "body": "Meta announced Muse Video 2 and Muse Image 2 on 16 December (UTC) as its most capable media models. Meta says they take creation from first ideas to complete films. The post gives no context size, price or availability.",
+     "why": "A new major-lab model family may reach developers through the Meta Model API.",
+     "topics": [
+      "New models"
+     ],
+     "source": "X · @AIatMeta · 2305 likes · 244 reposts",
+     "url": "https://x.com/AIatMeta/status/2133323393197887676",
+     "date": "2026-12-17",
+     "also": [
+      {
+       "section": "Trending on X",
+       "source": "X · @AIatMeta · 2305 likes · 244 reposts",
+       "url": "https://x.com/AIatMeta/status/2133323393197887676"
+      }
+     ]
+    },
+    {
+     "title": "Meta opens Muse Realtime Voice to developers in the Meta Model API",
+     "body": "Muse Realtime Voice powers voice in the Muse app. It is now available through the Meta Model API. It pairs a conversational voice model with a reasoning and agentic text backend. When a request needs tools or more intelligence, the voice model delegates to the backend. The post gives no price.",
+     "why": "A speech-to-speech model that delegates to a reasoning backend is a pattern for voice agents on AWS.",
+     "topics": [
+      "New models",
+      "Agents"
+     ],
+     "source": "X · @AIatMeta · 494 likes · 50 reposts",
+     "url": "https://x.com/AIatMeta/status/2133626130967965841",
+     "date": "2026-12-17",
+     "also": [
+      {
+       "section": "Trending on X",
+       "source": "X · @AIatMeta · 494 likes · 50 reposts",
+       "url": "https://x.com/AIatMeta/status/2133626130967965841"
+      }
+     ]
+    },
+    {
+     "title": "Google releases EmbeddingGemma for Biomedicine, an open model on Gemma 4",
+     "body": "Google DeepMind announced EmbeddingGemma for Biomedicine on 17 December. It is built on Gemma 4. It searches across X-rays, clinical notes and guidelines in one place. Sensitive data stays inside a secure network. The post gives no size, context or price.",
+     "why": "An open embedding model can run inside a private network, which suits regulated RAG workloads.",
+     "topics": [
+      "Open models",
+      "New models"
+     ],
+     "source": "X · @GoogleDeepMind · 1687 likes · 198 reposts",
+     "url": "https://x.com/GoogleDeepMind/status/2133608262620561906",
+     "date": "2026-12-17",
+     "also": [
+      {
+       "section": "Trending on X",
+       "source": "X · @GoogleDeepMind · 1687 likes · 198 reposts",
+       "url": "https://x.com/GoogleDeepMind/status/2133608262620561906"
+      }
+     ]
+    }
+   ]
+  },
+  "chips": {
+   "routine": "chips",
+   "status": "done",
+   "headline": "NVIDIA's causal parallel decoding distillation paper tops Hugging Face trending; no verified chip launch found in the last 48 hours.",
+   "filed": "2026-12-18T02:18:00Z",
+   "note": "Vendor pages (NVIDIA, Tom's Hardware) showed no hardware news from 15-17 December, so this list holds trending papers only. The source pages gave no abstracts or author lists.",
+   "items": [
+    {
+     "title": "NVIDIA paper distils causal parallel decoding for few-step video generation",
+     "body": "The paper is \"Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation\" from NVIDIA. It leads the Hugging Face trending papers page on 17 December. The title states the method: distillation lets an autoregressive video model decode in few steps with parallel decoding. The page shows no benchmark numbers or authors.",
+     "why": "Fewer decoding steps cut GPU time per video, which lowers inference cost on AWS GPU instances.",
+     "topics": [
+      "NVIDIA",
+      "AI research"
+     ],
+     "source": "Hugging Face Papers (trending)",
+     "url": "https://huggingface.co/papers/2612.27215",
+     "date": "2026-12-17"
+    },
+    {
+     "title": "NAVER paper trains vector quantization codes without auxiliary losses",
+     "body": "\"Pull-Push Vector Quantization: Learning Every Code without Auxiliary Losses\" comes from NAVER. It is on the Hugging Face trending list with 37 upvotes. The title claims that every codebook entry is trained without extra loss terms. The page gives no benchmark results.",
+     "why": "Simpler training of discrete codebooks affects the tokenizers used in image, audio and video models.",
+     "topics": [
+      "Architecture",
+      "AI research"
+     ],
+     "source": "Hugging Face Papers (trending) · 37 upvotes",
+     "url": "https://huggingface.co/papers/2612.21769",
+     "date": "2026-12-17"
+    },
+    {
+     "title": "HKPU paper uses on-policy self-distillation for streaming video understanding",
+     "body": "\"Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation\" comes from VCLab-HKPU. It is on the Hugging Face trending list with 40 upvotes. The page gives no abstract or benchmark numbers.",
+     "why": "Streaming video models need low latency, so training methods that keep past context cheap matter for deployment.",
+     "topics": [
+      "AI research"
+     ],
+     "source": "Hugging Face Papers (trending) · 40 upvotes",
+     "url": "https://huggingface.co/papers/2612.26075",
+     "date": "2026-12-17"
+    }
+   ]
+  },
+  "ecosystem": {
+   "routine": "ecosystem",
+   "status": "done",
+   "headline": "tirith, a Rust CLI, inspects shell commands before AI agents run them.",
+   "filed": "2026-12-18T02:20:00Z",
+   "note": "Star counts come from GitHub search pages fetched on 12 to 15 December and may be higher now. Reddit returned HTTP 429. No install commands were in the sources except the Rust SDK.",
+   "items": [
+    {
+     "title": "tirith inspects shell commands before agents run them",
+     "body": "tirith is a Rust CLI for terminal security for AI agents. It blocks homograph URLs, curl-pipe-to-shell, base64 decode chains and credential exfiltration. It has a signed threat database and works with Claude Code hooks. The license is AGPL-3.0.",
+     "why": "It blocks curl-pipe-to-shell and credential exfiltration, two common risks in agent-run shells.",
+     "topics": [
+      "Hooks",
+      "Claude Code"
+     ],
+     "source": "X · @hsianghui · 7 likes · 1 reposts",
+     "url": "https://x.com/hsianghui/status/2133417014182232109",
+     "date": "2026-12-17"
+    }
+   ]
+  },
+  "x-desk": {
+   "routine": "x-desk",
+   "status": "done",
+   "headline": "Anthropic's Claude Conjectures post led X with 19,243 likes, ahead of the Claude quick write launch.",
+   "filed": "2026-12-18T02:19:00Z",
+   "note": "I read 40 posts. The tool output was cut, so I saw about 22 of them in full. 6 passed the filter. Reddit returned HTTP 429.",
+   "items": [
+    {
+     "title": "NVIDIA and Nebius use digital twins to plan AI factories before construction",
+     "body": "NVIDIA says engineers can test AI factory designs virtually, as aircraft engineers do before flight. Nebius and Dassault Systèmes explore how this works for AI facilities. The post links to the full article.",
+     "why": "Simulating data-center layouts before build can cut design errors in GPU cluster projects.",
+     "topics": [
+      "Chips",
+      "AI tools"
+     ],
+     "source": "X · @nvidia · 309 likes · 32 reposts",
+     "url": "https://x.com/nvidia/status/2133562869837148592",
+     "date": "2026-12-17"
+    }
+   ]
+  },
+  "tech-pulse": {
+   "routine": "tech-pulse",
+   "status": "done",
+   "headline": "Mistral released the open-weight Mistral 5 Nano and Flash models, and Hacker News ranked the launch among the top AI stories of 17 December.",
+   "filed": "2026-12-18T02:36:00Z",
+   "note": "Reddit was skipped: the Composio Reddit calls returned HTTP 429 for all five subreddits. Hacker News pages were stored copies.",
+   "items": [
+    {
+     "title": "OpenCode 2.6.0 replaces Electron with Rune for desktop and web UI",
+     "body": "OpenCode 2.6.0 runs Desktop and the embedded Web UI on Rune, not Electron. The page claims up to 100 times faster performance and an installer up to 40% smaller. Auto-updates now apply binary deltas. The beta desktop channel is retired. GUI plugins moved to Psychoscript, so old GUI plugins need updates. Server and TUI plugin entrypoints still work.",
+     "why": "A coding agent client changes its runtime, which affects install size, updates and plugins.",
+     "topics": [
+      "Agents",
+      "AI tools"
+     ],
+     "source": "Hacker News · 769 points · 442 comments",
+     "url": "https://opencode.ai/changelog/v2.6.0",
+     "date": "2026-12-17"
+    },
+    {
+     "title": "Dirty Wrap: Linux kTLS bug gives root on kernels since v4.20",
+     "body": "CVE-2026-145930 affects the kTLS module, which entered Linux in v4.20. A local user overwrites the page cache of a file that they can only read. Fixed stable releases are 6.1.195, 6.6.165, 6.12.122, 6.18.68 and 7.3.9. Until you update, block the tls module with an install tls /bin/false modprobe rule and unload tls and bonding. A blacklist alone does not stop it.",
+     "why": "An unprivileged local user can reach root, and container escape is possible, so kernel updates are urgent.",
+     "topics": [
+      "Security",
+      "DevOps"
+     ],
+     "source": "Hacker News · 636 points · 281 comments",
+     "url": "https://seclists.org/oss-sec/2026/q4/1214",
+     "date": "2026-12-17"
+    },
+    {
+     "title": "PgBouncer 1.26.2 fixes ten CVEs, including a login with password md5",
+     "body": "CVE-2026-145678 affects versions 1.6.0 to 1.26.1. When auth_query returned a NULL password, PgBouncer accepted the password md5. CVE-2026-145679 affects auth_type hba with ldap rules in versions 1.25.0 to 1.26.1. CVE-2026-145683 can send data to another connection in transaction or statement pooling. Upgrade to 1.26.2, released 2026-12-15.",
+     "why": "PgBouncer sits in front of many PostgreSQL systems, and some flaws allow unauthenticated login.",
+     "topics": [
+      "DevOps",
+      "Security"
+     ],
+     "source": "Hacker News · 289 points · 94 comments",
+     "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+     "date": "2026-12-17"
+    }
+   ]
+  },
+  "aws-news": {
+   "routine": "aws-news",
+   "status": "done",
+   "headline": "AWS Security Hub core capabilities are now free, with no Essentials plan needed.",
+   "filed": "2026-12-18T02:36:00Z",
+   "note": "The What's New feed and blog pages were stored copies that ended on 16 December, so 17 December items may be missing. The policy-visualizer README copy dated 30 November showed 3 stars. This document uses the GitHub search count of 55.",
+   "items": [
+    {
+     "title": "AWS Security Hub core capabilities now cost nothing",
+     "body": "Core capabilities no longer need the Essentials plan. They include findings collection in OCSF format, aggregation across accounts and Regions, a summary dashboard, automation rules, and Jira Cloud and ServiceNow ticketing. The AWS services that create the findings, such as GuardDuty, Inspector and Macie, stay billed. The Essentials plan stays paid and has a 30-day free trial for each account and Region. It works in all commercial Regions that offer Security Hub.",
+     "why": "Teams can aggregate security findings across accounts and Regions without a Security Hub charge.",
+     "topics": [
+      "Security",
+      "Cost"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/security-hub-core-capabilities-no-cost/",
+     "date": "2026-12-16"
+    },
+    {
+     "title": "IAM adds Cross Organization Delegation and Access",
+     "body": "A provider requests access to an account, an organizational unit or a whole organization. The customer reviews the permissions and end date on one page and approves or declines. CODA then deploys the IAM roles and gives engineers and agents short-lived credentials tied to their identities. CloudTrail logs each session, and the customer can revoke access at any time. It has no extra charge and needs Business Support+, Enterprise Support, Unified Operations or Partner-Led Support. It works in all commercial Regions except opt-in Regions.",
+     "why": "Partners and central IT teams can get customer access without roles built by hand in each account.",
+     "topics": [
+      "Security",
+      "DevOps"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-crossorgdelegationaccess/",
+     "date": "2026-12-16"
+    },
+    {
+     "title": "ECS Managed Instances lets you set EBS volume type, IOPS and throughput",
+     "body": "You set the EBS data volume in the storage configuration of a capacity provider. Volume types are gp2, gp3, io1 and io2. You can set IOPS for gp3, io1 and io2, and throughput for gp3. Unset values default to gp3. The data volume holds container images, writable layers and bind mounts. Standard EBS pricing applies. It works in all commercial Regions and AWS GovCloud (US).",
+     "why": "You can match container storage performance to the workload and stop using a fixed default.",
+     "topics": [
+      "Containers",
+      "Cost"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-managed-instance-ebs-configuration/",
+     "date": "2026-12-16"
+    },
+    {
+     "title": "CloudWatch Logs subscription filters can deliver to OTLP endpoints",
+     "body": "Subscription filters send logs and traces directly to OpenTelemetry Protocol endpoints over HTTP. Logs that are not in OpenTelemetry format become OTLP log records. Each record carries its source log group and stream, so you can link traces to logs. It works in all commercial Regions except Middle East (Bahrain) and Middle East (UAE). The page gives no price.",
+     "why": "You can send logs and traces to OpenTelemetry back ends without a Collector or custom pipeline.",
+     "topics": [
+      "DevOps"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-logs-otlp-delivery/",
+     "date": "2026-12-16"
+    },
+    {
+     "title": "AWS publishes Policy Visualizer, a local IAM policy diagram tool",
+     "body": "Policy Visualizer for AWS draws an IAM policy as an interactive diagram and checks it for common mistakes. It compares policy versions and tests whether a policy allows an action on a resource. It builds a narrower policy from needed permissions and can redact account IDs. It runs in the browser. Install Node.js 22.12 or newer, run npm ci and npm run dev, and open the URL that Vite prints. License: Apache-2.0.",
+     "why": "You can review IAM policies as diagrams and test them in the browser with no data upload.",
+     "topics": [
+      "Security",
+      "DevOps"
+     ],
+     "source": "GitHub · aws/policy-visualizer · 55 stars",
+     "url": "https://github.com/aws/policy-visualizer",
+     "date": "2026-11-20"
+    }
+   ]
+  }
+ },
+ "briefing": "Good morning. This is The Nexos Daily for Friday, 18 December 2026.\n\nMistral released two open-weight preview models. Mistral 5 Nano has 95 billion parameters in total, with 7 billion active, and runs on one NVIDIA Hopper GPU. Mistral 5 Flash has 422 billion parameters in total, with 24 billion active. Flash costs 21 cents per million input tokens and 60 cents per million output tokens. The weights are on Hugging Face.\n\nIn security, a Linux kernel bug named Dirty Wrap gives root to a local user on kernels since version 4.20. It is in the kTLS module. Update to a fixed stable release, or block the tls module until you can. PgBouncer version 1.26.2 fixes ten vulnerabilities, including one that accepted a fake md5 password. Update now if you use auth query.\n\nIn the Claude ecosystem, Anthropic published Claude Conjectures, a catalog of several hundred candidate discoveries in biology. Teams of Claude agents searched public genome and protein structure data, and other agents checked the leads. Anthropic offers up to 100 million dollars in grants for scientists to test them. The Claude desktop app adds quick write, which lets you dictate or draft replies in almost any app, in beta. Anthropic and Arm extended the Model Hardware Standard, a specification for agents that control lab devices. tirith is a Rust tool that inspects shell commands before agents run them.\n\nIn models, Meta launched Muse Video 2 and Muse Image 2, and opened Muse Realtime Voice to developers. Google released EmbeddingGemma for Biomedicine on Gemma 4. OpenCode version 2.6 replaced Electron with Rune for its desktop app.\n\nIn research, an NVIDIA paper on few-step video generation leads Hugging Face trending papers.\n\nOn AWS, the core capabilities of Security Hub are now free, with no Essentials plan. IAM adds Cross Organization Delegation and Access, which lets a provider request access to customer accounts with an approval page and short-lived credentials. ECS Managed Instances lets you set the EBS volume type, IOPS and throughput. CloudWatch Logs subscription filters can now deliver to OpenTelemetry endpoints. AWS also published Policy Visualizer, a local tool that draws and checks IAM policies.\n\nThere were no new tech layoffs and no major gadget launches in the last 48 hours.\n\nOn GitHub, freefall, a voice and screen agent for macOS, reached more than 26 thousand stars three days after its creation.\n\nThat is the news for today."
+}

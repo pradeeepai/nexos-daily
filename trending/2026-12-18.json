@@ -1,0 +1,339 @@
+{
+ "date": "2026-12-18",
+ "generated": "2026-12-18T02:51:32Z",
+ "headline": "walidboulanouar/freefall, an open-source macOS voice and screen agent, reached 26,246 stars three days after its creation.",
+ "periods": {
+  "daily": {
+   "topics": [
+    "Computer-use agents",
+    "Agent governance",
+    "Agent skills",
+    "Coding agent harnesses"
+   ],
+   "repos": [
+    {
+     "repo": "walidboulanouar/freefall",
+     "url": "https://github.com/walidboulanouar/freefall",
+     "description": "Open-source voice and screen agent for macOS that works with any model.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 26246,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "lymvista/DeskDive",
+     "url": "https://github.com/lymvista/DeskDive",
+     "description": "Lightweight desktop agent for Linux, Windows and macOS.",
+     "kind": "Other",
+     "language": "Rust",
+     "stars": 2334,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "nexu-io/opentv",
+     "url": "https://github.com/nexu-io/opentv",
+     "description": "Templates for short dramas and motion comics that coding agents can use.",
+     "kind": "Skill",
+     "language": "TypeScript",
+     "stars": 1084,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "xzx34/PaperDraw",
+     "url": "https://github.com/xzx34/PaperDraw",
+     "description": "Harness that lets agents draw figures and tables for research papers.",
+     "kind": "Dev tool",
+     "language": "Python",
+     "stars": 641,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "TiElixir/blender-anything",
+     "url": "https://github.com/TiElixir/blender-anything",
+     "description": "Turns a phone video of a place into a real-size scene in Blender.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 622,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "huizhi-ai/AI-IAM",
+     "url": "https://github.com/huizhi-ai/AI-IAM",
+     "description": "Identity, role-based access control and gateway governance for people and AI agents.",
+     "kind": "AI infra",
+     "language": "Java",
+     "stars": 451,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "voyager-so/physika",
+     "url": "https://github.com/voyager-so/physika",
+     "description": "Physics engine for AI agents with rigid bodies and fracture, built for Blender.",
+     "kind": "Dev tool",
+     "language": "Python",
+     "stars": 331,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "DanielOu1208/stardive",
+     "url": "https://github.com/DanielOu1208/stardive",
+     "description": "Voice-driven agent that operates an iPhone in real time.",
+     "kind": "Other",
+     "language": "Swift",
+     "stars": 251,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "ZeeMaicee/project-blueprint",
+     "url": "https://github.com/ZeeMaicee/project-blueprint",
+     "description": "Generates planning documents and security checks for AI coding agents.",
+     "kind": "Dev tool",
+     "language": "HTML",
+     "stars": 76,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "Jingran96/jr-agent",
+     "url": "https://github.com/Jingran96/jr-agent",
+     "description": "Local dashboard with a notes board that hands tasks to coding agents.",
+     "kind": "Coding agent",
+     "language": "JavaScript",
+     "stars": 73,
+     "gained": null,
+     "source": "GitHub search"
+    }
+   ]
+  },
+  "weekly": {
+   "topics": [
+    "Computer-use agents",
+    "Agent skills",
+    "Gemini bridges",
+    "Agent security",
+    "Agent governance"
+   ],
+   "repos": [
+    {
+     "repo": "walidboulanouar/freefall",
+     "url": "https://github.com/walidboulanouar/freefall",
+     "description": "Open-source voice and screen agent for macOS that works with any model.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 26246,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "lymvista/DeskDive",
+     "url": "https://github.com/lymvista/DeskDive",
+     "description": "Lightweight desktop agent for Linux, Windows and macOS.",
+     "kind": "Other",
+     "language": "Rust",
+     "stars": 2334,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "nexu-io/opentv",
+     "url": "https://github.com/nexu-io/opentv",
+     "description": "Templates for short dramas and motion comics that coding agents can use.",
+     "kind": "Skill",
+     "language": "TypeScript",
+     "stars": 1084,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "cayden970207/nb3-pixel-character-craft",
+     "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
+     "description": "Agent skill that makes pixel-art sprites of 2D game characters.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 1076,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "hejingzhouai/geminidock",
+     "url": "https://github.com/hejingzhouai/geminidock",
+     "description": "Runs the macOS Gemini app as a background subagent through a CLI and MCP.",
+     "kind": "MCP server",
+     "language": "Python",
+     "stars": 890,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "Exploit-Garbage/Plumb",
+     "url": "https://github.com/Exploit-Garbage/Plumb",
+     "description": "Multi-agent system for vulnerability research in closed-source software.",
+     "kind": "Agent framework",
+     "language": "Python",
+     "stars": 821,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "xsser/agx",
+     "url": "https://github.com/xsser/agx",
+     "description": "Bridges Gemini tools into Antigravity subagents, with a terminal UI and an MCP server.",
+     "kind": "Dev tool",
+     "language": "Python",
+     "stars": 740,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "xzx34/PaperDraw",
+     "url": "https://github.com/xzx34/PaperDraw",
+     "description": "Harness that lets agents draw figures and tables for research papers.",
+     "kind": "Dev tool",
+     "language": "Python",
+     "stars": 641,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "icodehq/icode-dive",
+     "url": "https://github.com/icodehq/icode-dive",
+     "description": "Voice-first, local-first computer-use harness for coding agents.",
+     "kind": "Coding agent",
+     "language": "Go",
+     "stars": 546,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "huizhi-ai/AI-IAM",
+     "url": "https://github.com/huizhi-ai/AI-IAM",
+     "description": "Identity, role-based access control and gateway governance for people and AI agents.",
+     "kind": "AI infra",
+     "language": "Java",
+     "stars": 451,
+     "gained": null,
+     "source": "GitHub search"
+    }
+   ]
+  },
+  "monthly": {
+   "topics": [
+    "Computer-use agents",
+    "Agent skills",
+    "Creative MCP servers",
+    "Agent crews",
+    "Video agents"
+   ],
+   "repos": [
+    {
+     "repo": "walidboulanouar/freefall",
+     "url": "https://github.com/walidboulanouar/freefall",
+     "description": "Open-source voice and screen agent for macOS that works with any model.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 26246,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "nexu-io/opengame",
+     "url": "https://github.com/nexu-io/opengame",
+     "description": "Game-building agent for Unity and Unreal that also helps publish to game platforms.",
+     "kind": "Other",
+     "language": "TypeScript",
+     "stars": 7134,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "RitOnchain/awesome-claude-trading",
+     "url": "https://github.com/RitOnchain/awesome-claude-trading",
+     "description": "Curated list of resources for using Claude in trading.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 4694,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "clipy-recorder/clipy",
+     "url": "https://github.com/clipy-recorder/clipy",
+     "description": "Open-source screen recorder that gives agents transcripts and key screenshots.",
+     "kind": "Dev tool",
+     "language": "Rust",
+     "stars": 4019,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "PopostAI/popost",
+     "url": "https://github.com/PopostAI/popost",
+     "description": "Remakes viral videos and image posts with AI agents, using more than 200 templates.",
+     "kind": "Other",
+     "language": "HTML",
+     "stars": 3732,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "doorlessai/explainer-video",
+     "url": "https://github.com/doorlessai/explainer-video",
+     "description": "Recreates the visual styles of popular explainer channels in Three.js and Canvas code.",
+     "kind": "Other",
+     "language": "HTML",
+     "stars": 3223,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "EL4CTEO/rust-blender-mcp",
+     "url": "https://github.com/EL4CTEO/rust-blender-mcp",
+     "description": "Blender MCP server written in Rust. The author claims 20 times faster tool calls.",
+     "kind": "MCP server",
+     "language": "Rust",
+     "stars": 1583,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "infinitary-labs/infinitary-apps",
+     "url": "https://github.com/infinitary-labs/infinitary-apps",
+     "description": "Desktop app that runs a crew of AI agents, with iPhone and iPad companion apps.",
+     "kind": "Agent framework",
+     "language": "TypeScript",
+     "stars": 1567,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "sybil-solutions/skill-distill",
+     "url": "https://github.com/sybil-solutions/skill-distill",
+     "description": "Turns a Claude Code or Codex session into a skill that open-weight models can follow.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 1529,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "scrolltide/ai-studio-skill",
+     "url": "https://github.com/scrolltide/ai-studio-skill",
+     "description": "Claude skill for scroll-driven websites with parallax and animated paths.",
+     "kind": "Skill",
+     "language": "JavaScript",
+     "stars": 1526,
+     "gained": null,
+     "source": "GitHub search"
+    }
+   ]
+  }
+ }
+}

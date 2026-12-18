@@ -1,6 +1,11 @@
 {
  "editions": [
   {
+   "date": "2026-12-18",
+   "stories": 20,
+   "headline": "Mistral 5 Nano and Flash launch as open-weight preview models"
+  },
+  {
    "date": "2026-12-17",
    "stories": 37,
    "headline": "Google releases Gemini Titanium, a frontier cyber defense model"
