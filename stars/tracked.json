@@ -5296,11 +5296,12 @@
     "Trending",
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-19",
    "reported": {
     "2026-11-21": 1796,
     "2026-11-23": 2749,
-    "2026-12-16": 2749
+    "2026-12-16": 2749,
+    "2026-12-19": 614
    }
   },
   "oriliz/agent-crop": {
@@ -8824,11 +8825,12 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "reported": {
     "2026-12-13": 474,
     "2026-12-16": 806,
-    "2026-12-18": 890
+    "2026-12-18": 890,
+    "2026-12-19": 910
    }
   },
   "NousResearch/hermes-agent": {
@@ -9001,11 +9003,12 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "reported": {
     "2026-12-14": 241,
     "2026-12-16": 839,
-    "2026-12-18": 1076
+    "2026-12-18": 1076,
+    "2026-12-19": 1188
    }
   },
   "AlexsJones/llmfit": {
@@ -9079,9 +9082,10 @@
     "Claude Ecosystem",
     "Trending"
    ],
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-19",
    "reported": {
-    "2026-12-16": 943
+    "2026-12-16": 943,
+    "2026-12-19": 811
    }
   },
   "adam0307a/freemux": {
@@ -9163,9 +9167,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-19",
    "reported": {
-    "2026-12-15": 57
+    "2026-12-15": 57,
+    "2026-12-19": 603
    }
   },
   "distinctperspective/neos-home-assistant-dashboard-kit": {
@@ -9211,11 +9216,12 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "reported": {
     "2026-12-16": 7532,
     "2026-12-17": 19043,
-    "2026-12-18": 26246
+    "2026-12-18": 26246,
+    "2026-12-19": 21500
    }
   },
   "current/matter": {
@@ -9362,10 +9368,11 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "reported": {
     "2026-12-16": 661,
-    "2026-12-18": 740
+    "2026-12-18": 740,
+    "2026-12-19": 759
    }
   },
   "JazzuLu/agent-offload": {
@@ -9435,10 +9442,11 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "reported": {
     "2026-12-17": 273,
-    "2026-12-18": 622
+    "2026-12-18": 622,
+    "2026-12-19": 897
    }
   },
   "huizhi-ai/AI-IAM": {
@@ -9448,10 +9456,11 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "reported": {
     "2026-12-17": 231,
-    "2026-12-18": 451
+    "2026-12-18": 451,
+    "2026-12-19": 756
    }
   },
   "witnesstodark/broken-sky": {
@@ -9630,9 +9639,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "reported": {
-    "2026-12-18": 1084
+    "2026-12-18": 1084,
+    "2026-12-19": 1478
    }
   },
   "xzx34/PaperDraw": {
@@ -9642,9 +9652,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "reported": {
-    "2026-12-18": 641
+    "2026-12-18": 641,
+    "2026-12-19": 880
    }
   },
   "voyager-so/physika": {
@@ -9702,9 +9713,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "reported": {
-    "2026-12-18": 821
+    "2026-12-18": 821,
+    "2026-12-19": 852
    }
   },
   "icodehq/icode-dive": {
@@ -9763,6 +9775,132 @@
     "Cloud"
    ],
    "last_seen": "2026-12-18"
+  },
+  "web-casa/divemakeup": {
+   "first_seen": "2026-12-19",
+   "kind": "Other",
+   "description": "Go desktop tool that tutors you through desktop tasks and can act as a computer-use agent, with MCP tools.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-19",
+   "reported": {
+    "2026-12-19": 93
+   }
+  },
+  "jd-opensource/AnyDive": {
+   "first_seen": "2026-12-19",
+   "kind": "Agent framework",
+   "description": "Voice-control framework for computers, phones and robots that you can interrupt.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-19",
+   "reported": {
+    "2026-12-19": 637
+   }
+  },
+  "ftooling/fcode": {
+   "first_seen": "2026-12-19",
+   "kind": "Coding agent",
+   "description": "Native Rust coding-agent harness with CLI, TUI and desktop apps.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-19",
+   "reported": {
+    "2026-12-19": 176
+   }
+  },
+  "DanteboIz420/immersive-section-skill": {
+   "first_seen": "2026-12-19",
+   "kind": "Skill",
+   "description": "Skill for Claude and ChatGPT that turns a reference image into a 3D scroll-driven website section.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-19",
+   "reported": {
+    "2026-12-19": 56
+   }
+  },
+  "khangvicky/Ui_Nexus_Agent": {
+   "first_seen": "2026-12-19",
+   "kind": "Dev tool",
+   "description": "Lets Claude Code, Codex and Antigravity chats on one Windows PC message each other.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-19",
+   "reported": {
+    "2026-12-19": 26
+   }
+  },
+  "51bodila/multi-model-cheat-codes": {
+   "first_seen": "2026-12-19",
+   "kind": "Agent framework",
+   "description": "Pattern for agents where a top model plans and cheaper models do the work.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-19",
+   "reported": {
+    "2026-12-19": 13
+   }
+  },
+  "AgriciDaniel/clipnic": {
+   "first_seen": "2026-12-19",
+   "kind": "MCP server",
+   "description": "Open-source AI video editor with an MCP server for Claude Code, Codex and Gemini.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-19",
+   "reported": {
+    "2026-12-19": 6
+   }
+  },
+  "VishalRaut2106/mitra": {
+   "first_seen": "2026-12-19",
+   "kind": "Other",
+   "description": "Open-source voice control for your screen on Windows, macOS and Linux.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-19",
+   "reported": {
+    "2026-12-19": 9
+   }
+  },
+  "rustyardorg/rustyard": {
+   "first_seen": "2026-12-19",
+   "kind": "Dev tool",
+   "description": "App store and package manager for Rust apps, with an MCP server.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-19",
+   "reported": {
+    "2026-12-19": 409
+   }
+  },
+  "nk-batman21/afar": {
+   "first_seen": "2026-12-19",
+   "kind": "Other",
+   "description": "afar controls Claude Code from a phone with end-to-end encryption",
+   "seen_in": [
+    "Claude Ecosystem"
+   ],
+   "last_seen": "2026-12-19"
+  },
+  "anthropics/rattle": {
+   "first_seen": "2026-12-19",
+   "kind": "Other",
+   "description": "Anthropic publishes Rattle, a verified Rust-like language, as a research preview",
+   "seen_in": [
+    "Pulse"
+   ],
+   "last_seen": "2026-12-19"
   }
  }
 }

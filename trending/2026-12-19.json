@@ -1,0 +1,318 @@
+{
+ "date": "2026-12-19",
+ "generated": "2026-12-19T02:51:38Z",
+ "headline": "walidboulanouar/freefall, an open-source macOS voice and screen agent, is the fastest-growing repo, at about 21,500 stars.",
+ "periods": {
+  "daily": {
+   "topics": [
+    "Voice and screen agents",
+    "Agent skills",
+    "Coding agent tools",
+    "MCP servers"
+   ],
+   "repos": [
+    {
+     "repo": "web-casa/divemakeup",
+     "url": "https://github.com/web-casa/divemakeup",
+     "description": "Go desktop tool that tutors you through desktop tasks and can act as a computer-use agent, with MCP tools.",
+     "kind": "Other",
+     "language": "Go",
+     "stars": 93,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "jd-opensource/AnyDive",
+     "url": "https://github.com/jd-opensource/AnyDive",
+     "description": "Voice-control framework for computers, phones and robots that you can interrupt.",
+     "kind": "Agent framework",
+     "language": "JavaScript",
+     "stars": 637,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "ftooling/fcode",
+     "url": "https://github.com/ftooling/fcode",
+     "description": "Native Rust coding-agent harness with CLI, TUI and desktop apps.",
+     "kind": "Coding agent",
+     "language": "Rust",
+     "stars": 176,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "DanteboIz420/immersive-section-skill",
+     "url": "https://github.com/DanteboIz420/immersive-section-skill",
+     "description": "Skill for Claude and ChatGPT that turns a reference image into a 3D scroll-driven website section.",
+     "kind": "Skill",
+     "language": "",
+     "stars": 56,
+     "gained": 56,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "khangvicky/Ui_Nexus_Agent",
+     "url": "https://github.com/khangvicky/Ui_Nexus_Agent",
+     "description": "Lets Claude Code, Codex and Antigravity chats on one Windows PC message each other.",
+     "kind": "Dev tool",
+     "language": "JavaScript",
+     "stars": 26,
+     "gained": 26,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "51bodila/multi-model-cheat-codes",
+     "url": "https://github.com/51bodila/multi-model-cheat-codes",
+     "description": "Pattern for agents where a top model plans and cheaper models do the work.",
+     "kind": "Agent framework",
+     "language": "Shell",
+     "stars": 13,
+     "gained": 13,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "AgriciDaniel/clipnic",
+     "url": "https://github.com/AgriciDaniel/clipnic",
+     "description": "Open-source AI video editor with an MCP server for Claude Code, Codex and Gemini.",
+     "kind": "MCP server",
+     "language": "Rust",
+     "stars": 6,
+     "gained": 6,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "VishalRaut2106/mitra",
+     "url": "https://github.com/VishalRaut2106/mitra",
+     "description": "Open-source voice control for your screen on Windows, macOS and Linux.",
+     "kind": "Other",
+     "language": "JavaScript",
+     "stars": 9,
+     "gained": 9,
+     "source": "GitHub search"
+    }
+   ]
+  },
+  "weekly": {
+   "topics": [
+    "Voice and screen agents",
+    "Agent skills",
+    "MCP servers",
+    "Security agents",
+    "Agent identity"
+   ],
+   "repos": [
+    {
+     "repo": "walidboulanouar/freefall",
+     "url": "https://github.com/walidboulanouar/freefall",
+     "description": "Open-source macOS voice and screen agent that works with OpenAI, Anthropic, Gemini, OpenRouter or local models.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 21500,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "nexu-io/opentv",
+     "url": "https://github.com/nexu-io/opentv",
+     "description": "Short-drama and motion-comic templates for coding agents.",
+     "kind": "Skill",
+     "language": "TypeScript",
+     "stars": 1478,
+     "gained": 1478,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "cayden970207/nb3-pixel-character-craft",
+     "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
+     "description": "Agent skill for pixel-art 2D game character sprites.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 1188,
+     "gained": 1188,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "hejingzhouai/geminidock",
+     "url": "https://github.com/hejingzhouai/geminidock",
+     "description": "Runs macOS Gemini.app as a background CLI and MCP subagent.",
+     "kind": "MCP server",
+     "language": "Python",
+     "stars": 910,
+     "gained": 910,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "TiElixir/blender-anything",
+     "url": "https://github.com/TiElixir/blender-anything",
+     "description": "Rebuilds a filmed place in Blender at real size from phone video.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 897,
+     "gained": 897,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "xzx34/PaperDraw",
+     "url": "https://github.com/xzx34/PaperDraw",
+     "description": "Agent-operated harness that draws research paper figures and tables.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 880,
+     "gained": 880,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "Exploit-Garbage/Plumb",
+     "url": "https://github.com/Exploit-Garbage/Plumb",
+     "description": "Multi-agent system for vulnerability research.",
+     "kind": "Agent framework",
+     "language": "Python",
+     "stars": 852,
+     "gained": 852,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "zhenbai123/GPT-code-video-skills",
+     "url": "https://github.com/zhenbai123/GPT-code-video-skills",
+     "description": "Skill pack that generates code-based videos, with prompt reverse-engineering.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 811,
+     "gained": 811,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "xsser/agx",
+     "url": "https://github.com/xsser/agx",
+     "description": "Bridges a Gemini web agent into Antigravity subagents.",
+     "kind": "Plugin",
+     "language": "Python",
+     "stars": 759,
+     "gained": 759,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "huizhi-ai/AI-IAM",
+     "url": "https://github.com/huizhi-ai/AI-IAM",
+     "description": "Identity, access control and gateway governance for humans and AI agents.",
+     "kind": "AI infra",
+     "language": "Java",
+     "stars": 756,
+     "gained": 756,
+     "source": "GitHub search"
+    }
+   ]
+  },
+  "monthly": {
+   "topics": [
+    "Voice and screen agents",
+    "Agent skills",
+    "MCP servers",
+    "Agent builders"
+   ],
+   "repos": [
+    {
+     "repo": "walidboulanouar/freefall",
+     "url": "https://github.com/walidboulanouar/freefall",
+     "description": "Open-source macOS voice and screen agent that works with OpenAI, Anthropic, Gemini, OpenRouter or local models.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 21500,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "nexu-io/opentv",
+     "url": "https://github.com/nexu-io/opentv",
+     "description": "Short-drama and motion-comic templates for coding agents.",
+     "kind": "Skill",
+     "language": "TypeScript",
+     "stars": 1478,
+     "gained": 1478,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "cayden970207/nb3-pixel-character-craft",
+     "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
+     "description": "Agent skill for pixel-art 2D game character sprites.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 1188,
+     "gained": 1188,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "hejingzhouai/geminidock",
+     "url": "https://github.com/hejingzhouai/geminidock",
+     "description": "Runs macOS Gemini.app as a background CLI and MCP subagent.",
+     "kind": "MCP server",
+     "language": "Python",
+     "stars": 910,
+     "gained": 910,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "TiElixir/blender-anything",
+     "url": "https://github.com/TiElixir/blender-anything",
+     "description": "Rebuilds a filmed place in Blender at real size from phone video.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 897,
+     "gained": 897,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "xzx34/PaperDraw",
+     "url": "https://github.com/xzx34/PaperDraw",
+     "description": "Agent-operated harness that draws research paper figures and tables.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 880,
+     "gained": 880,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "Exploit-Garbage/Plumb",
+     "url": "https://github.com/Exploit-Garbage/Plumb",
+     "description": "Multi-agent system for vulnerability research.",
+     "kind": "Agent framework",
+     "language": "Python",
+     "stars": 852,
+     "gained": 852,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "bookwjitchieni1986/blender-ai-mcp-addon",
+     "url": "https://github.com/bookwjitchieni1986/blender-ai-mcp-addon",
+     "description": "AI assistant and MCP server for Blender.",
+     "kind": "MCP server",
+     "language": "",
+     "stars": 614,
+     "gained": 614,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "A7s-AI/a7s-builder",
+     "url": "https://github.com/A7s-AI/a7s-builder",
+     "description": "Agent-native full-stack builder for Cloudflare Workers.",
+     "kind": "Dev tool",
+     "language": "TypeScript",
+     "stars": 603,
+     "gained": 603,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "rustyardorg/rustyard",
+     "url": "https://github.com/rustyardorg/rustyard",
+     "description": "App store and package manager for Rust apps, with an MCP server.",
+     "kind": "Dev tool",
+     "language": "Rust",
+     "stars": 409,
+     "gained": 409,
+     "source": "GitHub search"
+    }
+   ]
+  }
+ }
+}

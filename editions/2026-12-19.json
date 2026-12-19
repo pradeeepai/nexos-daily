@@ -1,0 +1,373 @@
+{
+ "date": "2026-12-19",
+ "generated": "2026-12-19T02:51:38Z",
+ "sections": {
+  "tech-news": {
+   "routine": "tech-news",
+   "status": "done",
+   "headline": "Google ships Gemini Helium, and Anthropic limits AI R&D progress in its next Opus model.",
+   "filed": "2026-12-19T02:40:00Z",
+   "note": "Anthropic safeguards post could not be fetched; its summary comes from the Anthropic newsroom page.",
+   "items": [
+    {
+     "title": "Anthropic blocks pretraining research on next Opus model",
+     "body": "Anthropic announced new safeguards on AI research on 18 Dec. The company will block pretraining research on its next Opus model. It will also slow how fast Claude improves at LLM research and development work. The newsroom page gives a short summary only.",
+     "why": "This change can affect when and how the next Opus model reaches the Claude API and Bedrock.",
+     "topics": [
+      "Claude",
+      "AI policy"
+     ],
+     "source": "Anthropic newsroom",
+     "url": "https://www.anthropic.com/news",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "Google releases Gemini Helium with 1M context at $1.50 input",
+     "body": "Google released Gemini Helium on 18 Dec. It has a 1 million token context window. The price is $1.50 per million input tokens and $7.50 per million output tokens on the Google blog page (one Google post says $7 output). Google reports 55 on the Artificial Analysis Intelligence Index v5.1 and 64.7% on HLE-Diamond. It is available in the Gemini API, AI Studio, Antigravity, Gemini for business and the Gemini app.",
+     "why": "Helium is a lower-cost model for high-volume agent and subagent workloads on the Gemini API.",
+     "topics": [
+      "Gemini",
+      "New models"
+     ],
+     "source": "Google blog",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+     "date": "2026-12-18",
+     "also": [
+      {
+       "section": "Pulse",
+       "source": "Hacker News · 510 points · 429 comments",
+       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+      },
+      {
+       "section": "Trending on X",
+       "source": "X · @OfficialLoganK · 17098 likes · 939 reposts",
+       "url": "https://x.com/OfficialLoganK/status/2133964274292982215"
+      }
+     ]
+    },
+    {
+     "title": "Anthropic offers zero data retention with Enterprise Frontier Safeguards in public beta",
+     "body": "Anthropic announced on 18 Dec that companies on the Claude Platform can offer eligible customers zero data retention (ZDR) with Enterprise Frontier Safeguards. The feature is in public beta. Anthropic describes the safeguards as automated misuse detection with activity data stored in the customer's own cloud account. Flags go to the customer team.",
+     "why": "Teams that build on the Claude Platform can offer ZDR to customers and keep misuse monitoring.",
+     "topics": [
+      "Claude",
+      "Security"
+     ],
+     "source": "Anthropic · Enterprise Frontier Safeguards",
+     "url": "https://www.anthropic.com/news/enterprise-frontier-safeguards",
+     "date": "2026-12-18",
+     "also": [
+      {
+       "section": "Trending on X",
+       "source": "X · @claudeai · 4288 likes · 263 reposts",
+       "url": "https://x.com/claudeai/status/2133640163351777650"
+      }
+     ]
+    },
+    {
+     "title": "Anthropic updates FlashProve: provable inference up to 30x more efficient",
+     "body": "Anthropic updated FlashProve, a prototype tool for provable inference. It helps verify that a model provider runs the stated model. The new version is up to 30x more efficient. It can prove that safeguards were applied. It can also keep the model architecture private.",
+     "why": "FlashProve could let AWS and DevOps teams verify that a provider runs the model it claims to run.",
+     "topics": [
+      "Claude",
+      "Security"
+     ],
+     "source": "X · @AnthropicAI",
+     "url": "https://x.com/AnthropicAI/status/2133985631860846733",
+     "date": "2026-12-18",
+     "also": [
+      {
+       "section": "Trending on X",
+       "source": "X · @AnthropicAI · 3807 likes · 264 reposts",
+       "url": "https://x.com/AnthropicAI/status/2133985631860846733"
+      }
+     ]
+    },
+    {
+     "title": "OpenAI releases GPT-Live-1.2 with live video input",
+     "body": "OpenAI released GPT-Live-1.2 on 18 Dec. It handles full-duplex video, so it can listen, speak and see at the same time. It is the default voice model in ChatGPT and Codex for paid plans. It is available in the OpenAI API with a new speech_eagerness parameter and 10 new API voices. The page gives no context size or price.",
+     "why": "Developers can now build voice agents that see, listen and speak in one API session.",
+     "topics": [
+      "OpenAI",
+      "New models"
+     ],
+     "source": "OpenAI",
+     "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+     "date": "2026-12-18",
+     "also": [
+      {
+       "section": "Pulse",
+       "source": "Hacker News · 348 points · 158 comments",
+       "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+      },
+      {
+       "section": "Trending on X",
+       "source": "X · @OpenAI · 20322 likes · 1612 reposts",
+       "url": "https://x.com/OpenAI/status/2133960979360985268"
+      }
+     ]
+    },
+    {
+     "title": "Gemini API adds Managed Agents with hosted Linux sandbox",
+     "body": "Google announced Managed Agents on the Gemini API. One API call creates a hosted Linux sandbox. Agents can run code, manage files, search the web, and create triggers that run on a schedule. Google AI Studio can now show and manage these agents.",
+     "why": "One API call starts a sandboxed agent runtime, which reduces the infrastructure a team must run.",
+     "topics": [
+      "Agents",
+      "Gemini"
+     ],
+     "source": "X · @GoogleAIStudio",
+     "url": "https://x.com/GoogleAIStudio/status/2133673008145498177",
+     "date": "2026-12-18",
+     "also": [
+      {
+       "section": "Trending on X",
+       "source": "X · @GoogleAIStudio · 1079 likes · 106 reposts",
+       "url": "https://x.com/GoogleAIStudio/status/2133673008145498177"
+      }
+     ]
+    }
+   ]
+  },
+  "chips": {
+   "routine": "chips",
+   "status": "done",
+   "headline": "Google LiteRT brings Gemma 4 acceleration to NVIDIA, Apple and Intel desktop chips.",
+   "filed": "2026-12-19T02:40:00Z",
+   "note": "NVIDIA, AMD and Tom's Hardware pages showed no new items for 17-18 Dec. Paper items use Hugging Face titles only; no abstracts were read.",
+   "items": [
+    {
+     "title": "Google LiteRT adds NVIDIA, Apple and Intel accelerators for Gemma 4",
+     "body": "Google added three desktop backends to LiteRT: NVIDIA TensorRT RTX, Apple Core AI (Neural Engine) and OpenVINO for Intel NPUs. On an RTX 5080, Gemma 4 26B-A4B decode rises from 108.2 to 159.8 tokens/s, 1.4x faster than llama.cpp. On an M4 Pro, Gemma 4 E2B uses 13.2x less energy than the LiteRT GPU backend. Google ran these tests itself.",
+     "why": "Local inference on desktop NPUs and GPUs becomes faster and uses less energy.",
+     "topics": [
+      "NVIDIA",
+      "Apple silicon",
+      "Architecture"
+     ],
+     "source": "Google Developers Blog",
+     "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+     "date": "2026-12-17"
+    },
+    {
+     "title": "ESPA paper: trillion-parameter assistant on consumer devices",
+     "body": "ESPA is an efficient and secure personal assistant powered by trillion-parameter models on consumer devices. The DAGroup-PKU team submitted it to Hugging Face Daily Papers. It had 56 upvotes on 18 Dec. The listing gave no abstract or benchmark numbers.",
+     "why": "The paper targets private inference of very large models on local hardware.",
+     "topics": [
+      "AI research",
+      "Architecture"
+     ],
+     "source": "Hugging Face Daily Papers",
+     "url": "https://huggingface.co/papers",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "Recurva paper: explicit recursive self-improvement with nested loops",
+     "body": "Recurva proposes explicit recursive self-improvement through nested loops. The LARK Lab at HKUST-GZ submitted it to Hugging Face Daily Papers. It had 43 upvotes on 18 Dec. The listing gave no abstract or results.",
+     "why": "The method relates to current work on automated AI research loops.",
+     "topics": [
+      "AI research",
+      "Architecture"
+     ],
+     "source": "Hugging Face Daily Papers",
+     "url": "https://huggingface.co/papers",
+     "date": "2026-12-18"
+    }
+   ]
+  },
+  "ecosystem": {
+   "routine": "ecosystem",
+   "status": "done",
+   "headline": "Inkdrop MCP Server 1.12.0 serves agent skills that Claude Code discovers by itself.",
+   "filed": "2026-12-19T02:40:00Z",
+   "note": "Growth rates were not available; star counts are from GitHub search on 19 Dec. Install commands are not given by the sources.",
+   "items": [
+    {
+     "title": "Inkdrop MCP Server 1.12.0 serves agent skills through MCP",
+     "body": "Inkdrop released MCP Server v1.12.0. It serves the Inkdrop agent skills through the MCP skills extension. The post says Claude Code discovers them automatically, so users do not need to install them by hand.",
+     "why": "It shows skills delivered over MCP, so Claude Code finds them without a manual install.",
+     "topics": [
+      "Skills",
+      "MCP"
+     ],
+     "source": "X · @inkdrop_app · 48 likes · 2 reposts",
+     "url": "https://x.com/inkdrop_app/status/2133920797425324337",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "afar controls Claude Code from a phone with end-to-end encryption",
+     "body": "afar by nk-batman21 lets a user control Claude Code from a phone with end-to-end encryption. It also lets Claude use the user's signed-in Chrome. The repository was created on 13 Dec 2026 and has 23 stars.",
+     "why": "It supports remote supervision of long agent runs.",
+     "topics": [
+      "Setups",
+      "Claude Code"
+     ],
+     "source": "GitHub · nk-batman21/afar · 23 stars",
+     "url": "https://github.com/nk-batman21/afar",
+     "date": "2026-12-13"
+    }
+   ]
+  },
+  "tech-pulse": {
+   "routine": "tech-pulse",
+   "status": "done",
+   "headline": "Google launched Gemini Helium, a cheaper and faster model that scores 55 on the Artificial Analysis Intelligence Index.",
+   "filed": "2026-12-19T02:21:00Z",
+   "note": "Pulse draws on Hacker News front page for 2026-12-18 and Reddit top posts of the day through Composio. r/MachineLearning and r/devops had no post with real value. GitHub Trending pages gave no repo names.",
+   "items": [
+    {
+     "title": "Anthropic publishes Rattle, a verified Rust-like language, as a research preview",
+     "body": "Rattle is a dependently typed language with Rust-like syntax and a borrow checker. Functions carry requires and ensures contracts that become proof obligations. A verified backend lowers the code to x86-64 Linux executables. The repository is Apache-2.0, unmaintained and not security audited.",
+     "why": "It shows a path to programs proven correct down to the x86 executable bytes.",
+     "topics": [
+      "Claude",
+      "AI research"
+     ],
+     "source": "Hacker News · 467 points · 323 comments",
+     "url": "https://github.com/anthropics/rattle",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "Developer ports KiCad to Rust with 21x faster design rule checks",
+     "body": "The author says the Rust port of KiCad runs design rule checks 21x faster and includes a built-in autorouter. Claude edits the design live. The author reports 56% better token efficiency. These numbers come from the post and are not independently checked.",
+     "why": "It is a worked example of Claude editing a large engineering tool live.",
+     "topics": [
+      "Claude",
+      "AI tools"
+     ],
+     "source": "r/ClaudeAI · 861 upvotes · 79 comments",
+     "url": "https://reddit.com/r/ClaudeAI/comments/1ynv0x1/vibe_hardware_is_real_i_ported_all_of_kicad_to/",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "Hamel Husain: public AI benchmark scores mislead model choices",
+     "body": "The article lists flawed tasks, buggy graders, wrong answer keys, reward hacking and hidden averaging in public benchmarks. It advises engineers to read about an hour of agent traces before they trust a benchmark. It also advises teams to build task-specific evals. Public benchmarks remain useful to shortlist models.",
+     "why": "It gives a concrete method to pick models for production work.",
+     "topics": [
+      "AI research",
+      "AI tools"
+     ],
+     "source": "Hacker News · 432 points · 165 comments",
+     "url": "https://hamel.dev/blog/posts/benchmarks/",
+     "date": "2026-12-18"
+    }
+   ]
+  },
+  "aws-news": {
+   "routine": "aws-news",
+   "status": "done",
+   "headline": "EC2 Graviton5 instances C9g and M9g are now available in Asia Pacific (Mumbai).",
+   "filed": "2026-12-19T02:21:00Z",
+   "note": "AWS GitHub check found no new repo with enough stars that earlier editions had not listed. Star counts for aws/neptune-memory differ between sources (3 on its page), so it is skipped. The What's New feed showed Dec 17 and 18 items only.",
+   "items": [
+    {
+     "title": "EC2 C9g, C9gd, M9g and M9gd Graviton5 instances reach Mumbai",
+     "body": "AWS says C9g and M9g give up to 25% better compute performance than Graviton4 C8g and M8g. They are the first instances with the Nitro Isolation Engine. The d variants add local NVMe storage. You can buy them with Savings Plans, On-Demand, Spot, Dedicated Instances or Dedicated Hosts.",
+     "why": "Teams in India get the newest Arm instances with lower latency.",
+     "topics": [
+      "Containers",
+      "Cost"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c9g-m9g-instances-aws-asia-pacific-mumbai/",
+     "date": "2026-12-17"
+    },
+    {
+     "title": "Amazon Connect shows AI agent traces and flow logs for chat",
+     "body": "Managers can review each trace: which agents took part, their reasoning, the tools they called and any errors. It works in every Region where Amazon Connect Customer AI Agents run. The page refers to the Amazon Connect pricing page for cost.",
+     "why": "Teams can debug AI agents in production chat flows.",
+     "topics": [
+      "Agents"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-visibility-ai-agents-self-service-chat-traces-flow-logs/",
+     "date": "2026-12-17"
+    },
+    {
+     "title": "Aurora PostgreSQL adds database cluster groups in preview",
+     "body": "A group manages several clusters for upgrades, maintenance, monitoring and point-in-time backups. A serverless routing layer sends each query to the right cluster. You can move tables or databases between clusters while the source serves traffic. The preview runs on Aurora PostgreSQL 19.0 in US East (Ohio) with no extra charge.",
+     "why": "One routing endpoint can spread data over many clusters.",
+     "topics": [
+      "DevOps"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/database-cluster-groups-aurora-postgresql-preview",
+     "date": "2026-12-17"
+    },
+    {
+     "title": "CloudFormation stack aliases let you rename stacks without recreation",
+     "body": "An alias adds a second name to an existing stack. You can use it in any operation except stack creation. Both names keep working while you update scripts and pipelines. It is free in every Region where CloudFormation runs.",
+     "why": "You can rename a stack without touching its resources.",
+     "topics": [
+      "DevOps"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudformation-stack-aliases/",
+     "date": "2026-12-17"
+    },
+    {
+     "title": "Iceberg materialized views build SQL data pipelines on Glue and EMR",
+     "body": "A view stores a precomputed query result as an Iceberg table in the AWS Glue Data Catalog. It refreshes by merging only changed rows. It works with Lake Formation and Spark Declarative Pipelines in AWS Glue 6.1 and Amazon EMR 8.2. The page gives no pricing.",
+     "why": "Data teams get incremental refresh with row and column access control.",
+     "topics": [
+      "DevOps"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/iceberg-materialized-views-for-data-pipelines/",
+     "date": "2026-12-17"
+    },
+    {
+     "title": "AWS Config items can flow into CloudWatch Logs",
+     "body": "Config configuration items go to CloudWatch Logs for queries in Logs Insights or CloudWatch Omni. Setup works with customer managed recorders. Organization rules can centralize the items. It is in all commercial Regions except Middle East (Bahrain), at standard vended log rates.",
+     "why": "Security teams can alarm on resource changes such as a new open security group rule.",
+     "topics": [
+      "Security",
+      "DevOps"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-aws-config-items/",
+     "date": "2026-12-17"
+    },
+    {
+     "title": "S3 server access logs in CloudWatch support field selection",
+     "body": "You choose which fields to keep in S3 server access logs sent through CloudWatch Logs. Fewer fields lower storage and ingestion cost. The rollout reaches all Regions over the next few weeks.",
+     "why": "You can cut log size and cost by dropping fields.",
+     "topics": [
+      "Cost"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-server-access-logs-field-selection-cloudwatch",
+     "date": "2026-12-17"
+    }
+   ]
+  },
+  "layoffs": {
+   "routine": "layoffs",
+   "status": "done",
+   "headline": "Qualcomm confirmed global job cuts on December 18 after annual employee reviews.",
+   "filed": "2026-12-19T02:21:00Z",
+   "note": "GameMaker (announced 2026-12-16) is older than 48 hours. The paper already reported Vanta, GoPro and Trellix.",
+   "items": [
+    {
+     "title": "Qualcomm confirms global job cuts after performance reviews",
+     "body": "Qualcomm confirmed global layoffs on 2026-12-18. It did not give a total number. A filing tied to the Alphawave acquisition says about 5% of Alphawave employees now at Qualcomm are expected to be laid off. Reports link the cuts to weak consumer electronics sales and high memory prices.",
+     "why": "A chip supplier cuts staff as consumer electronics sales fall.",
+     "topics": [
+      "Layoffs",
+      "Big tech"
+     ],
+     "source": "WTBX",
+     "url": "https://wtbx.com/2026/12/18/qualcomm-confirms-it-is-cutting-jobs/",
+     "date": "2026-12-18",
+     "company": "Qualcomm",
+     "count": null,
+     "pct": null,
+     "country": "Global",
+     "location": "",
+     "industry": "Semiconductors",
+     "kind": "layoff"
+    }
+   ]
+  }
+ },
+ "briefing": "Good morning. This is The Nexos Daily for Saturday, 19 December 2026.\n\nAnthropic announced new safeguards on AI research. It will block pretraining research on its next Opus model, and it will slow how fast Claude improves at language model research and development. Anthropic also updated FlashProve, a prototype for provable inference. It helps check that a provider runs the stated model, and it is now up to 30 times more efficient. Companies on the Claude Platform can now offer zero data retention with Enterprise Frontier Safeguards, in public beta.\n\nIn security, Anthropic published Rattle as a research preview. It is a verified language with Rust-like syntax, where function contracts become proofs. Hamel Husain warns that public benchmark scores mislead model choices, and he advises engineers to read agent traces first.\n\nIn the Claude ecosystem, Inkdrop MCP Server version 1.12 serves agent skills that Claude Code finds by itself. A developer ported KiCad to Rust and lets Claude edit circuit designs live. afar lets you control Claude Code from a phone with end-to-end encryption.\n\nIn models, Google released Gemini Helium with a 1 million token context. It costs 1 dollar 50 per million input tokens. OpenAI released GPT Live 1.2, which listens, speaks and sees at the same time. It is the default voice model in ChatGPT and Codex for paid plans. The Gemini API adds Managed Agents, which start a hosted Linux sandbox with one call.\n\nIn chips, Google LiteRT adds NVIDIA, Apple and Intel accelerators for Gemma 4. On an RTX 5080, decode speed rises from about 108 to 160 tokens per second.\n\nOn AWS, Graviton5 C9g and M9g instances are now available in Mumbai. Aurora PostgreSQL adds database cluster groups in preview. CloudFormation stack aliases let you rename stacks without recreating them. Iceberg materialized views build SQL data pipelines on Glue and EMR. Amazon Connect now shows AI agent traces for chat.\n\nIn layoffs, Qualcomm confirmed global job cuts after its annual reviews, with no total number.\n\nThere were no major gadget launches in the last 48 hours.\n\nOn GitHub, freefall, a voice and screen agent for macOS, is still the fastest growing repository.\n\nThat is the news for today."
+}
