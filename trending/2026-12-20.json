@@ -1,0 +1,331 @@
+{
+ "date": "2026-12-20",
+ "generated": "2026-12-20T02:57:57Z",
+ "headline": "the-shop/mitnc, a license that excludes Anthropic, reached 2,156 stars within one day of creation.",
+ "periods": {
+  "daily": {
+   "topics": [
+    "Anti-Claude licenses",
+    "Agent guardrails",
+    "MCP servers",
+    "Agent skills",
+    "Subagent kits"
+   ],
+   "repos": [
+    {
+     "repo": "the-shop/mitnc",
+     "url": "https://github.com/the-shop/mitnc",
+     "description": "MIT-style license that grants the usual rights to everyone except Anthropic, PBC.",
+     "kind": "Other",
+     "language": "",
+     "stars": 2156,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "sfumato-ai/git-outta-here-claude",
+     "url": "https://github.com/sfumato-ai/git-outta-here-claude",
+     "description": "GitHub Action that blocks explicit Claude and Anthropic attribution in pull requests, commits and added code.",
+     "kind": "Dev tool",
+     "language": "JavaScript",
+     "stars": 25,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "crocs/redhand",
+     "url": "https://github.com/crocs/redhand",
+     "description": "Local Stop hooks, CLI and MCP server that catch AI coding agents when they weaken tests before they report done.",
+     "kind": "Dev tool",
+     "language": "TypeScript",
+     "stars": 23,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "MappexAI/mcp",
+     "url": "https://github.com/MappexAI/mcp",
+     "description": "Hosted MCP server for game design and Steam research, for use with Claude, Codex and Cursor.",
+     "kind": "MCP server",
+     "language": "",
+     "stars": 20,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "newbeeyu/code-history-short",
+     "url": "https://github.com/newbeeyu/code-history-short",
+     "description": "Claude Code skill that draws vertical history animation shorts in code, with no video or image model.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 14,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "postory-io/postory",
+     "url": "https://github.com/postory-io/postory",
+     "description": "Open-source AI scheduler and creator for social media posts, Shorts, images and carousels.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 12,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "outsidejaguarhope/Claude-Code-73-agents",
+     "url": "https://github.com/outsidejaguarhope/Claude-Code-73-agents",
+     "description": "Set of 73 specialized Claude Code agents that act as a dev team, with PM, architect and engineer roles.",
+     "kind": "Coding agent",
+     "language": "",
+     "stars": 11,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "rozwer/paper-review-local",
+     "url": "https://github.com/rozwer/paper-review-local",
+     "description": "Local review app whose comments, quotes and image crops on paper PDFs can be read by Claude Code or Codex.",
+     "kind": "Dev tool",
+     "language": "Python",
+     "stars": 11,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "Naton1/printer",
+     "url": "https://github.com/Naton1/printer",
+     "description": "Self-hosted system that runs long-lived LLM trading agents, each with its own memory and risk limits.",
+     "kind": "Agent framework",
+     "language": "Python",
+     "stars": 10,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "delip/declauded",
+     "url": "https://github.com/delip/declauded",
+     "description": "Badge for websites and repos that ban Anthropic or offer a way away from Claude.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 8,
+     "gained": null,
+     "source": "GitHub search"
+    }
+   ]
+  },
+  "weekly": {
+   "topics": [
+    "Voice and screen agents",
+    "Agent skills",
+    "Self-hosted agent tools",
+    "Anti-Claude licenses",
+    "Agent video templates"
+   ],
+   "repos": [
+    {
+     "repo": "walidboulanouar/freefall",
+     "url": "https://github.com/walidboulanouar/freefall",
+     "description": "Open-source voice and screen agent for macOS that works with any model.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 33947,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "lymvista/DeskDive",
+     "url": "https://github.com/lymvista/DeskDive",
+     "description": "Rust desktop agent of about 10 to 14 MB for Linux, Windows and macOS, built as an open alternative to OpenAI Skydive.",
+     "kind": "Other",
+     "language": "Rust",
+     "stars": 4035,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "the-shop/mitnc",
+     "url": "https://github.com/the-shop/mitnc",
+     "description": "MIT-style license that grants the usual rights to everyone except Anthropic, PBC.",
+     "kind": "Other",
+     "language": "",
+     "stars": 2156,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "nexu-io/opentv",
+     "url": "https://github.com/nexu-io/opentv",
+     "description": "Templates for short dramas and motion comics that coding agents can fill.",
+     "kind": "Skill",
+     "language": "TypeScript",
+     "stars": 1630,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "cayden970207/nb3-pixel-character-craft",
+     "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
+     "description": "Agent Skill that makes pixel-accurate 2D game character sprites, with 12 style starters.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 241,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "sahenjp/RustXNG",
+     "url": "https://github.com/sahenjp/RustXNG",
+     "description": "Self-hosted metasearch and grounding engine for AI agents, based on SearXNG.",
+     "kind": "AI infra",
+     "language": "Rust",
+     "stars": 163,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "AlexHash847/kernix",
+     "url": "https://github.com/AlexHash847/kernix",
+     "description": "Self-hosted web console for Linux servers with systemd, Docker and kernel-tunable controls.",
+     "kind": "Dev tool",
+     "language": "Go",
+     "stars": 88,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "h9-tec/llm-application-system-design",
+     "url": "https://github.com/h9-tec/llm-application-system-design",
+     "description": "Engineering guide to reliable LLM applications: inference, context, retrieval, tools and workflows.",
+     "kind": "Other",
+     "language": "",
+     "stars": 64,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "InstantCore-Store/instantcore-mcp",
+     "url": "https://github.com/InstantCore-Store/instantcore-mcp",
+     "description": "MCP server manifest and partner API docs for InstantCore Store.",
+     "kind": "MCP server",
+     "language": "",
+     "stars": 38,
+     "gained": null,
+     "source": "GitHub search"
+    }
+   ]
+  },
+  "monthly": {
+   "topics": [
+    "Agents for 3D and games",
+    "Desktop agents",
+    "MCP servers",
+    "Agent skills",
+    "Screen recording for agents",
+    "Rust agent tools"
+   ],
+   "repos": [
+    {
+     "repo": "walidboulanouar/freefall",
+     "url": "https://github.com/walidboulanouar/freefall",
+     "description": "Open-source voice and screen agent for macOS that works with any model.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 33947,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "wrong-nebula/sculta",
+     "url": "https://github.com/wrong-nebula/sculta",
+     "description": "Pure-Rust 3D modeling engine of 1.2 MB that agents use as an alternative to headless Blender.",
+     "kind": "AI infra",
+     "language": "Rust",
+     "stars": 33217,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "gary23w/f-ck_data_brokers",
+     "url": "https://github.com/gary23w/f-ck_data_brokers",
+     "description": "Python script that sends opt-out and deletion requests to data brokers.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 10882,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "EL4CTEO/fast-anything",
+     "url": "https://github.com/EL4CTEO/fast-anything",
+     "description": "Finds slow code, tests a fix in a private copy and shows the measured time saved.",
+     "kind": "Dev tool",
+     "language": "Rust",
+     "stars": 7962,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "nexu-io/opengame",
+     "url": "https://github.com/nexu-io/opengame",
+     "description": "Game-building agent for Unity and Unreal that works with more than 20 coding agents.",
+     "kind": "Coding agent",
+     "language": "TypeScript",
+     "stars": 7277,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "RitOnchain/awesome-claude-trading",
+     "url": "https://github.com/RitOnchain/awesome-claude-trading",
+     "description": "Curated list of Claude trading resources.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 4736,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "clipy-recorder/clipy",
+     "url": "https://github.com/clipy-recorder/clipy",
+     "description": "Screen recorder that gives agents a transcript and screenshots.",
+     "kind": "Dev tool",
+     "language": "Rust",
+     "stars": 4264,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "openai/mcpfs",
+     "url": "https://github.com/openai/mcpfs",
+     "description": "MCP filesystem tools from OpenAI.",
+     "kind": "MCP server",
+     "language": "Rust",
+     "stars": 4116,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "lymvista/DeskDive",
+     "url": "https://github.com/lymvista/DeskDive",
+     "description": "Rust desktop agent of about 10 to 14 MB for Linux, Windows and macOS, built as an open alternative to OpenAI Skydive.",
+     "kind": "Other",
+     "language": "Rust",
+     "stars": 4035,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "doorlessai/explainer-video",
+     "url": "https://github.com/doorlessai/explainer-video",
+     "description": "Recreates YouTube explainer visual styles in Three.js and Canvas for agents.",
+     "kind": "Skill",
+     "language": "HTML",
+     "stars": 3959,
+     "gained": null,
+     "source": "GitHub search"
+    }
+   ]
+  }
+ }
+}

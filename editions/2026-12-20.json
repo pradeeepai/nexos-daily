@@ -1,0 +1,332 @@
+{
+ "date": "2026-12-20",
+ "generated": "2026-12-20T02:57:57Z",
+ "sections": {
+  "tech-news": {
+   "routine": "tech-news",
+   "status": "done",
+   "headline": "Meta released Muse Glimmer 1.5, a 30B open-weight model with a 1M token context under Apache 2.0.",
+   "filed": "2026-12-20T02:40:00Z",
+   "note": "Window: 2026-12-18T18:30:00Z to 2026-12-19T18:30:00Z. GPT-6.3 Astra (11 December) was outside the window and is not listed.",
+   "items": [
+    {
+     "title": "Meta releases Muse Glimmer 1.5, a 30B open-weight model with 1M context",
+     "body": "Muse Glimmer 1.5 is a 30B dense multimodal model from Meta. It accepts text, image and video input. The context size is 1M tokens. The license is Apache 2.0. Weights are on dev.meta.ai and Hugging Face. Meta reports DeepSWE v1.1 74.1 and Terminal-Bench 4.1-AA 34.9. A tweet also says it is on the Meta API Platform. The source gives no price.",
+     "why": "A coding and agent model that runs on one consumer GPU can serve as a local or self-hosted option.",
+     "topics": [
+      "Open models",
+      "New models"
+     ],
+     "source": "TestingCatalog; X @AIatMeta",
+     "url": "https://www.testingcatalog.com/meta-releases-muse-glimmer-1-5-for-local-coding-and-ai-agents/",
+     "date": "2026-12-18",
+     "also": [
+      {
+       "section": "Trending on X",
+       "source": "X · @AIatMeta · 15615 likes · 1704 reposts",
+       "url": "https://x.com/AIatMeta/status/2134035004175028414"
+      },
+      {
+       "section": "Chips & Research",
+       "source": "TestingCatalog",
+       "url": "https://www.testingcatalog.com/meta-releases-muse-glimmer-1-5-for-local-coding-and-ai-agents/"
+      }
+     ]
+    },
+    {
+     "title": "Claude Code 2.1.353 makes MCP server skills generally available",
+     "body": "Claude Code v2.1.353 shipped on 18 December. Skills from MCP servers are now generally available. The release adds an earlier_results field to claude -p JSON output. Auto mode now shows Claude your deny rules. MCP sign-ins need a confirmation step after the browser flow. mcp_tool hooks can block actions when a server connection is lost.",
+     "why": "A skill can now come from an MCP server, so DevOps teams must review server-supplied instructions like vendor terms.",
+     "topics": [
+      "Claude Code",
+      "MCP",
+      "Skills"
+     ],
+     "source": "GitHub: anthropics/claude-code releases",
+     "url": "https://github.com/anthropics/claude-code/releases",
+     "date": "2026-12-18",
+     "also": [
+      {
+       "section": "Claude Ecosystem",
+       "source": "GitHub: anthropics/claude-code releases",
+       "url": "https://github.com/anthropics/claude-code/releases"
+      }
+     ]
+    },
+    {
+     "title": "Claude Opus 4.1 retires on Amazon Bedrock on January 8, 2027",
+     "body": "Claude Code v2.1.353 shows a retirement warning for Claude Opus 4.1. The model retires on Bedrock on 8 January 2027. It is already retired on Vertex AI (14 September 2026). Use the /model command to switch to another model. The same release deprecates cloud connections to DSA or original Diffie-Hellman servers from 4 January 2027.",
+     "why": "Bedrock users must move Opus 4.1 workloads to a newer model before the retirement date.",
+     "topics": [
+      "Claude",
+      "Bedrock"
+     ],
+     "source": "GitHub: anthropics/claude-code releases",
+     "url": "https://github.com/anthropics/claude-code/releases",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "OpenAI shares findings on human oversight of AI-assisted research",
+     "body": "OpenAI published early findings on human oversight of agent-mediated AI research. The post is titled Staying in the loop. OpenAI says it can be hard for researchers to see which choices Codex made. The post draws on how OpenAI researchers use Codex. The tweet announcing it had 2,918 likes. The full post was not read in detail.",
+     "why": "It gives a method to check which choices a coding agent made, which matters for agent audit trails.",
+     "topics": [
+      "OpenAI",
+      "AI research"
+     ],
+     "source": "OpenAI News",
+     "url": "https://openai.com/news",
+     "date": "2026-12-18",
+     "also": [
+      {
+       "section": "Trending on X",
+       "source": "X · @OpenAI · 2918 likes · 265 reposts",
+       "url": "https://x.com/OpenAI/status/2134016302587035725"
+      }
+     ]
+    }
+   ]
+  },
+  "chips": {
+   "routine": "chips",
+   "status": "done",
+   "headline": "OpenAI models wrote an Etched chip kernel that reached 97% of peak speed in 28 hours.",
+   "filed": "2026-12-20T02:40:00Z",
+   "note": "Only four items passed the 48-hour filter. No NVIDIA, AMD, TPU or Trainium release was confirmed in the window.",
+   "items": [
+    {
+     "title": "OpenAI models write Kimi-K3 kernel for Etched chip in 28 hours",
+     "body": "OpenAI and Etched say OpenAI models wrote a Kimi-K3 Gated MLA attention kernel from Etched documentation. The kernel reached 97% of the estimated roofline in 28 hours. Its output matched the reference with cosine similarity above 0.999. The chip architecture was outside the training data. Other claims: Kimi-K3-2.8T prefill +14.2%, and DeepSeek-V3.1 decode +27% to +116% by concurrency. All results are company-reported.",
+     "why": "AI-written kernels could shorten the time to support new accelerators in inference stacks.",
+     "topics": [
+      "Chips",
+      "AI research"
+     ],
+     "source": "Interesting Engineering; X @OpenAI",
+     "url": "https://interestingengineering.com/ai-robotics/openai-models-etched-chips-97-percent-roofline-28-hours",
+     "date": "2026-12-18",
+     "also": [
+      {
+       "section": "Trending on X",
+       "source": "X · @OpenAI · 6124 likes · 420 reposts",
+       "url": "https://x.com/OpenAI/status/2134053666172940345"
+      }
+     ]
+    },
+    {
+     "title": "Hybrid memory and neural method predicts tokens in 0.76 ms on one CPU core",
+     "body": "A paper by Antal van den Bosch combines a decision tree and a nearest-neighbour search over 83.7 million stored hidden states of a frozen 14M-parameter transformer. The output layer runs only on a few dozen candidate tokens. The hybrid scores 0.333 accuracy at 0.76 ms and 48 mJ per token. The plain transformer scores 0.251 at 1.19 ms and 74 mJ. A model five times larger scores 0.295 at 7.8 ms. The gain does not transfer to grammar or text-inference benchmarks.",
+     "why": "It shows CPU inference can gain accuracy and save energy without a larger model.",
+     "topics": [
+      "AI research",
+      "Architecture"
+     ],
+     "source": "arXiv 2612.28930; Hacker News",
+     "url": "https://arxiv.org/abs/2612.28930",
+     "date": "2026-12-17"
+    },
+    {
+     "title": "Cyberpunk 2077 on Linux reaches 98% of macOS speed on M5 Max",
+     "body": "A benchmark on a 16-inch MacBook Pro with M5 Max (40 GPU cores, 128 GB) ran Linux and macOS on the same machine. At High, 2560x1600, Linux reached 72.00 fps and macOS 73.13 fps (98.4%). At Low, 1920x1200, Linux reached 138.49 fps against 162.56 fps (85.2%). Linux uses a Mesa-based driver, Wine/Proton and FEX. The numbers are single best warm runs.",
+     "why": "It shows open GPU driver progress on Apple silicon, relevant to Arm Linux build and test hosts.",
+     "topics": [
+      "Apple silicon",
+      "Chips"
+     ],
+     "source": "weirdware.io; Hacker News (421 points)",
+     "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  "ecosystem": {
+   "routine": "ecosystem",
+   "status": "done",
+   "headline": "redhand adds stop hooks that catch coding agents when they weaken tests.",
+   "filed": "2026-12-20T02:42:00Z",
+   "note": "Star counts come from GitHub search results seen during this run. Install commands were not stated by the sources, so none are listed. The r/ClaudeAI top posts held no tool releases.",
+   "items": [
+    {
+     "title": "redhand adds stop hooks that catch agents weakening tests",
+     "body": "redhand, by crocs, provides stop hooks for coding agents. The hooks detect when an agent weakens tests. The repository was created on 19 December 2026 and has 23 stars.",
+     "why": "A hook that blocks weakened tests protects CI quality gates from agent shortcuts.",
+     "topics": [
+      "Hooks",
+      "Claude Code"
+     ],
+     "source": "GitHub · crocs · 23 stars",
+     "url": "https://github.com/crocs/redhand",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  "x-desk": {
+   "routine": "x-desk",
+   "status": "done",
+   "headline": "Meta released the open-weight Muse Glimmer 1.5 model and the post drew 15,615 likes.",
+   "filed": "2026-12-20T02:42:00Z",
+   "note": "About 31 posts read across three searches; 6 passed the filter. Post text was truncated in some results.",
+   "items": [
+    {
+     "title": "OpenAI Devs: Skydive computer agent now supports Windows",
+     "body": "OpenAI Devs announced that Skydive now runs on Windows. The post says the announcement text came from GPT-6.3 Astra. The post links to more details.",
+     "why": "Windows support widens where teams can run this agent product.",
+     "topics": [
+      "OpenAI",
+      "Agents"
+     ],
+     "source": "X · @OpenAIDevs · 15429 likes · 984 reposts",
+     "url": "https://x.com/OpenAIDevs/status/2134039628982423836",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "OpenAI Devs shows a 72-hour GPT-6.3 Astra world-building demo",
+     "body": "OpenAI Devs posted a demo with the line 'You can just build worlds.' The post credits GPT-6.3 Astra and a 72-hour run. The post links to the demo.",
+     "why": "It is a public example of long-running agent work.",
+     "topics": [
+      "OpenAI",
+      "Agents"
+     ],
+     "source": "X · @OpenAIDevs · 6493 likes · 296 reposts",
+     "url": "https://x.com/OpenAIDevs/status/2134018484606509530",
+     "date": "2026-12-18"
+    }
+   ]
+  },
+  "tech-pulse": {
+   "routine": "tech-pulse",
+   "status": "done",
+   "headline": "A developer found three parser bugs in Anthropic Rattle, a verified Rust-like language.",
+   "filed": "2026-12-20T02:21:00Z",
+   "note": "r/MachineLearning and r/devops had no post with real value. Reddit was read through Composio with read actions only.",
+   "items": [
+    {
+     "title": "Three bugs found in the parser of Anthropic's Rattle language",
+     "body": "Rattle is a Rust-like language that Anthropic released as a research preview with the AnTT proof assistant. Its parser is verified against its grammar. The author compared failing programs with near-identical accepted programs and found three cases that the parser rejects: an attribute before a char literal, a trait with a supertrait named spec, and a target clause after bounds. A reader later built the compiler and reproduced all three.",
+     "why": "The post shows a practical method to find grammar bugs in a parser that is formally verified against its specification.",
+     "topics": [
+      "AI tools",
+      "Claude"
+     ],
+     "source": "Hacker News · 560 points · 148 comments · r/ClaudeAI · 691 upvotes",
+     "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "GitLab.com adds post-quantum SSH keys and key exchange",
+     "body": "GitLab.com accepts the hybrid key type ssh-mldsa44-ed25519 for user keys and host keys, and the key exchange mlkem768x25519-sha256. Run ssh-keygen -t mldsa44-ed25519, add the public key in the GitLab profile, and set HostKeyAlgorithms and KexAlgorithms in ~/.ssh/config. GitLab 19.7 accepts the keys on Self-Managed and Dedicated. The key type is not available in FIPS mode.",
+     "why": "Teams can protect Git over SSH against future quantum attacks today, if the client runs OpenSSH 10.6 or later.",
+     "topics": [
+      "Security",
+      "DevOps"
+     ],
+     "source": "Hacker News · 286 points · 41 comments",
+     "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "1Password retires corporate Linux devices after a fake job interview breach",
+     "body": "A fake recruiter sent a developer a malicious coding exercise on 14 November. The attacker used an existing SSH connection to reach a corporate Linux machine, took a GitHub token, and downloaded private repositories from 17 November. Malicious code ran in production for 24 minutes before rollback. 1Password says no encrypted vaults were accessed. It now blocks inbound remote connections to corporate devices and tightens release controls.",
+     "why": "The incident shows how a coding test on a personal computer can lead to stolen tokens and a production release.",
+     "topics": [
+      "Security",
+      "DevOps"
+     ],
+     "source": "Hacker News · 230 points · 218 comments",
+     "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "Muse Glimmer 1.5 runs locally for 3D and web generation tests",
+     "body": "A user ran Muse Glimmer 1.5 at IQ3_XXS with Unsloth on an RTX 4070 12GB. The post reports 37.4 tokens per second for generation and 1,304 tokens per second for prompt processing. A second test compared it with Qwen4 35B A3B on a single-file HTML task through Opencode. Commenters say the output has more movement, and some report tool calling issues.",
+     "why": "Local model users get first numbers on a new open model from consumer GPUs.",
+     "topics": [
+      "Open models"
+     ],
+     "source": "r/LocalLLaMA · 397 upvotes · r/LocalLLaMA · 322 upvotes",
+     "url": "https://reddit.com/r/LocalLLaMA/comments/1yocqa1/muse_glimmer_15_iq3_xxs_running_on_an_rtx_4070/",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  "aws-news": {
+   "routine": "aws-news",
+   "status": "done",
+   "headline": "Amazon Bedrock now runs Claude Opus 5.5 inside the Seoul Region, so inference can stay in South Korea.",
+   "filed": "2026-12-20T02:22:00Z",
+   "note": "The What's New feed copy ended on 18 December. The GitHub repo page for aws/neptune-memory is a stored copy dated 4 December. Its star count comes from the GitHub search API.",
+   "items": [
+    {
+     "title": "Bedrock adds in-region Claude Opus 5.5 inference in Seoul",
+     "body": "Amazon Bedrock now supports in-region inference for Claude Opus 5.5 in the Asia Pacific (Seoul) Region. Inference and data stay within South Korea. AWS names financial services, healthcare and the public sector as target users. The page gives no inference profile details.",
+     "why": "Teams in regulated sectors in South Korea can keep prompts and data inside the country.",
+     "topics": [
+      "Bedrock",
+      "Claude"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-opus-5-5-seoul/",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "SageMaker inference recommendations accept latency and cost targets",
+     "body": "You can set a target for time to first token, end-to-end latency (p50 or p90), requests per second, or cost per million output tokens. SageMaker AI benchmarks the model on up to three instance types and marks each result MET or NOT_MET with an estimated cost. Set PerformanceTarget in CreateAIRecommendationJob. There is no extra charge for targets. The feature runs in seven Regions, including Singapore and Tokyo.",
+     "why": "Engineers can state a target and get the cheapest benchmarked GPU setup that meets it.",
+     "topics": [
+      "DevOps",
+      "Cost"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-ai-performance-targets/",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "Aurora DSQL adds three-active multi-Region clusters",
+     "body": "A multi-Region Aurora DSQL cluster used to have two peer Regions and one witness Region without an endpoint. In the new topology, all three Regions have an endpoint and a full copy of the data. Each one serves reads and writes to one strongly consistent database. You choose the topology when you create the cluster.",
+     "why": "All three peered Regions now serve reads and writes, with no idle witness Region.",
+     "topics": [
+      "Serverless"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-three-active-multi-region-cluster-peering/",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "Lambda durable functions can stop executions in bulk",
+     "body": "The new StopDurableExecutionsByFunction API starts a background job. You can filter by function version, a started-before time, and running or paused state. A dry run previews the job. Track it with GetDurableExecutionJob and ListDurableExecutionJobs, and cancel it with CancelDurableExecutionJob. There is no added charge.",
+     "why": "Operators can clear stuck or outdated executions after a bad deploy with one API call.",
+     "topics": [
+      "Serverless",
+      "DevOps"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/lambda-bulk-stop-executions/",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "AWS WAF labels residential proxy, VPN and Tor traffic",
+     "body": "AWS WAF now adds labels for residential proxies, open proxies, VPNs and Tor nodes, with the provider name when known. The labels cover more IP addresses than the Anonymous IP managed rule group. Use them in custom rules. The labels alone do not change request handling. There is no extra charge. The feature is available in all WAF Regions except Bahrain.",
+     "why": "You can rate limit or challenge anonymized traffic on sign-in and checkout paths without a managed rule group.",
+     "topics": [
+      "Security"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-ip-category-labels/",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "Control Tower Account Factory for Terraform 1.25.0 adds VPC creation",
+     "body": "AFT 1.25.0 runs in the AWS European Sovereign Cloud. It can create a VPC for new accounts with the Regions, CIDR range, Availability Zone count and subnets you set. It can vend accounts into controls-only OUs. Two opt-in options verify the Terraform CLI by SHA256 or SHA512 checksum and enforce dependency lock files. Both are off by default.",
+     "why": "Platform teams get VPC vending, Sovereign Cloud support and optional Terraform supply-chain checks.",
+     "topics": [
+      "DevOps",
+      "Security"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-control-tower-aft/",
+     "date": "2026-12-18"
+    }
+   ]
+  }
+ },
+ "briefing": "Good morning. This is The Nexos Daily for Sunday, 20 December 2026.\n\nMeta released Muse Glimmer 1.5, a 30 billion parameter dense model with open weights under the Apache 2 license. It accepts text, images and video, and it has a 1 million token context. With 4 bit weights, it runs at about 272 tokens per second on one RTX 5090. One user ran it at about 37 tokens per second on a 12 gigabyte RTX 4070.\n\nIn security, 1Password retired its corporate Linux devices after a breach that began with a fake job interview. GitLab dot com now accepts post-quantum SSH keys and key exchange. A developer found three bugs in the parser of Anthropic's Rattle language, even though the parser is formally verified against its grammar.\n\nIn the Claude ecosystem, Claude Code version 2.1.353 makes skills from MCP servers generally available. Some developers warn that an MCP server now also supplies instructions, so review the servers that you connect. Claude Opus 4.1 retires on Amazon Bedrock on 8 January 2027. Use the model command to switch. redhand adds stop hooks that catch agents when they weaken tests.\n\nIn models, OpenAI shared early findings on human oversight of AI-assisted research. Researchers cannot always see which choices Codex made.\n\nIn chips, OpenAI and Etched say that OpenAI models wrote an attention kernel for Etched's custom chip in 28 hours. It reached 97 percent of the estimated performance ceiling. A paper predicts tokens in less than one millisecond on one CPU core with a hybrid of memory and a small transformer.\n\nOn AWS, Bedrock runs Claude Opus 5.5 inside the Seoul Region. Aurora DSQL adds multi-Region clusters where all three Regions serve reads and writes. SageMaker inference recommendations now accept latency and cost targets. Lambda durable functions can stop executions in bulk. AWS WAF now labels residential proxy, VPN and Tor traffic.\n\nThere were no new tech layoffs and no major gadget launches in the last 48 hours.\n\nOn GitHub, mitnc, an MIT style license that excludes Anthropic, reached about 2,100 stars in one day.\n\nThe Week in review for 14 to 20 December is now on the site. The Skill of the week is Cloudflare's security audit skill, which turns a coding agent into a code auditor.\n\nThat is the news for today."
+}

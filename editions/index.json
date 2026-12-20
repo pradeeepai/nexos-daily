@@ -1,6 +1,11 @@
 {
  "editions": [
   {
+   "date": "2026-12-20",
+   "stories": 20,
+   "headline": "Meta releases Muse Glimmer 1.5, a 30B open-weight model with 1M context"
+  },
+  {
    "date": "2026-12-19",
    "stories": 22,
    "headline": "Anthropic blocks pretraining research on next Opus model"

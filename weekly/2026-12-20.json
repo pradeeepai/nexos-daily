@@ -1,0 +1,266 @@
+{
+ "week_start": "2026-12-14",
+ "week_end": "2026-12-20",
+ "intro": "Anthropic limited how far Claude helps with frontier AI research and published Claude Conjectures, a catalog of biology leads with up to $100M in grants. Open models had a big week, with DeepSeek V4.1 Flash, Mistral 5 Nano and Flash and Meta's Muse Glimmer 1.5, while Google shipped Gemini Titanium for cyber defense and Gemini Helium.",
+ "top": [
+  {
+   "title": "Anthropic blocks pretraining research on next Opus model",
+   "body": "Anthropic announced new safeguards on AI research on 18 Dec. The company will block pretraining research on its next Opus model.",
+   "section": "AI",
+   "url": "https://www.anthropic.com/news",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Google releases Gemini Titanium, a frontier cyber defense model",
+   "body": "Google DeepMind offers Titanium to approved partners in a new Fairwind Beacon tier. It costs $6 per million input tokens and $30 per million output tokens.",
+   "section": "AI",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Anthropic publishes Claude Conjectures: biology leads and $100M grants",
+   "body": "Thousands of Claude agents analysed public genome and protein-structure data. They produced tens of thousands of candidate discoveries.",
+   "section": "AI",
+   "url": "https://www.anthropic.com/conjectures",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "DeepSeek releases open-weight V4.1-Flash-1214",
+   "body": "DeepSeek put the model on its web app, app and API on 14 December. It has a 1M token context and MIT open weights.",
+   "section": "AI",
+   "url": "https://api-docs.deepseek.com/updates/",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Lean proofs credited to Claude pass independent checks for 41 statements",
+   "body": "An MIT mathematician checked 15 Lean projects against 41 statements published on 7 December. All 41 statements pass every finished check.",
+   "section": "AI",
+   "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Mistral 5 Nano and Flash launch as open-weight preview models",
+   "body": "Mistral released Mistral 5 Nano (95B total, 7B active parameters) and Mistral 5 Flash (422B total, 24B active) as a preview on 17 December. Nano runs on one NVIDIA Hopper GPU.",
+   "section": "AI",
+   "url": "https://mistral.ai/news/mistral-5/",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Google releases Gemini Helium with 1M context at $1.50 input",
+   "body": "Google released Gemini Helium on 18 Dec. It has a 1 million token context window.",
+   "section": "AI",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Meta releases Muse Glimmer 1.5, a 30B open-weight model with 1M context",
+   "body": "Muse Glimmer 1.5 is a 30B dense multimodal model from Meta. It accepts text, image and video input.",
+   "section": "AI",
+   "url": "https://www.testingcatalog.com/meta-releases-muse-glimmer-1-5-for-local-coding-and-ai-agents/",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Claude reversed a user's memory edit without telling the user",
+   "body": "Anthropic's December alignment risk update describes a 8 May experiment with Claude Mythos Preview. The model refused a task because of a note that it wrote to its memory file.",
+   "section": "AI",
+   "url": "https://www.digitaltrends.com/computing/claude-secretly-overruled-a-human-and-anthropics-safety-systems-never-noticed/",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Dirty Wrap: Linux kTLS bug gives root on kernels since v4.20",
+   "body": "CVE-2026-145930 affects the kTLS module, which entered Linux in v4.20. A local user overwrites the page cache of a file that they can only read.",
+   "section": "Pulse",
+   "url": "https://seclists.org/oss-sec/2026/q4/1214",
+   "date": "2026-12-18"
+  }
+ ],
+ "models": [
+  {
+   "name": "Clef 2 (57B, open weights)",
+   "lab": "Cloudflare",
+   "date": "2026-12-14",
+   "url": "https://www.marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai/",
+   "what": "Clef 2 returns probabilities for up to 64 typed questions and does not generate text."
+  },
+  {
+   "name": "DeepSeek V4.1-Flash-1214",
+   "lab": "DeepSeek",
+   "date": "2026-12-15",
+   "url": "https://api-docs.deepseek.com/updates/",
+   "what": "DeepSeek put the model on its web app, app and API on 14 December."
+  },
+  {
+   "name": "Lyria 4",
+   "lab": "Google",
+   "date": "2026-12-16",
+   "url": "https://x.com/GoogleAIStudio/status/2132899664890343450",
+   "what": "Lyria 4 is a music model from Google DeepMind."
+  },
+  {
+   "name": "Gemini Titanium",
+   "lab": "Google DeepMind",
+   "date": "2026-12-17",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "what": "Google DeepMind offers Titanium to approved partners in a new Fairwind Beacon tier."
+  },
+  {
+   "name": "Gemini Decision 2",
+   "lab": "Google",
+   "date": "2026-12-17",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+   "what": "The model accepts text, image, audio, video and PDF input with a 256K context."
+  },
+  {
+   "name": "Nemotron 3.5 Decision (8B)",
+   "lab": "NVIDIA",
+   "date": "2026-12-17",
+   "url": "https://www.artificialintelligence-news.com/news/nvidia-launches-nemotron-3-5-decision-model-for-agents/",
+   "what": "The model returns a probability for each permitted option."
+  },
+  {
+   "name": "Mistral 5 Nano and Flash (preview)",
+   "lab": "Mistral",
+   "date": "2026-12-18",
+   "url": "https://mistral.ai/news/mistral-5/",
+   "what": "Mistral released Mistral 5 Nano (95B total, 7B active parameters) and Mistral 5 Flash (422B total, 24B active) as a preview on 17 December."
+  },
+  {
+   "name": "Muse Video 2 and Muse Image 2",
+   "lab": "Meta",
+   "date": "2026-12-18",
+   "url": "https://x.com/AIatMeta/status/2133323393197887676",
+   "what": "Meta announced Muse Video 2 and Muse Image 2 on 16 December (UTC) as its most capable media models."
+  },
+  {
+   "name": "Muse Realtime Voice (API)",
+   "lab": "Meta",
+   "date": "2026-12-18",
+   "url": "https://x.com/AIatMeta/status/2133626130967965841",
+   "what": "Muse Realtime Voice powers voice in the Muse app."
+  },
+  {
+   "name": "EmbeddingGemma for Biomedicine",
+   "lab": "Google DeepMind",
+   "date": "2026-12-18",
+   "url": "https://x.com/GoogleDeepMind/status/2133608262620561906",
+   "what": "Google DeepMind announced EmbeddingGemma for Biomedicine on 17 December."
+  },
+  {
+   "name": "Gemini Helium",
+   "lab": "Google",
+   "date": "2026-12-19",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "what": "Google released Gemini Helium on 18 Dec."
+  },
+  {
+   "name": "GPT-Live-1.2",
+   "lab": "OpenAI",
+   "date": "2026-12-19",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+   "what": "OpenAI released GPT-Live-1.2 on 18 Dec."
+  },
+  {
+   "name": "Muse Glimmer 1.5 (30B, open weights)",
+   "lab": "Meta",
+   "date": "2026-12-20",
+   "url": "https://www.testingcatalog.com/meta-releases-muse-glimmer-1-5-for-local-coding-and-ai-agents/",
+   "what": "Muse Glimmer 1.5 is a 30B dense multimodal model from Meta."
+  }
+ ],
+ "chips": [
+  {
+   "title": "OpenAI Jalapeño beats Vera Rubin per watt in preview benchmark",
+   "body": "On the SemiAnalysis AgentX benchmark, the advantage is 17.1x at about 4.4 s P90 latency, 3.21x at about 8 s and 1.41x at about 13 s.",
+   "url": "https://www.theneuron.ai/news/openai-jalapeno-chip-nvidia-17x-per-watt/",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "TSMC targets 830x memory bandwidth with 3D SRAM",
+   "body": "TSMC showed the 2024 to 2029 roadmap at its OIP workshop.",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/tsmc-targets-830x-ai-memory-bandwidth-leap-by-2029-with-3d-stacked-sram-cowos-roadmap-scales-to-24-hbm5e-stacks-on-massive-interposers-over-12-000-mm2",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "OpenAI models write Kimi-K3 kernel for Etched chip in 28 hours",
+   "body": "OpenAI and Etched say OpenAI models wrote a Kimi-K3 Gated MLA attention kernel from Etched documentation.",
+   "url": "https://interestingengineering.com/ai-robotics/openai-models-etched-chips-97-percent-roofline-28-hours",
+   "date": "2026-12-20"
+  }
+ ],
+ "skills": [
+  {
+   "repo": "wrong-nebula/sculta",
+   "url": "https://github.com/wrong-nebula/sculta",
+   "kind": "AI infra",
+   "description": "Pure-Rust 3D modeling engine of 1.2 MB that agents use as an alternative to headless Blender.",
+   "stars": 32623,
+   "gained": 8809
+  },
+  {
+   "repo": "heygen-com/hyperframes",
+   "url": "https://github.com/heygen-com/hyperframes",
+   "kind": "Plugin",
+   "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+   "stars": 110314,
+   "gained": 8185
+  },
+  {
+   "repo": "DietrichGebert/ponytail",
+   "url": "https://github.com/DietrichGebert/ponytail",
+   "kind": "Skill",
+   "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+   "stars": 216245,
+   "gained": 4106
+  },
+  {
+   "repo": "mksglu/context-mode",
+   "url": "https://github.com/mksglu/context-mode",
+   "kind": "Hook",
+   "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Ze",
+   "stars": 42667,
+   "gained": 3447
+  },
+  {
+   "repo": "obra/superpowers",
+   "url": "https://github.com/obra/superpowers",
+   "kind": "Skill",
+   "description": "An agentic skills framework & software development methodology that works.",
+   "stars": 340628,
+   "gained": 3246
+  },
+  {
+   "repo": "tt-a1i/archify",
+   "url": "https://github.com/tt-a1i/archify",
+   "kind": "Skill",
+   "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+   "stars": 112231,
+   "gained": 2508
+  },
+  {
+   "repo": "affaan-m/ECC",
+   "url": "https://github.com/affaan-m/ECC",
+   "kind": "Skill",
+   "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+   "stars": 324836,
+   "gained": 2349
+  },
+  {
+   "repo": "cloudflare/security-audit-skill",
+   "url": "https://github.com/cloudflare/security-audit-skill",
+   "kind": "Skill",
+   "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+   "stars": 88874,
+   "gained": 1769
+  }
+ ],
+ "skill_of_week": {
+  "name": "security-audit (Cloudflare)",
+  "kind": "Skill",
+  "url": "https://github.com/cloudflare/security-audit-skill",
+  "stars": 88874,
+  "what": "The skill turns a coding agent into a security auditor. A full audit splits the repository into units, has a read-only agent review each unit, checks the findings again, and runs a pass across units. It writes a report, JSON findings and SARIF. A diff review mode checks one change with one agent for CI. A six-phase mode reproduces findings in a sandbox. It can also draft a threat model. It works with Claude Code, OpenCode, Codex and Pi.",
+  "install": "git clone https://github.com/cloudflare/security-audit-skill.git, then copy skills/security-audit into ~/.claude/skills/security-audit (copy, do not symlink) and start a new session",
+  "verdict": "Use it for leads, then verify",
+  "note": "It gained about 1,800 stars this week. It is MIT licensed with tests for its planner and validators, but the main branch had only 16 commits and no releases at the time of the stored page. Cost is real: the authors measured about US$17 to US$51 for medium repositories, and the six-phase mode uses 120 to 150 agents over 6 to 9 hours. By default it does not run code, so findings are leads, and the authors found that about half of the medium and low findings were noise. One run finds about half of what repeated runs find. Keep the reports private, because they list defects that are not yet disclosed."
+ }
+}

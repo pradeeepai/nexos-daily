@@ -444,7 +444,7 @@
     "AI",
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-20"
   },
   "anthropics/single-agent-loop-kit": {
    "first_seen": "2026-10-25",
@@ -5378,7 +5378,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-20",
    "reported": {
     "2026-11-22": 127,
     "2026-11-23": 1987,
@@ -5400,7 +5400,8 @@
     "2026-12-11": 7224,
     "2026-12-12": 7284,
     "2026-12-16": 1987,
-    "2026-12-17": 7686
+    "2026-12-17": 7686,
+    "2026-12-20": 7962
    }
   },
   "xikhar/papercraft": {
@@ -6093,10 +6094,11 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-20",
    "reported": {
     "2026-11-27": 406,
-    "2026-12-01": 3332
+    "2026-12-01": 3332,
+    "2026-12-20": 10882
    }
   },
   "es-ine/mcp": {
@@ -6228,7 +6230,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reported": {
     "2026-11-27": 1045,
     "2026-11-28": 2302,
@@ -6247,7 +6249,8 @@
     "2026-12-11": 6616,
     "2026-12-12": 6715,
     "2026-12-17": 7063,
-    "2026-12-18": 7134
+    "2026-12-18": 7134,
+    "2026-12-20": 7277
    }
   },
   "Emirborovac/phone-connector-for-claude": {
@@ -6496,11 +6499,12 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reported": {
     "2026-11-29": 589,
     "2026-12-07": 2045,
-    "2026-12-18": 4019
+    "2026-12-18": 4019,
+    "2026-12-20": 4264
    }
   },
   "agentnativeinc/v2": {
@@ -6987,7 +6991,7 @@
     "Trending",
     "AI"
    ],
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-20",
    "reported": {
     "2026-12-02": 17,
     "2026-12-04": 138,
@@ -6999,7 +7003,8 @@
     "2026-12-10": 3577,
     "2026-12-11": 3699,
     "2026-12-12": 3818,
-    "2026-12-17": 4038
+    "2026-12-17": 4038,
+    "2026-12-20": 4116
    }
   },
   "Root0ne/gguf-radar": {
@@ -8060,7 +8065,7 @@
     "Trending",
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-20",
    "reported": {
     "2026-12-08": 12829,
     "2026-12-09": 14052,
@@ -8070,7 +8075,8 @@
     "2026-12-13": 19848,
     "2026-12-14": 23684,
     "2026-12-15": 26331,
-    "2026-12-17": 30046
+    "2026-12-17": 30046,
+    "2026-12-20": 33217
    }
   },
   "HKUDS/Game-Anything": {
@@ -8698,12 +8704,13 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reported": {
     "2026-12-12": 4357,
     "2026-12-14": 4520,
     "2026-12-15": 4589,
-    "2026-12-18": 4694
+    "2026-12-18": 4694,
+    "2026-12-20": 4736
    }
   },
   "liebridunin1973/meshmuse": {
@@ -9003,12 +9010,13 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "reported": {
     "2026-12-14": 241,
     "2026-12-16": 839,
     "2026-12-18": 1076,
-    "2026-12-19": 1188
+    "2026-12-19": 1188,
+    "2026-12-20": 241
    }
   },
   "AlexsJones/llmfit": {
@@ -9031,9 +9039,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-20",
    "reported": {
-    "2026-12-14": 163
+    "2026-12-14": 163,
+    "2026-12-20": 163
    }
   },
   "KeygraphHQ/shannon": {
@@ -9216,12 +9225,13 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "reported": {
     "2026-12-16": 7532,
     "2026-12-17": 19043,
     "2026-12-18": 26246,
-    "2026-12-19": 21500
+    "2026-12-19": 21500,
+    "2026-12-20": 33947
    }
   },
   "current/matter": {
@@ -9269,11 +9279,12 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reported": {
     "2026-12-16": 89,
     "2026-12-17": 1237,
-    "2026-12-18": 2334
+    "2026-12-18": 2334,
+    "2026-12-20": 4035
    }
   },
   "kendrekaran/freefall": {
@@ -9639,10 +9650,11 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "reported": {
     "2026-12-18": 1084,
-    "2026-12-19": 1478
+    "2026-12-19": 1478,
+    "2026-12-20": 1630
    }
   },
   "xzx34/PaperDraw": {
@@ -9745,14 +9757,15 @@
   },
   "doorlessai/explainer-video": {
    "first_seen": "2026-12-18",
-   "kind": "Other",
+   "kind": "Skill",
    "description": "Recreates the visual styles of popular explainer channels in Three.js and Canvas code.",
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reported": {
-    "2026-12-18": 3223
+    "2026-12-18": 3223,
+    "2026-12-20": 3959
    }
   },
   "infinitary-labs/infinitary-apps": {
@@ -9901,6 +9914,163 @@
     "Pulse"
    ],
    "last_seen": "2026-12-19"
+  },
+  "the-shop/mitnc": {
+   "first_seen": "2026-12-20",
+   "kind": "Other",
+   "description": "MIT-style license that grants the usual rights to everyone except Anthropic, PBC.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-20",
+   "reported": {
+    "2026-12-20": 2156
+   }
+  },
+  "sfumato-ai/git-outta-here-claude": {
+   "first_seen": "2026-12-20",
+   "kind": "Dev tool",
+   "description": "GitHub Action that blocks explicit Claude and Anthropic attribution in pull requests, commits and added code.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-20",
+   "reported": {
+    "2026-12-20": 25
+   }
+  },
+  "crocs/redhand": {
+   "first_seen": "2026-12-20",
+   "kind": "Dev tool",
+   "description": "Local Stop hooks, CLI and MCP server that catch AI coding agents when they weaken tests before they report done.",
+   "seen_in": [
+    "Trending",
+    "Claude Ecosystem"
+   ],
+   "last_seen": "2026-12-20",
+   "reported": {
+    "2026-12-20": 23
+   }
+  },
+  "MappexAI/mcp": {
+   "first_seen": "2026-12-20",
+   "kind": "MCP server",
+   "description": "Hosted MCP server for game design and Steam research, for use with Claude, Codex and Cursor.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-20",
+   "reported": {
+    "2026-12-20": 20
+   }
+  },
+  "newbeeyu/code-history-short": {
+   "first_seen": "2026-12-20",
+   "kind": "Skill",
+   "description": "Claude Code skill that draws vertical history animation shorts in code, with no video or image model.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-20",
+   "reported": {
+    "2026-12-20": 14
+   }
+  },
+  "postory-io/postory": {
+   "first_seen": "2026-12-20",
+   "kind": "Other",
+   "description": "Open-source AI scheduler and creator for social media posts, Shorts, images and carousels.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-20",
+   "reported": {
+    "2026-12-20": 12
+   }
+  },
+  "outsidejaguarhope/Claude-Code-73-agents": {
+   "first_seen": "2026-12-20",
+   "kind": "Coding agent",
+   "description": "Set of 73 specialized Claude Code agents that act as a dev team, with PM, architect and engineer roles.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-20",
+   "reported": {
+    "2026-12-20": 11
+   }
+  },
+  "rozwer/paper-review-local": {
+   "first_seen": "2026-12-20",
+   "kind": "Dev tool",
+   "description": "Local review app whose comments, quotes and image crops on paper PDFs can be read by Claude Code or Codex.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-20",
+   "reported": {
+    "2026-12-20": 11
+   }
+  },
+  "Naton1/printer": {
+   "first_seen": "2026-12-20",
+   "kind": "Agent framework",
+   "description": "Self-hosted system that runs long-lived LLM trading agents, each with its own memory and risk limits.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-20",
+   "reported": {
+    "2026-12-20": 10
+   }
+  },
+  "delip/declauded": {
+   "first_seen": "2026-12-20",
+   "kind": "Other",
+   "description": "Badge for websites and repos that ban Anthropic or offer a way away from Claude.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-20",
+   "reported": {
+    "2026-12-20": 8
+   }
+  },
+  "AlexHash847/kernix": {
+   "first_seen": "2026-12-20",
+   "kind": "Dev tool",
+   "description": "Self-hosted web console for Linux servers with systemd, Docker and kernel-tunable controls.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-20",
+   "reported": {
+    "2026-12-20": 88
+   }
+  },
+  "h9-tec/llm-application-system-design": {
+   "first_seen": "2026-12-20",
+   "kind": "Other",
+   "description": "Engineering guide to reliable LLM applications: inference, context, retrieval, tools and workflows.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-20",
+   "reported": {
+    "2026-12-20": 64
+   }
+  },
+  "InstantCore-Store/instantcore-mcp": {
+   "first_seen": "2026-12-20",
+   "kind": "MCP server",
+   "description": "MCP server manifest and partner API docs for InstantCore Store.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-20",
+   "reported": {
+    "2026-12-20": 38
+   }
   }
  }
 }
