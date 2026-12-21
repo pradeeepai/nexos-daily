@@ -5378,7 +5378,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "reported": {
     "2026-11-22": 127,
     "2026-11-23": 1987,
@@ -5401,7 +5401,8 @@
     "2026-12-12": 7284,
     "2026-12-16": 1987,
     "2026-12-17": 7686,
-    "2026-12-20": 7962
+    "2026-12-20": 7962,
+    "2026-12-21": 8075
    }
   },
   "xikhar/papercraft": {
@@ -5411,7 +5412,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "reported": {
     "2026-11-22": 101,
     "2026-11-24": 462,
@@ -5425,7 +5426,8 @@
     "2026-12-10": 4020,
     "2026-12-11": 4307,
     "2026-12-12": 4430,
-    "2026-12-17": 4775
+    "2026-12-17": 4775,
+    "2026-12-21": 5015
    }
   },
   "pritamux/gridlines": {
@@ -6094,11 +6096,12 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "reported": {
     "2026-11-27": 406,
     "2026-12-01": 3332,
-    "2026-12-20": 10882
+    "2026-12-20": 10882,
+    "2026-12-21": 11028
    }
   },
   "es-ine/mcp": {
@@ -6230,7 +6233,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "reported": {
     "2026-11-27": 1045,
     "2026-11-28": 2302,
@@ -6250,7 +6253,8 @@
     "2026-12-12": 6715,
     "2026-12-17": 7063,
     "2026-12-18": 7134,
-    "2026-12-20": 7277
+    "2026-12-20": 7277,
+    "2026-12-21": 7334
    }
   },
   "Emirborovac/phone-connector-for-claude": {
@@ -7940,13 +7944,14 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-21",
    "reported": {
     "2026-12-08": 396,
     "2026-12-09": 1326,
     "2026-12-10": 1856,
     "2026-12-11": 2198,
-    "2026-12-12": 2523
+    "2026-12-12": 2523,
+    "2026-12-21": 4570
    }
   },
   "chengqing198-lang/paper-ai-detector": {
@@ -8065,7 +8070,7 @@
     "Trending",
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "reported": {
     "2026-12-08": 12829,
     "2026-12-09": 14052,
@@ -8076,7 +8081,8 @@
     "2026-12-14": 23684,
     "2026-12-15": 26331,
     "2026-12-17": 30046,
-    "2026-12-20": 33217
+    "2026-12-20": 33217,
+    "2026-12-21": 34186
    }
   },
   "HKUDS/Game-Anything": {
@@ -8704,13 +8710,14 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "reported": {
     "2026-12-12": 4357,
     "2026-12-14": 4520,
     "2026-12-15": 4589,
     "2026-12-18": 4694,
-    "2026-12-20": 4736
+    "2026-12-20": 4736,
+    "2026-12-21": 4756
    }
   },
   "liebridunin1973/meshmuse": {
@@ -9220,18 +9227,19 @@
   },
   "walidboulanouar/freefall": {
    "first_seen": "2026-12-16",
-   "kind": "Other",
+   "kind": "Coding agent",
    "description": "Open-source voice and screen agent for macOS that works with any model.",
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "reported": {
     "2026-12-16": 7532,
     "2026-12-17": 19043,
     "2026-12-18": 26246,
     "2026-12-19": 21500,
-    "2026-12-20": 33947
+    "2026-12-20": 33947,
+    "2026-12-21": 36318
    }
   },
   "current/matter": {
@@ -9279,12 +9287,13 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "reported": {
     "2026-12-16": 89,
     "2026-12-17": 1237,
     "2026-12-18": 2334,
-    "2026-12-20": 4035
+    "2026-12-20": 4035,
+    "2026-12-21": 4553
    }
   },
   "kendrekaran/freefall": {
@@ -9453,11 +9462,12 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "reported": {
     "2026-12-17": 273,
     "2026-12-18": 622,
-    "2026-12-19": 897
+    "2026-12-19": 897,
+    "2026-12-21": 1624
    }
   },
   "huizhi-ai/AI-IAM": {
@@ -9467,11 +9477,12 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "reported": {
     "2026-12-17": 231,
     "2026-12-18": 451,
-    "2026-12-19": 756
+    "2026-12-19": 756,
+    "2026-12-21": 880
    }
   },
   "witnesstodark/broken-sky": {
@@ -9650,11 +9661,12 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "reported": {
     "2026-12-18": 1084,
     "2026-12-19": 1478,
-    "2026-12-20": 1630
+    "2026-12-20": 1630,
+    "2026-12-21": 1805
    }
   },
   "xzx34/PaperDraw": {
@@ -9664,10 +9676,11 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "reported": {
     "2026-12-18": 641,
-    "2026-12-19": 880
+    "2026-12-19": 880,
+    "2026-12-21": 997
    }
   },
   "voyager-so/physika": {
@@ -9791,14 +9804,15 @@
   },
   "web-casa/divemakeup": {
    "first_seen": "2026-12-19",
-   "kind": "Other",
+   "kind": "Coding agent",
    "description": "Go desktop tool that tutors you through desktop tasks and can act as a computer-use agent, with MCP tools.",
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "reported": {
-    "2026-12-19": 93
+    "2026-12-19": 93,
+    "2026-12-21": 1192
    }
   },
   "jd-opensource/AnyDive": {
@@ -9830,9 +9844,10 @@
    "kind": "Skill",
    "description": "Skill for Claude and ChatGPT that turns a reference image into a 3D scroll-driven website section.",
    "seen_in": [
-    "Trending"
+    "Trending",
+    "Claude Ecosystem"
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "reported": {
     "2026-12-19": 56
    }
@@ -9890,11 +9905,13 @@
    "kind": "Dev tool",
    "description": "App store and package manager for Rust apps, with an MCP server.",
    "seen_in": [
-    "Trending"
+    "Trending",
+    "Claude Ecosystem"
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "reported": {
-    "2026-12-19": 409
+    "2026-12-19": 409,
+    "2026-12-21": 901
    }
   },
   "nk-batman21/afar": {
@@ -9920,11 +9937,13 @@
    "kind": "Other",
    "description": "MIT-style license that grants the usual rights to everyone except Anthropic, PBC.",
    "seen_in": [
-    "Trending"
+    "Trending",
+    "Pulse"
    ],
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "reported": {
-    "2026-12-20": 2156
+    "2026-12-20": 2156,
+    "2026-12-21": 13103
    }
   },
   "sfumato-ai/git-outta-here-claude": {
@@ -10071,6 +10090,163 @@
    "reported": {
     "2026-12-20": 38
    }
+  },
+  "zhu-j-faceonlive/Chotu-TTS": {
+   "first_seen": "2026-12-21",
+   "kind": "Model",
+   "description": "A one-megabyte streaming text-to-speech engine that runs offline on one CPU core.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-21",
+   "reported": {
+    "2026-12-21": 90
+   }
+  },
+  "bizbox-asia/box-adb": {
+   "first_seen": "2026-12-21",
+   "kind": "Dev tool",
+   "description": "A Rust version of the Android Debug Bridge (ADB) made for agent automation.",
+   "seen_in": [
+    "Trending",
+    "Claude Ecosystem"
+   ],
+   "last_seen": "2026-12-21",
+   "reported": {
+    "2026-12-21": 82
+   }
+  },
+  "woody20100715-collab/agentHub": {
+   "first_seen": "2026-12-21",
+   "kind": "Coding agent",
+   "description": "A Windows hub that gives tasks to several local AI clients and shows their progress.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-21",
+   "reported": {
+    "2026-12-21": 55
+   }
+  },
+  "Hajimi0721owo/HachiMic": {
+   "first_seen": "2026-12-21",
+   "kind": "Dev tool",
+   "description": "A local studio for voice cloning, dubbing and voice interaction with agents.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-21",
+   "reported": {
+    "2026-12-21": 51
+   }
+  },
+  "indrazm/rephrase": {
+   "first_seen": "2026-12-21",
+   "kind": "Plugin",
+   "description": "A plugin and CLI that rewrites drafts for terminal coding agents into structured prompts.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-21",
+   "reported": {
+    "2026-12-21": 34
+   }
+  },
+  "PolyWorldModel/apache-no-claude": {
+   "first_seen": "2026-12-21",
+   "kind": "Other",
+   "description": "An Apache-style license that excludes Anthropic.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-21",
+   "reported": {
+    "2026-12-21": 28
+   }
+  },
+  "hiwise/qm-video-baimo": {
+   "first_seen": "2026-12-21",
+   "kind": "Skill",
+   "description": "A local pipeline and agent skill that makes 3D clay-style video.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-21",
+   "reported": {
+    "2026-12-21": 27
+   }
+  },
+  "huybndc/prompting-ui-mcp": {
+   "first_seen": "2026-12-21",
+   "kind": "MCP server",
+   "description": "Two local MCP servers that let coding agents find UI patterns and capture pages.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-21",
+   "reported": {
+    "2026-12-21": 19
+   }
+  },
+  "minpeter/iosmux": {
+   "first_seen": "2026-12-21",
+   "kind": "MCP server",
+   "description": "A Linux-first Apple development toolkit and MCP server for coding agents.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-21",
+   "reported": {
+    "2026-12-21": 10
+   }
+  },
+  "Bndrwe/bob": {
+   "first_seen": "2026-12-21",
+   "kind": "Dev tool",
+   "description": "A single-file 3D modeling and rendering tool for AI agents.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-21",
+   "reported": {
+    "2026-12-21": 2417
+   }
+  },
+  "awslabs/cli-agent-orchestrator": {
+   "first_seen": "2026-12-21",
+   "kind": "Subagent",
+   "description": "AWS Labs CLI Agent Orchestrator runs coding agents together",
+   "seen_in": [
+    "Claude Ecosystem"
+   ],
+   "last_seen": "2026-12-21"
+  },
+  "JLSteenwyk/iris": {
+   "first_seen": "2026-12-21",
+   "kind": "Skill",
+   "description": "iris gives agents 17 skills for scientific figures",
+   "seen_in": [
+    "Claude Ecosystem"
+   ],
+   "last_seen": "2026-12-21"
+  },
+  "itailiors/donewell": {
+   "first_seen": "2026-12-21",
+   "kind": "Hook",
+   "description": "donewell setup makes Claude Code check work before finishing",
+   "seen_in": [
+    "Claude Ecosystem"
+   ],
+   "last_seen": "2026-12-21"
+  },
+  "Ampixa/sanoTTS": {
+   "first_seen": "2026-12-21",
+   "kind": "Other",
+   "description": "sanoTTS shrinks a speech model to fit in a QR code",
+   "seen_in": [
+    "Pulse"
+   ],
+   "last_seen": "2026-12-21"
   }
  }
 }

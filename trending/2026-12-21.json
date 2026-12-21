@@ -1,0 +1,337 @@
+{
+ "date": "2026-12-21",
+ "generated": "2026-12-21T02:51:40Z",
+ "headline": "the-shop/mitnc, a license that excludes Anthropic, is the fastest-growing new repo, with about 13,100 stars.",
+ "periods": {
+  "daily": {
+   "topics": [
+    "No-Claude licenses",
+    "Local voice models",
+    "Agent skills",
+    "Coding agent tools"
+   ],
+   "repos": [
+    {
+     "repo": "the-shop/mitnc",
+     "url": "https://github.com/the-shop/mitnc",
+     "description": "An MIT-style license that excludes Anthropic.",
+     "kind": "Other",
+     "language": "",
+     "stars": 13103,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "zhu-j-faceonlive/Chotu-TTS",
+     "url": "https://github.com/zhu-j-faceonlive/Chotu-TTS",
+     "description": "A one-megabyte streaming text-to-speech engine that runs offline on one CPU core.",
+     "kind": "Model",
+     "language": "JavaScript",
+     "stars": 90,
+     "gained": 90,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "bizbox-asia/box-adb",
+     "url": "https://github.com/bizbox-asia/box-adb",
+     "description": "A Rust version of the Android Debug Bridge (ADB) made for agent automation.",
+     "kind": "Dev tool",
+     "language": "Shell",
+     "stars": 82,
+     "gained": 82,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "woody20100715-collab/agentHub",
+     "url": "https://github.com/woody20100715-collab/agentHub",
+     "description": "A Windows hub that gives tasks to several local AI clients and shows their progress.",
+     "kind": "Coding agent",
+     "language": "C#",
+     "stars": 55,
+     "gained": 55,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "Hajimi0721owo/HachiMic",
+     "url": "https://github.com/Hajimi0721owo/HachiMic",
+     "description": "A local studio for voice cloning, dubbing and voice interaction with agents.",
+     "kind": "Dev tool",
+     "language": "Python",
+     "stars": 51,
+     "gained": 51,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "indrazm/rephrase",
+     "url": "https://github.com/indrazm/rephrase",
+     "description": "A plugin and CLI that rewrites drafts for terminal coding agents into structured prompts.",
+     "kind": "Plugin",
+     "language": "TypeScript",
+     "stars": 34,
+     "gained": 34,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "PolyWorldModel/apache-no-claude",
+     "url": "https://github.com/PolyWorldModel/apache-no-claude",
+     "description": "An Apache-style license that excludes Anthropic.",
+     "kind": "Other",
+     "language": "",
+     "stars": 28,
+     "gained": 28,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "hiwise/qm-video-baimo",
+     "url": "https://github.com/hiwise/qm-video-baimo",
+     "description": "A local pipeline and agent skill that makes 3D clay-style video.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 27,
+     "gained": 27,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "huybndc/prompting-ui-mcp",
+     "url": "https://github.com/huybndc/prompting-ui-mcp",
+     "description": "Two local MCP servers that let coding agents find UI patterns and capture pages.",
+     "kind": "MCP server",
+     "language": "TypeScript",
+     "stars": 19,
+     "gained": 19,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "minpeter/iosmux",
+     "url": "https://github.com/minpeter/iosmux",
+     "description": "A Linux-first Apple development toolkit and MCP server for coding agents.",
+     "kind": "MCP server",
+     "language": "Rust",
+     "stars": 10,
+     "gained": 10,
+     "source": "GitHub search"
+    }
+   ]
+  },
+  "weekly": {
+   "topics": [
+    "Voice computer use",
+    "3D tools for agents",
+    "Agent skills",
+    "No-Claude licenses"
+   ],
+   "repos": [
+    {
+     "repo": "walidboulanouar/freefall",
+     "url": "https://github.com/walidboulanouar/freefall",
+     "description": "An open-source voice and screen agent for macOS that works with any model.",
+     "kind": "Coding agent",
+     "language": "Python",
+     "stars": 36318,
+     "gained": 36318,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "the-shop/mitnc",
+     "url": "https://github.com/the-shop/mitnc",
+     "description": "An MIT-style license that excludes Anthropic.",
+     "kind": "Other",
+     "language": "",
+     "stars": 13103,
+     "gained": 13103,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "lymvista/DeskDive",
+     "url": "https://github.com/lymvista/DeskDive",
+     "description": "A small Rust voice agent that controls Linux, Windows and macOS desktops.",
+     "kind": "Coding agent",
+     "language": "Rust",
+     "stars": 4553,
+     "gained": 4553,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "Bndrwe/bob",
+     "url": "https://github.com/Bndrwe/bob",
+     "description": "A single-file 3D modeling and rendering tool for AI agents.",
+     "kind": "Dev tool",
+     "language": "Python",
+     "stars": 2417,
+     "gained": 2417,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "nexu-io/opentv",
+     "url": "https://github.com/nexu-io/opentv",
+     "description": "Open-source templates and workflows for short AI video.",
+     "kind": "Other",
+     "language": "TypeScript",
+     "stars": 1805,
+     "gained": 1805,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "TiElixir/blender-anything",
+     "url": "https://github.com/TiElixir/blender-anything",
+     "description": "An agent skill that turns phone footage of a place into a Blender scene at real size.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 1624,
+     "gained": 1624,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "web-casa/divemakeup",
+     "url": "https://github.com/web-casa/divemakeup",
+     "description": "A Go voice agent with screen annotation for macOS, Windows and Linux.",
+     "kind": "Coding agent",
+     "language": "Go",
+     "stars": 1192,
+     "gained": 1192,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "xzx34/PaperDraw",
+     "url": "https://github.com/xzx34/PaperDraw",
+     "description": "A harness that lets coding agents draw research paper figures and tables.",
+     "kind": "Dev tool",
+     "language": "Python",
+     "stars": 997,
+     "gained": 997,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "rustyardorg/rustyard",
+     "url": "https://github.com/rustyardorg/rustyard",
+     "description": "A package manager and app store for Rust apps, with an MCP server.",
+     "kind": "Dev tool",
+     "language": "Rust",
+     "stars": 901,
+     "gained": 901,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "huizhi-ai/AI-IAM",
+     "url": "https://github.com/huizhi-ai/AI-IAM",
+     "description": "Identity, access control and gateway governance for people and AI agents.",
+     "kind": "AI infra",
+     "language": "Java",
+     "stars": 880,
+     "gained": 880,
+     "source": "GitHub search"
+    }
+   ]
+  },
+  "monthly": {
+   "topics": [
+    "3D engines for agents",
+    "Voice computer use",
+    "Agent skills",
+    "Agent developer tools"
+   ],
+   "repos": [
+    {
+     "repo": "walidboulanouar/freefall",
+     "url": "https://github.com/walidboulanouar/freefall",
+     "description": "An open-source voice and screen agent for macOS that works with any model.",
+     "kind": "Coding agent",
+     "language": "Python",
+     "stars": 36318,
+     "gained": 36318,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "wrong-nebula/sculta",
+     "url": "https://github.com/wrong-nebula/sculta",
+     "description": "A small Rust 3D modeling engine for AI agents, with a CLI and MCP.",
+     "kind": "MCP server",
+     "language": "Rust",
+     "stars": 34186,
+     "gained": 34186,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "the-shop/mitnc",
+     "url": "https://github.com/the-shop/mitnc",
+     "description": "An MIT-style license that excludes Anthropic.",
+     "kind": "Other",
+     "language": "",
+     "stars": 13103,
+     "gained": 13103,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "gary23w/f-ck_data_brokers",
+     "url": "https://github.com/gary23w/f-ck_data_brokers",
+     "description": "A Python script that sends opt-out and deletion requests to data brokers.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 11028,
+     "gained": 11028,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "EL4CTEO/fast-anything",
+     "url": "https://github.com/EL4CTEO/fast-anything",
+     "description": "A tool that finds slow code, tests a fix in a copy and measures the time saved.",
+     "kind": "Plugin",
+     "language": "Rust",
+     "stars": 8075,
+     "gained": 8075,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "nexu-io/opengame",
+     "url": "https://github.com/nexu-io/opengame",
+     "description": "A game-building agent kit that works with many coding agents.",
+     "kind": "Agent framework",
+     "language": "TypeScript",
+     "stars": 7334,
+     "gained": 7334,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "xikhar/papercraft",
+     "url": "https://github.com/xikhar/papercraft",
+     "description": "An agent skill that builds games and web pages in a papercraft style.",
+     "kind": "Skill",
+     "language": "JavaScript",
+     "stars": 5015,
+     "gained": 5015,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "RitOnchain/awesome-claude-trading",
+     "url": "https://github.com/RitOnchain/awesome-claude-trading",
+     "description": "A curated list of Claude resources for trading.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 4756,
+     "gained": 4756,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "sai2fast/zword",
+     "url": "https://github.com/sai2fast/zword",
+     "description": "A reverse engineering engine for AI agents.",
+     "kind": "Dev tool",
+     "language": "Rust",
+     "stars": 4570,
+     "gained": 4570,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "lymvista/DeskDive",
+     "url": "https://github.com/lymvista/DeskDive",
+     "description": "A small Rust voice agent that controls Linux, Windows and macOS desktops.",
+     "kind": "Coding agent",
+     "language": "Rust",
+     "stars": 4553,
+     "gained": 4553,
+     "source": "GitHub search"
+    }
+   ]
+  }
+ }
+}
