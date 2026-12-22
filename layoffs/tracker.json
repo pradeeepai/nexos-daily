@@ -3,7 +3,7 @@
   {
    "date": "2026-12-18",
    "company": "Qualcomm",
-   "count": null,
+   "count": 5,
    "count_text": "",
    "pct": 5.0,
    "location": "",
@@ -2507,5 +2507,5 @@
    "url": "https://golayoffs.com/tech-layoff-tracker/"
   }
  ],
- "updated": "2026-12-19T02:51:38Z"
+ "updated": "2026-12-22T02:51:52Z"
 }

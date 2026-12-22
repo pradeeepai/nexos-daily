@@ -1,0 +1,340 @@
+{
+ "date": "2026-12-22",
+ "generated": "2026-12-22T02:51:52Z",
+ "headline": "yaojingang/AIChat is the fastest-growing new repo today, with 213 stars in its first day.",
+ "periods": {
+  "daily": {
+   "topics": [
+    "Agent skills",
+    "MCP servers",
+    "Agent memory",
+    "Local LLM tools",
+    "Crawler blocking"
+   ],
+   "repos": [
+    {
+     "repo": "yaojingang/AIChat",
+     "url": "https://github.com/yaojingang/AIChat",
+     "description": "Open-source AI customer-service and lead-capture system with a chat widget, hybrid RAG and an FAQ portal.",
+     "kind": "Other",
+     "language": "TypeScript",
+     "stars": 213,
+     "gained": 213,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "Motionsites-AI/walk-in-skill",
+     "url": "https://github.com/Motionsites-AI/walk-in-skill",
+     "description": "Skill that helps coding agents build immersive websites, with six sample sites.",
+     "kind": "Skill",
+     "language": null,
+     "stars": 93,
+     "gained": 93,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "Limbo0x01/osm",
+     "url": "https://github.com/Limbo0x01/osm",
+     "description": "Terminal AI agent for bug bounty, pentesting and CTF work.",
+     "kind": "Coding agent",
+     "language": "Go",
+     "stars": 53,
+     "gained": 53,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "Daniel-Ve/cadenca",
+     "url": "https://github.com/Daniel-Ve/cadenca",
+     "description": "Project workspace for teams and AI agents, with an MCP engine.",
+     "kind": "Dev tool",
+     "language": "TypeScript",
+     "stars": 52,
+     "gained": 52,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "GenesysBrainLLD/brain_core",
+     "url": "https://github.com/GenesysBrainLLD/brain_core",
+     "description": "Private memory layer for AI agents, with access control and data masking.",
+     "kind": "AI infra",
+     "language": "TypeScript",
+     "stars": 50,
+     "gained": 50,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "xaronnn/anthropic-ip-blocklist",
+     "url": "https://github.com/xaronnn/anthropic-ip-blocklist",
+     "description": "Blocks Anthropic crawlers by IP address or user agent, with setup guides for several web servers.",
+     "kind": "Dev tool",
+     "language": "Python",
+     "stars": 48,
+     "gained": 48,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "RitOnchain/open-fable-alternatives",
+     "url": "https://github.com/RitOnchain/open-fable-alternatives",
+     "description": "Ranked list of free alternatives to Claude Fable 5.2 for coding and agent work.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 46,
+     "gained": 46,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "Gabson0x/offsec-browser",
+     "url": "https://github.com/Gabson0x/offsec-browser",
+     "description": "Chrome MCP server for offensive security work.",
+     "kind": "MCP server",
+     "language": "JavaScript",
+     "stars": 33,
+     "gained": 33,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "ninehills/weixin-runtime",
+     "url": "https://github.com/ninehills/weixin-runtime",
+     "description": "WeChat Linux desktop and local history CLI and MCP server in one container.",
+     "kind": "MCP server",
+     "language": "Rust",
+     "stars": 26,
+     "gained": 26,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "youpi0214/local-llm-lab",
+     "url": "https://github.com/youpi0214/local-llm-lab",
+     "description": "Agent-driven deployment and benchmarking of local LLMs on consumer hardware.",
+     "kind": "AI infra",
+     "language": "Python",
+     "stars": 22,
+     "gained": 22,
+     "source": "GitHub search"
+    }
+   ]
+  },
+  "weekly": {
+   "topics": [
+    "Voice and screen agents",
+    "Computer-use agents",
+    "Agent skills",
+    "AI agent governance",
+    "3D tools for agents"
+   ],
+   "repos": [
+    {
+     "repo": "walidboulanouar/freefall",
+     "url": "https://github.com/walidboulanouar/freefall",
+     "description": "Open-source voice and screen agent for macOS that works with any model.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 38650,
+     "gained": 38650,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "lymvista/DeskDive",
+     "url": "https://github.com/lymvista/DeskDive",
+     "description": "Lightweight Rust desktop agent for Linux, Windows and macOS, and an open alternative to OpenAI Skydive.",
+     "kind": "Other",
+     "language": "Rust",
+     "stars": 5001,
+     "gained": 5001,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "Bndrwe/bob",
+     "url": "https://github.com/Bndrwe/bob",
+     "description": "3D modeling, lighting and path tracing for AI agents in a single 1.11 MB file.",
+     "kind": "Dev tool",
+     "language": "Python",
+     "stars": 2840,
+     "gained": 2840,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "Sudhendra/pretrain-index",
+     "url": "https://github.com/Sudhendra/pretrain-index",
+     "description": "Markdown-first knowledge base about LLM pre-training.",
+     "kind": "Other",
+     "language": "TypeScript",
+     "stars": 1658,
+     "gained": 1658,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "web-casa/divemakeup",
+     "url": "https://github.com/web-casa/divemakeup",
+     "description": "Voice and screen-annotation desktop agent for macOS, Windows and Linux.",
+     "kind": "Other",
+     "language": "Go",
+     "stars": 1287,
+     "gained": 1287,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "xzx34/PaperDraw",
+     "url": "https://github.com/xzx34/PaperDraw",
+     "description": "Harness that lets agents draw research paper figures and tables.",
+     "kind": "Dev tool",
+     "language": "Python",
+     "stars": 1051,
+     "gained": 1051,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "huizhi-ai/AI-IAM",
+     "url": "https://github.com/huizhi-ai/AI-IAM",
+     "description": "Identity, role-based access control and gateway governance for people and AI agents.",
+     "kind": "AI infra",
+     "language": "Java",
+     "stars": 835,
+     "gained": 835,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "jd-opensource/AnyDive",
+     "url": "https://github.com/jd-opensource/AnyDive",
+     "description": "Framework for real-time, interruptible voice control of computers, phones and robots.",
+     "kind": "Agent framework",
+     "language": "Python",
+     "stars": 692,
+     "gained": 692,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "DanielOu1208/stardive",
+     "url": "https://github.com/DanielOu1208/stardive",
+     "description": "Voice-driven agent that operates an iPhone in real time.",
+     "kind": "Other",
+     "language": "Swift",
+     "stars": 624,
+     "gained": 624,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "voyager-so/physika",
+     "url": "https://github.com/voyager-so/physika",
+     "description": "Physics engine for AI agents that covers rigid bodies and fracture, for Blender.",
+     "kind": "Dev tool",
+     "language": "C++",
+     "stars": 611,
+     "gained": 611,
+     "source": "GitHub search"
+    }
+   ]
+  },
+  "monthly": {
+   "topics": [
+    "Computer-use agents",
+    "3D tools for agents",
+    "MCP servers",
+    "Agent frameworks",
+    "Game agents"
+   ],
+   "repos": [
+    {
+     "repo": "walidboulanouar/freefall",
+     "url": "https://github.com/walidboulanouar/freefall",
+     "description": "Open-source voice and screen agent for macOS that works with any model.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 38650,
+     "gained": 38650,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "wrong-nebula/sculta",
+     "url": "https://github.com/wrong-nebula/sculta",
+     "description": "Pure-Rust 3D modeling engine for AI agents, with B-rep modeling, a CLI and an MCP server.",
+     "kind": "MCP server",
+     "language": "Rust",
+     "stars": 35314,
+     "gained": 35314,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "nexu-io/opengame",
+     "url": "https://github.com/nexu-io/opengame",
+     "description": "AI game agent for Unity and Unreal that works with more than 20 coding agents.",
+     "kind": "Coding agent",
+     "language": "TypeScript",
+     "stars": 7398,
+     "gained": 7398,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "lymvista/DeskDive",
+     "url": "https://github.com/lymvista/DeskDive",
+     "description": "Open-source Rust desktop agent for Linux, Windows and macOS.",
+     "kind": "Other",
+     "language": "Rust",
+     "stars": 5001,
+     "gained": 5001,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "openai/mcpfs",
+     "url": "https://github.com/openai/mcpfs",
+     "description": "MCP filesystem tools written in Rust.",
+     "kind": "MCP server",
+     "language": "Rust",
+     "stars": 4175,
+     "gained": 4175,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "mrnote-ai/MRNote",
+     "url": "https://github.com/mrnote-ai/MRNote",
+     "description": "AI workspace that combines writing, drawing, planning and Office and PDF editing.",
+     "kind": "Other",
+     "language": "TypeScript",
+     "stars": 3955,
+     "gained": 3955,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "Bndrwe/bob",
+     "url": "https://github.com/Bndrwe/bob",
+     "description": "3D modeling, lighting and path tracing for AI agents in a single 1.11 MB file.",
+     "kind": "Dev tool",
+     "language": "Python",
+     "stars": 2840,
+     "gained": 2840,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "QwinkleTee/fastsh",
+     "url": "https://github.com/QwinkleTee/fastsh",
+     "description": "Native Windows command runner, web distiller and MCP server in one Rust executable.",
+     "kind": "MCP server",
+     "language": "Rust",
+     "stars": 2776,
+     "gained": 2776,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "future-agi/omega",
+     "url": "https://github.com/future-agi/omega",
+     "description": "Open-source framework for long-running, self-improving autonomous agents and agent teams.",
+     "kind": "Agent framework",
+     "language": "TypeScript",
+     "stars": 2662,
+     "gained": 2662,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "sol1560/Captae",
+     "url": "https://github.com/sol1560/Captae",
+     "description": "Local media downloader and library with a browser extension and an MCP server.",
+     "kind": "MCP server",
+     "language": "Rust",
+     "stars": 2575,
+     "gained": 2575,
+     "source": "GitHub search"
+    }
+   ]
+  }
+ }
+}
