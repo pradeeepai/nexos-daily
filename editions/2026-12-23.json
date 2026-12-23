@@ -1,0 +1,334 @@
+{
+ "date": "2026-12-23",
+ "generated": "2026-12-23T02:52:10Z",
+ "sections": {
+  "tech-news": {
+   "routine": "tech-news",
+   "status": "done",
+   "headline": "Anthropic held a new frontier model back from capability research for 14 days as a speed limit pilot.",
+   "filed": "2026-12-23T02:25:00Z",
+   "note": "Figures come from company posts and secondary digests. Some are not independently checked.",
+   "items": [
+    {
+     "title": "Anthropic pilots a 14-day speed limit on AI self-improvement",
+     "body": "Anthropic held a new internal frontier model back from capability research for 14 days. Staff could use it for safety and other work only. Anthropic shared the lessons for other labs and policymakers. It also published two alignment reports and an update to the Claude constitution on 21 December.",
+     "why": "This policy shows how a lab may limit use of its frontier models.",
+     "topics": [
+      "AI policy",
+      "Claude"
+     ],
+     "source": "Anthropic",
+     "url": "https://www.anthropic.com/news",
+     "date": "2026-12-21",
+     "also": [
+      {
+       "section": "Trending on X",
+       "source": "X · @AnthropicAI · 4108 likes · 317 reposts",
+       "url": "https://x.com/AnthropicAI/status/2135163825662177436"
+      }
+     ]
+    },
+    {
+     "title": "Opus 5.6 safeguards block some research requests and require data retention",
+     "body": "Safeguards redirect some biology, cyber, cryptography, math and LLM-pretraining requests to earlier models. Anthropic's changelog says Opus 5.6 requires data retention by default. Developers report refusals on security audits and on math research. A new license named MITNC-1.0 (MIT with no Claude) is reported in about 11,000 repositories.",
+     "why": "Security, math and ML teams may see refused or redirected requests in their Claude workflows.",
+     "topics": [
+      "Claude",
+      "Security",
+      "AI policy"
+     ],
+     "source": "Simon Willison, Hacker News",
+     "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+     "date": "2026-12-21",
+     "also": [
+      {
+       "section": "Pulse",
+       "source": "Hacker News · 614 points · 266 comments",
+       "url": "https://claude.com/changelog/claude-opus-5-6-data-retention"
+      }
+     ]
+    },
+    {
+     "title": "Claude Code 2.1.354 sets Opus 5.6 and Sonnet 5.6 as defaults",
+     "body": "Version 2.1.354 (21 December) makes Opus 5.6 and Sonnet 5.6 the default models on most plans and providers, with 1M context. It adds fast mode for Opus 5.6 on Google Cloud. It adds file transfer for connectors, which Team and Enterprise admins must enable. Version 2.1.355 (22 December) has bug fixes only.",
+     "why": "Update your agent pipelines: the default models and the context size change.",
+     "topics": [
+      "Claude Code",
+      "MCP"
+     ],
+     "source": "GitHub anthropics/claude-code releases",
+     "url": "https://github.com/anthropics/claude-code/releases",
+     "date": "2026-12-21"
+    },
+    {
+     "title": "OpenAI releases GPT-6.2 Cyber to vetted users, also on Bedrock",
+     "body": "OpenAI describes GPT-6.2 Cyber as its strongest model for finding exploits and patching bugs. Access is limited to vetted users. OpenAI reports 82.7% arbitrary code execution on ExploitBench Plus, versus 63.5% for Gemini Titanium. These numbers are vendor claims.",
+     "why": "It is available through Amazon Bedrock, so AWS security teams may get access.",
+     "topics": [
+      "OpenAI",
+      "Security",
+      "Bedrock"
+     ],
+     "source": "OpenAI, The Register",
+     "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+     "date": "2026-12-21",
+     "also": [
+      {
+       "section": "Cloud",
+       "source": "AWS What's New",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-cyber-6-2-amazon-bedrock/"
+      }
+     ]
+    },
+    {
+     "title": "Moonshot releases Kimi K3.2 Flash with 1M context",
+     "body": "Kimi K3.2 Flash is the first Flash model from Moonshot. It has 1M tokens of context and accepts image and video input. The price is $0.30 input and $1.20 output per million tokens. It runs in Kimi.com, Kimi Work, Kimi Code and the apps. API access and open weights come in the next weeks.",
+     "why": "A low-price model with long context can cut agent costs; the API is not open yet.",
+     "topics": [
+      "New models",
+      "Open models"
+     ],
+     "source": "Moonshot AI",
+     "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+     "date": "2026-12-22",
+     "also": [
+      {
+       "section": "Pulse",
+       "source": "Hacker News · 886 points · 173 comments",
+       "url": "https://www.kimi.ai/blog/kimi-k3-2-flash"
+      }
+     ]
+    },
+    {
+     "title": "Mistral Discovery team shows Mistral 5 Flash (422B) and Mistral 5 Nano",
+     "body": "Mistral announced a science research team named Mistral Discovery on 22 December. Its page names Mistral 5 Flash (422B parameters) and Mistral 5 Nano. Mistral claims they lead open-weight models on CritPt and RiemannBench. The page gives no price and no general availability date.",
+     "why": "Open-weight science models may become options for self-hosted inference.",
+     "topics": [
+      "Open models",
+      "AI research",
+      "New models"
+     ],
+     "source": "Mistral AI",
+     "url": "https://mistral.ai/news/mistral-discovery/",
+     "date": "2026-12-22",
+     "also": [
+      {
+       "section": "Pulse",
+       "source": "Hacker News · 1,234 points · 251 comments",
+       "url": "https://mistral.ai/news/mistral-discovery/"
+      }
+     ]
+    }
+   ]
+  },
+  "chips": {
+   "routine": "chips",
+   "status": "done",
+   "headline": "DigiTimes projects that custom AI chips will out-ship GPUs in 2027.",
+   "filed": "2026-12-23T02:27:00Z",
+   "note": "Numbers are vendor or analyst claims. No paper from the last 48 hours could be dated with confidence, so the list has no paper item.",
+   "items": [
+    {
+     "title": "Custom AI chips may out-ship GPUs in 2027; TPU and Nvidia take 71.9% of HBM",
+     "body": "DigiTimes Research projects that hyperscaler custom accelerator shipments will exceed AMD and Nvidia AI GPU shipments in 2027. A second report says Google TPU and Nvidia will use 71.9% of global HBM supply in 2027. Both are forecasts, not shipped data.",
+     "why": "HBM supply and custom silicon change capacity planning for Trainium, TPU and GPU fleets.",
+     "topics": [
+      "Google TPU",
+      "Chips",
+      "Data centers"
+     ],
+     "source": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/google-tpus-will-close-in-on-nvidias-hbm-share-for-ai-accelerators-next-year-report-claims-the-two-companies-will-consume-71-9-percent-of-global-hbm-supply-in-2027",
+     "date": "2026-12-22"
+    },
+    {
+     "title": "Amazon signs deal for 12 small modular reactors, up to 960 MW",
+     "body": "Amazon agreed to 12 small modular reactors near the Beaver Valley plant in Pennsylvania. The project adds up to 960 MW. It is the third Amazon nuclear deal toward a 5 GW goal.",
+     "why": "Power supply limits AI data-center growth, including AWS regions.",
+     "topics": [
+      "Data centers"
+     ],
+     "source": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/tech-industry/data-centers/amazon-goes-nuclear-with-deal-for-12-small-modular-reactors-for-ai-data-centers-up-to-960-mw-project-is-amazons-third-nuclear-deal-toward-its-5-gw-goal",
+     "date": "2026-12-22"
+    },
+    {
+     "title": "Aurora Beta brings Linux to Apple Silicon M1 to M6",
+     "body": "Aurora Silicon published a beta installer (0.2.0-beta.2.1) on 22 December. It supports M1 to M6 chips and the MacBook Neo. On the MacBook Neo, 31 features work and 3 work in part, including GPU acceleration and Vulkan 1.4. Distributions include Fedora, Arch Linux ARM, Debian and NixOS.",
+     "why": "Apple Silicon Macs could run Linux workloads and GPU tools natively.",
+     "topics": [
+      "Apple silicon"
+     ],
+     "source": "Aurora Silicon",
+     "url": "https://aurorasilicon.org/",
+     "date": "2026-12-22"
+    }
+   ]
+  },
+  "x-desk": {
+   "routine": "x-desk",
+   "status": "done",
+   "headline": "Claude can now save site logins and sign in for you, in beta on Pro, Max and Ultra in the US.",
+   "filed": "2026-12-23T02:29:00Z",
+   "note": "I read 40 posts. Part of the search 2 result was cut off, so the list has 5 items from search 1 only.",
+   "items": [
+    {
+     "title": "Claude can save site logins and sign in to continue tasks",
+     "body": "Claude can save logins for sites you use. When a task needs a login, Claude signs in and continues. By default you approve each sign-in. The beta runs on Pro, Max and Ultra plans in the US, on Mac and iOS.",
+     "why": "Agent tasks that need a login can now run with your approval for each sign-in.",
+     "topics": [
+      "Claude",
+      "AI tools"
+     ],
+     "source": "X · @claudeai · 10829 likes · 486 reposts",
+     "url": "https://x.com/claudeai/status/2135407515081064800",
+     "date": "2026-12-22"
+    },
+    {
+     "title": "Anthropic guest post: Claude helps search for axion dark matter",
+     "body": "Prof. Ben Safdi describes work with Claude on theory, computation and experiment design. The goal is to find the axion, a dark matter candidate.",
+     "why": "It is a worked example of Claude in theory, computation and experiment design.",
+     "topics": [
+      "Claude",
+      "AI research"
+     ],
+     "source": "X · @AnthropicAI · 4222 likes · 385 reposts",
+     "url": "https://x.com/AnthropicAI/status/2135433803820892562",
+     "date": "2026-12-22"
+    },
+    {
+     "title": "Google DeepMind shares early assessment of its security oversight agent",
+     "body": "The agent works with existing safeguards. It combines rule-based code and selective AI reasoning to inspect agent actions. DeepMind describes it as a built-in defense for autonomous AI work.",
+     "why": "It shows one design for guarding autonomous agent actions with rules plus AI checks.",
+     "topics": [
+      "Agents",
+      "Gemini"
+     ],
+     "source": "X · @GoogleDeepMind · 669 likes · 76 reposts",
+     "url": "https://x.com/GoogleDeepMind/status/2135379373309960493",
+     "date": "2026-12-22"
+    }
+   ]
+  },
+  "gadgets": {
+   "routine": "gadgets",
+   "status": "done",
+   "headline": "Redmi confirmed that the Note 18 series, with the first Pro Max model, launches in China on 22 December.",
+   "filed": "2026-12-23T02:20:30Z",
+   "note": "Few official launches from major companies appeared in the last 48 hours, and the Verge and GSMArena pages could not be read.",
+   "items": [
+    {
+     "title": "Redmi Note 18 series launches in China on 22 December",
+     "body": "Xiaomi confirmed three models: Redmi Note 18, Note 18 Pro and Note 18 Pro Max. The China launch is 22 December at 7 pm local time (4:30 pm IST). Xiaomi has not published prices or full specs. Leaks, not confirmed, point to an 8,888 mAh battery on the base model and about 10,000 mAh on the Pro Max. Pre-reservations need a 1 yuan deposit. No India date exists.",
+     "why": "Xiaomi adds a Pro Max to the Redmi Note line for the first time, and leaks point to a very large battery.",
+     "topics": [
+      "Phones"
+     ],
+     "source": "91mobiles",
+     "url": "https://www.91mobiles.com/hub/redmi-note-18-series-china-launch-confirmed-december-22/amp/",
+     "date": "2026-12-22"
+    }
+   ]
+  },
+  "tech-pulse": {
+   "routine": "tech-pulse",
+   "status": "done",
+   "headline": "Claude Opus 5.6 requires data retention by default on the Claude API and cloud providers.",
+   "filed": "2026-12-23T02:20:30Z",
+   "note": "Reddit returned HTTP 429 for all five subreddits, so this issue uses Hacker News only.",
+   "items": [
+    {
+     "title": "Git 2.98 speeds up fetch checks and prepares for Git 3.0",
+     "body": "Git 2.98 adds an incremental mode for the transfer.connectivityCheck setting and speeds up repositories that share objects. The experimental git history command gains a squash subcommand. git blame now reads .git-blame-ignore-revs automatically. Git 3.0 is planned to use SHA-256 and reftable by default and to need Rust to build from source.",
+     "why": "Faster connectivity checks and blame defaults help daily Git work, and the release lists the planned Git 3.0 defaults.",
+     "topics": [
+      "DevOps"
+     ],
+     "source": "Hacker News · 264 points · 106 comments",
+     "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+     "date": "2026-12-22"
+    }
+   ]
+  },
+  "aws-news": {
+   "routine": "aws-news",
+   "status": "done",
+   "headline": "Claude Sonnet 5.6 and Opus 5.6 are now available on Amazon Bedrock and on Claude Platform on AWS.",
+   "filed": "2026-12-23T02:20:30Z",
+   "note": "No new AWS GitHub repo met the star thresholds, and the AWS blog pages showed no posts after 14 December.",
+   "items": [
+    {
+     "title": "Amazon Bedrock and Claude Platform on AWS add the newest Claude models",
+     "body": "AWS added Claude Sonnet 5.6 and Claude Opus 5.6 on 21 December. Access works through Amazon Bedrock and through Claude Platform on AWS, which uses AWS billing and authentication. Opus 5.6 targets long coding tasks and large codebases. Sonnet 5.6 targets everyday agent and coding work. The page gives no prices.",
+     "why": "Teams can call the new Claude models with AWS data controls, Guardrails and AWS billing.",
+     "topics": [
+      "Bedrock",
+      "Claude"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-aws/",
+     "date": "2026-12-21"
+    },
+    {
+     "title": "Newest Claude models reach Bedrock in AWS GovCloud",
+     "body": "Claude Sonnet 5.6 and Opus 5.6 are on Amazon Bedrock in AWS GovCloud (US-West) and (US-East). Sonnet 5.6 is generally available. Opus 5.6 is open to eligible customers. Data stays in GovCloud infrastructure, and Guardrails and Knowledge Bases work.",
+     "why": "US government workloads can use the new Claude models with data kept inside GovCloud.",
+     "topics": [
+      "Bedrock",
+      "Claude",
+      "Security"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-govcloud/",
+     "date": "2026-12-21"
+    },
+    {
+     "title": "AWS Organizations adds multi-party approval for primary email changes",
+     "body": "A change to the management account primary email now needs approval from a team of IAM Identity Center users. The root user or a permitted IAM role starts the change. If the team does not approve in 24 hours, the email stays the same. The feature keeps audit trails, costs nothing and works in all commercial Regions.",
+     "why": "One stolen root credential can no longer change the management account email alone.",
+     "topics": [
+      "Security"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/multi-party-approval-primary-email/",
+     "date": "2026-12-22"
+    },
+    {
+     "title": "VPC sets rule limits per security group",
+     "body": "Each security group now has its own inbound and outbound rule limit. Before, one account-wide limit applied to all groups. You can attach up to 16 security groups to each network interface. Set the limit at creation or later with the AWS CLI or SDKs. The feature is free in all Regions.",
+     "why": "You can raise the rule limit on one group without lowering the number of groups per network interface.",
+     "topics": [
+      "Security",
+      "DevOps"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/custom-rule-limits/",
+     "date": "2026-12-21"
+    },
+    {
+     "title": "Deadline Cloud counts idle worker cost in budgets",
+     "body": "AWS Deadline Cloud now tracks worker costs outside job sessions. The usage explorer shows idle worker costs apart from in-session costs. The budget manager counts them toward spend and threshold alerts. It works in all Regions where Deadline Cloud runs.",
+     "why": "Budget alerts now include startup, shutdown and idle compute that earlier reports left out.",
+     "topics": [
+      "Cost"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/deadline-cloud-idle-worker-costs/",
+     "date": "2026-12-21"
+    },
+    {
+     "title": "Amazon SQS allows 100 message attributes per message",
+     "body": "The SQS limit rises from 10 to 100 message attributes per message. It applies to standard and FIFO queues, and to SNS raw message delivery to SQS. The 1 MiB message size limit still applies. It works in all commercial Regions and AWS GovCloud (US).",
+     "why": "You can send more metadata without packing values into one attribute or the message body.",
+     "topics": [
+      "Serverless"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-sqs-100-message-attributes/",
+     "date": "2026-12-21"
+    }
+   ]
+  }
+ },
+ "briefing": "Good morning. This is The Nexos Daily for Wednesday, 23 December 2026.\n\nAnthropic tested a speed limit on AI self-improvement. For 14 days, staff could use a new internal frontier model for safety and other work, but not to build more capable models. Anthropic shared what it learned for other labs and policymakers.\n\nIn security, Claude Opus 5.6 now requires data retention by default, on the Claude API and through cloud providers. Customers with zero data retention who are not eligible get an error on each request until they turn on retention. Developers also report refusals on some security and research requests, because the safeguards send these to earlier models. OpenAI released GPT 6.2 Cyber to vetted users, also on Amazon Bedrock. OpenAI reports 82.7 percent arbitrary code execution on ExploitBench Plus.\n\nIn the Claude ecosystem, Claude Code version 2.1.354 makes Opus 5.6 and Sonnet 5.6 the default models on most plans and providers, with a 1 million token context. Claude can now save site logins and sign in to continue tasks, in beta on Pro, Max and Ultra in the United States. By default, you approve each sign-in. A guest post describes how Claude helps physicists search for axion dark matter.\n\nIn models, Moonshot released Kimi K3.2 Flash with a 1 million token context, at 30 cents per million input tokens. Mistral started Mistral Discovery, a science research team of about 12 people, with partners that include CERN and ASML. Google DeepMind shared an early assessment of its security oversight agent, which checks the actions of other agents.\n\nIn chips, DigiTimes Research projects that custom AI accelerators will out-ship AMD and Nvidia AI GPUs in 2027. Amazon signed a deal for 12 small modular reactors in Pennsylvania, for up to 960 megawatts. A beta installer brings Linux to Apple Silicon from M1 to M6.\n\nOn AWS, Claude Sonnet 5.6 and Opus 5.6 are on Amazon Bedrock and Claude Platform on AWS, and also in GovCloud. AWS Organizations now needs multi-party approval to change the management account email. Each security group now has its own rule limit. Amazon SQS now allows 100 message attributes per message, up from 10.\n\nThere were no new tech layoffs in the last 48 hours.\n\nIn gadgets, Redmi launched the Note 18 series in China, with the first Pro Max model.\n\nOn GitHub, a 30 second film that Claude Opus 5.6 made with Python and Blender leads the new repositories.\n\nThat is the news for today."
+}

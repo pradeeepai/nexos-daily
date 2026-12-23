@@ -444,7 +444,7 @@
     "AI",
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-12-20"
+   "last_seen": "2026-12-23"
   },
   "anthropics/single-agent-loop-kit": {
    "first_seen": "2026-10-25",
@@ -6096,12 +6096,13 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "reported": {
     "2026-11-27": 406,
     "2026-12-01": 3332,
     "2026-12-20": 10882,
-    "2026-12-21": 11028
+    "2026-12-21": 11028,
+    "2026-12-23": 11401
    }
   },
   "es-ine/mcp": {
@@ -6233,7 +6234,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reported": {
     "2026-11-27": 1045,
     "2026-11-28": 2302,
@@ -6255,7 +6256,8 @@
     "2026-12-18": 7134,
     "2026-12-20": 7277,
     "2026-12-21": 7334,
-    "2026-12-22": 7398
+    "2026-12-22": 7398,
+    "2026-12-23": 7480
    }
   },
   "Emirborovac/phone-connector-for-claude": {
@@ -6997,7 +6999,7 @@
     "Trending",
     "AI"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reported": {
     "2026-12-02": 17,
     "2026-12-04": 138,
@@ -7011,7 +7013,8 @@
     "2026-12-12": 3818,
     "2026-12-17": 4038,
     "2026-12-20": 4116,
-    "2026-12-22": 4175
+    "2026-12-22": 4175,
+    "2026-12-23": 4195
    }
   },
   "Root0ne/gguf-radar": {
@@ -7948,14 +7951,15 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "reported": {
     "2026-12-08": 396,
     "2026-12-09": 1326,
     "2026-12-10": 1856,
     "2026-12-11": 2198,
     "2026-12-12": 2523,
-    "2026-12-21": 4570
+    "2026-12-21": 4570,
+    "2026-12-23": 5369
    }
   },
   "chengqing198-lang/paper-ai-detector": {
@@ -8074,7 +8078,7 @@
     "Trending",
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reported": {
     "2026-12-08": 12829,
     "2026-12-09": 14052,
@@ -8087,7 +8091,8 @@
     "2026-12-17": 30046,
     "2026-12-20": 33217,
     "2026-12-21": 34186,
-    "2026-12-22": 35314
+    "2026-12-22": 35314,
+    "2026-12-23": 36163
    }
   },
   "HKUDS/Game-Anything": {
@@ -8716,14 +8721,15 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "reported": {
     "2026-12-12": 4357,
     "2026-12-14": 4520,
     "2026-12-15": 4589,
     "2026-12-18": 4694,
     "2026-12-20": 4736,
-    "2026-12-21": 4756
+    "2026-12-21": 4756,
+    "2026-12-23": 4792
    }
   },
   "liebridunin1973/meshmuse": {
@@ -9238,7 +9244,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reported": {
     "2026-12-16": 7532,
     "2026-12-17": 19043,
@@ -9246,7 +9252,8 @@
     "2026-12-19": 21500,
     "2026-12-20": 33947,
     "2026-12-21": 36318,
-    "2026-12-22": 38650
+    "2026-12-22": 38650,
+    "2026-12-23": 40302
    }
   },
   "current/matter": {
@@ -9294,14 +9301,15 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reported": {
     "2026-12-16": 89,
     "2026-12-17": 1237,
     "2026-12-18": 2334,
     "2026-12-20": 4035,
     "2026-12-21": 4553,
-    "2026-12-22": 5001
+    "2026-12-22": 5001,
+    "2026-12-23": 5495
    }
   },
   "kendrekaran/freefall": {
@@ -9471,12 +9479,13 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "reported": {
     "2026-12-17": 273,
     "2026-12-18": 622,
     "2026-12-19": 897,
-    "2026-12-21": 1624
+    "2026-12-21": 1624,
+    "2026-12-23": 1989
    }
   },
   "huizhi-ai/AI-IAM": {
@@ -9486,13 +9495,14 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reported": {
     "2026-12-17": 231,
     "2026-12-18": 451,
     "2026-12-19": 756,
     "2026-12-21": 880,
-    "2026-12-22": 835
+    "2026-12-22": 835,
+    "2026-12-23": 807
    }
   },
   "witnesstodark/broken-sky": {
@@ -9686,12 +9696,13 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reported": {
     "2026-12-18": 641,
     "2026-12-19": 880,
     "2026-12-21": 997,
-    "2026-12-22": 1051
+    "2026-12-22": 1051,
+    "2026-12-23": 1091
    }
   },
   "voyager-so/physika": {
@@ -9788,10 +9799,11 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-23",
    "reported": {
     "2026-12-18": 3223,
-    "2026-12-20": 3959
+    "2026-12-20": 3959,
+    "2026-12-23": 5431
    }
   },
   "infinitary-labs/infinitary-apps": {
@@ -9822,11 +9834,12 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reported": {
     "2026-12-19": 93,
     "2026-12-21": 1192,
-    "2026-12-22": 1287
+    "2026-12-22": 1287,
+    "2026-12-23": 1346
    }
   },
   "jd-opensource/AnyDive": {
@@ -9955,10 +9968,11 @@
     "Trending",
     "Pulse"
    ],
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "reported": {
     "2026-12-20": 2156,
-    "2026-12-21": 13103
+    "2026-12-21": 13103,
+    "2026-12-23": 22117
    }
   },
   "sfumato-ai/git-outta-here-claude": {
@@ -10222,10 +10236,11 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reported": {
     "2026-12-21": 2417,
-    "2026-12-22": 2840
+    "2026-12-22": 2840,
+    "2026-12-23": 3073
    }
   },
   "awslabs/cli-agent-orchestrator": {
@@ -10386,14 +10401,15 @@
   },
   "Sudhendra/pretrain-index": {
    "first_seen": "2026-12-22",
-   "kind": "Other",
+   "kind": "AI infra",
    "description": "Markdown-first knowledge base about LLM pre-training.",
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reported": {
-    "2026-12-22": 1658
+    "2026-12-22": 1658,
+    "2026-12-23": 1735
    }
   },
   "awslabs/cross-app-local-ai": {
@@ -10404,6 +10420,162 @@
     "Cloud"
    ],
    "last_seen": "2026-12-22"
+  },
+  "Zambrini/squirrel-view-opus-5-6": {
+   "first_seen": "2026-12-23",
+   "kind": "Other",
+   "description": "A 30-second procedural film made by Claude Opus 5.6 with Python, Blender Cycles and synthesized sound.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-23",
+   "reported": {
+    "2026-12-23": 115
+   }
+  },
+  "day50-dev/unrefuse": {
+   "first_seen": "2026-12-23",
+   "kind": "Plugin",
+   "description": "A plugin for Pi, Claude Code and OpenCode that switches to another model when a model refuses a request.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-23",
+   "reported": {
+    "2026-12-23": 62
+   }
+  },
+  "matthewthedude/rallybench": {
+   "first_seen": "2026-12-23",
+   "kind": "Other",
+   "description": "A browser rally game with its own WebGPU renderer and physics, built by Claude Opus without a game engine.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-23",
+   "reported": {
+    "2026-12-23": 62
+   }
+  },
+  "Fierceman26/PhyHarness": {
+   "first_seen": "2026-12-23",
+   "kind": "Agent framework",
+   "description": "A deterministic multi-agent harness for wireless and multi-physics hardware engineering that works with any solver.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-23",
+   "reported": {
+    "2026-12-23": 59
+   }
+  },
+  "arthcc/agente-de-vagas": {
+   "first_seen": "2026-12-23",
+   "kind": "Skill",
+   "description": "A Portuguese prompt and skill that lets an AI assistant search and apply for jobs.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-23",
+   "reported": {
+    "2026-12-23": 56
+   }
+  },
+  "OnlyTerp/TerpPilot": {
+   "first_seen": "2026-12-23",
+   "kind": "Other",
+   "description": "An open-source voice assistant that operates Windows apps for the user.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-23",
+   "reported": {
+    "2026-12-23": 55
+   }
+  },
+  "IwannaYuJie/dorobot": {
+   "first_seen": "2026-12-23",
+   "kind": "Agent framework",
+   "description": "An open-source AI agent workspace for multi-bot collaboration.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-23",
+   "reported": {
+    "2026-12-23": 44
+   }
+  },
+  "OminousIndustries/gridlock-02": {
+   "first_seen": "2026-12-23",
+   "kind": "Other",
+   "description": "An open-world macOS game set in New York in 2002, written in one C++17 file with Claude Opus 5.6.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-23",
+   "reported": {
+    "2026-12-23": 44
+   }
+  },
+  "KinGao294/awesome-opus5-6-videos": {
+   "first_seen": "2026-12-23",
+   "kind": "Other",
+   "description": "A list of videos made with Claude Opus 5.6, with the prompts behind them.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-23",
+   "reported": {
+    "2026-12-23": 43
+   }
+  },
+  "aimrdy/pixel-worlds": {
+   "first_seen": "2026-12-23",
+   "kind": "Skill",
+   "description": "A Claude Code skill that builds small floating 3D worlds with WebGPU and Three.js.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-23",
+   "reported": {
+    "2026-12-23": 38
+   }
+  },
+  "yushu-ing/MacOverseas": {
+   "first_seen": "2026-12-23",
+   "kind": "Other",
+   "description": "A native macOS tool that unlocks Siri to work with large language models such as Claude, DeepSeek and GPT.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-23",
+   "reported": {
+    "2026-12-23": 1375
+   }
+  },
+  "xuliang2024/lowb": {
+   "first_seen": "2026-12-23",
+   "kind": "Other",
+   "description": "A price comparison and API relay monitor for AI subscription and API resellers.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-23",
+   "reported": {
+    "2026-12-23": 1022
+   }
+  },
+  "qybaihe/skyphone": {
+   "first_seen": "2026-12-23",
+   "kind": "Coding agent",
+   "description": "A single-binary Rust CLI that streams an Android screen to an AI realtime computer-use engine and runs voice or text commands.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-23",
+   "reported": {
+    "2026-12-23": 803
+   }
   }
  }
 }

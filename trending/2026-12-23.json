@@ -1,0 +1,341 @@
+{
+ "date": "2026-12-23",
+ "generated": "2026-12-23T02:52:10Z",
+ "headline": "Zambrini/squirrel-view-opus-5-6, a film made by Claude Opus 5.6, gained 115 stars in its first day.",
+ "periods": {
+  "daily": {
+   "topics": [
+    "Opus 5.6 showcases",
+    "Agent skills",
+    "Coding agent plugins",
+    "Multi-agent harnesses",
+    "Voice agents"
+   ],
+   "repos": [
+    {
+     "repo": "Zambrini/squirrel-view-opus-5-6",
+     "url": "https://github.com/Zambrini/squirrel-view-opus-5-6",
+     "description": "A 30-second procedural film made by Claude Opus 5.6 with Python, Blender Cycles and synthesized sound.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 115,
+     "gained": 115,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "day50-dev/unrefuse",
+     "url": "https://github.com/day50-dev/unrefuse",
+     "description": "A plugin for Pi, Claude Code and OpenCode that switches to another model when a model refuses a request.",
+     "kind": "Plugin",
+     "language": "TypeScript",
+     "stars": 62,
+     "gained": 62,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "matthewthedude/rallybench",
+     "url": "https://github.com/matthewthedude/rallybench",
+     "description": "A browser rally game with its own WebGPU renderer and physics, built by Claude Opus without a game engine.",
+     "kind": "Other",
+     "language": "TypeScript",
+     "stars": 62,
+     "gained": 62,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "Fierceman26/PhyHarness",
+     "url": "https://github.com/Fierceman26/PhyHarness",
+     "description": "A deterministic multi-agent harness for wireless and multi-physics hardware engineering that works with any solver.",
+     "kind": "Agent framework",
+     "language": "Python",
+     "stars": 59,
+     "gained": 59,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "arthcc/agente-de-vagas",
+     "url": "https://github.com/arthcc/agente-de-vagas",
+     "description": "A Portuguese prompt and skill that lets an AI assistant search and apply for jobs.",
+     "kind": "Skill",
+     "language": "",
+     "stars": 56,
+     "gained": 56,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "OnlyTerp/TerpPilot",
+     "url": "https://github.com/OnlyTerp/TerpPilot",
+     "description": "An open-source voice assistant that operates Windows apps for the user.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 55,
+     "gained": 55,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "IwannaYuJie/dorobot",
+     "url": "https://github.com/IwannaYuJie/dorobot",
+     "description": "An open-source AI agent workspace for multi-bot collaboration.",
+     "kind": "Agent framework",
+     "language": "TypeScript",
+     "stars": 44,
+     "gained": 44,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "OminousIndustries/gridlock-02",
+     "url": "https://github.com/OminousIndustries/gridlock-02",
+     "description": "An open-world macOS game set in New York in 2002, written in one C++17 file with Claude Opus 5.6.",
+     "kind": "Other",
+     "language": "C++",
+     "stars": 44,
+     "gained": 44,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "KinGao294/awesome-opus5-6-videos",
+     "url": "https://github.com/KinGao294/awesome-opus5-6-videos",
+     "description": "A list of videos made with Claude Opus 5.6, with the prompts behind them.",
+     "kind": "Other",
+     "language": "",
+     "stars": 43,
+     "gained": 43,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "aimrdy/pixel-worlds",
+     "url": "https://github.com/aimrdy/pixel-worlds",
+     "description": "A Claude Code skill that builds small floating 3D worlds with WebGPU and Three.js.",
+     "kind": "Skill",
+     "language": "JavaScript",
+     "stars": 38,
+     "gained": 38,
+     "source": "GitHub search"
+    }
+   ]
+  },
+  "weekly": {
+   "topics": [
+    "Agents for 3D and Blender",
+    "Voice and screen agents",
+    "MCP servers and AI infra",
+    "Agent skills",
+    "Anthropic license protest"
+   ],
+   "repos": [
+    {
+     "repo": "the-shop/mitnc",
+     "url": "https://github.com/the-shop/mitnc",
+     "description": "MITNC-1.0, an MIT-style license that excludes Anthropic from its permissions.",
+     "kind": "Other",
+     "language": "",
+     "stars": 22117,
+     "gained": 22117,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "Bndrwe/bob",
+     "url": "https://github.com/Bndrwe/bob",
+     "description": "A 3D modeling, lighting and rendering engine for AI agents in one 1.16 MB file with no dependencies.",
+     "kind": "Dev tool",
+     "language": "Python",
+     "stars": 3073,
+     "gained": 3073,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "TiElixir/blender-anything",
+     "url": "https://github.com/TiElixir/blender-anything",
+     "description": "An agent skill that turns a phone video of a place into a real-size Blender scene.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 1989,
+     "gained": 1989,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "Sudhendra/pretrain-index",
+     "url": "https://github.com/Sudhendra/pretrain-index",
+     "description": "A markdown knowledge base of pre-training specs and frontier lab sources, with a REST API and an MCP server.",
+     "kind": "AI infra",
+     "language": "TypeScript",
+     "stars": 1735,
+     "gained": 1735,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "yushu-ing/MacOverseas",
+     "url": "https://github.com/yushu-ing/MacOverseas",
+     "description": "A native macOS tool that unlocks Siri to work with large language models such as Claude, DeepSeek and GPT.",
+     "kind": "Other",
+     "language": "Swift",
+     "stars": 1375,
+     "gained": 1375,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "web-casa/divemakeup",
+     "url": "https://github.com/web-casa/divemakeup",
+     "description": "A Go voice and screen-annotation agent for macOS, Windows and Linux, offered as an open alternative to OpenAI Skydive.",
+     "kind": "Agent framework",
+     "language": "Go",
+     "stars": 1346,
+     "gained": 1346,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "xzx34/PaperDraw",
+     "url": "https://github.com/xzx34/PaperDraw",
+     "description": "A harness that lets agents such as Claude Code and Codex draw figures and tables for research papers.",
+     "kind": "Dev tool",
+     "language": "Python",
+     "stars": 1091,
+     "gained": 1091,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "xuliang2024/lowb",
+     "url": "https://github.com/xuliang2024/lowb",
+     "description": "A price comparison and API relay monitor for AI subscription and API resellers.",
+     "kind": "Other",
+     "language": "TypeScript",
+     "stars": 1022,
+     "gained": 1022,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "huizhi-ai/AI-IAM",
+     "url": "https://github.com/huizhi-ai/AI-IAM",
+     "description": "Identity, RBAC and gateway governance for humans and AI agents, with OIDC, token exchange and an MCP gateway.",
+     "kind": "AI infra",
+     "language": "Java",
+     "stars": 807,
+     "gained": 807,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "qybaihe/skyphone",
+     "url": "https://github.com/qybaihe/skyphone",
+     "description": "A single-binary Rust CLI that streams an Android screen to an AI realtime computer-use engine and runs voice or text commands.",
+     "kind": "Coding agent",
+     "language": "Rust",
+     "stars": 803,
+     "gained": 803,
+     "source": "GitHub search"
+    }
+   ]
+  },
+  "monthly": {
+   "topics": [
+    "Voice and screen agents",
+    "Tools for AI agents",
+    "MCP servers",
+    "Game-making agents",
+    "Anthropic license protest",
+    "Claude resource lists"
+   ],
+   "repos": [
+    {
+     "repo": "walidboulanouar/freefall",
+     "url": "https://github.com/walidboulanouar/freefall",
+     "description": "A voice and screen agent for macOS that works with any model, offered as an open alternative to OpenAI Skydive.",
+     "kind": "Agent framework",
+     "language": "Python",
+     "stars": 40302,
+     "gained": 40302,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "wrong-nebula/sculta",
+     "url": "https://github.com/wrong-nebula/sculta",
+     "description": "A 1.2 MB Rust 3D modeling engine for AI agents, with a CLI and an MCP server.",
+     "kind": "MCP server",
+     "language": "Rust",
+     "stars": 36163,
+     "gained": 36163,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "the-shop/mitnc",
+     "url": "https://github.com/the-shop/mitnc",
+     "description": "MITNC-1.0, an MIT-style license that excludes Anthropic from its permissions.",
+     "kind": "Other",
+     "language": "",
+     "stars": 22117,
+     "gained": 22117,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "gary23w/f-ck_data_brokers",
+     "url": "https://github.com/gary23w/f-ck_data_brokers",
+     "description": "A Python script that sends opt-out and deletion requests to data brokers for the user.",
+     "kind": "Dev tool",
+     "language": "Python",
+     "stars": 11401,
+     "gained": 11401,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "nexu-io/opengame",
+     "url": "https://github.com/nexu-io/opengame",
+     "description": "A game-making agent for 20+ coding agents, including Claude Code and Codex, with 100+ games to remix.",
+     "kind": "Coding agent",
+     "language": "TypeScript",
+     "stars": 7480,
+     "gained": 7480,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "lymvista/DeskDive",
+     "url": "https://github.com/lymvista/DeskDive",
+     "description": "A Rust voice and screen agent for Linux, Windows and macOS that works with DeepSeek, Gemini Live or Ollama and has an MCP interface.",
+     "kind": "Agent framework",
+     "language": "Rust",
+     "stars": 5495,
+     "gained": 5495,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "doorlessai/explainer-video",
+     "url": "https://github.com/doorlessai/explainer-video",
+     "description": "Code that recreates the visual styles of 100+ explainer channels in Three.js and Canvas without AI video tools.",
+     "kind": "Dev tool",
+     "language": "HTML",
+     "stars": 5431,
+     "gained": 5431,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "sai2fast/zword",
+     "url": "https://github.com/sai2fast/zword",
+     "description": "A reverse-engineering engine for AI agents that decompiles binaries and backs each answer with the original bytes.",
+     "kind": "AI infra",
+     "language": "Rust",
+     "stars": 5369,
+     "gained": 5369,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "RitOnchain/awesome-claude-trading",
+     "url": "https://github.com/RitOnchain/awesome-claude-trading",
+     "description": "A curated list of Claude trading resources.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 4792,
+     "gained": 4792,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "openai/mcpfs",
+     "url": "https://github.com/openai/mcpfs",
+     "description": "MCP filesystem tools from OpenAI.",
+     "kind": "MCP server",
+     "language": "Rust",
+     "stars": 4195,
+     "gained": 4195,
+     "source": "GitHub search"
+    }
+   ]
+  }
+ }
+}
