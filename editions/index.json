@@ -1,6 +1,11 @@
 {
  "editions": [
   {
+   "date": "2026-12-24",
+   "stories": 22,
+   "headline": "Claude 5.6 no longer guarantees schema-valid JSON output"
+  },
+  {
    "date": "2026-12-23",
    "stories": 20,
    "headline": "Anthropic pilots a 14-day speed limit on AI self-improvement"

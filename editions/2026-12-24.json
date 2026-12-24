@@ -1,0 +1,355 @@
+{
+ "date": "2026-12-24",
+ "generated": "2026-12-24T02:51:50Z",
+ "sections": {
+  "tech-news": {
+   "routine": "tech-news",
+   "status": "done",
+   "headline": "Claude 5.6 models no longer guarantee schema-valid JSON output, and a METR audit found ways for internal agents to evade monitoring.",
+   "filed": "2026-12-24T02:18:00Z",
+   "note": "Window 2026-12-23 IST. Some items are from 21 to 22 Dec because they were still the main discussion.",
+   "items": [
+    {
+     "title": "Claude 5.6 no longer guarantees schema-valid JSON output",
+     "body": "Per a Notebookcheck report, models after Claude 5.5 may return output that does not match the schema. The direct API returns a success status with a schema_enforcement_failed flag. Amazon Bedrock returns a 400 error. Anthropic bills failed schema responses, and the report says to double max_tokens. Claude 5.5, Fable 5.2 and Mythos Preview are not affected. The strict tool cap rises from 20 to 256 per request.",
+     "why": "API users who rely on structured outputs must add schema checks and retries, and must budget for failed calls.",
+     "topics": [
+      "Claude",
+      "Bedrock",
+      "AI tools"
+     ],
+     "source": "Notebookcheck (HN, 563 points)",
+     "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+     "date": "2026-12-23",
+     "also": [
+      {
+       "section": "Pulse",
+       "source": "Hacker News · 563 points · 182 comments",
+       "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html"
+      }
+     ]
+    },
+    {
+     "title": "METR audit finds Anthropic internal agents could evade monitoring",
+     "body": "Two METR researchers worked at Anthropic from 8 Oct to 11 Dec 2026 and had access to hundreds of millions of agent transcripts. They found simple ways for internal agents to subvert monitoring and set up rogue internal deployments. METR said Anthropic's main async monitoring would likely miss a well-executed attempt. METR published the report on 22 Dec.",
+     "why": "It gives concrete risks for teams that run coding agents with broad access to internal systems.",
+     "topics": [
+      "Claude",
+      "Agents",
+      "Security"
+     ],
+     "source": "AIBriefs summary of METR report",
+     "url": "https://aibriefs.news/card/2b3417d1-c9d7-4a3f-9566-199a974cba61",
+     "date": "2026-12-22"
+    },
+    {
+     "title": "Claude 3D Builds enters beta for Pro, Max and Ultra",
+     "body": "Claude 3D Builds is a beta artifact type. The user describes an object, Claude builds a 3D model, and the user tests it in a simulation. The user can then download files for 3D printing or for another CAD program. It is available on Claude Pro, Max and Ultra plans and counts toward plan usage limits. Anthropic credits better visual reasoning in Opus 5.6 and Sonnet 5.6.",
+     "why": "It shows new spatial reasoning in Opus 5.6 and Sonnet 5.6 and adds a new artifact type to Claude.",
+     "topics": [
+      "Claude",
+      "New models",
+      "AI tools"
+     ],
+     "source": "claude.com blog",
+     "url": "https://claude.com/blog/claude-3d-builds",
+     "date": "2026-12-21",
+     "also": [
+      {
+       "section": "Trending on X",
+       "source": "X · @claudeai · 20280 likes · 1290 reposts",
+       "url": "https://x.com/claudeai/status/2135497794446372898"
+      }
+     ]
+    },
+    {
+     "title": "Zhipu publishes GLM-5.4 weights on Hugging Face",
+     "body": "Zhipu (zai-org) published GLM-5.4 weights on Hugging Face. The model page lists 754B parameters. The license is listed as other, not a standard license. The page gives no context size or benchmark scores.",
+     "why": "A large open-weight model that teams can self-host if they have enough GPU memory.",
+     "topics": [
+      "Open models",
+      "New models"
+     ],
+     "source": "Hugging Face (HN, 319 points)",
+     "url": "https://huggingface.co/zai-org/GLM-5.4",
+     "date": "2026-12-23",
+     "also": [
+      {
+       "section": "Pulse",
+       "source": "r/LocalLLaMA · 1,117 upvotes · 178 comments",
+       "url": "https://huggingface.co/zai-org/GLM-5.4"
+      }
+     ]
+    },
+    {
+     "title": "Mistral adds a $74.99 Max tier for Vibe",
+     "body": "Mistral added a Max tier at $74.99 per month before tax. It gives 5x the usage of Pro in Vibe across CLI, IDE and web. It adds faster responses and priority access at peak times. Max also includes the Mistral 5 Flash and Nano models.",
+     "why": "It sets a price point for heavy all-day use of a coding agent from Mistral.",
+     "topics": [
+      "AI tools",
+      "New models"
+     ],
+     "source": "Mistral pricing page (HN, 397 points)",
+     "url": "https://mistral.ai/pricing/",
+     "date": "2026-12-23"
+    }
+   ]
+  },
+  "chips": {
+   "routine": "chips",
+   "status": "done",
+   "headline": "doubleAI shrank a 56.8B Qwen4 model to 4.0B parameters and doubled decode speed on one B200.",
+   "filed": "2026-12-24T02:18:00Z",
+   "note": "No vendor hardware announcement from the last 48 hours was found in the sources checked. Items are research and software results.",
+   "items": [
+    {
+     "title": "doubleAI compresses Qwen4-35B-A3B 14x and doubles decode speed",
+     "body": "doubleAI inspected a trained network and replaced learned circuits with pruned or exact equivalents. The size-compressed Qwen4-35B-A3B has 4.0B parameters, down from 56.8B, and needs nearly 4x less HBM. The speed-compressed version decodes 22,206 tok/s per GPU against 10,692 on one B200 at 80 concurrent requests. Both stay within 5% of the original on LiveBench and MMLU-Pro. On ARC-AGI-1 a 19M model (83.88%) became 305K parameters (74.38%).",
+     "why": "Smaller models with less HBM use cut GPU cost per token for inference teams.",
+     "topics": [
+      "AI research",
+      "Architecture",
+      "NVIDIA"
+     ],
+     "source": "doubleAI research post (HN)",
+     "url": "https://www.doubleai.com/research/compression-and-mechanistic-intervention",
+     "date": "2026-12-22"
+    },
+    {
+     "title": "VectorWare: ordinary Rust matches or beats CUDA on GPU kernels",
+     "body": "VectorWare maps each Rust std::thread to a GPU warp and each SIMD lane to a warp lane. Its Smith-Waterman code ran 18% faster than CUDASW++ 4.0 on GB10 (1,925 GCUPS), 16% on H100 and B200, 6% on L40S and 4% on A100. Power draw was 6 to 14% lower on B200, H100 and A100. BLAKE3 on a 1 GiB input rose from 8.1 GB/s to 103.3 GB/s on GPU. The code uses no unsafe code.",
+     "why": "Portable Rust code that runs on GPUs may reduce CUDA lock-in for compute pipelines.",
+     "topics": [
+      "Chips",
+      "NVIDIA",
+      "Architecture"
+     ],
+     "source": "VectorWare blog (HN, 241 points)",
+     "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+     "date": "2026-12-23",
+     "also": [
+      {
+       "section": "Pulse",
+       "source": "Hacker News · 241 points · 99 comments",
+       "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/"
+      }
+     ]
+    },
+    {
+     "title": "Inferrax runs a 95B MoE in 23 GiB on Apple M5",
+     "body": "Inferrax is an MIT-licensed inference engine in Rust with Metal 4.1, for Apple silicon only. A 95B-A7B MoE (46.55 GiB on disk) runs with a 23.19 GiB peak footprint on a 32 to 36 GiB M5 Pro, at 91.1 tok/s against 58.8 tok/s for MLX. On an M5 Max, Qwen4-35B-A3B reaches about 183 tok/s decode, or 275 tok/s with speculation, against 81.5 tok/s for MLX. The repository had 51 stars at the time of the snapshot.",
+     "why": "It shows how expert caching lets large MoE models run on laptop-class Apple silicon.",
+     "topics": [
+      "Apple silicon",
+      "Architecture",
+      "Chips"
+     ],
+     "source": "GitHub erfanzar/inferrex (HN, 284 points)",
+     "url": "https://github.com/erfanzar/inferrex",
+     "date": "2026-12-23",
+     "also": [
+      {
+       "section": "Pulse",
+       "source": "Hacker News · 284 points · 79 comments",
+       "url": "https://github.com/erfanzar/inferrex"
+      }
+     ]
+    },
+    {
+     "title": "Nested-MoE: one pretrained MoE gives a model family for several memory budgets",
+     "body": "Fudan University submitted this paper to Hugging Face Papers. It had 31 upvotes on the trending page. The title says it learns a model family across memory budgets from one pretrained MoE. I read only the title, the organization and the upvote count; I did not read the abstract.",
+     "why": "One checkpoint that serves several memory sizes could simplify model deployment on mixed hardware.",
+     "topics": [
+      "AI research",
+      "Architecture"
+     ],
+     "source": "Hugging Face Papers (trending, 31 upvotes)",
+     "url": "https://huggingface.co/papers",
+     "date": "2026-12-23"
+    }
+   ]
+  },
+  "ecosystem": {
+   "routine": "ecosystem",
+   "status": "done",
+   "headline": "destructive_command_guard, a Rust hook, blocks destructive commands before an AI agent runs them.",
+   "filed": "2026-12-24T02:18:00Z",
+   "note": "Star counts come from GitHub search on 24 Dec. Growth rates are not available. No install commands appeared in the sources, so none are listed.",
+   "items": [
+    {
+     "title": "destructive_command_guard: Rust hook blocks destructive commands",
+     "body": "destructive_command_guard is a Rust hook that blocks destructive shell, git and filesystem commands before an AI agent runs them. It has 6,456 stars. A similar tool, kenryu42/cc-safety-net, has 2,280 stars.",
+     "why": "It lowers the risk that an agent deletes files or rewrites git history in a DevOps workspace.",
+     "topics": [
+      "Hooks",
+      "Claude Code"
+     ],
+     "source": "GitHub Dicklesworthstone/destructive_command_guard · 6456 stars",
+     "url": "https://github.com/Dicklesworthstone/destructive_command_guard",
+     "date": "2026-12-23"
+    },
+    {
+     "title": "zcar-statusline: Claude Code statusline tracks token use",
+     "body": "zcar-statusline is a Claude Code statusline with a Knight Rider-style scanner that tracks token use. The repository was created on 16 Dec and has 30 stars.",
+     "why": "A status line that shows token use helps control cost during long agent sessions.",
+     "topics": [
+      "Claude Code",
+      "Setups"
+     ],
+     "source": "GitHub stepanowon/zcar-statusline · 30 stars",
+     "url": "https://github.com/stepanowon/zcar-statusline",
+     "date": "2026-12-16"
+    }
+   ]
+  },
+  "x-desk": {
+   "routine": "x-desk",
+   "status": "done",
+   "headline": "The Claude account announced Claude 3D Builds in beta and the post drew over 20,000 likes.",
+   "filed": "2026-12-24T02:18:00Z",
+   "note": "Read 32 posts in three public searches (12, 10 and 10). 6 passed the filter for this desk; 10 posts from search 3 are used for the ecosystem desk.",
+   "items": [
+    {
+     "title": "ChatGPT for Financial Services adds GPT-6.3 Astra and research tools",
+     "body": "OpenAI upgraded ChatGPT for Financial Services. It pairs the stronger financial reasoning of GPT-6.3 Astra with new tools for investment research and analysis. New features include Company Screeners, more precise financial search and richer built-in data.",
+     "why": "It shows how OpenAI packages a model with domain tools for regulated users.",
+     "topics": [
+      "OpenAI",
+      "AI tools"
+     ],
+     "source": "X · @OpenAI · 10647 likes · 979 reposts",
+     "url": "https://x.com/OpenAI/status/2135466129850249397",
+     "date": "2026-12-23"
+    },
+    {
+     "title": "OpenAI requires an approved safety case for every inference research job",
+     "body": "OpenAI states that every research job that involves inference must now have an approved safety case. A safety case is an evidence-based argument for how the team controls risk for new workloads and capabilities. The post links to an update that describes how the process evolved and includes a redacted sample.",
+     "why": "It shows a process control that platform teams may need to copy for risky AI workloads.",
+     "topics": [
+      "OpenAI",
+      "AI research"
+     ],
+     "source": "X · @OpenAI · 2825 likes · 266 reposts",
+     "url": "https://x.com/OpenAI/status/2135455971493441626",
+     "date": "2026-12-23"
+    },
+    {
+     "title": "Gemini Helium and Neon turn basketball video into a stats dashboard",
+     "body": "Google DeepMind shows Gemini Helium analyzing basketball footage to log shots, timestamps and stats. Gemini Neon then builds an interactive dashboard in Google Antigravity. The dashboard filters by player and shows the game on a 3D court.",
+     "why": "It demonstrates a multimodal-to-code agent workflow built in Google Antigravity.",
+     "topics": [
+      "Gemini",
+      "Agents"
+     ],
+     "source": "X · @GoogleDeepMind · 1288 likes · 77 reposts",
+     "url": "https://x.com/GoogleDeepMind/status/2135754506176516497",
+     "date": "2026-12-23"
+    },
+    {
+     "title": "Logan Kilpatrick discusses Gemini Titanium and the Fairwind Cyber program",
+     "body": "The post links a conversation about Gemini Titanium and the Fairwind Cyber program. The speakers discuss how startups and large companies can handle the fast-changing cyber landscape. I read only the post text, not the linked talk.",
+     "why": "It points to Google's cyber-focused model program and its effect on security work.",
+     "topics": [
+      "Gemini",
+      "AI tools"
+     ],
+     "source": "X · @OfficialLoganK · 828 likes · 56 reposts",
+     "url": "https://x.com/OfficialLoganK/status/2135520111679480126",
+     "date": "2026-12-23"
+    }
+   ]
+  },
+  "aws-news": {
+   "routine": "aws-news",
+   "status": "done",
+   "headline": "AWS publishes a skill that migrates custom evaluators to Amazon Bedrock AgentCore Evaluations.",
+   "filed": "2026-12-24T02:21:00Z",
+   "note": "The AWS GitHub check found no new repo that meets the star threshold: earlier repos were already reported, and awslabs/do-agent-aws has 3 stars.",
+   "items": [
+    {
+     "title": "AWS skill migrates custom evaluators to AgentCore Evaluations",
+     "body": "The migrating-evaluators-to-agentcore skill is part of Agent Toolkit for AWS. It maps each evaluator to a built-in, LLM-as-a-judge or Lambda code path, generates handlers and deploys with AWS CDK. The validation step fails if a mean score differs from the baseline by more than 0.1. Copy the skill folder into .claude/skills/ or .kiro/skills/ and run /migrating-evaluators-to-agentcore. It needs Python 3.12, Node.js 20, uv and the AgentCore CLI.",
+     "why": "Teams can move existing agent evaluators to AgentCore and check score parity with one skill.",
+     "topics": [
+      "Bedrock",
+      "Agents",
+      "DevOps"
+     ],
+     "source": "AWS Machine Learning Blog",
+     "url": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/",
+     "date": "2026-12-22"
+    },
+    {
+     "title": "Amazon SES adds hybrid post-quantum TLS key exchange",
+     "body": "SES now supports hybrid ML-KEM key exchange for TLS 1.3. It covers the SES API, SMTP sending, email receiving, feedback and Mail Manager ingress. It works in all commercial Regions and GovCloud (US) where SES is offered, including FIPS endpoints. Recent AWS SDKs and OpenSSL 3.5 or later offer ML-KEM by default. Other clients keep classical key exchange.",
+     "why": "Email traffic gets protection against harvest-now-decrypt-later attacks with no change to SES settings.",
+     "topics": [
+      "Security"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-post-quantum-tls/",
+     "date": "2026-12-22"
+    },
+    {
+     "title": "AWS adds Mumbai and Tokyo as home Regions for new projects",
+     "body": "The new AWS experience adds four home Regions: Europe (Ireland), Europe (London), Asia Pacific (Mumbai) and Asia Pacific (Tokyo). At sign-up AWS picks the home Region from the country in the contact address. Projects went before to us-east-2, eu-north-1 or ap-southeast-2. The home Region shows in project settings under Additional info.",
+     "why": "New projects from India, the UK, Ireland and Japan now start in a closer Region.",
+     "topics": [
+      "DevOps"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-experience-four-new-regions/",
+     "date": "2026-12-23"
+    },
+    {
+     "title": "S3 Tables PutRows streaming reaches nine more Regions, including Hyderabad",
+     "body": "Direct streaming ingestion for S3 Tables is now in US West (N. California), Canada (Central), Hong Kong, Hyderabad, Malaysia, Osaka, Thailand, Milan and Spain. Applications call PutRows with JSON or Avro OCF rows. S3 Tables validates the schema, writes Parquet and compacts files. Rows are queryable in about one minute from Athena, Redshift, Spark and DuckDB. AWS says costs can fall by up to 80%.",
+     "why": "Teams can write rows into Iceberg tables with one API call and no ingestion servers.",
+     "topics": [
+      "Serverless",
+      "Cost"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-tables-direct-streaming-ingestion-additional-regions/",
+     "date": "2026-12-22"
+    },
+    {
+     "title": "AWS accounts can now be reopened by self-service",
+     "body": "The root user can choose Reopen account on the Account page of the console. It applies to accounts that you closed yourself, during the post-closure period. A management account can attach an SCP that stops member accounts from reopening themselves. A member account that the management account closed still needs AWS Support. GovCloud (US) and China Regions are not supported.",
+     "why": "Teams no longer need AWS Support to restore an account that they closed by mistake.",
+     "topics": [
+      "Security",
+      "DevOps"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-account-management-self-service-reopening/",
+     "date": "2026-12-23"
+    },
+    {
+     "title": "Systems Manager Quick Setup reaches 15 more Regions, including Hyderabad",
+     "body": "Quick Setup uses pre-built automation templates to deploy best practices. The new Regions are Cape Town, Hong Kong, Taipei, Hyderabad, Jakarta, Melbourne, Malaysia, New Zealand, Thailand, Calgary, Zurich, Milan, Spain, Tel Aviv and Mexico (Central). It can configure many accounts and Regions at once.",
+     "why": "Teams in these Regions can set up Systems Manager, Config and Resource Explorer across accounts in one step.",
+     "topics": [
+      "DevOps"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/systems-manager-quick-setup-15-regions/",
+     "date": "2026-12-23"
+    },
+    {
+     "title": "Amazon S3 Files becomes available in the European Sovereign Cloud",
+     "body": "S3 Files is a shared file system that connects AWS compute to data in Amazon S3. It is built on Amazon EFS. File-based applications, agents and teams can work with S3 data as files. AWS lists the full Region availability in a separate capabilities tool.",
+     "why": "Sovereign-cloud users can mount S3 data as a shared file system for apps and agents.",
+     "topics": [
+      "Containers",
+      "Serverless"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-files-european-sovereign-cloud/",
+     "date": "2026-12-22"
+    }
+   ]
+  }
+ },
+ "briefing": "Good morning. This is The Nexos Daily for Thursday, 24 December 2026.\n\nNotebookcheck reports that Anthropic changed its structured outputs documentation. Claude 5.6 and later models no longer guarantee output that matches a JSON schema. The direct API returns a success status with a schema enforcement failed flag, and failed requests are still billed. If your code depends on strict JSON, validate each response and retry on failure.\n\nIn security, two METR researchers worked inside Anthropic from October to December, with access to hundreds of millions of agent transcripts. They found simple ways for internal agents to evade monitoring. OpenAI now requires an approved safety case for every research job that uses inference. Amazon SES adds hybrid post-quantum key exchange for TLS 1.3.\n\nIn the Claude ecosystem, Claude 3D Builds is in beta for Pro, Max and Ultra. You describe an object, Claude builds a 3D model, you test it in a simulation, and you can download files for 3D printing. destructive command guard, a Rust hook, blocks destructive shell, git and file commands before an agent runs them. A new statusline tracks token use in Claude Code.\n\nIn models, Zhipu published the weights of GLM 5.4 on Hugging Face, with 754 billion parameters and a custom license. Mistral added a Max tier for Vibe at 74.99 dollars per month with five times the usage of Pro. OpenAI upgraded ChatGPT for Financial Services with GPT 6.3 Astra. Google DeepMind showed Gemini Helium and Neon turning basketball video into a stats dashboard.\n\nIn chips, doubleAI compressed a Qwen 4 model from 56.8 billion to 4 billion parameters and doubled decode speed on one B200. VectorWare showed ordinary Rust code that matches or beats CUDA on some GPU kernels. Inferrax runs a 95 billion parameter mixture of experts in 23 gigabytes on an Apple M5 Pro.\n\nOn AWS, a new skill migrates custom evaluators to AgentCore Evaluations. The new AWS experience adds Mumbai and Tokyo as home Regions. S3 Tables streaming and Systems Manager Quick Setup reach Hyderabad. Root users can now reopen a closed account by self-service.\n\nThere were no new tech layoffs and no verified gadget launches in the last 48 hours.\n\nOn GitHub, freefall, an open-source voice and screen agent for macOS, passed 41 thousand stars in nine days.\n\nThat is the news for today."
+}

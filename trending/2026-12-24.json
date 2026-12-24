@@ -1,0 +1,319 @@
+{
+ "date": "2026-12-24",
+ "generated": "2026-12-24T02:51:50Z",
+ "headline": "walidboulanouar/freefall, an open-source voice and screen agent for macOS, reached 41,716 stars in nine days.",
+ "periods": {
+  "daily": {
+   "topics": [
+    "Agent skills",
+    "Research assistants",
+    "Ads agents",
+    "Video skills"
+   ],
+   "repos": [
+    {
+     "repo": "charles-grove/grove",
+     "url": "https://github.com/charles-grove/grove",
+     "description": "Everyday AI tools that learn from corrections and seal receipts on Robinhood Chain.",
+     "kind": "Other",
+     "language": "TypeScript",
+     "stars": 111,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "zernio-dev/madison",
+     "url": "https://github.com/zernio-dev/madison",
+     "description": "Open-source AI agent that manages Google and Meta ads.",
+     "kind": "Coding agent",
+     "language": "TypeScript",
+     "stars": 98,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "setyamickala/film-sejarah",
+     "url": "https://github.com/setyamickala/film-sejarah",
+     "description": "Skill that helps Claude and Codex assemble AI video clips into history films of 1 to 10 minutes.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 26,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "cjunekim/expert-gap-review",
+     "url": "https://github.com/cjunekim/expert-gap-review",
+     "description": "Year-in-review skill that compares the expert you became with the expert you wanted to be.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 22,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "fatihmehmetogurlu-eng/osmanlica-uzmani",
+     "url": "https://github.com/fatihmehmetogurlu-eng/osmanlica-uzmani",
+     "description": "Skill for Ottoman Turkish transcription, calendar conversion and document analysis in several AI assistants.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 16,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "mhngu23/research-partner-agent",
+     "url": "https://github.com/mhngu23/research-partner-agent",
+     "description": "Self-hosted research assistant for paper drafts, built on the Claude Agent SDK, with Discord, Slack, Teams and CLI access.",
+     "kind": "Coding agent",
+     "language": "Python",
+     "stars": 13,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "ninehills/t3code-model-companions",
+     "url": "https://github.com/ninehills/t3code-model-companions",
+     "description": "Static T3 Code theme that changes character and colors by model name.",
+     "kind": "Other",
+     "language": "",
+     "stars": 13,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "mayurrathi/video-reels-shorts-skills",
+     "url": "https://github.com/mayurrathi/video-reels-shorts-skills",
+     "description": "Fourteen agent skills that turn raw clips into short-form video.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 12,
+     "gained": null,
+     "source": "GitHub search"
+    }
+   ]
+  },
+  "weekly": {
+   "topics": [
+    "Computer-use agents",
+    "3D modeling for agents",
+    "MCP servers",
+    "Coding agent harnesses",
+    "Voice agents"
+   ],
+   "repos": [
+    {
+     "repo": "Bndrwe/bob",
+     "url": "https://github.com/Bndrwe/bob",
+     "description": "Single-file 3D modeling, lighting and rendering engine for AI agents.",
+     "kind": "AI infra",
+     "language": "Python",
+     "stars": 3523,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "PycKamil/skyfall",
+     "url": "https://github.com/PycKamil/skyfall",
+     "description": "Local-first macOS computer-use agent that runs on-device models and keeps screen data off the cloud.",
+     "kind": "Coding agent",
+     "language": "Swift",
+     "stars": 1977,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "Sudhendra/pretrain-index",
+     "url": "https://github.com/Sudhendra/pretrain-index",
+     "description": "Markdown knowledge base on LLM pre-training, with a lite graph, an API and an MCP server.",
+     "kind": "MCP server",
+     "language": "TypeScript",
+     "stars": 1774,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "web-casa/divemakeup",
+     "url": "https://github.com/web-casa/divemakeup",
+     "description": "Open-source Go alternative to OpenAI Skydive with voice, screen annotation and bring-your-own-key.",
+     "kind": "Coding agent",
+     "language": "Go",
+     "stars": 1394,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "qybaihe/skyphone",
+     "url": "https://github.com/qybaihe/skyphone",
+     "description": "Rust CLI that streams an Android screen to a realtime computer-use engine over WebRTC.",
+     "kind": "Dev tool",
+     "language": "Rust",
+     "stars": 987,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "jd-opensource/AnyDive",
+     "url": "https://github.com/jd-opensource/AnyDive",
+     "description": "Voice-control agent framework for computers, phones and robots.",
+     "kind": "Agent framework",
+     "language": "JavaScript",
+     "stars": 632,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "thom-heinrich/piratecontextprotocol",
+     "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+     "description": "Connects an LLM to external things through a link, with no plugin or SDK.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 514,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "gmidave/ai-motion-studio",
+     "url": "https://github.com/gmidave/ai-motion-studio",
+     "description": "Toolkit of 38 video, 3D, CAD and audio tools for coding agents.",
+     "kind": "Skill",
+     "language": "Shell",
+     "stars": 497,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "ftooling/fcode",
+     "url": "https://github.com/ftooling/fcode",
+     "description": "Native Rust coding-agent harness with CLI, TUI, desktop app, MCP and ACP.",
+     "kind": "Coding agent",
+     "language": "Rust",
+     "stars": 349,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "tt-a1i/html-canvas",
+     "url": "https://github.com/tt-a1i/html-canvas",
+     "description": "Compares HTML prototypes on a local canvas.",
+     "kind": "Dev tool",
+     "language": "JavaScript",
+     "stars": 291,
+     "gained": null,
+     "source": "GitHub search"
+    }
+   ]
+  },
+  "monthly": {
+   "topics": [
+    "Voice and screen agents",
+    "3D and Blender for agents",
+    "Agent skills",
+    "MCP servers",
+    "Game-making agents"
+   ],
+   "repos": [
+    {
+     "repo": "walidboulanouar/freefall",
+     "url": "https://github.com/walidboulanouar/freefall",
+     "description": "Open-source voice and screen agent for macOS that works with any model.",
+     "kind": "Coding agent",
+     "language": "Python",
+     "stars": 41716,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "wrong-nebula/sculta",
+     "url": "https://github.com/wrong-nebula/sculta",
+     "description": "Small pure-Rust 3D modeling engine for AI agents, with a CLI and an MCP server.",
+     "kind": "MCP server",
+     "language": "Rust",
+     "stars": 36905,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "the-shop/mitnc",
+     "url": "https://github.com/the-shop/mitnc",
+     "description": "An MIT-style license that excludes Anthropic, PBC.",
+     "kind": "Other",
+     "language": "",
+     "stars": 23519,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "nexu-io/opengame",
+     "url": "https://github.com/nexu-io/opengame",
+     "description": "Game-making agent that works with Unity, Unreal and many coding agents, with publishing tools.",
+     "kind": "Coding agent",
+     "language": "TypeScript",
+     "stars": 7544,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "sai2fast/zword",
+     "url": "https://github.com/sai2fast/zword",
+     "description": "Reverse-engineering engine for AI agents that decompiles binaries and backs answers with original bytes.",
+     "kind": "AI infra",
+     "language": "Rust",
+     "stars": 6139,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "lymvista/DeskDive",
+     "url": "https://github.com/lymvista/DeskDive",
+     "description": "Native Rust alternative to OpenAI Skydive for Linux, macOS and Windows.",
+     "kind": "Coding agent",
+     "language": "Rust",
+     "stars": 5876,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "doorlessai/explainer-video",
+     "url": "https://github.com/doorlessai/explainer-video",
+     "description": "Skill that recreates animation styles in Three.js and Canvas.",
+     "kind": "Skill",
+     "language": "HTML",
+     "stars": 5846,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "RitOnchain/awesome-claude-trading",
+     "url": "https://github.com/RitOnchain/awesome-claude-trading",
+     "description": "Curated list of Claude trading resources.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 4801,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "openai/mcpfs",
+     "url": "https://github.com/openai/mcpfs",
+     "description": "Filesystem tools served over MCP, written in Rust.",
+     "kind": "MCP server",
+     "language": "Rust",
+     "stars": 4210,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "mrnote-ai/MRNote",
+     "url": "https://github.com/mrnote-ai/MRNote",
+     "description": "AI workspace that combines notes, whiteboards and Office and PDF editing.",
+     "kind": "Other",
+     "language": "TypeScript",
+     "stars": 4204,
+     "gained": null,
+     "source": "GitHub search"
+    }
+   ]
+  }
+ }
+}
