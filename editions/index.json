@@ -1,6 +1,11 @@
 {
  "editions": [
   {
+   "date": "2026-12-25",
+   "stories": 13,
+   "headline": "Cognition routes some Devin sessions to Gemini 4 Neon"
+  },
+  {
    "date": "2026-12-24",
    "stories": 22,
    "headline": "Claude 5.6 no longer guarantees schema-valid JSON output"

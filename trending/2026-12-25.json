@@ -1,0 +1,340 @@
+{
+ "date": "2026-12-25",
+ "generated": "2026-12-25T02:51:53Z",
+ "headline": "yetone/alma, an AI agent harness and GUI client, reached 1,604 stars on the day it was created.",
+ "periods": {
+  "daily": {
+   "topics": [
+    "Agent harnesses",
+    "Agent skills",
+    "Coding agents",
+    "MCP agents",
+    "Agent security"
+   ],
+   "repos": [
+    {
+     "repo": "yetone/alma",
+     "url": "https://github.com/yetone/alma",
+     "description": "An AI agent harness and GUI client that runs on several platforms.",
+     "kind": "Coding agent",
+     "language": "Go",
+     "stars": 1604,
+     "gained": 1604,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "adaptyteam/paywall-expert",
+     "url": "https://github.com/adaptyteam/paywall-expert",
+     "description": "A Claude Code skill that helps with paywall and pricing decisions.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 1095,
+     "gained": 1095,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "AgentlyLabs/OpenFactory",
+     "url": "https://github.com/AgentlyLabs/OpenFactory",
+     "description": "An open standard for building software with AI agents.",
+     "kind": "Agent framework",
+     "language": "JavaScript",
+     "stars": 41,
+     "gained": 41,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "gkpacker/skills",
+     "url": "https://github.com/gkpacker/skills",
+     "description": "Audit, product and engineering skills for coding agents, with Elixir and Phoenix extras.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 26,
+     "gained": 26,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "sandie6291/opencursor-ai-coding-agent",
+     "url": "https://github.com/sandie6291/opencursor-ai-coding-agent",
+     "description": "An open-source coding assistant inspired by Cursor, with pluggable LLM backends.",
+     "kind": "Coding agent",
+     "language": "Rust",
+     "stars": 18,
+     "gained": 18,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "Neeeophytee/last-1-year",
+     "url": "https://github.com/Neeeophytee/last-1-year",
+     "description": "Thirteen agent skills that review your year.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 18,
+     "gained": 18,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "yx1630430-ops/07_cloudpath",
+     "url": "https://github.com/yx1630430-ops/07_cloudpath",
+     "description": "A security testing platform for cloud agents.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 15,
+     "gained": 15,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "IronWade/skilllocks",
+     "url": "https://github.com/IronWade/skilllocks",
+     "description": "Supply-chain tooling for Agent Skills, with a lockfile and SARIF output.",
+     "kind": "Dev tool",
+     "language": "JavaScript",
+     "stars": 11,
+     "gained": 11,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "Miruko2/eleme-agent",
+     "url": "https://github.com/Miruko2/eleme-agent",
+     "description": "A local MCP agent assistant for Ele.me with a delivery dashboard.",
+     "kind": "MCP server",
+     "language": "Go",
+     "stars": 8,
+     "gained": 8,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "manaspros/preci",
+     "url": "https://github.com/manaspros/preci",
+     "description": "Runs CI checks on your own computer before you push.",
+     "kind": "Dev tool",
+     "language": "Rust",
+     "stars": 8,
+     "gained": 8,
+     "source": "GitHub search"
+    }
+   ]
+  },
+  "weekly": {
+   "topics": [
+    "Computer-use agents",
+    "Agent workspaces",
+    "Agent context",
+    "3D engines for agents",
+    "Agent protocols"
+   ],
+   "repos": [
+    {
+     "repo": "the-shop/mitnc",
+     "url": "https://github.com/the-shop/mitnc",
+     "description": "An MIT-style license that permits all use except use by Anthropic.",
+     "kind": "Other",
+     "language": null,
+     "stars": 24169,
+     "gained": 24169,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "Bndrwe/bob",
+     "url": "https://github.com/Bndrwe/bob",
+     "description": "A single-file 3D modeling, lighting and rendering engine for AI agents.",
+     "kind": "Dev tool",
+     "language": "Python",
+     "stars": 3861,
+     "gained": 3861,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "PycKamil/skyfall",
+     "url": "https://github.com/PycKamil/skyfall",
+     "description": "A local-first computer-use agent for macOS that runs Gemma on Apple Core AI.",
+     "kind": "Coding agent",
+     "language": "Swift",
+     "stars": 2670,
+     "gained": 2670,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "Sudhendra/pretrain-index",
+     "url": "https://github.com/Sudhendra/pretrain-index",
+     "description": "A Markdown-first pre-training knowledge base with an API and MCP support.",
+     "kind": "AI infra",
+     "language": "TypeScript",
+     "stars": 1797,
+     "gained": 1797,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "yetone/alma",
+     "url": "https://github.com/yetone/alma",
+     "description": "An AI agent harness and GUI client that runs on several platforms.",
+     "kind": "Coding agent",
+     "language": "Go",
+     "stars": 1604,
+     "gained": 1604,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "adaptyteam/paywall-expert",
+     "url": "https://github.com/adaptyteam/paywall-expert",
+     "description": "A Claude Code skill that helps with paywall and pricing decisions.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 1095,
+     "gained": 1095,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "qybaihe/skyphone",
+     "url": "https://github.com/qybaihe/skyphone",
+     "description": "A Rust CLI that streams an Android phone screen to a realtime computer-use engine for voice or text commands.",
+     "kind": "Coding agent",
+     "language": "Rust",
+     "stars": 1092,
+     "gained": 1092,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "xingrui7878-crypto/LokoSpace-AI-Desktop",
+     "url": "https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop",
+     "description": "A multi-agent workspace and plugin framework with group chat.",
+     "kind": "Agent framework",
+     "language": "TypeScript",
+     "stars": 891,
+     "gained": 891,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "thom-heinrich/piratecontextprotocol",
+     "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+     "description": "A protocol that connects an LLM to tools through a link, using GET requests and no SDK.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 786,
+     "gained": 786,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "JoasASantos/artex-arsenal-kit",
+     "url": "https://github.com/JoasASantos/artex-arsenal-kit",
+     "description": "An upgrade kit for ARTEX with skills, tools, MCP presets and an installer.",
+     "kind": "MCP server",
+     "language": "Python",
+     "stars": 728,
+     "gained": 728,
+     "source": "GitHub search"
+    }
+   ]
+  },
+  "monthly": {
+   "topics": [
+    "Computer-use agents",
+    "3D and game agents",
+    "Agent skills",
+    "MCP servers",
+    "Agent frameworks"
+   ],
+   "repos": [
+    {
+     "repo": "walidboulanouar/freefall",
+     "url": "https://github.com/walidboulanouar/freefall",
+     "description": "An open-source voice and screen agent for macOS that works with any model.",
+     "kind": "Coding agent",
+     "language": "Python",
+     "stars": 42788,
+     "gained": 42788,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "wrong-nebula/sculta",
+     "url": "https://github.com/wrong-nebula/sculta",
+     "description": "A small pure-Rust 3D modeling engine for AI agents.",
+     "kind": "Dev tool",
+     "language": "Rust",
+     "stars": 37604,
+     "gained": 37604,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "the-shop/mitnc",
+     "url": "https://github.com/the-shop/mitnc",
+     "description": "An MIT-style license that permits all use except use by Anthropic.",
+     "kind": "Other",
+     "language": null,
+     "stars": 24169,
+     "gained": 24169,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "nexu-io/opengame",
+     "url": "https://github.com/nexu-io/opengame",
+     "description": "An AI agent that builds and publishes games across platforms.",
+     "kind": "Agent framework",
+     "language": "TypeScript",
+     "stars": 7653,
+     "gained": 7653,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "sai2fast/zword",
+     "url": "https://github.com/sai2fast/zword",
+     "description": "A reverse-engineering engine for AI agents.",
+     "kind": "Dev tool",
+     "language": "Rust",
+     "stars": 6410,
+     "gained": 6410,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "doorlessai/explainer-video",
+     "url": "https://github.com/doorlessai/explainer-video",
+     "description": "Recreates popular explainer-channel visual styles in Three.js and Canvas.",
+     "kind": "Other",
+     "language": "HTML",
+     "stars": 6190,
+     "gained": 6190,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "lymvista/DeskDive",
+     "url": "https://github.com/lymvista/DeskDive",
+     "description": "A native Rust desktop agent for Linux, macOS and Windows.",
+     "kind": "Coding agent",
+     "language": "Rust",
+     "stars": 6151,
+     "gained": 6151,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "RitOnchain/awesome-claude-trading",
+     "url": "https://github.com/RitOnchain/awesome-claude-trading",
+     "description": "A curated list of Claude trading resources.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 4811,
+     "gained": 4811,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "future-agi/omega",
+     "url": "https://github.com/future-agi/omega",
+     "description": "A framework for long-running autonomous agent teams.",
+     "kind": "Agent framework",
+     "language": "TypeScript",
+     "stars": 4633,
+     "gained": 4633,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "mrnote-ai/MRNote",
+     "url": "https://github.com/mrnote-ai/MRNote",
+     "description": "An AI workspace that combines notes, whiteboards and Office-style editing.",
+     "kind": "Other",
+     "language": "TypeScript",
+     "stars": 4294,
+     "gained": 4294,
+     "source": "GitHub search"
+    }
+   ]
+  }
+ }
+}

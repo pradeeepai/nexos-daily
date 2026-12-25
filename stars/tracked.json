@@ -6234,7 +6234,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "reported": {
     "2026-11-27": 1045,
     "2026-11-28": 2302,
@@ -6258,7 +6258,8 @@
     "2026-12-21": 7334,
     "2026-12-22": 7398,
     "2026-12-23": 7480,
-    "2026-12-24": 7544
+    "2026-12-24": 7544,
+    "2026-12-25": 7653
    }
   },
   "Emirborovac/phone-connector-for-claude": {
@@ -7953,7 +7954,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "reported": {
     "2026-12-08": 396,
     "2026-12-09": 1326,
@@ -7962,7 +7963,8 @@
     "2026-12-12": 2523,
     "2026-12-21": 4570,
     "2026-12-23": 5369,
-    "2026-12-24": 6139
+    "2026-12-24": 6139,
+    "2026-12-25": 6410
    }
   },
   "chengqing198-lang/paper-ai-detector": {
@@ -8081,7 +8083,7 @@
     "Trending",
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "reported": {
     "2026-12-08": 12829,
     "2026-12-09": 14052,
@@ -8096,7 +8098,8 @@
     "2026-12-21": 34186,
     "2026-12-22": 35314,
     "2026-12-23": 36163,
-    "2026-12-24": 36905
+    "2026-12-24": 36905,
+    "2026-12-25": 37604
    }
   },
   "HKUDS/Game-Anything": {
@@ -8329,11 +8332,12 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "reported": {
     "2026-12-09": 364,
     "2026-12-22": 3955,
-    "2026-12-24": 4204
+    "2026-12-24": 4204,
+    "2026-12-25": 4294
    }
   },
   "boracomet/go-anything": {
@@ -8726,7 +8730,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "reported": {
     "2026-12-12": 4357,
     "2026-12-14": 4520,
@@ -8735,7 +8739,8 @@
     "2026-12-20": 4736,
     "2026-12-21": 4756,
     "2026-12-23": 4792,
-    "2026-12-24": 4801
+    "2026-12-24": 4801,
+    "2026-12-25": 4811
    }
   },
   "liebridunin1973/meshmuse": {
@@ -9250,7 +9255,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "reported": {
     "2026-12-16": 7532,
     "2026-12-17": 19043,
@@ -9260,7 +9265,8 @@
     "2026-12-21": 36318,
     "2026-12-22": 38650,
     "2026-12-23": 40302,
-    "2026-12-24": 41716
+    "2026-12-24": 41716,
+    "2026-12-25": 42788
    }
   },
   "current/matter": {
@@ -9308,7 +9314,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "reported": {
     "2026-12-16": 89,
     "2026-12-17": 1237,
@@ -9317,7 +9323,8 @@
     "2026-12-21": 4553,
     "2026-12-22": 5001,
     "2026-12-23": 5495,
-    "2026-12-24": 5876
+    "2026-12-24": 5876,
+    "2026-12-25": 6151
    }
   },
   "kendrekaran/freefall": {
@@ -9387,11 +9394,12 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-25",
    "reported": {
     "2026-12-16": 892,
     "2026-12-17": 1477,
-    "2026-12-22": 2662
+    "2026-12-22": 2662,
+    "2026-12-25": 4633
    }
   },
   "O2eg/prompt-and-agent-engineering": {
@@ -9807,12 +9815,13 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "reported": {
     "2026-12-18": 3223,
     "2026-12-20": 3959,
     "2026-12-23": 5431,
-    "2026-12-24": 5846
+    "2026-12-24": 5846,
+    "2026-12-25": 6190
    }
   },
   "infinitary-labs/infinitary-apps": {
@@ -9980,12 +9989,13 @@
     "Trending",
     "Pulse"
    ],
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "reported": {
     "2026-12-20": 2156,
     "2026-12-21": 13103,
     "2026-12-23": 22117,
-    "2026-12-24": 23519
+    "2026-12-24": 23519,
+    "2026-12-25": 24169
    }
   },
   "sfumato-ai/git-outta-here-claude": {
@@ -10249,12 +10259,13 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "reported": {
     "2026-12-21": 2417,
     "2026-12-22": 2840,
     "2026-12-23": 3073,
-    "2026-12-24": 3523
+    "2026-12-24": 3523,
+    "2026-12-25": 3861
    }
   },
   "awslabs/cli-agent-orchestrator": {
@@ -10420,11 +10431,12 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "reported": {
     "2026-12-22": 1658,
     "2026-12-23": 1735,
-    "2026-12-24": 1774
+    "2026-12-24": 1774,
+    "2026-12-25": 1797
    }
   },
   "awslabs/cross-app-local-ai": {
@@ -10587,10 +10599,11 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "reported": {
     "2026-12-23": 803,
-    "2026-12-24": 987
+    "2026-12-24": 987,
+    "2026-12-25": 1092
    }
   },
   "charles-grove/grove": {
@@ -10696,9 +10709,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "reported": {
-    "2026-12-24": 1977
+    "2026-12-24": 1977,
+    "2026-12-25": 2670
    }
   },
   "thom-heinrich/piratecontextprotocol": {
@@ -10708,9 +10722,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "reported": {
-    "2026-12-24": 514
+    "2026-12-24": 514,
+    "2026-12-25": 786
    }
   },
   "gmidave/ai-motion-studio": {
@@ -10754,6 +10769,151 @@
     "Claude Ecosystem"
    ],
    "last_seen": "2026-12-24"
+  },
+  "yetone/alma": {
+   "first_seen": "2026-12-25",
+   "kind": "Coding agent",
+   "description": "An AI agent harness and GUI client that runs on several platforms.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-25",
+   "reported": {
+    "2026-12-25": 1604
+   }
+  },
+  "adaptyteam/paywall-expert": {
+   "first_seen": "2026-12-25",
+   "kind": "Skill",
+   "description": "A Claude Code skill that helps with paywall and pricing decisions.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-25",
+   "reported": {
+    "2026-12-25": 1095
+   }
+  },
+  "AgentlyLabs/OpenFactory": {
+   "first_seen": "2026-12-25",
+   "kind": "Agent framework",
+   "description": "An open standard for building software with AI agents.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-25",
+   "reported": {
+    "2026-12-25": 41
+   }
+  },
+  "gkpacker/skills": {
+   "first_seen": "2026-12-25",
+   "kind": "Skill",
+   "description": "Audit, product and engineering skills for coding agents, with Elixir and Phoenix extras.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-25",
+   "reported": {
+    "2026-12-25": 26
+   }
+  },
+  "sandie6291/opencursor-ai-coding-agent": {
+   "first_seen": "2026-12-25",
+   "kind": "Coding agent",
+   "description": "An open-source coding assistant inspired by Cursor, with pluggable LLM backends.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-25",
+   "reported": {
+    "2026-12-25": 18
+   }
+  },
+  "Neeeophytee/last-1-year": {
+   "first_seen": "2026-12-25",
+   "kind": "Skill",
+   "description": "Thirteen agent skills that review your year.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-25",
+   "reported": {
+    "2026-12-25": 18
+   }
+  },
+  "yx1630430-ops/07_cloudpath": {
+   "first_seen": "2026-12-25",
+   "kind": "Other",
+   "description": "A security testing platform for cloud agents.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-25",
+   "reported": {
+    "2026-12-25": 15
+   }
+  },
+  "IronWade/skilllocks": {
+   "first_seen": "2026-12-25",
+   "kind": "Dev tool",
+   "description": "Supply-chain tooling for Agent Skills, with a lockfile and SARIF output.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-25",
+   "reported": {
+    "2026-12-25": 11
+   }
+  },
+  "Miruko2/eleme-agent": {
+   "first_seen": "2026-12-25",
+   "kind": "MCP server",
+   "description": "A local MCP agent assistant for Ele.me with a delivery dashboard.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-25",
+   "reported": {
+    "2026-12-25": 8
+   }
+  },
+  "manaspros/preci": {
+   "first_seen": "2026-12-25",
+   "kind": "Dev tool",
+   "description": "Runs CI checks on your own computer before you push.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-25",
+   "reported": {
+    "2026-12-25": 8
+   }
+  },
+  "xingrui7878-crypto/LokoSpace-AI-Desktop": {
+   "first_seen": "2026-12-25",
+   "kind": "Agent framework",
+   "description": "A multi-agent workspace and plugin framework with group chat.",
+   "seen_in": [
+    "Trending",
+    "Claude Ecosystem"
+   ],
+   "last_seen": "2026-12-25",
+   "reported": {
+    "2026-12-25": 891
+   }
+  },
+  "JoasASantos/artex-arsenal-kit": {
+   "first_seen": "2026-12-25",
+   "kind": "MCP server",
+   "description": "An upgrade kit for ARTEX with skills, tools, MCP presets and an installer.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-25",
+   "reported": {
+    "2026-12-25": 728
+   }
   }
  }
 }

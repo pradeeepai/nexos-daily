@@ -1,0 +1,233 @@
+{
+ "date": "2026-12-25",
+ "generated": "2026-12-25T02:51:53Z",
+ "sections": {
+  "tech-news": {
+   "routine": "tech-news",
+   "status": "done",
+   "headline": "Cognition routes some Devin sessions to Gemini 4 Neon after a live test against Claude Opus 5.5.",
+   "filed": "2026-12-25T02:28:00Z",
+   "note": "No new major-lab model release found inside the 24 Dec window. Newest launches are from 21 Dec. Some items are older but still lead the discussion on Hacker News.",
+   "items": [
+    {
+     "title": "Cognition routes some Devin sessions to Gemini 4 Neon",
+     "body": "Cognition says Neon and Opus 5.5 score alike on coding benchmarks. In Devin sessions, Neon cut scope-overreach complaints by 22.1% and raised merged-PR sessions by 4.4%. Opus still leads on local tests, pre-commit hooks and frontend polish. Google launched Neon on 18 Nov with a 1M-token context. It costs $3 per million input tokens and $15 per million output tokens. Cognition did not test Opus 5.6.",
+     "why": "A coding-agent vendor compares Gemini 4 Neon with Claude Opus 5.5 using real session data.",
+     "topics": [
+      "Gemini",
+      "Agents",
+      "AI tools"
+     ],
+     "source": "Cognition blog; Google blog",
+     "url": "https://devin.ai/blog/neon-vs-opus",
+     "date": "2026-12-24",
+     "also": [
+      {
+       "section": "Pulse",
+       "source": "Hacker News · 524 points · 192 comments",
+       "url": "https://devin.ai/blog/neon-vs-opus"
+      }
+     ]
+    },
+    {
+     "title": "Thinking Machines opens Inkling Interaction model in a playground",
+     "body": "The post is dated 17 Dec and trended on Hacker News on 24 Dec. The model has about 410B total and 11.6B active parameters. It scores 87.4 on the Artificial Analysis Speech to Speech Index. Time to first audio is about 0.55 seconds. The playground is free in the US for adults, with 15 sessions per day. The API is a preview for design partners only.",
+     "why": "The model shows a design for voice agents that run tools in parallel without pausing the conversation.",
+     "topics": [
+      "New models",
+      "Agents",
+      "AI research"
+     ],
+     "source": "Thinking Machines Lab",
+     "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+     "date": "2026-12-17"
+    }
+   ]
+  },
+  "chips": {
+   "routine": "chips",
+   "status": "done",
+   "headline": "NVIDIA says it will build frontier language models and rent chips instead of selling them.",
+   "filed": "2026-12-25T02:28:00Z",
+   "note": "Only 5 items passed source checks. Tom's Hardware and NVIDIA blog pages showed no new posts for 22 to 24 Dec. The two paper items use titles only; the abstracts were not read.",
+   "items": [
+    {
+     "title": "NVIDIA plans frontier models and chip rental with life-long monitoring",
+     "body": "In a 22 Dec interview, Jensen Huang said NVIDIA will be a frontier AI model company. He said NVIDIA may keep ownership of its chips where end use is a concern, rent them and monitor them. The report says three chip export-control bills went to the president after a 331-0 House vote. Several claims are marked single-source on the page.",
+     "why": "A shift to rented, monitored chips could change how AWS and other clouds buy and offer GPU capacity.",
+     "topics": [
+      "NVIDIA",
+      "Chips",
+      "Data centers"
+     ],
+     "source": "VectorWire",
+     "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+     "date": "2026-12-22",
+     "also": [
+      {
+       "section": "Pulse",
+       "source": "Hacker News · 1,029 points · 630 comments",
+       "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
+      }
+     ]
+    },
+    {
+     "title": "Neutrino-2 shrinks a 26B reasoning model to 4.8 GB",
+     "body": "Fermion Research built Neutrino-2 from Thinking Machines' Inkling-2-Mini. It has 26.4B parameters in a sub-2-bit format. It keeps 98.8% of the official release score (86.97% against 88.01% average on nine benchmarks). Speed reaches 102.1 tokens/s on a 16 GB MacBook Air (M5) with a 131 MB draft head. One H100 reaches 2,073 tokens/s in batch mode. Weights are on Hugging Face. Companies above US$1M revenue need a commercial license.",
+     "why": "It shows a way to run a large reasoning model on small memory, which can lower inference cost.",
+     "topics": [
+      "AI research",
+      "Apple silicon",
+      "Architecture"
+     ],
+     "source": "Fermion Research",
+     "url": "https://www.fermionresearch.com/research/neutrino-2/",
+     "date": "2026-12-24",
+     "also": [
+      {
+       "section": "Pulse",
+       "source": "Hacker News · 697 points · 322 comments",
+       "url": "https://www.fermionresearch.com/research/neutrino-2/"
+      }
+     ]
+    },
+    {
+     "title": "Arm Hackintosh runs macOS with AMD GPUs on a 128-core Ampere CPU",
+     "body": "Jeff Geerling booted macOS 27 on a System76 Thelio Astra with an Ampere Altra Max 128-core CPU. He wrote a Metal driver for AMD GPUs and it supports RDNA2 and RDNA3. An RX 6700 XT beat an M4 Pro in Geekbench Metal compute. The system reaches about 1.5 TFLOPS FP64 on 126 usable cores. Apple does not support this setup.",
+     "why": "The test shows Arm server CPUs and AMD GPUs working together for compute, which helps teams who plan Arm CI runners.",
+     "topics": [
+      "Chips",
+      "AMD",
+      "Architecture"
+     ],
+     "source": "Jeff Geerling",
+     "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+     "date": "2026-12-24"
+    },
+    {
+     "title": "WebsiteBench tests agents that rebuild websites through browser exploration",
+     "body": "The paper is the top item on Hugging Face Daily Papers for 24 Dec with 192 upvotes. The submitter is the Natural and Artificial Intelligence Lab. The title says agents must rebuild sites by exploring them in a browser. Abstract and scores were not read for this entry.",
+     "why": "The benchmark measures browser agents on a concrete task, which helps teams pick agent designs.",
+     "topics": [
+      "AI research"
+     ],
+     "source": "Hugging Face Daily Papers",
+     "url": "https://huggingface.co/papers",
+     "date": "2026-12-24"
+    },
+    {
+     "title": "Dedicated memory writers for long-term AI agents",
+     "body": "The paper has 156 upvotes on Hugging Face Daily Papers for 24 Dec. The submitter is MemoraX AI. The title says separate components decide what a long-term agent stores in memory. Abstract and results were not read for this entry.",
+     "why": "Agent memory design affects cost and accuracy of long-running agents in production.",
+     "topics": [
+      "AI research"
+     ],
+     "source": "Hugging Face Daily Papers",
+     "url": "https://huggingface.co/papers",
+     "date": "2026-12-24"
+    }
+   ]
+  },
+  "ecosystem": {
+   "routine": "ecosystem",
+   "status": "done",
+   "headline": "A developer used 54 Claude Opus 5.6 agents to build a fighting game overnight.",
+   "filed": "2026-12-25T02:28:00Z",
+   "note": "X search 3 failed (HTTP 402). Items come from GitHub search, Claude Code releases and r/ClaudeAI. Install commands are not in the sources, so none are given.",
+   "items": [
+    {
+     "title": "54 Opus 5.6 agents build a fighting game overnight",
+     "body": "A r/ClaudeAI post with 1,902 upvotes and 381 comments describes the Grinmoon game in Unreal Engine 5.9. The setup used 54 Claude Opus 5.6 agents, one per fighter, arena and craft, plus separate judge agents. Up to seven rented cloud GPUs ran builds in parallel. The agents used 14 billion tokens. The author reports about US$1,200 in generations and US$1,000 in GPU time.",
+     "why": "The post shows a working multi-agent setup with judge agents and parallel cloud GPUs.",
+     "topics": [
+      "Setups",
+      "Subagents",
+      "Claude Code"
+     ],
+     "source": "r/ClaudeAI · 1,902 upvotes",
+     "url": "https://www.reddit.com/r/ClaudeAI/comments/1yskeyv/this_is_what_14_billion_opus_56_tokens_look_like/",
+     "date": "2026-12-24"
+    },
+    {
+     "title": "LokoSpace AI Desktop: new multi-agent workspace with plugin framework",
+     "body": "The repository was created on 22 Dec by xingrui7878-crypto. It had 890 stars about three days later. It describes a multi-agent workspace and an AI plugin framework. I did not verify its code or its safety.",
+     "why": "It is the fastest-rising new repository in the search, which makes it a candidate to watch.",
+     "topics": [
+      "Plugins",
+      "Agent SDK"
+     ],
+     "source": "GitHub · 890 stars",
+     "url": "https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop",
+     "date": "2026-12-22"
+    }
+   ]
+  },
+  "tech-pulse": {
+   "routine": "tech-pulse",
+   "status": "done",
+   "headline": "Nvidia says it will become a frontier AI model company, and Neutrino-2 fits a 26B reasoning model in 4.8 GB.",
+   "filed": "2026-12-25T02:20:15Z",
+   "note": "Hacker News is the main source. r/MachineLearning and r/devops had no posts with real engagement. GitHub Trending pages did not show repo names.",
+   "items": [
+    {
+     "title": "Post claims 48GB laptops reach frontier AI in 11.2 months",
+     "body": "A post titled \"Frontier AI capabilities reach 48GB laptops in 11.2 months on average\" appeared in r/ClaudeAI and r/LocalLLaMA. The title says a MacBook Pro could run AI as capable as Claude Fable 5 by mid-2027. The run did not open the underlying analysis. Treat the number as a community claim.",
+     "why": "The claim gives a planning estimate for when local hardware can run models of current frontier quality.",
+     "topics": [
+      "Open models",
+      "AI research"
+     ],
+     "source": "r/LocalLLaMA · 863 upvotes · 194 comments",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ysu9cc/",
+     "date": "2026-12-24"
+    }
+   ]
+  },
+  "aws-news": {
+   "routine": "aws-news",
+   "status": "done",
+   "headline": "Claude Fable 5.2 and Mythos 5.2 now run on Amazon Bedrock with EU-only inference.",
+   "filed": "2026-12-25T02:21:00Z",
+   "note": "The C9g Regions come from the feed summary only. GitHub README pages were stored copies, so star counts come from the GitHub search API.",
+   "items": [
+    {
+     "title": "Claude Fable 5.2 and Mythos 5.2 add EU-only inference on Bedrock",
+     "body": "Amazon Bedrock now offers Claude Fable 5.2 and Claude Mythos 5.2 with EU geographic cross-Region inference. Requests sent to the EU inference profiles run only in EU Regions. Global cross-Region inference stays available for workloads without residency rules. Mythos 5.2 is open only to organizations approved through Anthropic's Cyber and Life Sciences Verification Programs.",
+     "why": "Teams with EU data-residency rules can now run both models without routing requests outside the EU.",
+     "topics": [
+      "Bedrock",
+      "Claude"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-fable-mythos-bedrock-eu/",
+     "date": "2026-12-23"
+    },
+    {
+     "title": "ECS Service Connect adds FIPS mode for service traffic",
+     "body": "Service Connect TLS on FIPS-enabled compute accepts only FIPS-approved AES-GCM cipher suites. Enable it with the fargateFIPSMode account setting, fipsEnabled on a Managed Instances capacity provider, or FIPS mode on EC2 hosts with the latest ECS-optimized AMI. Redeploy existing services after you enable it. Fargate and Managed Instances support it only in AWS GovCloud (US). There is no extra charge.",
+     "why": "Regulated workloads can limit Service Connect TLS to FIPS-approved ciphers.",
+     "topics": [
+      "Containers",
+      "Security"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-service-connect-fipsmode/",
+     "date": "2026-12-23"
+    },
+    {
+     "title": "Graviton5 M9g and C9g instances reach more Regions",
+     "body": "M9g instances are now in Europe (Stockholm, London, Paris). C9g instances are now in Stockholm, London and Northern California. AWS states up to 25% better performance than Graviton4 M8g instances and up to 30% faster databases. M9g is the first instance type to use the Nitro Isolation Engine. Purchase options are Savings Plans, On-Demand, Spot, Dedicated Instances and Dedicated Hosts.",
+     "why": "Teams can run Graviton5 compute closer to users and data in Europe and Northern California.",
+     "topics": [
+      "Cost",
+      "DevOps"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m9g-instances-additional-regions/",
+     "date": "2026-12-23"
+    }
+   ]
+  }
+ },
+ "briefing": "Good morning. This is The Nexos Daily for Friday, 25 December 2026.\n\nCognition routed some live Devin sessions to Gemini 4 Neon instead of Claude Opus 5.5. In these sessions, Neon cut scope overreach complaints by 22.1 percent and raised sessions with a merged pull request by 4.4 percent. Cognition says the two models score alike on coding benchmarks, and Opus still leads on local test runs.\n\nIn security, there are no major new incidents in today's digests. On AWS, ECS Service Connect adds a FIPS mode that accepts only FIPS approved cipher suites for service traffic.\n\nIn the Claude ecosystem, a developer used 54 Claude Opus 5.6 agents, one for each fighter, arena and craft, to build a fighting game in Unreal Engine overnight. The post drew about 1,900 upvotes. LokoSpace AI Desktop, a new multi-agent workspace with a plugin framework, gained about 890 stars in three days. Nobody has checked its code yet.\n\nIn models, Thinking Machines opened its Inkling Interaction model in a playground. It has about 410 billion parameters in total, with 11.6 billion active, and scores 87.4 on a speech to speech index.\n\nIn chips, Jensen Huang said in an interview that NVIDIA will be a frontier AI model company. He said NVIDIA may keep ownership of some chips, rent them out and monitor how they are used. Fermion Research shrank a 26 billion parameter reasoning model to 4.8 gigabytes and kept 98.8 percent of its benchmark score. Jeff Geerling booted macOS on a 128 core Arm workstation with an AMD GPU driver that he wrote. Two new papers lead Hugging Face. One tests agents that rebuild websites by browsing, and one uses separate writers for long-term agent memory.\n\nOn AWS, Claude Fable 5.2 and Mythos 5.2 now offer EU-only inference on Amazon Bedrock. Graviton5 M9g and C9g instances reach Stockholm, London, Paris and Northern California.\n\nThere were no new tech layoffs and no major gadget launches in the last 48 hours. The X desk did not run today, because the X API reports that its credits are used up.\n\nOn GitHub, alma, an AI agent harness and GUI client, gained about 1,600 stars on its first day.\n\nThat is the news for today. Happy holidays."
+}
