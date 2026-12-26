@@ -1,0 +1,318 @@
+{
+ "date": "2026-12-26",
+ "generated": "2026-12-26T02:51:35Z",
+ "headline": "Motionsites-AI/cinematic-scroll is the fastest new Claude repo today, with 74 stars in its first day.",
+ "periods": {
+  "daily": {
+   "topics": [
+    "Agent skills",
+    "MCP servers",
+    "AI code review",
+    "Creative tooling"
+   ],
+   "repos": [
+    {
+     "repo": "Motionsites-AI/cinematic-scroll",
+     "url": "https://github.com/Motionsites-AI/cinematic-scroll",
+     "description": "Claude skill that builds scroll-driven cinematic websites from ten designs.",
+     "kind": "Skill",
+     "language": "JavaScript",
+     "stars": 74,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "Serion89/gamedev",
+     "url": "https://github.com/Serion89/gamedev",
+     "description": "Claude Code skill for game visuals, movement, sound and performance, tested in Godot and Unity.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 58,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "vedantdhande04/matchcut-studio",
+     "url": "https://github.com/vedantdhande04/matchcut-studio",
+     "description": "Motion collage reel maker with an offline studio and vertical MP4 export.",
+     "kind": "Other",
+     "language": "JavaScript",
+     "stars": 18,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "zachdaniel/rex-review",
+     "url": "https://github.com/zachdaniel/rex-review",
+     "description": "Reviews GitHub pull requests with Claude next to you in Rex.",
+     "kind": "Dev tool",
+     "language": "JavaScript",
+     "stars": 12,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "zaynstackdev/seo-crew",
+     "url": "https://github.com/zaynstackdev/seo-crew",
+     "description": "Local SEO agent for Claude Code that uses 120 subagents to audit sites.",
+     "kind": "Coding agent",
+     "language": "TypeScript",
+     "stars": 9,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "zaynstackdev/codebilli-action",
+     "url": "https://github.com/zaynstackdev/codebilli-action",
+     "description": "GitHub Action for AI pull request review with your own API key; each finding is checked twice.",
+     "kind": "Dev tool",
+     "language": "TypeScript",
+     "stars": 9,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "celticmatheus/claude-new-shorts-channels",
+     "url": "https://github.com/celticmatheus/claude-new-shorts-channels",
+     "description": "Claude Code skill that finds new YouTube channels with popular Shorts through the YouTube Data API.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 7,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "thanhvannguyendiy-tech/civil3d-mcp-server",
+     "url": "https://github.com/thanhvannguyendiy-tech/civil3d-mcp-server",
+     "description": "MCP server and .NET bridge that give AI assistants 36 tools for Autodesk Civil 3D.",
+     "kind": "MCP server",
+     "language": "C#",
+     "stars": 6,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "desklet-io/desklet",
+     "url": "https://github.com/desklet-io/desklet",
+     "description": "Command-line client for a shared workspace where people and AI agents exchange notes, files and links.",
+     "kind": "Dev tool",
+     "language": "Go",
+     "stars": 6,
+     "gained": null,
+     "source": "GitHub search"
+    }
+   ]
+  },
+  "weekly": {
+   "topics": [
+    "Computer-use agents",
+    "Agent harnesses",
+    "MCP and context protocols",
+    "Agent knowledge bases"
+   ],
+   "repos": [
+    {
+     "repo": "yetone/alma",
+     "url": "https://github.com/yetone/alma",
+     "description": "AI agent harness with a GUI client.",
+     "kind": "Coding agent",
+     "language": "Go",
+     "stars": 4997,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "PycKamil/skyfall",
+     "url": "https://github.com/PycKamil/skyfall",
+     "description": "Local-first computer-use agent for macOS.",
+     "kind": "Coding agent",
+     "language": "Swift",
+     "stars": 2931,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "Sudhendra/pretrain-index",
+     "url": "https://github.com/Sudhendra/pretrain-index",
+     "description": "Markdown knowledge base about model pre-training.",
+     "kind": "Other",
+     "language": "TypeScript",
+     "stars": 1809,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "qybaihe/skyphone",
+     "url": "https://github.com/qybaihe/skyphone",
+     "description": "Streams an Android phone screen to a realtime computer-use engine for voice and text control.",
+     "kind": "Coding agent",
+     "language": "Rust",
+     "stars": 1159,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "thom-heinrich/piratecontextprotocol",
+     "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+     "description": "Protocol that connects LLMs to external resources through a link.",
+     "kind": "AI infra",
+     "language": "Python",
+     "stars": 944,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "danielwh2/dormer",
+     "url": "https://github.com/danielwh2/dormer",
+     "description": "Deterministic rendering engine with WebKit views for macOS.",
+     "kind": "Dev tool",
+     "language": "Rust",
+     "stars": 410,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "OnlyTerp/TerpPilot",
+     "url": "https://github.com/OnlyTerp/TerpPilot",
+     "description": "Open-source Windows voice assistant that operates desktop apps.",
+     "kind": "Coding agent",
+     "language": "Python",
+     "stars": 373,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "context-dot-dev/blood-browser",
+     "url": "https://github.com/context-dot-dev/blood-browser",
+     "description": "Headless browser written in Blood, with MCP and automation APIs.",
+     "kind": "Dev tool",
+     "language": "JavaScript",
+     "stars": 319,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "ShuaixinHuang/sculta-rattle",
+     "url": "https://github.com/ShuaixinHuang/sculta-rattle",
+     "description": "Open-source 3D modeling engine that AI assistants control through MCP.",
+     "kind": "MCP server",
+     "language": "Python",
+     "stars": 305,
+     "gained": null,
+     "source": "GitHub search"
+    }
+   ]
+  },
+  "monthly": {
+   "topics": [
+    "Computer-use agents",
+    "Agent skills",
+    "Agent frameworks",
+    "Agent tooling for 3D and games",
+    "Code context for agents"
+   ],
+   "repos": [
+    {
+     "repo": "walidboulanouar/freefall",
+     "url": "https://github.com/walidboulanouar/freefall",
+     "description": "Voice and screen agent for macOS.",
+     "kind": "Coding agent",
+     "language": "Python",
+     "stars": 43692,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "wrong-nebula/sculta",
+     "url": "https://github.com/wrong-nebula/sculta",
+     "description": "3D modeling engine for AI agents.",
+     "kind": "AI infra",
+     "language": "Rust",
+     "stars": 38518,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "sai2fast/zword",
+     "url": "https://github.com/sai2fast/zword",
+     "description": "Reverse engineering engine for AI agents.",
+     "kind": "AI infra",
+     "language": "Rust",
+     "stars": 6577,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "future-agi/omega",
+     "url": "https://github.com/future-agi/omega",
+     "description": "Framework for long-running autonomous agents.",
+     "kind": "Agent framework",
+     "language": "TypeScript",
+     "stars": 5792,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "yetone/alma",
+     "url": "https://github.com/yetone/alma",
+     "description": "AI agent harness with a GUI client.",
+     "kind": "Coding agent",
+     "language": "Go",
+     "stars": 4997,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "Bndrwe/bob",
+     "url": "https://github.com/Bndrwe/bob",
+     "description": "3D modeling, lighting and rendering engine for AI agents.",
+     "kind": "AI infra",
+     "language": "Python",
+     "stars": 4098,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "ibelick/skills",
+     "url": "https://github.com/ibelick/skills",
+     "description": "Collection of agent skills.",
+     "kind": "Skill",
+     "language": "JavaScript",
+     "stars": 3817,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "cloudspannerecosystem/spannercg",
+     "url": "https://github.com/cloudspannerecosystem/spannercg",
+     "description": "Code graph that gives coding agents repository context.",
+     "kind": "Dev tool",
+     "language": "TypeScript",
+     "stars": 3732,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "xikhar/pixelcore",
+     "url": "https://github.com/xikhar/pixelcore",
+     "description": "Agent skill for pixel art games and animations.",
+     "kind": "Skill",
+     "language": "JavaScript",
+     "stars": 3623,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "PycKamil/skyfall",
+     "url": "https://github.com/PycKamil/skyfall",
+     "description": "Local-first computer-use agent for macOS.",
+     "kind": "Coding agent",
+     "language": "Swift",
+     "stars": 2931,
+     "gained": null,
+     "source": "GitHub search"
+    }
+   ]
+  }
+ }
+}

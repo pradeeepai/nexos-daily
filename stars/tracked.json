@@ -444,7 +444,7 @@
     "AI",
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-26"
   },
   "anthropics/single-agent-loop-kit": {
    "first_seen": "2026-10-25",
@@ -7449,7 +7449,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-26",
    "reported": {
     "2026-12-05": 260,
     "2026-12-06": 412,
@@ -7457,7 +7457,8 @@
     "2026-12-08": 1505,
     "2026-12-09": 1979,
     "2026-12-10": 2274,
-    "2026-12-11": 2403
+    "2026-12-11": 2403,
+    "2026-12-26": 3623
    }
   },
   "alchaincyf/huashu-douyin-kit": {
@@ -7702,10 +7703,11 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-26",
    "reported": {
     "2026-12-06": 481,
-    "2026-12-07": 1824
+    "2026-12-07": 1824,
+    "2026-12-26": 3817
    }
   },
   "MitchStares/drawio-design": {
@@ -7954,7 +7956,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "reported": {
     "2026-12-08": 396,
     "2026-12-09": 1326,
@@ -7964,7 +7966,8 @@
     "2026-12-21": 4570,
     "2026-12-23": 5369,
     "2026-12-24": 6139,
-    "2026-12-25": 6410
+    "2026-12-25": 6410,
+    "2026-12-26": 6577
    }
   },
   "chengqing198-lang/paper-ai-detector": {
@@ -8083,7 +8086,7 @@
     "Trending",
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "reported": {
     "2026-12-08": 12829,
     "2026-12-09": 14052,
@@ -8099,7 +8102,8 @@
     "2026-12-22": 35314,
     "2026-12-23": 36163,
     "2026-12-24": 36905,
-    "2026-12-25": 37604
+    "2026-12-25": 37604,
+    "2026-12-26": 38518
    }
   },
   "HKUDS/Game-Anything": {
@@ -9255,7 +9259,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "reported": {
     "2026-12-16": 7532,
     "2026-12-17": 19043,
@@ -9266,7 +9270,8 @@
     "2026-12-22": 38650,
     "2026-12-23": 40302,
     "2026-12-24": 41716,
-    "2026-12-25": 42788
+    "2026-12-25": 42788,
+    "2026-12-26": 43692
    }
   },
   "current/matter": {
@@ -9394,12 +9399,13 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "reported": {
     "2026-12-16": 892,
     "2026-12-17": 1477,
     "2026-12-22": 2662,
-    "2026-12-25": 4633
+    "2026-12-25": 4633,
+    "2026-12-26": 5792
    }
   },
   "O2eg/prompt-and-agent-engineering": {
@@ -10259,13 +10265,14 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "reported": {
     "2026-12-21": 2417,
     "2026-12-22": 2840,
     "2026-12-23": 3073,
     "2026-12-24": 3523,
-    "2026-12-25": 3861
+    "2026-12-25": 3861,
+    "2026-12-26": 4098
    }
   },
   "awslabs/cli-agent-orchestrator": {
@@ -10431,12 +10438,13 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "reported": {
     "2026-12-22": 1658,
     "2026-12-23": 1735,
     "2026-12-24": 1774,
-    "2026-12-25": 1797
+    "2026-12-25": 1797,
+    "2026-12-26": 1809
    }
   },
   "awslabs/cross-app-local-ai": {
@@ -10510,14 +10518,15 @@
   },
   "OnlyTerp/TerpPilot": {
    "first_seen": "2026-12-23",
-   "kind": "Other",
+   "kind": "Coding agent",
    "description": "An open-source voice assistant that operates Windows apps for the user.",
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-26",
    "reported": {
-    "2026-12-23": 55
+    "2026-12-23": 55,
+    "2026-12-26": 373
    }
   },
   "IwannaYuJie/dorobot": {
@@ -10599,11 +10608,12 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "reported": {
     "2026-12-23": 803,
     "2026-12-24": 987,
-    "2026-12-25": 1092
+    "2026-12-25": 1092,
+    "2026-12-26": 1159
    }
   },
   "charles-grove/grove": {
@@ -10709,23 +10719,25 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "reported": {
     "2026-12-24": 1977,
-    "2026-12-25": 2670
+    "2026-12-25": 2670,
+    "2026-12-26": 2931
    }
   },
   "thom-heinrich/piratecontextprotocol": {
    "first_seen": "2026-12-24",
-   "kind": "Other",
+   "kind": "AI infra",
    "description": "Connects an LLM to external things through a link, with no plugin or SDK.",
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "reported": {
     "2026-12-24": 514,
-    "2026-12-25": 786
+    "2026-12-25": 786,
+    "2026-12-26": 944
    }
   },
   "gmidave/ai-motion-studio": {
@@ -10777,9 +10789,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "reported": {
-    "2026-12-25": 1604
+    "2026-12-25": 1604,
+    "2026-12-26": 4997
    }
   },
   "adaptyteam/paywall-expert": {
@@ -10914,6 +10927,180 @@
    "reported": {
     "2026-12-25": 728
    }
+  },
+  "Motionsites-AI/cinematic-scroll": {
+   "first_seen": "2026-12-26",
+   "kind": "Skill",
+   "description": "Claude skill that builds scroll-driven cinematic websites from ten designs.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-26",
+   "reported": {
+    "2026-12-26": 74
+   }
+  },
+  "Serion89/gamedev": {
+   "first_seen": "2026-12-26",
+   "kind": "Skill",
+   "description": "Claude Code skill for game visuals, movement, sound and performance, tested in Godot and Unity.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-26",
+   "reported": {
+    "2026-12-26": 58
+   }
+  },
+  "vedantdhande04/matchcut-studio": {
+   "first_seen": "2026-12-26",
+   "kind": "Other",
+   "description": "Motion collage reel maker with an offline studio and vertical MP4 export.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-26",
+   "reported": {
+    "2026-12-26": 18
+   }
+  },
+  "zachdaniel/rex-review": {
+   "first_seen": "2026-12-26",
+   "kind": "Dev tool",
+   "description": "Reviews GitHub pull requests with Claude next to you in Rex.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-26",
+   "reported": {
+    "2026-12-26": 12
+   }
+  },
+  "zaynstackdev/seo-crew": {
+   "first_seen": "2026-12-26",
+   "kind": "Coding agent",
+   "description": "Local SEO agent for Claude Code that uses 120 subagents to audit sites.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-26",
+   "reported": {
+    "2026-12-26": 9
+   }
+  },
+  "zaynstackdev/codebilli-action": {
+   "first_seen": "2026-12-26",
+   "kind": "Dev tool",
+   "description": "GitHub Action for AI pull request review with your own API key; each finding is checked twice.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-26",
+   "reported": {
+    "2026-12-26": 9
+   }
+  },
+  "celticmatheus/claude-new-shorts-channels": {
+   "first_seen": "2026-12-26",
+   "kind": "Skill",
+   "description": "Claude Code skill that finds new YouTube channels with popular Shorts through the YouTube Data API.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-26",
+   "reported": {
+    "2026-12-26": 7
+   }
+  },
+  "thanhvannguyendiy-tech/civil3d-mcp-server": {
+   "first_seen": "2026-12-26",
+   "kind": "MCP server",
+   "description": "MCP server and .NET bridge that give AI assistants 36 tools for Autodesk Civil 3D.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-26",
+   "reported": {
+    "2026-12-26": 6
+   }
+  },
+  "desklet-io/desklet": {
+   "first_seen": "2026-12-26",
+   "kind": "Dev tool",
+   "description": "Command-line client for a shared workspace where people and AI agents exchange notes, files and links.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-26",
+   "reported": {
+    "2026-12-26": 6
+   }
+  },
+  "danielwh2/dormer": {
+   "first_seen": "2026-12-26",
+   "kind": "Dev tool",
+   "description": "Deterministic rendering engine with WebKit views for macOS.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-26",
+   "reported": {
+    "2026-12-26": 410
+   }
+  },
+  "context-dot-dev/blood-browser": {
+   "first_seen": "2026-12-26",
+   "kind": "Dev tool",
+   "description": "Headless browser written in Blood, with MCP and automation APIs.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-26",
+   "reported": {
+    "2026-12-26": 319
+   }
+  },
+  "ShuaixinHuang/sculta-rattle": {
+   "first_seen": "2026-12-26",
+   "kind": "MCP server",
+   "description": "Open-source 3D modeling engine that AI assistants control through MCP.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-26",
+   "reported": {
+    "2026-12-26": 305
+   }
+  },
+  "cloudspannerecosystem/spannercg": {
+   "first_seen": "2026-12-26",
+   "kind": "Dev tool",
+   "description": "Code graph that gives coding agents repository context.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-26",
+   "reported": {
+    "2026-12-26": 3732
+   }
+  },
+  "abdelrahmanwesamgad/agentaudit": {
+   "first_seen": "2026-12-26",
+   "kind": "MCP server",
+   "description": "agentaudit scans repos for hidden tasks and risky MCP servers",
+   "seen_in": [
+    "Claude Ecosystem"
+   ],
+   "last_seen": "2026-12-26"
+  },
+  "georgwinter89-cloud/wave-factory": {
+   "first_seen": "2026-12-26",
+   "kind": "Subagent",
+   "description": "wave-factory builds Rust projects with parallel reviewing agents",
+   "seen_in": [
+    "Claude Ecosystem"
+   ],
+   "last_seen": "2026-12-26"
   }
  }
 }
