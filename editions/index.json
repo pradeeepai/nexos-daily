@@ -1,6 +1,11 @@
 {
  "editions": [
   {
+   "date": "2026-12-27",
+   "stories": 10,
+   "headline": "Epoch: laptop-size open models trail frontier by 11 months"
+  },
+  {
    "date": "2026-12-26",
    "stories": 15,
    "headline": "Claim: Claude Opus silently removed protein data from a training set"

@@ -7001,7 +7001,7 @@
     "Trending",
     "AI"
    ],
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "reported": {
     "2026-12-02": 17,
     "2026-12-04": 138,
@@ -7017,7 +7017,8 @@
     "2026-12-20": 4116,
     "2026-12-22": 4175,
     "2026-12-23": 4195,
-    "2026-12-24": 4210
+    "2026-12-24": 4210,
+    "2026-12-27": 4273
    }
   },
   "Root0ne/gguf-radar": {
@@ -7956,7 +7957,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "reported": {
     "2026-12-08": 396,
     "2026-12-09": 1326,
@@ -7967,7 +7968,8 @@
     "2026-12-23": 5369,
     "2026-12-24": 6139,
     "2026-12-25": 6410,
-    "2026-12-26": 6577
+    "2026-12-26": 6577,
+    "2026-12-27": 6724
    }
   },
   "chengqing198-lang/paper-ai-detector": {
@@ -8086,7 +8088,7 @@
     "Trending",
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "reported": {
     "2026-12-08": 12829,
     "2026-12-09": 14052,
@@ -8103,7 +8105,8 @@
     "2026-12-23": 36163,
     "2026-12-24": 36905,
     "2026-12-25": 37604,
-    "2026-12-26": 38518
+    "2026-12-26": 38518,
+    "2026-12-27": 39601
    }
   },
   "HKUDS/Game-Anything": {
@@ -8336,12 +8339,13 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-27",
    "reported": {
     "2026-12-09": 364,
     "2026-12-22": 3955,
     "2026-12-24": 4204,
-    "2026-12-25": 4294
+    "2026-12-25": 4294,
+    "2026-12-27": 4490
    }
   },
   "boracomet/go-anything": {
@@ -9259,7 +9263,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "reported": {
     "2026-12-16": 7532,
     "2026-12-17": 19043,
@@ -9271,7 +9275,8 @@
     "2026-12-23": 40302,
     "2026-12-24": 41716,
     "2026-12-25": 42788,
-    "2026-12-26": 43692
+    "2026-12-26": 43692,
+    "2026-12-27": 44612
    }
   },
   "current/matter": {
@@ -9319,7 +9324,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-27",
    "reported": {
     "2026-12-16": 89,
     "2026-12-17": 1237,
@@ -9329,7 +9334,8 @@
     "2026-12-22": 5001,
     "2026-12-23": 5495,
     "2026-12-24": 5876,
-    "2026-12-25": 6151
+    "2026-12-25": 6151,
+    "2026-12-27": 6540
    }
   },
   "kendrekaran/freefall": {
@@ -9399,13 +9405,14 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "reported": {
     "2026-12-16": 892,
     "2026-12-17": 1477,
     "2026-12-22": 2662,
     "2026-12-25": 4633,
-    "2026-12-26": 5792
+    "2026-12-26": 5792,
+    "2026-12-27": 6291
    }
   },
   "O2eg/prompt-and-agent-engineering": {
@@ -9821,13 +9828,14 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-27",
    "reported": {
     "2026-12-18": 3223,
     "2026-12-20": 3959,
     "2026-12-23": 5431,
     "2026-12-24": 5846,
-    "2026-12-25": 6190
+    "2026-12-25": 6190,
+    "2026-12-27": 6782
    }
   },
   "infinitary-labs/infinitary-apps": {
@@ -10265,14 +10273,15 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "reported": {
     "2026-12-21": 2417,
     "2026-12-22": 2840,
     "2026-12-23": 3073,
     "2026-12-24": 3523,
     "2026-12-25": 3861,
-    "2026-12-26": 4098
+    "2026-12-26": 4098,
+    "2026-12-27": 4284
    }
   },
   "awslabs/cli-agent-orchestrator": {
@@ -10523,10 +10532,11 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "reported": {
     "2026-12-23": 55,
-    "2026-12-26": 373
+    "2026-12-26": 373,
+    "2026-12-27": 599
    }
   },
   "IwannaYuJie/dorobot": {
@@ -10608,12 +10618,13 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "reported": {
     "2026-12-23": 803,
     "2026-12-24": 987,
     "2026-12-25": 1092,
-    "2026-12-26": 1159
+    "2026-12-26": 1159,
+    "2026-12-27": 1230
    }
   },
   "charles-grove/grove": {
@@ -10733,11 +10744,12 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "reported": {
     "2026-12-24": 514,
     "2026-12-25": 786,
-    "2026-12-26": 944
+    "2026-12-26": 944,
+    "2026-12-27": 1094
    }
   },
   "gmidave/ai-motion-studio": {
@@ -10789,10 +10801,11 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "reported": {
     "2026-12-25": 1604,
-    "2026-12-26": 4997
+    "2026-12-26": 4997,
+    "2026-12-27": 6178
    }
   },
   "adaptyteam/paywall-expert": {
@@ -10802,9 +10815,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-27",
    "reported": {
-    "2026-12-25": 1095
+    "2026-12-25": 1095,
+    "2026-12-27": 1220
    }
   },
   "AgentlyLabs/OpenFactory": {
@@ -11043,9 +11057,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "reported": {
-    "2026-12-26": 410
+    "2026-12-26": 410,
+    "2026-12-27": 448
    }
   },
   "context-dot-dev/blood-browser": {
@@ -11055,9 +11070,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "reported": {
-    "2026-12-26": 319
+    "2026-12-26": 319,
+    "2026-12-27": 2156
    }
   },
   "ShuaixinHuang/sculta-rattle": {
@@ -11101,6 +11117,171 @@
     "Claude Ecosystem"
    ],
    "last_seen": "2026-12-26"
+  },
+  "ReedG20/chop": {
+   "first_seen": "2026-12-27",
+   "kind": "Dev tool",
+   "description": "Free open-source video editor for Mac that works with your Claude or Codex subscription.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-27",
+   "reported": {
+    "2026-12-27": 108
+   }
+  },
+  "badlogic/pi-roam-computer-use": {
+   "first_seen": "2026-12-27",
+   "kind": "Coding agent",
+   "description": "Computer use and remote desktop for Pi Roam, so agents work in apps on a Mac or Windows PC.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-27",
+   "reported": {
+    "2026-12-27": 63
+   }
+  },
+  "arhen/pi-blood": {
+   "first_seen": "2026-12-27",
+   "kind": "Coding agent",
+   "description": "Alpha port of the pi terminal coding agent to the Blood language.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-27",
+   "reported": {
+    "2026-12-27": 35
+   }
+  },
+  "skydivelight/SkydiveLight": {
+   "first_seen": "2026-12-27",
+   "kind": "Agent framework",
+   "description": "Open-source computer-use agent framework with real-time two-way audio and video.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-27",
+   "reported": {
+    "2026-12-27": 27
+   }
+  },
+  "lusor-ai/blood-phone": {
+   "first_seen": "2026-12-27",
+   "kind": "MCP server",
+   "description": "Mobile phone command-line tool and stdio MCP server in a 1.5 MB single binary.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-27",
+   "reported": {
+    "2026-12-27": 20
+   }
+  },
+  "danielwh2/improve": {
+   "first_seen": "2026-12-27",
+   "kind": "Skill",
+   "description": "Agent skill that makes existing work measurably better.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-27",
+   "reported": {
+    "2026-12-27": 19
+   }
+  },
+  "OMGitsLone/bambu-filament-preset": {
+   "first_seen": "2026-12-27",
+   "kind": "Skill",
+   "description": "Agent skill for Bambu Studio filament presets on macOS, Windows and Linux, with 15 brands.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-27",
+   "reported": {
+    "2026-12-27": 18
+   }
+  },
+  "umitunc/gemini-best-practice-skills": {
+   "first_seen": "2026-12-27",
+   "kind": "Skill",
+   "description": "Skills and rules for Gemini and Google Antigravity, including a token-optimal model router.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-27",
+   "reported": {
+    "2026-12-27": 18
+   }
+  },
+  "bravohenry/tahoeui": {
+   "first_seen": "2026-12-27",
+   "kind": "Dev tool",
+   "description": "React interface with 26 editable components for both people and agents.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-27",
+   "reported": {
+    "2026-12-27": 16
+   }
+  },
+  "frizzoot/Scuro": {
+   "first_seen": "2026-12-27",
+   "kind": "AI infra",
+   "description": "Lightweight, security-focused microVM engine for Linux.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-27",
+   "reported": {
+    "2026-12-27": 16
+   }
+  },
+  "pingdotgg/t3os": {
+   "first_seen": "2026-12-27",
+   "kind": "Agent framework",
+   "description": "Early-alpha operating system for agents; the authors warn to use it with care.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-27",
+   "reported": {
+    "2026-12-27": 1357
+   }
+  },
+  "gwevans/skills": {
+   "first_seen": "2026-12-27",
+   "kind": "Skill",
+   "description": "Collection of skills for coding agents.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-27",
+   "reported": {
+    "2026-12-27": 703
+   }
+  },
+  "aimrdy/dotta-experiments": {
+   "first_seen": "2026-12-27",
+   "kind": "Skill",
+   "description": "Claude Code skill for hi-bit style: real 3D objects drawn as crisp pixel art.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-27",
+   "reported": {
+    "2026-12-27": 365
+   }
+  },
+  "samyin999/busy-clawd": {
+   "first_seen": "2026-12-27",
+   "kind": "Plugin",
+   "description": "busy-clawd plugin animates Clawd for Claude Code activity",
+   "seen_in": [
+    "Claude Ecosystem"
+   ],
+   "last_seen": "2026-12-27"
   }
  }
 }

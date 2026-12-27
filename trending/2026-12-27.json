@@ -1,0 +1,340 @@
+{
+ "date": "2026-12-27",
+ "generated": "2026-12-27T02:57:51Z",
+ "headline": "yetone/alma, a new AI agent harness, gained 6,178 stars in three days and leads the week.",
+ "periods": {
+  "daily": {
+   "topics": [
+    "Computer-use agents",
+    "Coding agent tools",
+    "Agent skills",
+    "MCP servers",
+    "Agent runtimes"
+   ],
+   "repos": [
+    {
+     "repo": "ReedG20/chop",
+     "url": "https://github.com/ReedG20/chop",
+     "description": "Free open-source video editor for Mac that works with your Claude or Codex subscription.",
+     "kind": "Dev tool",
+     "language": "JavaScript",
+     "stars": 108,
+     "gained": 108,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "badlogic/pi-roam-computer-use",
+     "url": "https://github.com/badlogic/pi-roam-computer-use",
+     "description": "Computer use and remote desktop for Pi Roam, so agents work in apps on a Mac or Windows PC.",
+     "kind": "Coding agent",
+     "language": "TypeScript",
+     "stars": 63,
+     "gained": 63,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "arhen/pi-blood",
+     "url": "https://github.com/arhen/pi-blood",
+     "description": "Alpha port of the pi terminal coding agent to the Blood language.",
+     "kind": "Coding agent",
+     "language": "JavaScript",
+     "stars": 35,
+     "gained": 35,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "skydivelight/SkydiveLight",
+     "url": "https://github.com/skydivelight/SkydiveLight",
+     "description": "Open-source computer-use agent framework with real-time two-way audio and video.",
+     "kind": "Agent framework",
+     "language": "Python",
+     "stars": 27,
+     "gained": 27,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "lusor-ai/blood-phone",
+     "url": "https://github.com/lusor-ai/blood-phone",
+     "description": "Mobile phone command-line tool and stdio MCP server in a 1.5 MB single binary.",
+     "kind": "MCP server",
+     "language": "Shell",
+     "stars": 20,
+     "gained": 20,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "danielwh2/improve",
+     "url": "https://github.com/danielwh2/improve",
+     "description": "Agent skill that makes existing work measurably better.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 19,
+     "gained": 19,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "OMGitsLone/bambu-filament-preset",
+     "url": "https://github.com/OMGitsLone/bambu-filament-preset",
+     "description": "Agent skill for Bambu Studio filament presets on macOS, Windows and Linux, with 15 brands.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 18,
+     "gained": 18,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "umitunc/gemini-best-practice-skills",
+     "url": "https://github.com/umitunc/gemini-best-practice-skills",
+     "description": "Skills and rules for Gemini and Google Antigravity, including a token-optimal model router.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 18,
+     "gained": 18,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "bravohenry/tahoeui",
+     "url": "https://github.com/bravohenry/tahoeui",
+     "description": "React interface with 26 editable components for both people and agents.",
+     "kind": "Dev tool",
+     "language": "TypeScript",
+     "stars": 16,
+     "gained": 16,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "frizzoot/Scuro",
+     "url": "https://github.com/frizzoot/Scuro",
+     "description": "Lightweight, security-focused microVM engine for Linux.",
+     "kind": "AI infra",
+     "language": "Go",
+     "stars": 16,
+     "gained": 16,
+     "source": "GitHub search"
+    }
+   ]
+  },
+  "weekly": {
+   "topics": [
+    "Agent harnesses",
+    "Agent skills",
+    "Computer-use and voice agents",
+    "MCP and context protocols",
+    "Agent browsers"
+   ],
+   "repos": [
+    {
+     "repo": "yetone/alma",
+     "url": "https://github.com/yetone/alma",
+     "description": "AI agent harness and GUI client for macOS, Windows, Linux, iPhone and Android.",
+     "kind": "Agent framework",
+     "language": "Go",
+     "stars": 6178,
+     "gained": 6178,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "context-dot-dev/blood-browser",
+     "url": "https://github.com/context-dot-dev/blood-browser",
+     "description": "Headless browser written from scratch in the Blood language, with HTML, Markdown, screenshots and Playwright support.",
+     "kind": "AI infra",
+     "language": "JavaScript",
+     "stars": 2156,
+     "gained": 2156,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "pingdotgg/t3os",
+     "url": "https://github.com/pingdotgg/t3os",
+     "description": "Early-alpha operating system for agents; the authors warn to use it with care.",
+     "kind": "Agent framework",
+     "language": "Python",
+     "stars": 1357,
+     "gained": 1357,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "qybaihe/skyphone",
+     "url": "https://github.com/qybaihe/skyphone",
+     "description": "Single-binary Rust command-line tool that streams an Android phone screen so you can talk to the phone.",
+     "kind": "Other",
+     "language": "Rust",
+     "stars": 1230,
+     "gained": 1230,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "adaptyteam/paywall-expert",
+     "url": "https://github.com/adaptyteam/paywall-expert",
+     "description": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 1220,
+     "gained": 1220,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "thom-heinrich/piratecontextprotocol",
+     "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+     "description": "Protocol that connects an LLM to anything you control with a single link.",
+     "kind": "AI infra",
+     "language": "Python",
+     "stars": 1094,
+     "gained": 1094,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "gwevans/skills",
+     "url": "https://github.com/gwevans/skills",
+     "description": "Collection of skills for coding agents.",
+     "kind": "Skill",
+     "language": "Unknown",
+     "stars": 703,
+     "gained": 703,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "OnlyTerp/TerpPilot",
+     "url": "https://github.com/OnlyTerp/TerpPilot",
+     "description": "Open-source voice assistant that uses Windows apps on your command.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 599,
+     "gained": 599,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "danielwh2/dormer",
+     "url": "https://github.com/danielwh2/dormer",
+     "description": "Deterministic rendering engine in Rust with WebKit views and hardware media for macOS.",
+     "kind": "Dev tool",
+     "language": "Rust",
+     "stars": 448,
+     "gained": 448,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "aimrdy/dotta-experiments",
+     "url": "https://github.com/aimrdy/dotta-experiments",
+     "description": "Claude Code skill for hi-bit style: real 3D objects drawn as crisp pixel art.",
+     "kind": "Skill",
+     "language": "JavaScript",
+     "stars": 365,
+     "gained": 365,
+     "source": "GitHub search"
+    }
+   ]
+  },
+  "monthly": {
+   "topics": [
+    "Voice and screen agents",
+    "Agent tools for 3D and media",
+    "Agent frameworks",
+    "MCP tools",
+    "Reverse-engineering and code agents"
+   ],
+   "repos": [
+    {
+     "repo": "walidboulanouar/freefall",
+     "url": "https://github.com/walidboulanouar/freefall",
+     "description": "Open-source voice and screen agent that clicks on screen as you talk; it presents itself as an alternative to OpenAI Skydive.",
+     "kind": "Coding agent",
+     "language": "Python",
+     "stars": 44612,
+     "gained": 44612,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "wrong-nebula/sculta",
+     "url": "https://github.com/wrong-nebula/sculta",
+     "description": "1.2 MB pure-Rust 3D modeling engine that AI agents can drive.",
+     "kind": "AI infra",
+     "language": "Rust",
+     "stars": 39601,
+     "gained": 39601,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "doorlessai/explainer-video",
+     "url": "https://github.com/doorlessai/explainer-video",
+     "description": "HTML toolkit that recreates the visual styles of more than 100 popular explainer and animation channels.",
+     "kind": "Dev tool",
+     "language": "HTML",
+     "stars": 6782,
+     "gained": 6782,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "sai2fast/zword",
+     "url": "https://github.com/sai2fast/zword",
+     "description": "Reverse-engineering engine for AI agents that decompiles whole binaries in seconds.",
+     "kind": "AI infra",
+     "language": "Rust",
+     "stars": 6724,
+     "gained": 6724,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "lymvista/DeskDive",
+     "url": "https://github.com/lymvista/DeskDive",
+     "description": "Native Rust voice and screen agent for Linux, macOS and Windows, under 21 MiB.",
+     "kind": "Coding agent",
+     "language": "Rust",
+     "stars": 6540,
+     "gained": 6540,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "future-agi/omega",
+     "url": "https://github.com/future-agi/omega",
+     "description": "Open-source framework for long-running, self-improving autonomous AI agents.",
+     "kind": "Agent framework",
+     "language": "TypeScript",
+     "stars": 6291,
+     "gained": 6291,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "yetone/alma",
+     "url": "https://github.com/yetone/alma",
+     "description": "AI agent harness and GUI client for macOS, Windows, Linux, iPhone and Android.",
+     "kind": "Agent framework",
+     "language": "Go",
+     "stars": 6178,
+     "gained": 6178,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "mrnote-ai/MRNote",
+     "url": "https://github.com/mrnote-ai/MRNote",
+     "description": "AI workspace that aims to replace Notion, Miro and Microsoft Office.",
+     "kind": "Other",
+     "language": "TypeScript",
+     "stars": 4490,
+     "gained": 4490,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "Bndrwe/bob",
+     "url": "https://github.com/Bndrwe/bob",
+     "description": "3D modeling, lighting and rendering engine for AI agents in one small file.",
+     "kind": "AI infra",
+     "language": "Python",
+     "stars": 4284,
+     "gained": 4284,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "openai/mcpfs",
+     "url": "https://github.com/openai/mcpfs",
+     "description": "MCP filesystem tools published by OpenAI.",
+     "kind": "MCP server",
+     "language": "Rust",
+     "stars": 4273,
+     "gained": 4273,
+     "source": "GitHub search"
+    }
+   ]
+  }
+ }
+}

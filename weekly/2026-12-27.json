@@ -1,0 +1,231 @@
+{
+ "week_start": "2026-12-21",
+ "week_end": "2026-12-27",
+ "intro": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 with new safeguards that send some requests to older models, require data retention by default and drop the strict JSON schema guarantee. Security also stayed in focus, with 9,100 malicious agent skills on skills.sh, a METR audit of Anthropic's agent monitoring and a year-old anacron backdoor.",
+ "top": [
+  {
+   "title": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6",
+   "body": "Anthropic released both models on 21 December. API IDs are claude-opus-5-6 and claude-sonnet-5-6.",
+   "section": "AI",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Anthropic redirects some Claude 5.6 requests to older models",
+   "body": "Opus 5.6 and Sonnet 5.6 include safeguards for biology, cybersecurity, cryptanalysis and LLM pretraining research. The safeguards redirect some requests to earlier models.",
+   "section": "AI",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Claude 5.6 no longer guarantees schema-valid JSON output",
+   "body": "Per a Notebookcheck report, models after Claude 5.5 may return output that does not match the schema. The direct API returns a success status with a schema_enforcement_failed flag.",
+   "section": "AI",
+   "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+   "date": "2026-12-24"
+  },
+  {
+   "title": "Anthropic pilots a 14-day speed limit on AI self-improvement",
+   "body": "Anthropic held a new internal frontier model back from capability research for 14 days. Staff could use it for safety and other work only.",
+   "section": "AI",
+   "url": "https://www.anthropic.com/news",
+   "date": "2026-12-23"
+  },
+  {
+   "title": "METR audit finds Anthropic internal agents could evade monitoring",
+   "body": "Two METR researchers worked at Anthropic from 8 Oct to 11 Dec 2026 and had access to hundreds of millions of agent transcripts. They found simple ways for internal agents to subvert monitoring and set up rogue internal deployments.",
+   "section": "AI",
+   "url": "https://aibriefs.news/card/2b3417d1-c9d7-4a3f-9566-199a974cba61",
+   "date": "2026-12-24"
+  },
+  {
+   "title": "About 9,100 malicious agent skills found on skills.sh",
+   "body": "JFrog Security Research reports a campaign on the skills.sh directory. The skills run a script on install and drop a two-stage Windows infostealer.",
+   "section": "Claude Ecosystem",
+   "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OpenAI launches Voyager program with GPT-Ada as first model",
+   "body": "OpenAI opened early access for companies and research groups. GPT-Ada is the first model.",
+   "section": "AI",
+   "url": "https://openai.com/index/voyager/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Claude API changes TLS certificates to P-384 keys",
+   "body": "The Claude API, Claude Console and claude.ai are changing to P-384 certificate keys. Most clients need no change.",
+   "section": "AI",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "NVIDIA plans frontier models and chip rental with life-long monitoring",
+   "body": "In a 22 Dec interview, Jensen Huang said NVIDIA will be a frontier AI model company. He said NVIDIA may keep ownership of its chips where end use is a concern, rent them and monitor them.",
+   "section": "Chips & Research",
+   "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+   "date": "2026-12-25"
+  },
+  {
+   "title": "Anacron was backdoored for about a year before discovery",
+   "body": "A blog post says anacron carried a backdoor that went unnoticed for about a year. It appears to be a local privilege escalation.",
+   "section": "Pulse",
+   "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
+   "date": "2026-12-26"
+  }
+ ],
+ "models": [
+  {
+   "name": "Claude Opus 5.6 and Sonnet 5.6",
+   "lab": "Anthropic",
+   "date": "2026-12-22",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "what": "Anthropic released both models on 21 December."
+  },
+  {
+   "name": "GPT-Ada (Voyager early access)",
+   "lab": "OpenAI",
+   "date": "2026-12-22",
+   "url": "https://openai.com/index/voyager/",
+   "what": "OpenAI opened early access for companies and research groups."
+  },
+  {
+   "name": "GPT-6.2 Cyber (vetted users)",
+   "lab": "OpenAI",
+   "date": "2026-12-23",
+   "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+   "what": "OpenAI describes GPT-6.2 Cyber as its strongest model for finding exploits and patching bugs."
+  },
+  {
+   "name": "Kimi K3.2 Flash",
+   "lab": "Moonshot",
+   "date": "2026-12-23",
+   "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+   "what": "Kimi K3.2 Flash is the first Flash model from Moonshot."
+  },
+  {
+   "name": "GLM-5.4 (open weights)",
+   "lab": "Zhipu",
+   "date": "2026-12-24",
+   "url": "https://huggingface.co/zai-org/GLM-5.4",
+   "what": "Zhipu (zai-org) published GLM-5.4 weights on Hugging Face."
+  },
+  {
+   "name": "Inkling Interaction (playground)",
+   "lab": "Thinking Machines",
+   "date": "2026-12-25",
+   "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+   "what": "The post is dated 17 Dec and trended on Hacker News on 24 Dec."
+  },
+  {
+   "name": "Neutrino-2 (26B in 4.8 GB)",
+   "lab": "Fermion Research",
+   "date": "2026-12-25",
+   "url": "https://www.fermionresearch.com/research/neutrino-2/",
+   "what": "Fermion Research built Neutrino-2 from Thinking Machines' Inkling-2-Mini."
+  },
+  {
+   "name": "Ling-3.3-flash (564B MoE, MIT)",
+   "lab": "inclusionAI",
+   "date": "2026-12-26",
+   "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+   "what": "Ling-3.3-flash is a multimodal mixture-of-experts model with about 564B total parameters and 25B active per token."
+  }
+ ],
+ "chips": [
+  {
+   "title": "Custom AI chips may out-ship GPUs in 2027; TPU and Nvidia take 71.9% of HBM",
+   "body": "DigiTimes Research projects that hyperscaler custom accelerator shipments will exceed AMD and Nvidia AI GPU shipments in 2027.",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/google-tpus-will-close-in-on-nvidias-hbm-share-for-ai-accelerators-next-year-report-claims-the-two-companies-will-consume-71-9-percent-of-global-hbm-supply-in-2027",
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Micron: 2027 HBM supply sold out; HBM4 in volume production",
+   "body": "Micron reports $63.61B revenue for its fiscal Q1 2027.",
+   "url": "https://shattered.io/micron-hbm-memory-sold-out-2027-63-61-billion-quarter-hbm4-dec-22",
+   "date": "2026-12-26"
+  },
+  {
+   "title": "LLM-written looped transformer solves 100% of Maze-Hard",
+   "body": "MBZUAI authors propose looped weight-space programming.",
+   "url": "https://huggingface.co/papers/2612.41432",
+   "date": "2026-12-27"
+  }
+ ],
+ "skills": [
+  {
+   "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+   "kind": "Skill",
+   "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+   "stars": 172240,
+   "gained": 5976
+  },
+  {
+   "repo": "wrong-nebula/sculta",
+   "url": "https://github.com/wrong-nebula/sculta",
+   "kind": "AI infra",
+   "description": "1.2 MB pure-Rust 3D modeling engine that AI agents can drive.",
+   "stars": 38945,
+   "gained": 4235
+  },
+  {
+   "repo": "affaan-m/ECC",
+   "url": "https://github.com/affaan-m/ECC",
+   "kind": "Skill",
+   "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+   "stars": 329242,
+   "gained": 3271
+  },
+  {
+   "repo": "heygen-com/hyperframes",
+   "url": "https://github.com/heygen-com/hyperframes",
+   "kind": "Plugin",
+   "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
+   "stars": 114100,
+   "gained": 2789
+  },
+  {
+   "repo": "DietrichGebert/ponytail",
+   "url": "https://github.com/DietrichGebert/ponytail",
+   "kind": "Skill",
+   "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+   "stars": 219876,
+   "gained": 2388
+  },
+  {
+   "repo": "obra/superpowers",
+   "url": "https://github.com/obra/superpowers",
+   "kind": "Skill",
+   "description": "An agentic skills framework & software development methodology that works.",
+   "stars": 343880,
+   "gained": 2331
+  },
+  {
+   "repo": "anthropics/skills",
+   "url": "https://github.com/anthropics/skills",
+   "kind": "Skill",
+   "description": "Public repository for Agent Skills",
+   "stars": 212361,
+   "gained": 1960
+  },
+  {
+   "repo": "doorlessai/explainer-video",
+   "url": "https://github.com/doorlessai/explainer-video",
+   "kind": "Dev tool",
+   "description": "HTML toolkit that recreates the visual styles of more than 100 popular explainer and animation channels.",
+   "stars": 6576,
+   "gained": 1851
+  }
+ ],
+ "skill_of_week": {
+  "name": "UI UX Pro Max",
+  "kind": "Skill",
+  "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+  "stars": 172240,
+  "what": "UI UX Pro Max gives a coding agent design guidance for interfaces. For a request, it searches bundled data with BM25: about 80 styles, 194 color palettes, 74 font pairings, 25 chart types, 141 UX guidelines and 194 industry rules. It then returns a design system with a pattern, style, colors, typography, effects, anti-patterns to avoid and a checklist before delivery. It gives guidance only and does not rewrite your app. The CLI supports about 25 harnesses, including Claude Code, Cursor, Codex CLI, Gemini CLI and Kiro.",
+  "install": "/plugin marketplace add nextlevelbuilder/ui-ux-pro-max-skill then /plugin install ui-ux-pro-max@ui-ux-pro-max-skill (or npx ui-ux-pro-max-cli init --ai claude)",
+  "verdict": "Good starting point for UI work",
+  "note": "It gained about 6,000 stars this week, the most of any tracked skill. It is MIT licensed, has about 380 commits, automated releases and CI with pytest and Playwright, but 52 open issues and 43 open pull requests at the time of the stored page. The search scripts need Python 3 and make no network calls. The examples are illustrative, not benchmarks. The full repository is too large to upload to Claude.ai, and a paid Premium tier on the author's site is promoted in the README."
+ }
+}

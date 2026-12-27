@@ -1,6 +1,20 @@
 {
  "entries": [
   {
+   "date": "2026-12-25",
+   "company": "Plaud",
+   "count": 40,
+   "count_text": "",
+   "pct": null,
+   "location": "Mainland China",
+   "country": "China",
+   "industry": "Hardware & networking",
+   "kind": "layoff",
+   "confirmed": true,
+   "source": "TechNode",
+   "url": "https://technode.com/2026/12/26/ai-recorder-maker-plaud-denies-china-exit-amid-reports-of-sweeping-layoffs/"
+  },
+  {
    "date": "2026-12-18",
    "company": "Qualcomm",
    "count": 5,
@@ -2507,5 +2521,5 @@
    "url": "https://golayoffs.com/tech-layoff-tracker/"
   }
  ],
- "updated": "2026-12-22T02:51:52Z"
+ "updated": "2026-12-27T02:57:51Z"
 }
