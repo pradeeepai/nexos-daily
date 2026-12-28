@@ -25,5 +25,14 @@ if "/*SIGNAL:START*/" in s:
 else:
     assert s.count("/*DELVE:END*/\n") == 1
     s = s.replace("/*DELVE:END*/\n", "/*DELVE:END*/\n" + block)
+
+js = "/*SIGNALJS:START*/\n" + open(f"{D}/signal_front.js").read() + "/*SIGNALJS:END*/\n"
+if "/*SIGNALJS:START*/" in s:
+    s = re.sub(r"/\*SIGNALJS:START\*/.*?/\*SIGNALJS:END\*/\n", lambda m: js, s, flags=re.S)
+else:
+    assert s.count("function render() {") == 1
+    s = s.replace("function render() {", js + "function render() {")
+rep('(document.documentElement.dataset.style === "minimal" ? readViewMin(k) : readView(k))', '(document.documentElement.dataset.style === "minimal" ? readViewMin(k) : document.documentElement.dataset.style === "signal" ? readViewSignal(k) : readView(k))')
+rep('  if (e.target.closest("#readPrev")) return prev();', '  const sr = e.target.closest("[data-sgr]"); if (sr) { SG.race = +sr.dataset.sgr; return render(); }\n  const sl = e.target.closest("[data-sgl]"); if (sl) { SG.lay = sl.dataset.sgl; return render(); }\n  const sm = e.target.closest("[data-sgm]"); if (sm) { SG.model = sm.dataset.sgm; return render(); }\n  if (e.target.closest("#readPrev")) return prev();')
 open(p, "w").write(s)
 print("index.html patched")

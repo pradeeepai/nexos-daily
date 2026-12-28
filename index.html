@@ -1513,14 +1513,14 @@ footer.band{margin-top:24px}
 /* Kicker: mono meta with a colour-coded section chip */
 :root[data-style="signal"] .kick{font-family:var(--f-mono);font-size:12px;letter-spacing:0;text-transform:none;color:var(--mute);display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center}
 :root[data-style="signal"] .kick .sec{font-family:var(--f-text);font-weight:600;font-size:12px;padding:1px 8px;border-radius:var(--r-sm);background:var(--s-x-w);color:var(--s-x)}
-:root[data-style="signal"] .kick .sec[data-s="tech-news"]{background:var(--s-ai-w);color:var(--s-ai)}
-:root[data-style="signal"] .kick .sec[data-s="chips"]{background:var(--s-chip-w);color:var(--s-chip)}
-:root[data-style="signal"] .kick .sec[data-s="tech-pulse"]{background:var(--s-pulse-w);color:var(--s-pulse)}
-:root[data-style="signal"] .kick .sec[data-s="ecosystem"]{background:var(--s-eco-w);color:var(--s-eco)}
-:root[data-style="signal"] .kick .sec[data-s="producthunt"]{background:var(--s-ph-w);color:var(--s-ph)}
-:root[data-style="signal"] .kick .sec[data-s="aws-news"]{background:var(--s-aws-w);color:var(--s-aws)}
-:root[data-style="signal"] .kick .sec[data-s="gadgets"]{background:var(--s-gad-w);color:var(--s-gad)}
-:root[data-style="signal"] .kick .sec[data-s="layoffs"]{background:var(--s-lay-w);color:var(--s-lay)}
+:root[data-style="signal"] .sec[data-s="tech-news"]{background:var(--s-ai-w);color:var(--s-ai)}
+:root[data-style="signal"] .sec[data-s="chips"]{background:var(--s-chip-w);color:var(--s-chip)}
+:root[data-style="signal"] .sec[data-s="tech-pulse"]{background:var(--s-pulse-w);color:var(--s-pulse)}
+:root[data-style="signal"] .sec[data-s="ecosystem"]{background:var(--s-eco-w);color:var(--s-eco)}
+:root[data-style="signal"] .sec[data-s="producthunt"]{background:var(--s-ph-w);color:var(--s-ph)}
+:root[data-style="signal"] .sec[data-s="aws-news"]{background:var(--s-aws-w);color:var(--s-aws)}
+:root[data-style="signal"] .sec[data-s="gadgets"]{background:var(--s-gad-w);color:var(--s-gad)}
+:root[data-style="signal"] .sec[data-s="layoffs"]{background:var(--s-lay-w);color:var(--s-lay)}
 :root[data-style="signal"] .lead .kick .sec[data-s]{background:var(--acc);color:#0e1116}
 /* Stories: compact white cards */
 :root[data-style="signal"] .story{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:14px 16px;margin-bottom:10px}
@@ -1545,7 +1545,74 @@ footer.band{margin-top:24px}
 :root[data-style="signal"] .pl-seek input{accent-color:var(--acc)}
 :root[data-style="signal"] .tip,:root[data-style="signal"] .toast{background:#0e1116;color:#eef0f4;border-radius:var(--r-md)}
 :root[data-style="signal"] footer.band{background:var(--band);color:#a9b0bc;border-top:0}
-:root[data-style="signal"] footer.band b{color:#eef0f4;font-family:var(--f-serif)}
+:root[data-style="signal"] footer.band b{color:#eef0f4;font-family:var(--f-serif)}:root[data-style="signal"] footer.band span,:root[data-style="signal"] footer.band p{color:#a9b0bc}
+
+/* ===== Signal front page (sg-*) ===== */
+:root[data-style="signal"] .sg-mix{display:flex;gap:2px;height:6px;border-radius:3px;overflow:hidden;margin:4px 0 18px}
+:root[data-style="signal"] .sg-grid{display:flex;flex-wrap:wrap;gap:20px;align-items:flex-start}
+:root[data-style="signal"] .sg-main{flex:999 1 560px;min-width:0;display:flex;flex-direction:column;gap:16px}
+:root[data-style="signal"] .sg-side{flex:1 1 300px;min-width:0;display:flex;flex-direction:column;gap:16px}
+:root[data-style="signal"] .sg-lead{background:#0e1116;color:#eef0f4;border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden}
+:root[data-style="signal"] .sg-lead>.kick,:root[data-style="signal"] .sg-lead>h1,:root[data-style="signal"] .sg-lead>.dek,:root[data-style="signal"] .sg-lead>.sg-tags{padding-inline:clamp(20px,3vw,28px)}
+:root[data-style="signal"] .sg-lead>.kick{padding-top:24px;color:#a9b0bc}:root[data-style="signal"] .sg-lead .kick .src{color:#a9b0bc}
+:root[data-style="signal"] .sg-lead .sg-leadsec{background:var(--acc);color:#0e1116;font-family:var(--f-mono);font-weight:500}
+:root[data-style="signal"] .sg-lead h1{margin:10px 0 0;font-family:var(--f-serif);font-weight:700;font-size:clamp(26px,3vw,34px);line-height:1.1;letter-spacing:-.02em;max-width:28ch;text-wrap:balance}
+:root[data-style="signal"] .sg-lead h1 a{color:#eef0f4;text-decoration:none}:root[data-style="signal"] .sg-lead h1 a:hover{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
+:root[data-style="signal"] .sg-lead .dek{margin:10px 0 0;color:#c8cdd6;font-size:15px;max-width:64ch;text-wrap:pretty;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+:root[data-style="signal"] .sg-tags{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:14px 0 18px}
+:root[data-style="signal"] .sg-tags button{padding:2px 8px;border:0;border-radius:4px;background:#232833;color:#c8cdd6;font:500 12px var(--f-text);cursor:pointer}
+:root[data-style="signal"] .sg-tags a{margin-left:auto;color:var(--acc);font-weight:600;font-size:14px}
+:root[data-style="signal"] .sg-player{display:flex;align-items:center;gap:14px;background:#171b23;border-top:1px solid #232833;padding:12px clamp(20px,3vw,28px)}
+:root[data-style="signal"] .sg-player button{flex:none;width:44px;height:44px;border:0;border-radius:50%;background:var(--acc);color:#0e1116;font-size:14px;cursor:pointer}
+:root[data-style="signal"] .sg-player>div{flex:1;min-width:0;display:flex;flex-direction:column;gap:6px}
+:root[data-style="signal"] .sg-player p{margin:0;display:flex;justify-content:space-between;font-size:12px;color:#a9b0bc}:root[data-style="signal"] .sg-player p b{color:#eef0f4;font-weight:500}
+:root[data-style="signal"] .sg-prog{display:block;height:6px;border-radius:3px;background:#3a4150;overflow:hidden}:root[data-style="signal"] .sg-prog i{display:block;height:100%;background:var(--acc)}
+:root[data-style="signal"] .sg-wire,:root[data-style="signal"] .sg-box{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg)}
+:root[data-style="signal"] .sg-wire{overflow:hidden}
+:root[data-style="signal"] .sg-box{padding:16px 18px;display:flex;flex-direction:column;gap:10px}
+:root[data-style="signal"] .sg-h{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 12px}
+:root[data-style="signal"] .sg-wire>.sg-h{padding:12px 18px;border-bottom:1px solid var(--line)}
+:root[data-style="signal"] .sg-h h2{margin:0;font-family:var(--f-serif);font-size:16px;font-weight:600;letter-spacing:0}
+:root[data-style="signal"] .sg-h small{font-family:var(--f-mono);font-size:12px;color:var(--mute)}
+:root[data-style="signal"] .sg-chips{display:flex;flex-wrap:wrap;gap:6px}
+:root[data-style="signal"] .sg-chip{display:inline-flex;align-items:center;gap:6px;height:30px;padding:0 10px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:500 12px var(--f-text);cursor:pointer}
+:root[data-style="signal"] .sg-chip i{width:8px;height:8px;border-radius:50%}:root[data-style="signal"] .sg-chip b{color:var(--mute);font-weight:600}
+:root[data-style="signal"] .sg-chip[aria-pressed="true"]{border-color:var(--ink);background:var(--bg-2)}
+:root[data-style="signal"] .sg-row{display:grid;grid-template-columns:110px minmax(0,1fr) 120px;gap:12px;align-items:center;padding:10px 18px;border-bottom:1px solid var(--line-soft);color:var(--ink);text-decoration:none}
+:root[data-style="signal"] .sg-row:hover{background:var(--bg-2)}
+:root[data-style="signal"] .sg-row>.sec{justify-self:start;font-size:12px;font-weight:600;padding:1px 8px;border-radius:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+:root[data-style="signal"] .sg-t{display:flex;flex-direction:column;min-width:0}:root[data-style="signal"] .sg-t b{font-weight:500}:root[data-style="signal"] .sg-t small{font-family:var(--f-mono);font-size:11px;color:var(--mute)}
+:root[data-style="signal"] .sg-new{font-style:normal;margin-left:4px;padding:0 6px;border-radius:4px;background:var(--acc);color:#0e1116;font-size:11px;font-weight:600}
+:root[data-style="signal"] .sg-m{display:flex;flex-direction:column;gap:4px}:root[data-style="signal"] .sg-m small{font-family:var(--f-mono);font-size:12px;text-align:right;color:var(--ink-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+:root[data-style="signal"] .sg-m>i,:root[data-style="signal"] .sg-race i,:root[data-style="signal"] .sg-hb>i{display:block;height:4px;border-radius:2px;background:var(--bg-2);overflow:hidden}
+:root[data-style="signal"] .sg-m>i>i,:root[data-style="signal"] .sg-race i>i,:root[data-style="signal"] .sg-hb>i>i{display:block;height:100%;border-radius:2px}
+:root[data-style="signal"] .sg-note{margin:0;font-size:12px;color:var(--mute)}
+:root[data-style="signal"] .sg-bars{display:flex;align-items:flex-end;gap:6px;height:72px}:root[data-style="signal"] .sg-bars i{flex:1;border-radius:4px 4px 1px 1px;background:var(--control)}:root[data-style="signal"] .sg-bars i.on{background:var(--ink)}
+:root[data-style="signal"] .sg-red i{background:light-dark(#f3b4b4,#5a2224)}:root[data-style="signal"] .sg-red i.on{background:#c2272d}
+:root[data-style="signal"] .sg-lbls{display:flex;gap:6px;font-family:var(--f-mono);font-size:11px;color:var(--mute)}:root[data-style="signal"] .sg-lbls span{flex:1;text-align:center}:root[data-style="signal"] .sg-lbls .on{color:var(--ink);font-weight:500}
+:root[data-style="signal"] .sg-race{position:relative}:root[data-style="signal"] .sg-race>div{position:absolute;left:0;right:0;top:0;display:flex;flex-direction:column;gap:3px;transition:transform .5s var(--ease)}
+:root[data-style="signal"] .sg-race p{margin:0;display:flex;justify-content:space-between;gap:8px;font-family:var(--f-mono);font-size:12px}:root[data-style="signal"] .sg-race p span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}:root[data-style="signal"] .sg-race p b{color:var(--ok);font-weight:500}
+:root[data-style="signal"] .sg-race i{height:8px}:root[data-style="signal"] .sg-race i>i{transition:width .5s var(--ease)}
+:root[data-style="signal"] .sg-daybtns{display:flex;gap:4px}:root[data-style="signal"] .sg-daybtns button{flex:1;height:32px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink);font:500 12px var(--f-mono);cursor:pointer}
+:root[data-style="signal"] .sg-daybtns button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+:root[data-style="signal"] .sg-seg{display:flex;gap:2px;padding:2px;border-radius:8px;background:var(--bg-2)}:root[data-style="signal"] .sg-seg button{height:28px;padding:0 10px;border:0;border-radius:6px;background:transparent;color:var(--ink);font:500 12px var(--f-text);cursor:pointer}:root[data-style="signal"] .sg-seg button[aria-pressed="true"]{background:var(--card)}
+:root[data-style="signal"] .sg-hb{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr) auto;gap:6px 8px;align-items:center;font-size:12px}:root[data-style="signal"] .sg-hb>i{height:8px;background:light-dark(#fbe3e3,#2a1010)}:root[data-style="signal"] .sg-hb>i>i{background:#c2272d}:root[data-style="signal"] .sg-hb b{font-family:var(--f-mono);font-weight:400}
+:root[data-style="signal"] .sg-days{display:flex;flex-wrap:wrap;gap:6px}:root[data-style="signal"] .sg-days button{padding:5px 10px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:500 12px var(--f-text);cursor:pointer}:root[data-style="signal"] .sg-days button[aria-current="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+:root[data-style="signal"] .sg-ins{margin:24px 0 8px;display:flex;flex-direction:column;gap:14px}:root[data-style="signal"] .sg-ih{margin:0;font-family:var(--f-serif);font-size:20px;font-weight:700;letter-spacing:-.01em}
+:root[data-style="signal"] .sg-igrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(480px,100%),1fr));gap:16px}
+:root[data-style="signal"] .sg-heat{overflow-x:auto}:root[data-style="signal"] .sg-hr{display:grid;gap:3px;align-items:center;margin-bottom:3px;font-size:11px}:root[data-style="signal"] .sg-hr span{font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+:root[data-style="signal"] .sg-hr i{height:18px;border-radius:3px;display:grid;place-items:center;font-style:normal;font-family:var(--f-mono)}
+:root[data-style="signal"] .sgq0{background:var(--bg-2);color:var(--mute)}:root[data-style="signal"] .sgq1{background:light-dark(#dce3ff,#1c2560);color:light-dark(#1d2a6b,#c9d3ff)}:root[data-style="signal"] .sgq2{background:light-dark(#9fb0ff,#3048b8);color:light-dark(#0e1116,#fff)}:root[data-style="signal"] .sgq3{background:#5b73ff;color:#fff}:root[data-style="signal"] .sgq4{background:#2339c9;color:#fff}
+:root[data-style="signal"] .sg-tr{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}:root[data-style="signal"] .sg-tr p{margin:0 0 4px;display:flex;justify-content:space-between;gap:8px;font-size:12px}:root[data-style="signal"] .sg-tr small{font-family:var(--f-mono);color:var(--mute)}
+:root[data-style="signal"] .sg-spark{display:block;width:100%;height:44px}
+:root[data-style="signal"] .sg-lane{display:grid;grid-template-columns:86px minmax(0,1fr);gap:8px;align-items:center}:root[data-style="signal"] .sg-lane>span{font-size:12px;font-weight:500}
+:root[data-style="signal"] .sg-lane>div{position:relative;height:22px;border-bottom:1px solid var(--line-soft)}
+:root[data-style="signal"] .sg-lane button{position:absolute;top:1px;width:20px;height:20px;margin-left:-10px;padding:0;border:0;background:transparent;display:grid;place-items:center;cursor:pointer}
+:root[data-style="signal"] .sg-lane button i{width:10px;height:10px;border-radius:50%;box-shadow:0 0 0 2px var(--card)}:root[data-style="signal"] .sg-lane button[aria-pressed="true"] i{width:14px;height:14px;box-shadow:0 0 0 2px var(--ink)}
+:root[data-style="signal"] .sg-axis p{margin:0;display:flex;justify-content:space-between;font-family:var(--f-mono);font-size:11px;color:var(--mute)}
+:root[data-style="signal"] .sg-pick{margin:0;padding:8px 10px;border-radius:8px;background:var(--bg-2);font-size:13px}:root[data-style="signal"] .sg-pick a{color:var(--ink)}
+@media (max-width:640px){:root[data-style="signal"] .sg-row{grid-template-columns:minmax(0,1fr);gap:4px}:root[data-style="signal"] .sg-m{display:none}}
+@media (prefers-reduced-motion:reduce){:root[data-style="signal"] .sg-race>div,:root[data-style="signal"] .sg-race i>i{transition:none}}
 /*SIGNAL:END*/
 </style>
 </head><body>
@@ -1999,11 +2066,117 @@ function readViewMin(k) {
   </aside>`;
   return dateLine + listen + `<div class="m-grid"><div class="m-main">${mainHtml}${editionDates().some(d => d < k) ? `<p><button type="button" class="m-chip" id="readPrev">Read the previous edition</button></p>` : ""}</div>${side}</div>`;
 }
+/*SIGNALJS:START*/
+/* ---------- Signal front page (data-style="signal") ---------- */
+const SG = { race: null, lay: "month", model: null };
+const SGC = { "tech-news": "#5b73ff", chips: "#ff8a3d", ecosystem: "#8f6bff", "x-desk": "#8a93a3", gadgets: "#9aa1ad", "tech-pulse": "#f0508f", producthunt: "#22b8a8", "aws-news": "#e0a020", layoffs: "#e5484d" };
+const SGLAB = [["Anthropic", /anthropic|claude|opus|sonnet|haiku/i, "#d97757"], ["OpenAI", /openai|\bgpt|\bo\d\b|sora|codex/i, "#8a93a3"], ["Google", /google|gemini|gemma|deepmind|veo|imagen|lyria|nano banana/i, "#2a78d6"],
+  ["Meta", /\bmeta\b|llama|muse/i, "#5b73ff"], ["Mistral", /mistral|magistral|devstral|codestral/i, "#ff8a3d"], ["NVIDIA", /nvidia|nemotron|alpamayo/i, "#4caf50"],
+  ["China labs", /deepseek|qwen|alibaba|kimi|moonshot|glm|zhipu|minimax|tencent|\bhy\d|hunyuan|baidu|ernie|bytedance|seed/i, "#e5397a"]];
+const SGS = { chips: "Chips", ecosystem: "Ecosystem", "x-desk": "X", "aws-news": "Cloud", "tech-news": "AI", "tech-pulse": "Pulse" };
+const sgName = s => SGS[s.id] || s.name;
+const sgDays = (k, n) => editionDates().filter(d => d <= k).slice(-n);
+const sgAge = (st, k) => { if (!st.date) return null; return Math.max(0, Math.round((keyDate(k) - keyDate(st.date)) / 864e5)); };
+const sgAgeTxt = a => a == null ? "" : a === 0 ? "today" : a === 1 ? "1 day" : a + " days";
+const sgEng = st => { const m = String(st.source || "").match(/([\d,]+)\s*(points|upvotes|likes)/i); return m ? +m[1].replace(/,/g, "") : 0; };
+function sgSpark(vals, color, wash) {
+  const w = 280, h = 44, max = Math.max(1, ...vals), n = Math.max(1, vals.length - 1);
+  const pts = vals.map((v, i) => `${(i / n * w).toFixed(1)},${(h - 2 - v / max * (h - 6)).toFixed(1)}`).join(" ");
+  return `<svg viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" class="sg-spark" aria-hidden="true"><polygon points="0,${h} ${pts} ${w},${h}" fill="${wash}"/><polyline points="${pts}" fill="none" stroke="${color}" stroke-width="2" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></svg>`;
+}
+function readViewSignal(k) {
+  const ed = editionFor(k), all = storiesOf(ed);
+  if (!all.length) return readView(k);
+  needStars();
+  if (!XV.lay) once("lay", async () => { XV.lay = (await getJSON("layoffs/tracker.json")) || { entries: [] }; });
+  const secs = SECTIONS.filter(s => all.some(x => x.sec.id === s.id));
+  const list = all.filter(s => (ST.tab === "all" || s.sec.id === ST.tab) && (!ST.topic || s.topics.includes(ST.topic)));
+  const lead = list[0] || all[0], wire = list.filter(s => s !== lead);
+  const brief = ST.briefs[k], playing = AUD.on && AUD.k === k && AUD.playing;
+  const mix = `<div class="sg-mix" role="img" aria-label="Today's mix: ${esc(secs.map(s => s.name + " " + all.filter(x => x.sec.id === s.id).length).join(", "))}">${secs.map(s => `<i style="flex:${all.filter(x => x.sec.id === s.id).length};background:${SGC[s.id] || "#8a93a3"}"></i>`).join("")}</div>`;
+  const engMax = Math.max(1, ...wire.map(sgEng));
+  const rows = wire.map(st => { const e = sgEng(st), a = sgAge(st, k), heat = e ? Math.max(6, Math.round(e / engMax * 100)) : a == null ? 30 : Math.max(10, 100 - a * 15);
+    const meta = e ? "▲ " + e.toLocaleString("en-IN") : (srcMeta(st) || "").split(" · ")[0];
+    return `<a class="sg-row" href="${esc(safeUrl(st.url) || "#")}" target="_blank" rel="noopener noreferrer"><span class="sec" data-s="${esc(st.sec.id)}">${esc(sgName(st.sec))}</span>
+      <span class="sg-t"><b>${esc(st.title)}${a === 0 ? ' <em class="sg-new">NEW</em>' : ""}</b><small>${esc(srcName(st))}${a != null ? " · " + sgAgeTxt(a) : ""}</small></span>
+      <span class="sg-m"><small>${esc(meta)}</small><i><i style="width:${heat}%;background:${SGC[st.sec.id] || "#8a93a3"}"></i></i></span></a>`; }).join("");
+  const chips = [["all", "All", all.length - 1]].concat(secs.map(s => [s.id, s.name, all.filter(x => x.sec.id === s.id).length])).map(([id, n, c]) => (n = SGS[id] || n, 0) ||
+    `<button type="button" class="sg-chip" data-tab="${id}" aria-pressed="${ST.tab === id}"><i style="background:${SGC[id] || "currentColor"}"></i>${esc(n)} <b>${c}</b></button>`).join("");
+
+  const wk = sgDays(k, 7), wkN = wk.map(d => storiesOf(editionFor(d)).length), wkMax = Math.max(1, ...wkN);
+  const week = `<section class="sg-box"><div class="sg-h"><h2>Stories this week</h2><small>${wkN.reduce((a, b) => a + b, 0)} total</small></div>
+    <div class="sg-bars" role="img" aria-label="${esc(wk.map((d, i) => sdate(d) + ": " + wkN[i]).join(", "))}">${wk.map((d, i) => `<i style="height:${Math.round(wkN[i] / wkMax * 100)}%" class="${d === k ? "on" : ""}"></i>`).join("")}</div>
+    <div class="sg-lbls">${wk.map(d => `<span class="${d === k ? "on" : ""}">${esc(fmt(d, { weekday: "short" }).slice(0, 2))}</span>`).join("")}</div></section>`;
+
+  let race = `<section class="sg-box"><div class="sg-h"><h2>Repo race</h2><small>loading</small></div></section>`;
+  if (XV.hist) {
+    const reps = Object.keys(XV.hist).map(r => ({ r, s: seriesOf(r).filter(x => x[0] <= k) })).filter(o => o.s.length > 7);
+    const end = reps.reduce((m, o) => o.s[o.s.length - 1][0] > m ? o.s[o.s.length - 1][0] : m, "");
+    const days = [...Array(7)].map((_, i) => new Date(keyDate(end) - (6 - i) * 864e5).toLocaleDateString("en-CA", { timeZone: TZ }));
+    const base = new Date(keyDate(days[0]) - 864e5).toLocaleDateString("en-CA", { timeZone: TZ });
+    const val = (s, d) => { const x = s.filter(p => p[0] <= d).pop(); return x ? x[1] : null; };
+    const top = reps.map(o => { const b = val(o.s, base); return { r: o.r, g: days.map(d => b == null || val(o.s, d) == null ? 0 : val(o.s, d) - b) }; }).sort((a, b) => b.g[6] - a.g[6]).slice(0, 4);
+    if (SG.race == null || SG.race > 6) SG.race = 6;
+    const di = SG.race, max = Math.max(1, ...top.map(t => t.g[6])), order = top.map((t, i) => i).sort((a, b) => top[b].g[di] - top[a].g[di]);
+    const col = ["#7c4dff", "#e5397a", "#0fa3a3", "#ff8a3d"];
+    race = top.length ? `<section class="sg-box"><div class="sg-h"><h2>Repo race</h2><small>stars gained since ${esc(sdate(base))}</small></div>
+      <div class="sg-race" style="height:${top.length * 34}px">${top.map((t, i) => `<div style="transform:translateY(${order.indexOf(i) * 34}px)"><p><span>${esc(t.r)}</span><b>+${t.g[di].toLocaleString("en-IN")}</b></p><i><i style="width:${(t.g[di] / max * 100).toFixed(1)}%;background:${col[i]}"></i></i></div>`).join("")}</div>
+      <div class="sg-daybtns" role="group" aria-label="Pick a day">${days.map((d, i) => `<button type="button" data-sgr="${i}" aria-pressed="${i === di}">${esc(d.slice(8).replace(/^0/, ""))}</button>`).join("")}</div></section>` : "";
+  }
+
+  let lay = "";
+  if (XV.lay) {
+    const es = (XV.lay.entries || []).filter(e => e && e.date && e.kind !== "buyout" && e.confirmed !== false && typeof e.count === "number" && e.date <= k);
+    const ym = k.slice(0, 7), months = [...Array(6)].map((_, i) => { const d = new Date(+k.slice(0, 4), +k.slice(5, 7) - 1 - (5 - i), 15); return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0"); });
+    const byM = months.map(m => es.filter(e => e.date.startsWith(m)).reduce((t, e) => t + e.count, 0)), mMax = Math.max(1, ...byM), peak = byM.indexOf(Math.max(...byM));
+    const ind = {}; es.filter(e => e.date >= months[0]).forEach(e => ind[e.industry || "Other tech"] = (ind[e.industry || "Other tech"] || 0) + e.count);
+    const inds = Object.entries(ind).sort((a, b) => b[1] - a[1]).slice(0, 6), iMax = Math.max(1, ...inds.map(x => x[1]));
+    const isM = SG.lay === "month";
+    lay = `<section class="sg-box"><div class="sg-h"><h2>Tech layoffs</h2><div class="sg-seg" role="group" aria-label="Layoffs view"><button type="button" data-sgl="month" aria-pressed="${isM}">By month</button><button type="button" data-sgl="ind" aria-pressed="${!isM}">By industry</button></div></div>
+      ${isM ? `<div class="sg-bars sg-red" role="img" aria-label="${esc(months.map((m, i) => MONTHS[+m.slice(5) - 1] + ": " + byM[i]).join(", "))}">${byM.map((v, i) => `<i style="height:${Math.max(3, Math.round(v / mMax * 100))}%" class="${i === peak ? "on" : ""}"></i>`).join("")}</div>
+      <div class="sg-lbls">${months.map((m, i) => `<span class="${i === peak ? "on" : ""}">${MONTHS[+m.slice(5) - 1]}</span>`).join("")}</div>
+      <p class="sg-note">${esc(MONTHS[+months[peak].slice(5) - 1])} peak: ${byM[peak].toLocaleString("en-IN")} jobs. ${months[5] === ym ? "This month so far" : MONTHS[+months[5].slice(5) - 1]}: ${byM[5].toLocaleString("en-IN")}.</p>`
+      : `<div class="sg-hb">${inds.map(([n, v]) => `<span>${esc(n)}</span><i><i style="width:${(v / iMax * 100).toFixed(1)}%"></i></i><b>${v.toLocaleString("en-IN")}</b>`).join("")}</div><p class="sg-note">Jobs cut in the last 6 months, by industry.</p>`}</section>`;
+  }
+
+  const days14 = sgDays(k, 14), hRows = SECTIONS.map(s => ({ s, v: days14.map(d => items(editionFor(d)[s.id]).length) })).filter(r => r.v.some(Boolean));
+  const shade = n => n === 0 ? "0" : n <= 2 ? "1" : n <= 4 ? "2" : n <= 6 ? "3" : "4";
+  const heat = `<section class="sg-box"><div class="sg-h"><h2>Section heatmap</h2><small>stories a day, ${esc(sdate(days14[0]))} to ${esc(sdate(k))}</small></div>
+    <div class="sg-heat"><div style="min-width:420px">${hRows.map(r => `<div class="sg-hr" style="grid-template-columns:104px repeat(${days14.length},minmax(16px,1fr))"><span>${esc(r.s.name)}</span>${r.v.map((n, i) => `<i class="sgq${shade(n)}" title="${esc(r.s.name + ", " + sdate(days14[i]) + ": " + n)}">${n || ""}</i>`).join("")}</div>`).join("")}</div></div></section>`;
+
+  const days28 = sgDays(k, 28), tc = {}, perDay = days28.map(d => { const c = {}; storiesOf(editionFor(d)).forEach(s => s.topics.forEach(t => { c[t] = (c[t] || 0) + 1; tc[t] = (tc[t] || 0) + 1; })); return c; });
+  const tt = Object.entries(tc).sort((a, b) => b[1] - a[1]).slice(0, 4), tcol = [["#c0262d", "rgba(192,38,45,.12)"], ["#2339c9", "rgba(35,57,201,.12)"], ["#0a6e66", "rgba(10,110,102,.12)"], ["#a84300", "rgba(168,67,0,.12)"]];
+  const trends = `<section class="sg-box"><div class="sg-h"><h2>Topic trends</h2><small>stories a day, last ${days28.length} editions</small></div><div class="sg-tr">${tt.map(([t, n], i) => { const v = perDay.map(c => c[t] || 0), pk = v.indexOf(Math.max(...v));
+    return `<div><p><b>${esc(t)}</b><small>${n} · peak ${esc(sdate(days28[pk]))}</small></p>${sgSpark(v, tcol[i][0], tcol[i][1])}</div>`; }).join("")}</div></section>`;
+
+  const m0 = new Date(keyDate(k) - 27 * 864e5).toLocaleDateString("en-CA", { timeZone: TZ }), seen = new Set();
+  const launches = days28.flatMap(d => storiesOf(editionFor(d))).filter(s => s.topics.includes("New models") && (s.date || "") >= m0 && !seen.has(s.title) && seen.add(s.title));
+  const lanes = SGLAB.map(l => ({ n: l[0], c: l[2], d: [] })).concat([{ n: "Others", c: "#8a93a3", d: [] }]);
+  launches.forEach(s => { const i = SGLAB.findIndex(l => l[1].test(s.title + " " + (s.source || ""))); lanes[i < 0 ? lanes.length - 1 : i].d.push(s); });
+  const span = Math.max(1, (keyDate(k) - keyDate(m0)) / 864e5);
+  const pick = launches.find(s => s.title === SG.model) || launches[launches.length - 1];
+  const models = launches.length ? `<section class="sg-box"><div class="sg-h"><h2>Model launches</h2><small>last 4 weeks · select a dot</small></div>
+    ${lanes.filter(l => l.d.length).map(l => `<div class="sg-lane"><span>${esc(l.n)}</span><div>${l.d.map(s => `<button type="button" data-sgm="${esc(s.title)}" aria-pressed="${s === pick}" aria-label="${esc(l.n + ", " + sdate(s.date) + ": " + s.title)}" style="left:${((keyDate(s.date) - keyDate(m0)) / 864e5 / span * 100).toFixed(1)}%"><i style="background:${l.c}"></i></button>`).join("")}</div></div>`).join("")}
+    <div class="sg-lane sg-axis"><span></span><p><small>${esc(sdate(m0))}</small><small>${esc(sdate(k))}</small></p></div>
+    ${pick ? `<p class="sg-pick"><b>${esc(sdate(pick.date))}</b> · ${link(pick)}</p>` : ""}</section>` : "";
+
+  return mix + `<div class="sg-grid"><div class="sg-main">
+    <article class="sg-lead"><p class="kick"><span class="sec sg-leadsec">LEAD · ${esc(sgName(lead.sec))}</span><span class="src">${esc(srcName(lead))}${sgAge(lead, k) != null ? " · " + sgAgeTxt(sgAge(lead, k)) + (sgAge(lead, k) ? " old" : "") : ""}${lead.also && lead.also.length ? " · also in " + esc(lead.also.map(a => String(a.section || a.source || "").split("·")[0].trim()).filter(Boolean).slice(0, 2).join(", ")) : ""}</span></p>
+      <h1>${link(lead)}</h1>${lead.body || lead.why ? `<p class="dek">${esc(lead.body || lead.why)}</p>` : ""}
+      <div class="sg-tags">${lead.topics.map(t => `<button type="button" data-topic="${esc(t)}">${esc(t)}</button>`).join("")}${safeUrl(lead.url) ? `<a href="${esc(safeUrl(lead.url))}" target="_blank" rel="noopener noreferrer">Read the story →</a>` : ""}</div>
+      ${brief ? `<div class="sg-player"><button type="button" id="listenBtn" aria-label="${playing ? "Pause the briefing" : "Play the briefing"}">${playing ? "❚❚" : "▶"}</button><div><p><b>Briefing${AUD.on && AUD.k === k ? " · playing" : ""}</b><small>about ${Math.max(1, Math.round(words(brief) / 150))} min</small></p><i class="sg-prog"><i style="width:${AUD.on && AUD.k === k && AUD.el && AUD.el.duration ? (AUD.el.currentTime / AUD.el.duration * 100).toFixed(1) : 0}%"></i></i></div></div>` : ""}</article>
+    <section class="sg-wire"><div class="sg-h"><h2>The wire</h2><div class="sg-chips" role="group" aria-label="Filter by section">${chips}</div></div>${rows || `<p class="sg-note" style="padding:16px">No more stories in this section today.</p>`}
+      <p class="sg-note" style="padding:10px 18px">Bar: points or upvotes for community stories, freshness for the rest. NEW: filed today.</p></section>
+  </div><aside class="sg-side">${week}${race}${lay}
+    <section class="sg-box"><div class="sg-h"><h2>Back issues</h2></div><div class="sg-days">${editionDates().slice().reverse().slice(0, 9).map(d => `<button type="button" data-d="${d}" aria-current="${d === k}">${esc(sdate(d))}</button>`).join("")}</div></section></aside></div>
+  <section class="sg-ins" aria-label="Insights"><h2 class="sg-ih">Insights</h2><div class="sg-igrid">${heat}${trends}${models}</div></section>`;
+}
+/*SIGNALJS:END*/
 function render() { cancelAnimationFrame(rq); rq = requestAnimationFrame(() => {
   const k = ST.date, ae = document.activeElement, fid = ae && ae.tagName === "INPUT" && ae.type === "search" && $("view").contains(ae) ? ae.id : null, pos = fid ? ae.selectionStart : 0;
   chrome(k, storiesOf(editionFor(k)));
   const XR = { archive: archiveView, newsroom: newsroomView, trending: trendingView, tracker: trackerView, week: weekView, layoffs: layoffsView };
-  $("view").innerHTML = XR[ST.view] ? XR[ST.view]() : (document.documentElement.dataset.style === "minimal" ? readViewMin(k) : readView(k));
+  $("view").innerHTML = XR[ST.view] ? XR[ST.view]() : (document.documentElement.dataset.style === "minimal" ? readViewMin(k) : document.documentElement.dataset.style === "signal" ? readViewSignal(k) : readView(k));
   if (fid && $(fid)) { $(fid).focus(); try { $(fid).setSelectionRange(pos, pos); } catch (e) {} }
   const dates = editionDates(); $("datePick").value = k; $("datePick").max = dayKey(new Date()); $("datePick").min = dates[0] || "2026-10-05";
   $("dateLbl").textContent = k === dayKey(new Date()) ? "Today" : fmt(k, { day: "numeric", month: "short" });
@@ -2026,6 +2199,9 @@ document.addEventListener("click", e => {
   const v = e.target.closest("[data-view]"); if (v) return setView(v.dataset.view);
   const d = e.target.closest("[data-d]"); if (d) return setDate(d.dataset.d);
   if (e.target.closest("#lAll")) { XV.lf.all = true; return render(); }
+  const sr = e.target.closest("[data-sgr]"); if (sr) { SG.race = +sr.dataset.sgr; return render(); }
+  const sl = e.target.closest("[data-sgl]"); if (sl) { SG.lay = sl.dataset.sgl; return render(); }
+  const sm = e.target.closest("[data-sgm]"); if (sm) { SG.model = sm.dataset.sgm; return render(); }
   if (e.target.closest("#readPrev")) return prev();
   if (e.target.closest("#listenBtn")) return AUD.on && AUD.k === ST.date ? togglePlay() : playBrief(ST.date);
   const a = e.target.closest("[data-act]"); if (a && !a.disabled) act(a.dataset.id, a.dataset.act);
