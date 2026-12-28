@@ -117,17 +117,20 @@ tail = f"""
 
 /* ===== Signal front page (sg-*) ===== */
 {S} .sg-mix{{display:flex;gap:2px;height:6px;border-radius:3px;overflow:hidden;margin:4px 0 18px}}
-{S} .sg-grid{{display:flex;flex-wrap:wrap;gap:20px;align-items:flex-start}}
-{S} .sg-main{{flex:999 1 560px;min-width:0;display:flex;flex-direction:column;gap:16px}}
-{S} .sg-side{{flex:1 1 300px;min-width:0;display:flex;flex-direction:column;gap:16px}}
+{S} .sg-grid{{display:grid;grid-template-columns:minmax(0,1fr);grid-template-areas:"m" "r" "l";gap:16px;align-items:start}}
+@media (min-width:1080px){{{S} .sg-grid{{grid-template-columns:minmax(0,1fr) 320px;grid-template-areas:"m r" "m l";grid-template-rows:auto 1fr}}}}
+@media (min-width:1500px){{{S} .wrap{{max-width:1760px}}{S} .sg-grid{{grid-template-columns:300px minmax(0,1fr) 330px;grid-template-areas:"l m r";grid-template-rows:auto}}{S} .sg-igrid{{grid-template-columns:repeat(3,minmax(0,1fr))}}}}
+@media (min-width:2000px){{{S} .wrap{{max-width:2040px}}{S} .sg-grid{{grid-template-columns:340px minmax(0,1fr) 360px}}}}
+{S} .sg-main{{grid-area:m;min-width:0;display:flex;flex-direction:column;gap:14px}}
+{S} .sg-side{{min-width:0;display:flex;flex-direction:column;gap:14px}}{S} .sg-l{{grid-area:l}}{S} .sg-r{{grid-area:r}}
 {S} .sg-lead{{background:#0e1116;color:#eef0f4;border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden}}
 {S} .sg-lead>.kick,{S} .sg-lead>h1,{S} .sg-lead>.dek,{S} .sg-lead>.sg-tags{{padding-inline:clamp(20px,3vw,28px)}}
-{S} .sg-lead>.kick{{padding-top:24px;color:#a9b0bc}}{S} .sg-lead .kick .src{{color:#a9b0bc}}
+{S} .sg-lead>.kick{{padding-top:18px;color:#a9b0bc}}{S} .sg-lead .kick .src{{color:#a9b0bc}}
 {S} .sg-lead .sg-leadsec{{background:var(--acc);color:#0e1116;font-family:var(--f-mono);font-weight:500}}
-{S} .sg-lead h1{{margin:10px 0 0;font-family:var(--f-serif);font-weight:700;font-size:clamp(26px,3vw,34px);line-height:1.1;letter-spacing:-.02em;max-width:28ch;text-wrap:balance}}
+{S} .sg-lead h1{{margin:10px 0 0;font-family:var(--f-serif);font-weight:700;font-size:clamp(24px,2.2vw,32px);line-height:1.1;letter-spacing:-.02em;max-width:34ch;text-wrap:balance}}
 {S} .sg-lead h1 a{{color:#eef0f4;text-decoration:none}}{S} .sg-lead h1 a:hover{{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}}
 {S} .sg-lead .dek{{margin:10px 0 0;color:#c8cdd6;font-size:15px;max-width:64ch;text-wrap:pretty;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}}
-{S} .sg-tags{{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:14px 0 18px}}
+{S} .sg-tags{{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:12px 0 14px}}
 {S} .sg-tags button{{padding:2px 8px;border:0;border-radius:4px;background:#232833;color:#c8cdd6;font:500 12px var(--f-text);cursor:pointer}}
 {S} .sg-tags a{{margin-left:auto;color:var(--acc);font-weight:600;font-size:14px}}
 {S} .sg-player{{display:flex;align-items:center;gap:14px;background:#171b23;border-top:1px solid #232833;padding:12px clamp(20px,3vw,28px)}}
@@ -137,7 +140,7 @@ tail = f"""
 {S} .sg-prog{{display:block;height:6px;border-radius:3px;background:#3a4150;overflow:hidden}}{S} .sg-prog i{{display:block;height:100%;background:var(--acc)}}
 {S} .sg-wire,{S} .sg-box{{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg)}}
 {S} .sg-wire{{overflow:hidden}}
-{S} .sg-box{{padding:16px 18px;display:flex;flex-direction:column;gap:10px}}
+{S} .sg-box{{padding:14px 16px;display:flex;flex-direction:column;gap:9px}}
 {S} .sg-h{{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 12px}}
 {S} .sg-wire>.sg-h{{padding:12px 18px;border-bottom:1px solid var(--line)}}
 {S} .sg-h h2{{margin:0;font-family:var(--f-serif);font-size:16px;font-weight:600;letter-spacing:0}}
@@ -146,7 +149,7 @@ tail = f"""
 {S} .sg-chip{{display:inline-flex;align-items:center;gap:6px;height:30px;padding:0 10px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:500 12px var(--f-text);cursor:pointer}}
 {S} .sg-chip i{{width:8px;height:8px;border-radius:50%}}{S} .sg-chip b{{color:var(--mute);font-weight:600}}
 {S} .sg-chip[aria-pressed="true"]{{border-color:var(--ink);background:var(--bg-2)}}
-{S} .sg-row{{display:grid;grid-template-columns:110px minmax(0,1fr) 120px;gap:12px;align-items:center;padding:10px 18px;border-bottom:1px solid var(--line-soft);color:var(--ink);text-decoration:none}}
+{S} .sg-row{{display:grid;grid-template-columns:96px minmax(0,1fr) 110px;gap:12px;align-items:center;padding:7px 16px;border-bottom:1px solid var(--line-soft);color:var(--ink);text-decoration:none}}
 {S} .sg-row:hover{{background:var(--bg-2)}}
 {S} .sg-row>.sec{{justify-self:start;font-size:12px;font-weight:600;padding:1px 8px;border-radius:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}}
 {S} .sg-t{{display:flex;flex-direction:column;min-width:0}}{S} .sg-t b{{font-weight:500}}{S} .sg-t small{{font-family:var(--f-mono);font-size:11px;color:var(--mute)}}
@@ -166,7 +169,7 @@ tail = f"""
 {S} .sg-seg{{display:flex;gap:2px;padding:2px;border-radius:8px;background:var(--bg-2)}}{S} .sg-seg button{{height:28px;padding:0 10px;border:0;border-radius:6px;background:transparent;color:var(--ink);font:500 12px var(--f-text);cursor:pointer}}{S} .sg-seg button[aria-pressed="true"]{{background:var(--card)}}
 {S} .sg-hb{{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr) auto;gap:6px 8px;align-items:center;font-size:12px}}{S} .sg-hb>i{{height:8px;background:light-dark(#fbe3e3,#2a1010)}}{S} .sg-hb>i>i{{background:#c2272d}}{S} .sg-hb b{{font-family:var(--f-mono);font-weight:400}}
 {S} .sg-days{{display:flex;flex-wrap:wrap;gap:6px}}{S} .sg-days button{{padding:5px 10px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:500 12px var(--f-text);cursor:pointer}}{S} .sg-days button[aria-current="true"]{{background:var(--ink);color:var(--bg);border-color:var(--ink)}}
-{S} .sg-ins{{margin:24px 0 8px;display:flex;flex-direction:column;gap:14px}}{S} .sg-ih{{margin:0;font-family:var(--f-serif);font-size:20px;font-weight:700;letter-spacing:-.01em}}
+{S} .sg-ins{{margin:20px 0 8px;display:flex;flex-direction:column;gap:14px}}{S} .sg-ih{{margin:0;font-family:var(--f-serif);font-size:20px;font-weight:700;letter-spacing:-.01em}}
 {S} .sg-igrid{{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(480px,100%),1fr));gap:16px}}
 {S} .sg-heat{{overflow-x:auto}}{S} .sg-hr{{display:grid;gap:3px;align-items:center;margin-bottom:3px;font-size:11px}}{S} .sg-hr span{{font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
 {S} .sg-hr i{{height:18px;border-radius:3px;display:grid;place-items:center;font-style:normal;font-family:var(--f-mono)}}
@@ -176,9 +179,9 @@ tail = f"""
 {S} .sg-lane{{display:grid;grid-template-columns:86px minmax(0,1fr);gap:8px;align-items:center}}{S} .sg-lane>span{{font-size:12px;font-weight:500}}
 {S} .sg-lane>div{{position:relative;height:22px;border-bottom:1px solid var(--line-soft)}}
 {S} .sg-lane button{{position:absolute;top:1px;width:20px;height:20px;margin-left:-10px;padding:0;border:0;background:transparent;display:grid;place-items:center;cursor:pointer}}
-{S} .sg-lane button i{{width:10px;height:10px;border-radius:50%;box-shadow:0 0 0 2px var(--card)}}{S} .sg-lane button[aria-pressed="true"] i{{width:14px;height:14px;box-shadow:0 0 0 2px var(--ink)}}
+{S} .sg-lane button i{{min-width:10px;height:10px;border-radius:999px;box-shadow:0 0 0 2px var(--card);font:600 9px/10px var(--f-mono);color:#fff;font-style:normal;display:grid;place-items:center}}{S} .sg-lane button i:not(:empty){{min-width:15px;height:15px;line-height:15px}}{S} .sg-lane>span b{{font:500 11px var(--f-mono);color:var(--mute)}}{S} .sg-lane button[aria-pressed="true"] i{{min-width:15px;height:15px;box-shadow:0 0 0 2px var(--ink)}}
 {S} .sg-axis p{{margin:0;display:flex;justify-content:space-between;font-family:var(--f-mono);font-size:11px;color:var(--mute)}}
-{S} .sg-pick{{margin:0;padding:8px 10px;border-radius:8px;background:var(--bg-2);font-size:13px}}{S} .sg-pick a{{color:var(--ink)}}
+{S} .sg-pick{{margin:0;padding:8px 10px;border-radius:8px;background:var(--bg-2);font-size:13px;display:flex;flex-direction:column;gap:3px}}{S} .sg-pick a{{color:var(--ink)}}
 {S} .sg-sec{{background:#0e1116;color:#eef0f4;border:1px solid var(--line);border-radius:var(--r-lg);padding:16px 18px;display:flex;flex-direction:column;gap:10px}}
 {S} .sg-sec .sg-h small{{color:#a9b0bc}}{S} .sg-sec .sg-note{{color:#a9b0bc}}
 {S} .sg-sbar{{display:flex;gap:2px;height:10px;border-radius:3px;overflow:hidden}}

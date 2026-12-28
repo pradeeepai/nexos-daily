@@ -22,7 +22,7 @@ function readViewSignal(k) {
   if (!XV.lay) once("lay", async () => { XV.lay = (await getJSON("layoffs/tracker.json")) || { entries: [] }; });
   const secs = SECTIONS.filter(s => all.some(x => x.sec.id === s.id));
   const list = all.filter(s => (ST.tab === "all" || s.sec.id === ST.tab) && (!ST.topic || s.topics.includes(ST.topic)));
-  const lead = list[0] || all[0], wire = list.filter(s => s !== lead);
+  const lead = list[0] || all[0], wire = list.filter(s => s !== lead && (ST.tab !== "all" || s.sec.id !== "security"));
   const brief = ST.briefs[k], playing = AUD.on && AUD.k === k && AUD.playing;
   const mix = `<div class="sg-mix" role="img" aria-label="Today's mix: ${esc(secs.map(s => s.name + " " + all.filter(x => x.sec.id === s.id).length).join(", "))}">${secs.map(s => `<i style="flex:${all.filter(x => x.sec.id === s.id).length};background:${SGC[s.id] || "#8a93a3"}"></i>`).join("")}</div>`;
   const engMax = Math.max(1, ...wire.map(sgEng));
@@ -31,7 +31,7 @@ function readViewSignal(k) {
     return `<a class="sg-row" href="${esc(safeUrl(st.url) || "#")}" target="_blank" rel="noopener noreferrer"><span class="sec" data-s="${esc(st.sec.id)}">${esc(sgName(st.sec))}</span>
       <span class="sg-t"><b>${esc(st.title)}${a === 0 ? ' <em class="sg-new">NEW</em>' : ""}</b><small>${esc(srcName(st))}${a != null ? " · " + sgAgeTxt(a) : ""}</small></span>
       <span class="sg-m"><small>${esc(meta)}</small><i><i style="width:${heat}%;background:${SGC[st.sec.id] || "#8a93a3"}"></i></i></span></a>`; }).join("");
-  const chips = [["all", "All", all.length - 1]].concat(secs.map(s => [s.id, s.name, all.filter(x => x.sec.id === s.id).length])).map(([id, n, c]) => (n = SGS[id] || n, 0) ||
+  const chips = [["all", "All", all.filter(x => x !== lead && x.sec.id !== "security").length]].concat(secs.map(s => [s.id, s.name, all.filter(x => x.sec.id === s.id).length])).map(([id, n, c]) => (n = SGS[id] || n, 0) ||
     `<button type="button" class="sg-chip" data-tab="${id}" aria-pressed="${ST.tab === id}"><i style="background:${SGC[id] || "currentColor"}"></i>${esc(n)} <b>${c}</b></button>`).join("");
 
   const wk = sgDays(k, 7), wkN = wk.map(d => storiesOf(editionFor(d)).length), wkMax = Math.max(1, ...wkN);
@@ -91,12 +91,13 @@ function readViewSignal(k) {
   const launches = days28.flatMap(d => storiesOf(editionFor(d))).filter(s => s.topics.includes("New models") && (s.date || "") >= m0 && !seen.has(s.title) && seen.add(s.title));
   const lanes = SGLAB.map(l => ({ n: l[0], c: l[2], d: [] })).concat([{ n: "Others", c: "#8a93a3", d: [] }]);
   launches.forEach(s => { const i = SGLAB.findIndex(l => l[1].test(s.title + " " + (s.source || ""))); lanes[i < 0 ? lanes.length - 1 : i].d.push(s); });
-  const span = Math.max(1, (keyDate(k) - keyDate(m0)) / 864e5);
-  const pick = launches.find(s => s.title === SG.model) || launches[launches.length - 1];
-  const models = launches.length ? `<section class="sg-box"><div class="sg-h"><h2>Model launches</h2><small>last 4 weeks · select a dot</small></div>
-    ${lanes.filter(l => l.d.length).map(l => `<div class="sg-lane"><span>${esc(l.n)}</span><div>${l.d.map(s => `<button type="button" data-sgm="${esc(s.title)}" aria-pressed="${s === pick}" aria-label="${esc(l.n + ", " + sdate(s.date) + ": " + s.title)}" style="left:${((keyDate(s.date) - keyDate(m0)) / 864e5 / span * 100).toFixed(1)}%"><i style="background:${l.c}"></i></button>`).join("")}</div></div>`).join("")}
+  const span = Math.max(1, (keyDate(k) - keyDate(m0)) / 864e5), rel = s => /releas|launch|open[- ]weight|model|weights|\bGA\b/i.test(s.title) ? 0 : 1;
+  lanes.forEach(l => { const g = {}; l.d.forEach(s => (g[s.date] = g[s.date] || []).push(s)); l.g = Object.keys(g).sort().map(d => ({ key: l.n + "|" + d, d, lab: l.n, list: g[d].sort((a, b) => rel(a) - rel(b)) })); });
+  const groups = lanes.flatMap(l => l.g), pick = groups.find(g => g.key === SG.model) || groups.slice().sort((a, b) => a.d < b.d ? -1 : a.d > b.d ? 1 : 0).pop();
+  const models = launches.length ? `<section class="sg-box"><div class="sg-h"><h2>Model launches</h2><small>last 4 weeks · ${launches.length} launches · select a dot</small></div>
+    ${lanes.filter(l => l.g.length).map(l => `<div class="sg-lane"><span>${esc(l.n)} <b>${l.d.length}</b></span><div>${l.g.map(g => `<button type="button" data-sgm="${esc(g.key)}" aria-pressed="${g === pick}" aria-label="${esc(l.n + ", " + sdate(g.d) + ": " + g.list.map(s => s.title).join("; "))}" style="left:${((keyDate(g.d) - keyDate(m0)) / 864e5 / span * 100).toFixed(1)}%"><i style="background:${l.c}">${g.list.length > 1 ? g.list.length : ""}</i></button>`).join("")}</div></div>`).join("")}
     <div class="sg-lane sg-axis"><span></span><p><small>${esc(sdate(m0))}</small><small>${esc(sdate(k))}</small></p></div>
-    ${pick ? `<p class="sg-pick"><b>${esc(sdate(pick.date))}</b> · ${link(pick)}</p>` : ""}</section>` : "";
+    ${pick ? `<div class="sg-pick"><b>${esc(pick.lab)} · ${esc(sdate(pick.d))}</b>${pick.list.map(s => `<span>${link(s)}</span>`).join("")}</div>` : ""}</section>` : "";
 
   return mix + `<div class="sg-grid"><div class="sg-main">
     <article class="sg-lead"><p class="kick"><span class="sec sg-leadsec">LEAD · ${esc(sgName(lead.sec))}</span><span class="src">${esc(srcName(lead))}${sgAge(lead, k) != null ? " · " + sgAgeTxt(sgAge(lead, k)) + (sgAge(lead, k) ? " old" : "") : ""}${lead.also && lead.also.length ? " · also in " + esc(lead.also.map(a => String(a.section || a.source || "").split("·")[0].trim()).filter(Boolean).slice(0, 2).join(", ")) : ""}</span></p>
@@ -105,7 +106,8 @@ function readViewSignal(k) {
       ${brief ? `<div class="sg-player"><button type="button" id="listenBtn" aria-label="${playing ? "Pause the briefing" : "Play the briefing"}">${playing ? "❚❚" : "▶"}</button><div><p><b>Briefing${AUD.on && AUD.k === k ? " · playing" : ""}</b><small>about ${Math.max(1, Math.round(words(brief) / 150))} min</small></p><i class="sg-prog"><i style="width:${AUD.on && AUD.k === k && AUD.el && AUD.el.duration ? (AUD.el.currentTime / AUD.el.duration * 100).toFixed(1) : 0}%"></i></i></div></div>` : ""}</article>
     <section class="sg-wire"><div class="sg-h"><h2>The wire</h2><div class="sg-chips" role="group" aria-label="Filter by section">${chips}</div></div>${rows || `<p class="sg-note" style="padding:16px">No more stories in this section today.</p>`}
       <p class="sg-note" style="padding:10px 18px">Bar: points or upvotes for community stories, freshness for the rest. NEW: filed today.</p></section>
-  </div><aside class="sg-side">${week}${race}${lay}${secw}
-    <section class="sg-box"><div class="sg-h"><h2>Back issues</h2></div><div class="sg-days">${editionDates().slice().reverse().slice(0, 9).map(d => `<button type="button" data-d="${d}" aria-current="${d === k}">${esc(sdate(d))}</button>`).join("")}</div></section></aside></div>
+  </div><aside class="sg-side sg-l">${week}${race}
+    <section class="sg-box"><div class="sg-h"><h2>Back issues</h2></div><div class="sg-days">${editionDates().slice().reverse().slice(0, 9).map(d => `<button type="button" data-d="${d}" aria-current="${d === k}">${esc(sdate(d))}</button>`).join("")}</div></section></aside>
+  <aside class="sg-side sg-r">${secw}${lay}</aside></div>
   <section class="sg-ins" aria-label="Insights"><h2 class="sg-ih">Insights</h2><div class="sg-igrid">${heat}${trends}${models}</div></section>`;
 }
