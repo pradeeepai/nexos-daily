@@ -15,12 +15,15 @@ def rep(a, b):
     s = s.replace(a, b)
 
 # fonts
-rep("&family=JetBrains+Mono:wght@400;500&display=swap",
+if "family=Instrument+Serif" not in s:
+  rep("&family=JetBrains+Mono:wght@400;500&display=swap",
     "&family=JetBrains+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Figtree:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap")
 # pre-paint
 # settings and the Aa button
-rep('<button type="button" data-v="unslop">Unslop</button></div>', '<button type="button" data-v="unslop">Unslop</button><button type="button" data-v="paper">Paper</button></div>')
-rep('title="Switch design: Magazine, Minimal, Unslop"', 'title="Switch design: Magazine, Minimal, Unslop, Paper"')
+if 'data-v="paper"' not in s:
+  rep('<button type="button" data-v="unslop">Unslop</button></div>', '<button type="button" data-v="unslop">Unslop</button><button type="button" data-v="paper">Paper</button></div>')
+if "Switch design: Magazine, Minimal, Unslop\"" in s:
+  rep('title="Switch design: Magazine, Minimal, Unslop"', 'title="Switch design: Magazine, Minimal, Unslop, Paper"')
 # css block between markers
 block = "/*PAPER:START*/\n" + css + "/*PAPER:END*/\n"
 if "/*PAPER:START*/" in s:

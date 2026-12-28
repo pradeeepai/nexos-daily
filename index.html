@@ -7,8 +7,8 @@
 <link rel="alternate" type="application/json" title="Editions" href="editions/index.json">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,700..900&family=Instrument+Sans:wght@400;500;600;700&family=Geist:wght@300..700&family=Newsreader:opsz,wght@6..72,400;6..72,500&family=JetBrains+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Figtree:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
-<script>(function(d){var s=null,t=null;try{s=localStorage.getItem("nx-style");t=localStorage.getItem("nx-theme")}catch(e){}d.dataset.style=(s==="magazine"||s==="minimal"||s==="unslop")?s:"paper";if(t!=="system")d.dataset.theme=(t==="dark")?"dark":"light"})(document.documentElement)</script>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,700..900&family=Instrument+Sans:wght@400;500;600;700&family=Geist:wght@300..700&family=Newsreader:opsz,wght@6..72,400;6..72,500&family=JetBrains+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Figtree:wght@400;500;600&family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script>(function(d){var s=null,t=null;try{s=localStorage.getItem("nx-style");t=localStorage.getItem("nx-theme")}catch(e){}d.dataset.style=(s==="magazine"||s==="minimal"||s==="unslop"||s==="delve")?s:"paper";if(t!=="system")d.dataset.theme=(t==="dark")?"dark":"light"})(document.documentElement)</script>
 <style>
 /* Layout: a loud tech-magazine front. Black masthead band with a huge condensed wordmark; a purple section rail; a trending-topics strip; a hero row (purple lead block + ranked top stories); then the story stream: one readable column with a purple timeline spine, and a slim side rail on wide screens. Footer band in black. */
 :root{
@@ -53,6 +53,8 @@ button{font:inherit;color:inherit}
 .rt:hover{border-bottom-color:rgba(255,255,255,.5)}
 .rt[aria-selected="true"]{border-bottom-color:#fff}
 @media (max-width:560px){.band__meta span:nth-child(2){display:none}}
+@media (max-width:420px){.band__top{gap:8px}.word{min-width:0}.tools{gap:4px;flex:none}.tb{min-width:32px;height:32px;padding:0 8px;font-size:13px}.word b{font-size:clamp(30px,10vw,46px)}:root[data-style="magazine"] .word i{display:none}}
+.m-side,.m-side>div{min-width:0;max-width:100%}
 
 /* Trending strip */
 .also{display:flex;flex-wrap:wrap;gap:6px 12px;margin:10px 0 0;font-size:14px;color:var(--ink-2)}
@@ -209,7 +211,9 @@ body.has-player{padding-bottom:96px}
 .story h3{margin:8px 0 0;font-family:var(--f-display);font-weight:800;font-stretch:85%;font-size:clamp(24px,2.6vw,30px);line-height:1.12;letter-spacing:-.005em;text-wrap:balance}
 .story h3 a{text-decoration:none}
 .story h3 a:hover{color:var(--purple-ink);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
-.story p.txt{margin:10px 0 0;max-width:66ch}
+.story p.txt{margin:10px 0 0;max-width:62ch;text-wrap:pretty}
+::selection{background:var(--purple-soft);color:var(--ink)}
+.lead p,.story .why,.wstory p{text-wrap:pretty}
 .story .why{margin:12px 0 0;padding:10px 14px;background:var(--purple-soft);border-left:4px solid var(--purple);font-size:.92em}
 .story .why b{color:var(--purple-ink)}
 .foot{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-top:12px;font-size:14px;color:var(--ink-2)}
@@ -506,7 +510,7 @@ footer.band{margin-top:24px}
 :root[data-style="unslop"] .story{padding:28px 0 32px;max-width:680px}
 :root[data-style="unslop"] .story h3{margin:12px 0 0;font-family:var(--f-serif);font-weight:500;font-stretch:100%;font-size:clamp(24px,2.4vw,28px);line-height:1.2;letter-spacing:-.015em}
 :root[data-style="unslop"] .story h3 a:hover{color:var(--ink);text-decoration-thickness:1px;text-decoration-color:var(--ink-2)}
-:root[data-style="unslop"] .story p.txt{margin:12px 0 0;max-width:64ch}
+:root[data-style="unslop"] .story p.txt{margin:12px 0 0;max-width:60ch}
 :root[data-style="unslop"] .story .why{margin:16px 0 0;padding:0 0 0 16px;background:none;border-left:2px solid var(--line);font-size:.94em;color:var(--ink-2);max-width:62ch}
 :root[data-style="unslop"] .story .why b{display:block;color:var(--ink);font-weight:500;font-size:13px;margin-bottom:2px}
 :root[data-style="unslop"] .also{gap:4px 12px;margin:16px 0 0;font-size:13px;color:var(--mute)}
@@ -746,7 +750,7 @@ footer.band{margin-top:24px}
 :root[data-style="paper"] .story{padding:28px 0 32px;max-width:680px}
 :root[data-style="paper"] .story h3{margin:12px 0 0;font-family:var(--f-serif);font-weight:400;font-stretch:100%;font-size:clamp(24px,2.4vw,28px);line-height:1.2;letter-spacing:-.015em}
 :root[data-style="paper"] .story h3 a:hover{color:var(--ink);text-decoration-thickness:1px;text-decoration-color:var(--ink-2)}
-:root[data-style="paper"] .story p.txt{margin:12px 0 0;max-width:64ch}
+:root[data-style="paper"] .story p.txt{margin:12px 0 0;max-width:60ch}
 :root[data-style="paper"] .story .why{margin:16px 0 0;padding:0 0 0 16px;background:none;border-left:2px solid var(--line);font-size:.94em;color:var(--ink-2);max-width:62ch}
 :root[data-style="paper"] .story .why b{display:block;color:var(--ink);font-weight:500;font-size:13px;margin-bottom:2px}
 :root[data-style="paper"] .also{gap:4px 12px;margin:16px 0 0;font-size:13px;color:var(--mute)}
@@ -934,6 +938,307 @@ footer.band{margin-top:24px}
 :root[data-style="paper"] .player{border-top:1.5px solid var(--rule-strong)}
 :root[data-style="paper"] footer.band{border-top:1.5px solid var(--rule-strong)}
 /*PAPER:END*/
+/*DELVE:START*/
+/* ===== Delve design =====
+   Built from the Classic (Delve look) design system: white pages, near-black ink, zinc greys,
+   1px light borders, black primary buttons, Inter everywhere, small corners, no card shadows.
+   Generated by scripts/publish/gen_delve.py from unslop.css. Edit the generator, not the output. */
+:root[data-style="delve"]{--bg:#ffffff;--bg-2:#f4f4f5;--card:#ffffff;--head:#fafafa;--ink:#09090b;--ink-2:#52525b;--mute:#66666e;--line:#e4e4e7;--line-soft:#f4f4f5;--control:#d4d4d8;--field:#8b8b94;--band:#ffffff;--on-band:#09090b;--purple:#18181b;--purple-ink:#09090b;--purple-soft:#f4f4f5;--on-purple:#ffffff;--primary:#18181b;--primary-hover:#3f3f46;--acc:#09090b;--acc-ink:#09090b;--up:#15803d;--ok:#15803d;--ok-wash:#f0fdf4;--warn:#b45309;--warn-wash:#fffbeb;--bad:#b91c1c;--bad-wash:#fef2f2;--violet:#7c3aed;--violet-wash:#f5f3ff;color-scheme:light;
+  --f-text:"Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-serif:var(--f-text);
+  --f-mono:ui-monospace,SFMono-Regular,Menlo,monospace;
+  --f-display:var(--f-text);
+  --r-sm:4px;--r-md:6px;--r-lg:8px;--r-xl:12px;
+  --shadow-menu:0 4px 6px -1px rgb(0 0 0 / .08),0 2px 4px -2px rgb(0 0 0 / .06);
+  --ease:cubic-bezier(.2,0,0,1);
+  --fs:15px
+}
+:root[data-style="delve"][data-size="s"]{--fs:14px}:root[data-style="delve"][data-size="l"]{--fs:17px}:root[data-style="delve"][data-size="xl"]{--fs:19px}
+@media (prefers-color-scheme:dark){:root[data-style="delve"]:not([data-theme="light"]){--bg:#09090b;--bg-2:#18181b;--card:#09090b;--head:#111113;--ink:#fafafa;--ink-2:#a1a1aa;--mute:#8f8f99;--line:#27272a;--line-soft:#18181b;--control:#3f3f46;--field:#71717a;--band:#09090b;--on-band:#fafafa;--purple:#fafafa;--purple-ink:#fafafa;--purple-soft:#18181b;--on-purple:#09090b;--primary:#fafafa;--primary-hover:#d4d4d8;--acc:#fafafa;--acc-ink:#fafafa;--up:#4ade80;--ok:#4ade80;--ok-wash:#052e16;--warn:#fbbf24;--warn-wash:#2a1d05;--bad:#f87171;--bad-wash:#2a0b0b;--violet:#a78bfa;--violet-wash:#1e1433;color-scheme:dark}}
+:root[data-style="delve"][data-theme="dark"]{--bg:#09090b;--bg-2:#18181b;--card:#09090b;--head:#111113;--ink:#fafafa;--ink-2:#a1a1aa;--mute:#8f8f99;--line:#27272a;--line-soft:#18181b;--control:#3f3f46;--field:#71717a;--band:#09090b;--on-band:#fafafa;--purple:#fafafa;--purple-ink:#fafafa;--purple-soft:#18181b;--on-purple:#09090b;--primary:#fafafa;--primary-hover:#d4d4d8;--acc:#fafafa;--acc-ink:#fafafa;--up:#4ade80;--ok:#4ade80;--ok-wash:#052e16;--warn:#fbbf24;--warn-wash:#2a1d05;--bad:#f87171;--bad-wash:#2a0b0b;--violet:#a78bfa;--violet-wash:#1e1433;color-scheme:dark}
+
+/* Base */
+:root[data-style="delve"] body{line-height:1.6;letter-spacing:0}
+:root[data-style="delve"] :focus-visible{outline:2px solid var(--acc);outline-offset:2px;border-radius:var(--r-sm)}
+:root[data-style="delve"] button,:root[data-style="delve"] a{transition:color .16s var(--ease),background-color .16s var(--ease),border-color .16s var(--ease)}
+:root[data-style="delve"] .wrap{max-width:1200px;padding-inline:clamp(16px,3vw,32px)}
+
+/* Masthead: quiet chrome, the name as a nameplate */
+:root[data-style="delve"] .band{background:var(--bg);color:var(--ink)}
+:root[data-style="delve"] header.band{border-bottom:1px solid var(--line)}
+:root[data-style="delve"] .band__top{padding-block:20px 8px;padding-top:calc(20px + env(safe-area-inset-top,0px))}
+:root[data-style="delve"] .word{gap:8px;color:var(--ink)}
+:root[data-style="delve"] .word b{font-family:var(--f-serif);font-weight:600;font-stretch:100%;font-size:26px;line-height:1;letter-spacing:-.02em;text-transform:none}
+:root[data-style="delve"] .word i{font-family:var(--f-serif);font-weight:600;font-stretch:100%;font-size:26px;line-height:1;letter-spacing:-.02em;text-transform:none;color:var(--ink-2)}
+:root[data-style="delve"] .tools{gap:4px}
+:root[data-style="delve"] .tb{min-width:36px;height:36px;padding:0 12px;border:1px solid var(--line);border-radius:var(--r-md);color:var(--ink);font-size:14px;font-weight:500;background:var(--card)}
+:root[data-style="delve"] .tb:hover:not(:disabled){background:var(--bg-2);color:var(--ink)}
+:root[data-style="delve"] .tb svg{stroke-width:1.5}
+:root[data-style="delve"] .band__meta{padding-bottom:16px;font-size:13px;font-weight:400;letter-spacing:0;text-transform:none;color:var(--ink-2);font-variant-numeric:tabular-nums}
+:root[data-style="delve"] .band__meta span:nth-child(3){font-family:var(--f-mono);font-size:12px;color:var(--mute)}
+
+/* Section rail */
+:root[data-style="delve"] .rail{background:color-mix(in srgb,var(--bg) 92%,transparent);color:var(--ink);border-bottom:1px solid var(--line);}
+:root[data-style="delve"] .rail__in{gap:4px}
+:root[data-style="delve"] .rt{height:44px;padding:0 12px;color:var(--ink-2);font-family:var(--f-text);font-weight:500;font-stretch:100%;font-size:14px;letter-spacing:0;text-transform:none;border-bottom:2px solid transparent}
+:root[data-style="delve"] .rt small{font-family:var(--f-mono);font-weight:400;font-size:12px;opacity:1;color:var(--mute);margin-left:4px}
+:root[data-style="delve"] .rt:hover{color:var(--ink);border-bottom-color:var(--line)}
+:root[data-style="delve"] .rt[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--acc)}
+
+/* Listen and trending */
+:root[data-style="delve"] .listen{gap:12px;padding-top:24px;font-size:14px;font-weight:400;color:var(--ink-2)}
+:root[data-style="delve"] .listen span{font-variant-numeric:tabular-nums}
+:root[data-style="delve"] .gl{display:none}
+:root[data-style="delve"] .hash{display:none}
+:root[data-style="delve"] .pill{margin-top:12px;height:36px;padding:0 16px;border:1px solid var(--line);border-radius:var(--r-md);background:var(--card);font-size:14px;font-weight:500;color:var(--ink)}
+:root[data-style="delve"] .pill:hover{background:var(--bg-2)}
+:root[data-style="delve"] .pill--purple{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+:root[data-style="delve"] .pill--purple:hover{background:var(--ink-2);border-color:var(--ink-2)}
+:root[data-style="delve"] .trend{gap:8px;padding-block:16px;border-bottom:1px solid var(--line)}
+:root[data-style="delve"] .trend__lbl{font-family:var(--f-text);font-weight:500;font-stretch:100%;font-size:13px;text-transform:none;color:var(--ink-2);margin-right:4px}
+:root[data-style="delve"] .chip{height:28px;padding:0 10px;gap:6px;border:1px solid transparent;border-radius:var(--r-md);background:var(--bg-2);font-size:13px;font-weight:500;color:var(--ink)}
+:root[data-style="delve"] .chip small{font-family:var(--f-mono);font-size:11px;color:var(--mute)}
+:root[data-style="delve"] .chip:hover{border-color:var(--line);color:var(--ink)}
+:root[data-style="delve"] .chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+:root[data-style="delve"] .chip[aria-pressed="true"] small{color:var(--bg);opacity:.7}
+
+/* Wire stamp: the signature detail */
+:root[data-style="delve"] .kick{gap:4px 8px;font-size:13px;font-weight:500;letter-spacing:0;text-transform:none}
+:root[data-style="delve"] .kick .sec{color:var(--acc-ink)}
+:root[data-style="delve"] .kick .src{color:var(--ink-2);font-weight:400}
+
+/* Hero: the lead story set in serif on calm paper */
+:root[data-style="delve"] .hero{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:48px;padding-block:40px 40px;border-bottom:1px solid var(--line)}
+:root[data-style="delve"] .lead{background:none;color:var(--ink);padding:0;min-height:0;justify-content:flex-start;overflow:visible}
+:root[data-style="delve"] .lead::before{display:none}
+:root[data-style="delve"] .lead .kick .sec{color:var(--acc-ink)}
+:root[data-style="delve"] .lead .kick .src{color:var(--ink-2)}
+:root[data-style="delve"] .lead h1{margin:16px 0 0;font-family:var(--f-serif);font-weight:600;font-stretch:100%;font-size:clamp(29px,4.8vw,48px);line-height:1.06;letter-spacing:-.025em;max-width:16ch}
+:root[data-style="delve"] .lead h1 a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:8px;text-decoration-color:var(--ink-2)}
+:root[data-style="delve"] .lead .dek{margin:20px 0 0;font-size:19px;line-height:1.55;max-width:36rem;color:var(--ink-2)}
+:root[data-style="delve"] .lead .meta{margin-top:24px;font-size:14px;font-weight:400;color:var(--mute)}
+:root[data-style="delve"] .lead .meta a{color:var(--ink);font-weight:500;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:4px}
+:root[data-style="delve"] .lead .meta a:hover{text-decoration-color:var(--ink)}
+:root[data-style="delve"] .tops{border-left:1px solid var(--line);padding-left:32px}
+:root[data-style="delve"] .tops h2{margin:0 0 8px;font-family:var(--f-text);font-weight:500;font-stretch:100%;font-size:13px;text-transform:none;color:var(--ink-2);border-bottom:0;padding-bottom:0;display:block}
+:root[data-style="delve"] .tops li{grid-template-columns:32px minmax(0,1fr);gap:4px 12px;padding:16px 0;border-bottom:1px solid var(--line)}
+:root[data-style="delve"] .tops li::before{font-family:var(--f-serif);font-weight:600;font-stretch:100%;font-size:22px;line-height:1;color:var(--mute);font-variant-numeric:tabular-nums}
+:root[data-style="delve"] .tops h3{font-family:var(--f-text);font-weight:500;font-stretch:100%;font-size:17px;line-height:1.35}
+:root[data-style="delve"] .tops h3 a:hover{color:var(--ink);text-decoration-color:var(--ink-2);text-underline-offset:3px}
+:root[data-style="delve"] .tops .src{font-size:13px;font-weight:400;color:var(--mute)}
+@media (max-width:900px){:root[data-style="delve"] .hero{grid-template-columns:minmax(0,1fr);gap:32px;padding-block:32px}:root[data-style="delve"] .tops{border-left:0;padding-left:0;border-top:1px solid var(--line);padding-top:16px}}
+
+/* Stream */
+:root[data-style="delve"] .body{grid-template-columns:minmax(0,1fr) 280px;gap:64px;padding-block:40px 48px}
+:root[data-style="delve"] .stream h2.sh{margin:0 0 8px;font-family:var(--f-serif);font-weight:600;font-stretch:100%;font-size:22px;line-height:1.15;text-transform:none;letter-spacing:-.02em}
+:root[data-style="delve"] .stream h2.sh span{color:inherit}
+:root[data-style="delve"] .items{padding-left:0}
+:root[data-style="delve"] .items::before,:root[data-style="delve"] .story::before{display:none}
+:root[data-style="delve"] .story{padding:28px 0 32px;max-width:680px}
+:root[data-style="delve"] .story h3{margin:12px 0 0;font-family:var(--f-serif);font-weight:600;font-stretch:100%;font-size:clamp(24px,2.4vw,22px);line-height:1.2;letter-spacing:-.015em}
+:root[data-style="delve"] .story h3 a:hover{color:var(--ink);text-decoration-thickness:1px;text-decoration-color:var(--ink-2)}
+:root[data-style="delve"] .story p.txt{margin:12px 0 0;max-width:60ch}
+:root[data-style="delve"] .story .why{margin:16px 0 0;padding:0 0 0 16px;background:none;border-left:2px solid var(--line);font-size:.94em;color:var(--ink-2);max-width:62ch}
+:root[data-style="delve"] .story .why b{display:block;color:var(--ink);font-weight:500;font-size:13px;margin-bottom:2px}
+:root[data-style="delve"] .also{gap:4px 12px;margin:16px 0 0;font-size:13px;color:var(--mute)}
+:root[data-style="delve"] .also b{color:var(--ink-2);font-weight:500}
+:root[data-style="delve"] .also a{color:var(--ink-2);font-weight:400;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
+:root[data-style="delve"] .also a:hover{color:var(--ink);text-decoration-color:var(--ink)}
+:root[data-style="delve"] .foot{gap:8px 12px;margin-top:16px;font-size:13px;color:var(--mute);font-variant-numeric:tabular-nums}
+:root[data-style="delve"] .foot a{font-weight:500;color:var(--ink);border-bottom:1px solid var(--line);padding-bottom:1px}
+:root[data-style="delve"] .foot a:hover{color:var(--ink);border-bottom-color:var(--ink)}
+:root[data-style="delve"] .tag{height:24px;padding:0 8px;border-radius:var(--r-md);background:var(--bg-2);font-size:12px;font-weight:400;color:var(--ink-2)}
+:root[data-style="delve"] .tag:hover{background:var(--line);color:var(--ink)}
+:root[data-style="delve"] .side{gap:32px;top:64px}
+:root[data-style="delve"] .box{border-top:1px solid var(--line);padding-top:16px}
+:root[data-style="delve"] .box h4{margin:0 0 8px;font-family:var(--f-text);font-weight:500;font-stretch:100%;font-size:13px;text-transform:none;color:var(--ink-2)}
+:root[data-style="delve"] .stat{align-items:baseline;padding:8px 0;font-size:14px;color:var(--ink-2)}
+:root[data-style="delve"] .stat b{font-family:var(--f-text);font-weight:500;font-stretch:100%;font-size:18px;color:var(--ink)}
+:root[data-style="delve"] .stat:first-of-type b{color:var(--acc-ink)}
+:root[data-style="delve"] .note{font-size:13px;color:var(--mute)}
+:root[data-style="delve"] .note b{color:var(--ink-2);font-weight:500}
+:root[data-style="delve"] .days{gap:4px}
+:root[data-style="delve"] .day{height:28px;padding:0 10px;border:1px solid var(--line);border-radius:var(--r-md);background:var(--card);font-family:var(--f-mono);font-size:12px;font-weight:400;color:var(--ink-2)}
+:root[data-style="delve"] .day:hover{background:var(--bg-2);color:var(--ink)}
+:root[data-style="delve"] .day[aria-current="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+@media (max-width:980px){:root[data-style="delve"] .body{grid-template-columns:minmax(0,1fr);gap:40px}}
+
+/* Empty states and panels */
+:root[data-style="delve"] .empty h2,:root[data-style="delve"] .panel h2{font-family:var(--f-serif);font-weight:600;font-stretch:100%;text-transform:none;letter-spacing:-.02em}
+:root[data-style="delve"] .empty h2{font-size:36px}
+:root[data-style="delve"] .panel h2{font-size:clamp(36px,5vw,52px);line-height:1.08}
+:root[data-style="delve"] .panel h2 span{color:var(--ink-2)}
+:root[data-style="delve"] .search{height:44px;padding:0 16px;font-size:16px;border:1px solid var(--line);border-radius:var(--r-md);background:var(--card)}
+:root[data-style="delve"] .search:focus{border-color:var(--ink-2)}
+:root[data-style="delve"] .hit h3,:root[data-style="delve"] .row b{font-family:var(--f-serif);font-weight:600;font-stretch:100%;font-size:21px}
+:root[data-style="delve"] mark{background:var(--bg-2);color:var(--ink)}
+:root[data-style="delve"] .st{font-size:13px;font-weight:500;letter-spacing:0;text-transform:none}
+:root[data-style="delve"] .btn{height:36px;border:1px solid var(--line);border-radius:var(--r-md);font-weight:500;background:var(--card)}
+:root[data-style="delve"] .btn--p{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+
+/* Footer */
+:root[data-style="delve"] footer.band{margin-top:48px;border-top:1px solid var(--line)}
+:root[data-style="delve"] .foot-in{gap:8px 32px;padding-block:32px calc(32px + env(safe-area-inset-bottom,0px));font-size:13px;color:var(--ink-2)}
+:root[data-style="delve"] .foot-in b{font-family:var(--f-serif);font-weight:600;font-stretch:100%;font-size:20px;color:var(--ink);text-transform:none}
+:root[data-style="delve"] .foot-in span{max-width:62ch}
+
+/* Audio player */
+:root[data-style="delve"] .player{background:var(--card);color:var(--ink);border-top:1px solid var(--line);box-shadow:var(--shadow-menu)}
+:root[data-style="delve"] .pl-title b{font-family:var(--f-text);font-weight:500;font-stretch:100%;font-size:15px;text-transform:none}
+:root[data-style="delve"] .pl-title span{color:var(--mute);font-family:var(--f-mono);font-size:12px}
+:root[data-style="delve"] .pl-btn{height:36px;min-width:36px;border:1px solid var(--line);border-radius:var(--r-md);color:var(--ink);font-weight:500;background:var(--card)}
+:root[data-style="delve"] .pl-btn:hover{background:var(--bg-2);color:var(--ink)}
+:root[data-style="delve"] .pl-main{height:40px;min-width:40px;background:var(--ink);border-color:var(--ink);color:var(--bg)}
+:root[data-style="delve"] .pl-main:hover{background:var(--ink-2);color:var(--bg)}
+:root[data-style="delve"] .pl-seek{color:var(--mute);font-family:var(--f-mono);font-size:12px}
+:root[data-style="delve"] .pl-seek input{accent-color:var(--acc)}
+:root[data-style="delve"] .pl-rate{border:1px solid var(--line);border-radius:var(--r-md)}
+:root[data-style="delve"] .pl-rate button{color:var(--ink-2);font-weight:500;font-family:var(--f-mono);font-size:12px;height:32px}
+:root[data-style="delve"] .pl-rate button[aria-pressed="true"]{background:var(--bg-2);color:var(--ink)}
+
+/* Menu */
+:root[data-style="delve"] .backdrop{background:rgba(20,18,15,.32)}
+:root[data-style="delve"] .sheet{background:var(--bg);border-left:1px solid var(--line);gap:24px;box-shadow:var(--shadow-menu)}
+:root[data-style="delve"] .sheet__h h2{font-family:var(--f-serif);font-weight:600;font-stretch:100%;font-size:24px;text-transform:none}
+:root[data-style="delve"] .x{border:1px solid var(--line);border-radius:var(--r-md);width:36px;height:36px;background:var(--card)}
+:root[data-style="delve"] .links{gap:0}
+:root[data-style="delve"] .links button{padding:10px 0;font-family:var(--f-text);font-weight:500;font-stretch:100%;font-size:16px;color:var(--ink)}
+:root[data-style="delve"] .links button:hover{color:var(--ink-2)}
+:root[data-style="delve"] .opt p{font-size:13px;font-weight:500;letter-spacing:0;text-transform:none}
+:root[data-style="delve"] .seg{border:1px solid var(--line);border-radius:var(--r-md);background:var(--card);padding:2px;gap:2px}
+:root[data-style="delve"] .seg button{height:32px;border-radius:var(--r-md);font-size:13px;font-weight:500;color:var(--ink-2)}
+:root[data-style="delve"] .seg button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+:root[data-style="delve"] .toast{background:var(--ink);color:var(--bg);border-radius:var(--r-md);font-size:14px;font-weight:500}
+
+/* In-page views */
+:root[data-style="delve"] .xv h1.xh{margin:32px 0 8px;font-family:var(--f-serif);font-weight:600;font-stretch:100%;font-size:clamp(29px,5vw,42px);line-height:1.08;letter-spacing:-.02em;text-transform:none}
+:root[data-style="delve"] .xv h1.xh span{color:var(--ink-2)}
+:root[data-style="delve"] .xv .lede{color:var(--ink-2);margin-bottom:24px}
+:root[data-style="delve"] .xbar{padding:12px 0}
+:root[data-style="delve"] .xsel{height:32px;border:1px solid var(--line);border-radius:var(--r-md);background:var(--card);font:500 13px var(--f-text)}
+:root[data-style="delve"] .xlbl{font-weight:400;color:var(--mute);font-variant-numeric:tabular-nums}
+:root[data-style="delve"] .xv .topics .lbl,:root[data-style="delve"] .lbox h3,:root[data-style="delve"] .xv h3.sh{font-family:var(--f-text);font-stretch:100%;text-transform:none;letter-spacing:0}
+:root[data-style="delve"] .xv .topics .lbl{font-weight:500;font-size:13px;color:var(--ink-2)}
+:root[data-style="delve"] .xv h3.sh{margin:38px 0 8px;font-family:var(--f-serif);font-weight:600;font-size:24px;border-bottom:0;padding-bottom:0;display:block}
+:root[data-style="delve"] .lbox h3{font-weight:500;font-size:16px}
+:root[data-style="delve"] .lbox p.sub{font-size:13px;color:var(--mute)}
+:root[data-style="delve"] .repo,:root[data-style="delve"] .wstory{grid-template-columns:40px minmax(0,1fr) auto;padding:20px 0}
+:root[data-style="delve"] .wstory{grid-template-columns:40px minmax(0,1fr)}
+:root[data-style="delve"] .repo::before,:root[data-style="delve"] .wstory::before{font-family:var(--f-serif);font-weight:600;font-stretch:100%;font-size:21px;line-height:1.1;color:var(--mute)}
+:root[data-style="delve"] .repo h2{font-family:var(--f-text);font-weight:500;font-stretch:100%;font-size:18px;line-height:1.3}
+:root[data-style="delve"] .repo h2 a:hover,:root[data-style="delve"] .wstory h4 a:hover,:root[data-style="delve"] .card h4 a:hover{color:var(--ink);text-decoration-color:var(--ink-2)}
+:root[data-style="delve"] .wstory h4,:root[data-style="delve"] .card h4{font-family:var(--f-serif);font-weight:600;font-stretch:100%;font-size:21px;line-height:1.25}
+:root[data-style="delve"] .rtags{gap:6px;font-size:12px}
+:root[data-style="delve"] .rtag{border-radius:var(--r-md);padding:2px 8px;font-weight:400;background:var(--bg-2);color:var(--ink-2)}
+:root[data-style="delve"] .rtag.kind{background:var(--bg-2);color:var(--ink)}
+:root[data-style="delve"] .gain{font-family:var(--f-text);font-weight:500;font-stretch:100%;font-size:18px}
+:root[data-style="delve"] .stars,:root[data-style="delve"] .repo .first{font-family:var(--f-mono);font-size:12px;color:var(--mute)}
+:root[data-style="delve"] .spark{color:var(--ink-2)}
+:root[data-style="delve"] .new{background:none;color:var(--acc-ink);padding:0;font-size:12px;font-weight:500;letter-spacing:0}
+:root[data-style="delve"] .wk{font-size:13px;font-weight:500;letter-spacing:0;text-transform:none;color:var(--ink-2)}
+:root[data-style="delve"] .card{border:1px solid var(--line);border-radius:var(--r-lg);padding:20px;background:var(--card)}
+:root[data-style="delve"] .sotw{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:var(--r-xl);padding:clamp(20px,3vw,32px)}
+:root[data-style="delve"] .sotw h4{font-family:var(--f-serif);font-weight:600;font-stretch:100%;font-size:clamp(26px,4vw,35px);line-height:1.08;letter-spacing:-.02em}
+:root[data-style="delve"] .sotw a{color:var(--ink);text-decoration:none}
+:root[data-style="delve"] .sotw p{color:var(--ink-2)}
+:root[data-style="delve"] .sotw .wk{color:var(--acc-ink)}
+:root[data-style="delve"] .sotw code{background:var(--bg-2);color:var(--ink);border-radius:var(--r-md);font-family:var(--f-mono);font-size:13px}
+:root[data-style="delve"] .verdict{background:var(--ink);color:var(--bg);border-radius:var(--r-md);padding:4px 12px;font-weight:500;font-size:13px}
+:root[data-style="delve"] .kpi{border-top:1px solid var(--line);padding-top:12px}
+:root[data-style="delve"] .kpi b{font-family:var(--f-text);font-weight:500;font-stretch:100%;font-size:clamp(28px,4vw,40px);letter-spacing:-.02em;color:var(--ink)}
+:root[data-style="delve"] .kpi:first-child b{color:var(--acc-ink)}
+:root[data-style="delve"] .kpi span{font-size:13px}
+:root[data-style="delve"] .kpi small{font-family:var(--f-mono);font-size:12px;color:var(--mute)}
+:root[data-style="delve"] .mcol i{background:color-mix(in srgb,var(--ink-2) 34%,transparent);border-radius:4px 4px 0 0}
+:root[data-style="delve"] .mcol:hover i,:root[data-style="delve"] .mcol:focus-visible i{background:var(--acc)}
+:root[data-style="delve"] .mcol .mv{font-family:var(--f-mono);font-weight:400;font-size:12px}
+:root[data-style="delve"] .mcol .mm{font-family:var(--f-mono);font-size:11px;color:var(--mute)}
+:root[data-style="delve"] .mbars{border-bottom-color:var(--line)}
+:root[data-style="delve"] .hb-t{background:var(--bg-2);border-radius:var(--r-sm)}
+:root[data-style="delve"] .hb-t i{background:color-mix(in srgb,var(--ink-2) 55%,transparent);border-radius:var(--r-sm)}
+:root[data-style="delve"] .hb[aria-pressed="true"] .hb-t i,:root[data-style="delve"] .hb:hover .hb-t i{background:var(--acc)}
+:root[data-style="delve"] .hb:hover .hb-n,:root[data-style="delve"] .hb[aria-pressed="true"] .hb-n{color:var(--ink)}
+:root[data-style="delve"] .hb-v{font-family:var(--f-mono);font-size:12px;color:var(--mute)}
+:root[data-style="delve"] .ltab{font-size:14px}
+:root[data-style="delve"] .ltab th{border-bottom:1px solid var(--line);text-transform:none;letter-spacing:0;font-weight:500;font-size:13px;color:var(--ink-2)}
+:root[data-style="delve"] .ltab td{padding:12px 8px 12px 0}
+:root[data-style="delve"] .ltab td.n{font-family:var(--f-mono);font-size:13px}
+:root[data-style="delve"] .ltab td a{font-weight:500}
+:root[data-style="delve"] .ltab td a:hover{color:var(--ink);text-decoration-color:var(--ink-2)}
+:root[data-style="delve"] .badge{border-color:var(--line);color:var(--ink-2);font-weight:400;border-radius:var(--r-sm)}
+:root[data-style="delve"] .tip{background:var(--ink);color:var(--bg);border-radius:var(--r-md);box-shadow:var(--shadow-menu)}
+:root[data-style="delve"] .srcnote{color:var(--mute)}
+:root[data-style="delve"] .srcnote a{color:var(--ink-2)}
+@media (max-width:560px){:root[data-style="delve"] .word b,:root[data-style="delve"] .word i{font-size:26px}:root[data-style="delve"] .lead h1{font-size:36px}:root[data-style="delve"] .lead .dek{font-size:17px}:root[data-style="delve"] .story{padding:24px 0 28px}:root[data-style="delve"] .repo{grid-template-columns:32px minmax(0,1fr)}}
+/* Review fixes */
+:root[data-style="delve"] .listen .pill{margin-top:0}
+:root[data-style="delve"] .lead{justify-content:center}
+:root[data-style="delve"] .kick .sec{color:var(--ink)}
+:root[data-style="delve"] .lead .kick .sec{color:var(--acc-ink)}
+:root[data-style="delve"] .day{font-family:var(--f-text);font-size:13px}
+@media (max-width:560px){:root[data-style="delve"] .tools{gap:4px}:root[data-style="delve"] .tb{min-width:32px;height:32px;padding:0 8px;font-size:13px}:root[data-style="delve"] .word b,:root[data-style="delve"] .word i{font-size:24px}:root[data-style="delve"] .band__top{padding-block:16px 4px}}
+
+/* ===== Delve: system rules ===== */
+:root[data-style="delve"] body{font-feature-settings:"cv11","ss01";-webkit-font-smoothing:antialiased}
+:root[data-style="delve"] ::selection{background:var(--bg-2);color:var(--ink)}
+/* Focus: a 1px ink ring with a gap */
+:root[data-style="delve"] :focus-visible{outline:2px solid var(--ink);outline-offset:2px;border-radius:var(--r-sm)}
+/* Tab bar: 1px line rule, the current tab is ink with a 2px ink underline, hover shows a 2px control underline */
+:root[data-style="delve"] .rail{background:var(--bg);border-bottom:1px solid var(--line)}
+:root[data-style="delve"] .rt{border-bottom:0;box-shadow:none;font-weight:500}
+:root[data-style="delve"] .rt:hover{color:var(--ink);box-shadow:inset 0 -2px 0 var(--control)}
+:root[data-style="delve"] .rt[aria-selected="true"]{color:var(--ink);box-shadow:inset 0 -2px 0 var(--ink)}
+/* Wordmark: Inter 600, one size */
+:root[data-style="delve"] .word b,:root[data-style="delve"] .word i{font-size:20px;letter-spacing:-.02em;font-weight:600}
+:root[data-style="delve"] .word i{font-style:normal;font-weight:400;color:var(--ink-2)}
+/* Controls: 36px, radius-md, 1px line border; hover border is control */
+:root[data-style="delve"] .tb,:root[data-style="delve"] .pill,:root[data-style="delve"] .search,:root[data-style="delve"] .xsel,:root[data-style="delve"] .btn,:root[data-style="delve"] .pl-btn,:root[data-style="delve"] .pl-rate,:root[data-style="delve"] .x{border:1px solid var(--line);border-radius:var(--r-md);background:var(--bg)}
+:root[data-style="delve"] .tb:hover:not(:disabled),:root[data-style="delve"] .pill:hover,:root[data-style="delve"] .btn:hover,:root[data-style="delve"] .pl-btn:hover{border-color:var(--control);background:var(--bg)}
+:root[data-style="delve"] input,:root[data-style="delve"] select,:root[data-style="delve"] textarea{border-color:var(--field)}
+:root[data-style="delve"] input:focus-visible,:root[data-style="delve"] select:focus-visible{border-color:var(--ink);outline:1px solid var(--ink);outline-offset:0}
+/* Black is the action: one primary per view */
+:root[data-style="delve"] .pill--purple,:root[data-style="delve"] .pl-main,:root[data-style="delve"] .btn--p{background:var(--primary);border-color:var(--primary);color:var(--on-purple)}
+:root[data-style="delve"] .pill--purple:hover,:root[data-style="delve"] .btn--p:hover{background:var(--primary-hover);border-color:var(--primary-hover)}
+/* Grey does the rest: selected chips, days and segments use bg-2 with a line ring */
+:root[data-style="delve"] .chip{background:var(--bg);border:1px solid var(--line);border-radius:var(--r-md);font-weight:500}
+:root[data-style="delve"] .chip:hover{border-color:var(--control)}
+:root[data-style="delve"] .chip[aria-pressed="true"],:root[data-style="delve"] .day[aria-current="true"]{background:var(--bg);border-color:var(--primary);color:var(--ink)}
+:root[data-style="delve"] .seg{background:var(--bg-2);border:0;border-radius:var(--r-md);padding:3px;gap:2px}
+:root[data-style="delve"] .seg button{border-radius:var(--r-sm);border:0;font-weight:500;color:var(--ink-2)}
+:root[data-style="delve"] .seg button[aria-pressed="true"]{background:var(--bg);color:var(--ink);box-shadow:0 1px 2px rgb(0 0 0 / .06),0 0 0 1px var(--line)}
+/* Cards and tables: white on white, set apart by a line */
+:root[data-style="delve"] .card,:root[data-style="delve"] .box,:root[data-style="delve"] .kpi,:root[data-style="delve"] .sotw{background:var(--bg);border:1px solid var(--line);border-radius:var(--r-lg);box-shadow:none}
+:root[data-style="delve"] .box{padding:16px}
+:root[data-style="delve"] .box h4{margin-top:0}
+:root[data-style="delve"] .ltab{border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden}
+:root[data-style="delve"] .ltab th{background:var(--head);color:var(--ink-2);font-weight:500;text-transform:none;letter-spacing:0;border-bottom:1px solid var(--line)}
+:root[data-style="delve"] .ltab td{border-bottom:1px solid var(--line-soft)}
+:root[data-style="delve"] .ltab tbody tr:hover{background:var(--bg-2)}
+:root[data-style="delve"] .tops li,:root[data-style="delve"] .trend,:root[data-style="delve"] .story{border-color:var(--line)}
+/* Status always pairs colour with a word */
+:root[data-style="delve"] .new{color:var(--ok);background:var(--ok-wash);padding:0 8px;border-radius:var(--r-md);font-weight:500}
+:root[data-style="delve"] .up{color:var(--ok)}
+/* Quiet captions: sentence case, 12px, mute */
+:root[data-style="delve"] .tops h2,:root[data-style="delve"] .box h4,:root[data-style="delve"] .trend__lbl,:root[data-style="delve"] .opt p,:root[data-style="delve"] .st,:root[data-style="delve"] .wk,:root[data-style="delve"] .xv .topics .lbl,:root[data-style="delve"] .story .why b{font-family:var(--f-text);font-weight:500;font-size:12px;letter-spacing:0;text-transform:none;color:var(--mute)}
+:root[data-style="delve"] .kick{font-family:var(--f-text);font-size:12px;letter-spacing:0;text-transform:none;color:var(--mute)}
+:root[data-style="delve"] .lead .kick .sec{color:var(--ink);font-weight:500}
+:root[data-style="delve"] .story .why{background:var(--bg-2);border:0;border-radius:var(--r-md);padding:10px 12px}
+:root[data-style="delve"] code,:root[data-style="delve"] .mono{font-family:var(--f-mono);font-size:13px}
+/* Charts: ink bars, violet only on the bar you point at */
+:root[data-style="delve"] .mcol i,:root[data-style="delve"] .hb-t i{background:var(--ink)}
+:root[data-style="delve"] .hb-t{background:var(--bg-2);border:0}
+:root[data-style="delve"] .mcol:hover i,:root[data-style="delve"] .mcol:focus-visible i,:root[data-style="delve"] .hb[aria-pressed="true"] .hb-t i,:root[data-style="delve"] .hb:hover .hb-t i{background:var(--violet)}
+:root[data-style="delve"] .pl-seek input{accent-color:var(--ink)}
+/* Floating layers keep the menu shadow */
+:root[data-style="delve"] .sheet{border-left:1px solid var(--line)}
+:root[data-style="delve"] .player{border-top:1px solid var(--line);background:var(--bg)}
+:root[data-style="delve"] .backdrop{background:rgb(9 9 11 / .32)}
+:root[data-style="delve"] .tip,:root[data-style="delve"] .toast{background:var(--ink);color:var(--bg);border-radius:var(--r-md)}
+:root[data-style="delve"] footer.band{border-top:1px solid var(--line)}
+/* Lead: page-title weight, newspaper size, held back */
+:root[data-style="delve"] .lead h1{font-size:clamp(30px,3.6vw,42px);line-height:1.12;letter-spacing:-.025em;max-width:22ch;text-wrap:balance}
+:root[data-style="delve"] .lead p{max-width:62ch}
+/*DELVE:END*/
 </style>
 </head><body>
 
@@ -944,7 +1249,7 @@ footer.band{margin-top:24px}
       <button class="tb" id="prevDay" type="button" aria-label="Previous edition">‹</button>
       <span class="tb datebtn"><span id="dateLbl">Today</span><label class="sr" for="datePick">Edition date</label><input type="date" id="datePick"></span>
       <button class="tb" id="nextDay" type="button" aria-label="Next edition">›</button>
-      <button class="tb" id="styleBtn" type="button" aria-label="Switch design" title="Switch design: Magazine, Minimal, Unslop, Paper">Aa</button>
+      <button class="tb" id="styleBtn" type="button" aria-label="Switch design" title="Switch design: Paper, Magazine, Minimal, Unslop, Delve">Aa</button>
       <button class="tb" id="menuBtn" type="button" aria-label="Open menu" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     </div>
   </div>
@@ -967,7 +1272,7 @@ footer.band{margin-top:24px}
     <button type="button" data-view="layoffs">Layoffs tracker</button>
     <button type="button" data-view="week">Week in review</button>
   </div>
-  <div class="opt"><p id="dLbl">Design</p><div class="seg" role="group" aria-labelledby="dLbl" id="styleSeg"><button type="button" data-v="magazine">Magazine</button><button type="button" data-v="minimal">Minimal</button><button type="button" data-v="unslop">Unslop</button><button type="button" data-v="paper">Paper</button></div></div>
+  <div class="opt"><p id="dLbl">Design</p><div class="seg" role="group" aria-labelledby="dLbl" id="styleSeg"><button type="button" data-v="magazine">Magazine</button><button type="button" data-v="minimal">Minimal</button><button type="button" data-v="unslop">Unslop</button><button type="button" data-v="paper">Paper</button><button type="button" data-v="delve">Delve</button></div></div>
   <div class="opt"><p id="tLbl">Theme</p><div class="seg" role="group" aria-labelledby="tLbl" id="apSeg"><button type="button" data-v="system">System</button><button type="button" data-v="light">Light</button><button type="button" data-v="dark">Dark</button></div></div>
   <div class="opt"><p id="sLbl">Text size</p><div class="seg" role="group" aria-labelledby="sLbl" id="sizeSeg"><button type="button" data-v="s">S</button><button type="button" data-v="m">M</button><button type="button" data-v="l">L</button><button type="button" data-v="xl">XL</button></div></div>
   <p class="note">Keys: ← and → step between editions. / opens the search.</p>
@@ -998,6 +1303,7 @@ const SECTIONS = [
   { id: "x-desk", name: "Trending on X", desk: "AI desk" },
   { id: "gadgets", name: "Gadgets", desk: "Tech desk" },
   { id: "tech-pulse", name: "Pulse", desk: "Tech desk" },
+  { id: "producthunt", name: "Product Hunt", desk: "Tech desk" },
   { id: "aws-news", name: "Cloud", desk: "Tech desk" },
   { id: "layoffs", name: "Layoffs", desk: "Tech desk" }
 ];
@@ -1098,7 +1404,7 @@ const srcMeta = it => String(it.source || "").split("·").slice(1).map(x => x.tr
 /* ---------- Reader (magazine front) ---------- */
 const link = (st, cls) => { const u = safeUrl(st.url); return u ? `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer"${cls ? ` class="${cls}"` : ""}>${esc(st.title)}</a>` : esc(st.title); };
 const wireT = st => { try { return st.filed ? new Date(st.filed).toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit", hour12: false, timeZone: "Asia/Kolkata" }) + " IST" : ""; } catch (e) { return ""; } };
-const kick = st => `<p class="kick">${wireT(st) ? `<span class="wire">${esc(wireT(st))}</span>` : ""}<span class="sec">${esc(st.sec.name)}</span><span class="src">${esc(srcName(st))}${srcMeta(st) ? " · " + esc(srcMeta(st)) : ""}</span></p>`;
+const kick = st => `<p class="kick">${wireT(st) ? `<span class="wire">${esc(wireT(st))}</span>` : ""}<span class="sec">${esc(st.sec.name)}</span>${srcName(st) === st.sec.name && !srcMeta(st) ? "" : `<span class="src">${esc(srcName(st))}${srcMeta(st) ? " · " + esc(srcMeta(st)) : ""}</span>`}</p>`;
 const alsoHtml = st => Array.isArray(st.also) && st.also.length ? `<p class="also"><b>Also in</b> ${st.also.map(a => { const u = safeUrl(a.url); const t = `${esc(a.section)} · ${esc(String(a.source || "").split("·").slice(0, 2).join("·").trim())}`; return u ? `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${t} ↗</a>` : `<span>${t}</span>`; }).join("")}</p>` : "";
 function storyHtml(st) {
   const u = safeUrl(st.url);
@@ -1451,10 +1757,10 @@ $("menuBtn").addEventListener("click", openSheet); $("sheetClose").addEventListe
   const root = document.documentElement;
   const segs = { styleSeg: ["nx-style", "paper", v => { root.dataset.style = v; if (typeof render === "function") render(); }], apSeg: ["nx-theme", "light", v => v === "system" ? delete root.dataset.theme : root.dataset.theme = v], sizeSeg: ["np-size", "m", v => v === "m" ? delete root.dataset.size : root.dataset.size = v] };
   function apply(id, v, save) { const [key, def, fn] = segs[id]; v = v || def; fn(v); if (save) store.set(key, v === def ? null : v); $(id).querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", b.dataset.v === v)); }
-  apply("styleSeg", ["magazine", "minimal", "unslop"].includes(store.get("nx-style")) ? store.get("nx-style") : "paper", false);
+  apply("styleSeg", ["magazine", "minimal", "unslop", "delve"].includes(store.get("nx-style")) ? store.get("nx-style") : "paper", false);
   apply("apSeg", ["system", "dark"].includes(store.get("nx-theme")) ? store.get("nx-theme") : "light", false);
   apply("sizeSeg", ["s", "l", "xl"].includes(store.get("np-size")) ? store.get("np-size") : "m", false);
-  $("styleBtn").addEventListener("click", () => { const o = ["paper", "magazine", "minimal", "unslop"]; apply("styleSeg", o[(o.indexOf(root.dataset.style) + 1) % o.length], true); });
+  $("styleBtn").addEventListener("click", () => { const o = ["paper", "magazine", "minimal", "unslop", "delve"]; apply("styleSeg", o[(o.indexOf(root.dataset.style) + 1) % o.length], true); });
   Object.keys(segs).forEach(id => $(id).addEventListener("click", e => { const b = e.target.closest("button"); if (b) apply(id, b.dataset.v, true); }));
 })();
 

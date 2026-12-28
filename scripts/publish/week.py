@@ -10,7 +10,7 @@ eds = {}
 for f in os.listdir(f"{R}/editions"):
     if re.match(r"\d{4}-\d{2}-\d{2}\.json$", f) and pk["week_start"] <= f[:10] <= pk["week_end"]:
         eds[f[:10]] = json.load(open(f"{R}/editions/{f}"))
-NAMES = {"tech-news": "AI", "chips": "Chips & Research", "ecosystem": "Claude Ecosystem", "x-desk": "Trending on X", "gadgets": "Gadgets", "tech-pulse": "Pulse", "aws-news": "Cloud", "layoffs": "Layoffs"}
+NAMES = {"tech-news": "AI", "chips": "Chips & Research", "ecosystem": "Claude Ecosystem", "x-desk": "Trending on X", "gadgets": "Gadgets", "tech-pulse": "Pulse", "producthunt": "Product Hunt", "aws-news": "Cloud", "layoffs": "Layoffs"}
 def find(date, prefix):
     for r, sec in eds[date]["sections"].items():
         for it in sec["items"]:

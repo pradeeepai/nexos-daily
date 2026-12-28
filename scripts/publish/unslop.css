@@ -99,7 +99,7 @@
 :root[data-style="unslop"] .story{padding:28px 0 32px;max-width:680px}
 :root[data-style="unslop"] .story h3{margin:12px 0 0;font-family:var(--f-serif);font-weight:500;font-stretch:100%;font-size:clamp(24px,2.4vw,28px);line-height:1.2;letter-spacing:-.015em}
 :root[data-style="unslop"] .story h3 a:hover{color:var(--ink);text-decoration-thickness:1px;text-decoration-color:var(--ink-2)}
-:root[data-style="unslop"] .story p.txt{margin:12px 0 0;max-width:64ch}
+:root[data-style="unslop"] .story p.txt{margin:12px 0 0;max-width:60ch}
 :root[data-style="unslop"] .story .why{margin:16px 0 0;padding:0 0 0 16px;background:none;border-left:2px solid var(--line);font-size:.94em;color:var(--ink-2);max-width:62ch}
 :root[data-style="unslop"] .story .why b{display:block;color:var(--ink);font-weight:500;font-size:13px;margin-bottom:2px}
 :root[data-style="unslop"] .also{gap:4px 12px;margin:16px 0 0;font-size:13px;color:var(--mute)}

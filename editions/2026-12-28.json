@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "generated": "2026-12-28T02:51:35Z",
+ "generated": "2026-12-28T05:44:11Z",
  "sections": {
   "tech-news": {
    "routine": "tech-news",
@@ -40,7 +40,14 @@
      ],
      "source": "nocode.mba AI release tracker",
      "url": "https://www.nocode.mba/ai-release-tracker/2026/12",
-     "date": "2026-12-24"
+     "date": "2026-12-24",
+     "also": [
+      {
+       "section": "Product Hunt",
+       "source": "Product Hunt",
+       "url": "https://www.producthunt.com/products/hunyuan-a13b"
+      }
+     ]
     }
    ]
   },
@@ -132,6 +139,54 @@
      "source": "Hacker News · 241 points · 48 comments",
      "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
      "date": "2026-12-26"
+    }
+   ]
+  },
+  "producthunt": {
+   "routine": "producthunt",
+   "status": "done",
+   "headline": "T3 Code runs Claude Code, Codex and other coding agents from one open-source app.",
+   "filed": "2026-12-28T05:45:00Z",
+   "note": "",
+   "items": [
+    {
+     "title": "T3 Code: one app for all your coding agents",
+     "body": "T3 Code is a free, MIT-licensed app from Theo (t3.gg). It runs Claude Code, Codex, OpenCode and Grok Build from one interface and uses the subscriptions you already have. You can approve agent steps from your phone. Version 0.1.18 is on Product Hunt today.",
+     "why": "Teams that use more than one coding agent can manage them from one place with their current subscriptions.",
+     "topics": [
+      "Agents",
+      "Dev tools",
+      "Open source"
+     ],
+     "source": "Product Hunt",
+     "url": "https://www.producthunt.com/products/t3-code",
+     "date": "2026-12-28"
+    },
+    {
+     "title": "Blood Browser: 26 MB headless browser with no Chromium",
+     "body": "Blood Browser is a headless browser written from scratch. It runs JavaScript and turns pages into Markdown, JSON, screenshots or PDFs. It runs with npx on Node 20 or later, and connects to Playwright, Puppeteer, Selenium or agents over MCP. It is free and MIT-licensed, from Context.dev.",
+     "why": "Agents and scrapers get a small headless browser that also speaks MCP, Playwright and Puppeteer.",
+     "topics": [
+      "MCP",
+      "Dev tools",
+      "Open source"
+     ],
+     "source": "Product Hunt",
+     "url": "https://www.producthunt.com/products/blood-browser",
+     "date": "2026-12-28"
+    },
+    {
+     "title": "Reverse API Engineer: turn websites into typed API clients",
+     "body": "The tool records a site's network traffic while you or an AI agent browse it. Your model then writes a typed API client in Python, TypeScript, Go or seven other languages. It works with Claude Code, Codex, Cursor, OpenCode and GitHub Copilot. It is free and MIT-licensed.",
+     "why": "Integration work without a public API gets faster: record the traffic, and a model writes the client.",
+     "topics": [
+      "AI tools",
+      "Dev tools",
+      "Open source"
+     ],
+     "source": "Product Hunt",
+     "url": "https://www.producthunt.com/products/reverse-api-engineer",
+     "date": "2026-12-28"
     }
    ]
   }

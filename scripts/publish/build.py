@@ -10,10 +10,10 @@ if len(args) == 4:  # old style: 4th positional arg is the overrides file
 OV = json.load(open(opt["--ov"])) if opt.get("--ov") else {}
 BRIEF = open(opt["--brief"]).read().strip() if opt.get("--brief") else ""
 DID = DAY.replace("-", "")
-ORDER = ["tech-news", "chips", "ecosystem", "x-desk", "gadgets", "tech-pulse", "aws-news", "layoffs"]
+ORDER = ["tech-news", "chips", "ecosystem", "x-desk", "gadgets", "tech-pulse", "producthunt", "aws-news", "layoffs"]
 PERSONAL = re.compile(r"Pradeep|\bhis\b|wedding|your feed", re.I)
 NAMES = {"tech-news": "AI", "chips": "Chips & Research", "ecosystem": "Claude Ecosystem", "x-desk": "Trending on X",
-         "gadgets": "Gadgets", "tech-pulse": "Pulse", "aws-news": "Cloud", "layoffs": "Layoffs"}
+         "gadgets": "Gadgets", "tech-pulse": "Pulse", "producthunt": "Product Hunt", "aws-news": "Cloud", "layoffs": "Layoffs"}
 
 # ---------- load sections ----------
 secs = {}
