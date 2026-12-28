@@ -1,0 +1,319 @@
+{
+ "date": "2026-12-28",
+ "generated": "2026-12-28T02:51:35Z",
+ "headline": "nvidia-simready-3d, a new Claude skill, leads the daily list with 117 stars.",
+ "periods": {
+  "daily": {
+   "topics": [
+    "Claude skills",
+    "MCP servers",
+    "Agent tooling",
+    "3D and media skills",
+    "Token and context tools"
+   ],
+   "repos": [
+    {
+     "repo": "typeu910722-gife/nvidia-simready-3d",
+     "url": "https://github.com/typeu910722-gife/nvidia-simready-3d",
+     "description": "Claude skill that finds props in the NVIDIA SimReady free 3D library, reduces the mesh and exports game-ready glTF.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 117,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "EddizEge/nobody",
+     "url": "https://github.com/EddizEge/nobody",
+     "description": "Browser toy that draws a person who does not exist, live, and lets you poke, splash or snow on him.",
+     "kind": "Other",
+     "language": "TypeScript",
+     "stars": 80,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "iprotsiuk/garage",
+     "url": "https://github.com/iprotsiuk/garage",
+     "description": "Open-source 3D car repair guides built and run by AI agents, with phone 3D scans to add new cars.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 49,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "Zeloc-Studio/Zeloc-IM-Studio",
+     "url": "https://github.com/Zeloc-Studio/Zeloc-IM-Studio",
+     "description": "Open-source platform to control lab instruments and run automated tests, with AI access and plugins.",
+     "kind": "Dev tool",
+     "language": "TypeScript",
+     "stars": 48,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "bojieli/context-shield",
+     "url": "https://github.com/bojieli/context-shield",
+     "description": "Screens tool output and subagent replies in Codex CLI and Claude Code.",
+     "kind": "Dev tool",
+     "language": "Go",
+     "stars": 30,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "pelifether/genealogia-skill-do-felipe",
+     "url": "https://github.com/pelifether/genealogia-skill-do-felipe",
+     "description": "Portuguese Claude skill that builds a family tree from a link you send to Claude.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 30,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "asilachev/rex-wip",
+     "url": "https://github.com/asilachev/rex-wip",
+     "description": "One dashboard in Rex that shows what each coding agent does and which agents wait for input.",
+     "kind": "Dev tool",
+     "language": "Lua",
+     "stars": 26,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "Yahiaashry/rustifinizer",
+     "url": "https://github.com/Yahiaashry/rustifinizer",
+     "description": "Agent skill that analyzes a codebase and plans a conversion to Rust.",
+     "kind": "Skill",
+     "language": "Rust",
+     "stars": 25,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "index-pages/humanizer-all",
+     "url": "https://github.com/index-pages/humanizer-all",
+     "description": "Skill for Claude Code and Agent Skills that edits AI-sounding writing.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 24,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "HFZL4444/agy-bili",
+     "url": "https://github.com/HFZL4444/agy-bili",
+     "description": "Plugin and MCP server that reads Bilibili videos from transcripts for Google Antigravity and Claude Code.",
+     "kind": "MCP server",
+     "language": "Python",
+     "stars": 23,
+     "gained": null,
+     "source": "GitHub search"
+    }
+   ]
+  },
+  "weekly": {
+   "topics": [
+    "Agent harnesses",
+    "Agent skills",
+    "Agent browsers",
+    "Voice and desktop agents"
+   ],
+   "repos": [
+    {
+     "repo": "yetone/alma",
+     "url": "https://github.com/yetone/alma",
+     "description": "AI agent harness with a GUI client for herdr on macOS, Windows, Linux, iPhone and Android.",
+     "kind": "Agent framework",
+     "language": "Go",
+     "stars": 6999,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "context-dot-dev/blood-browser",
+     "url": "https://github.com/context-dot-dev/blood-browser",
+     "description": "Headless browser written from scratch in Blood, with HTML, Markdown, screenshots and Playwright and Puppeteer support.",
+     "kind": "Dev tool",
+     "language": "JavaScript",
+     "stars": 3357,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "pingdotgg/t3os",
+     "url": "https://github.com/pingdotgg/t3os",
+     "description": "Early-alpha operating system for agents, with a warning from the authors.",
+     "kind": "Agent framework",
+     "language": "Python",
+     "stars": 1632,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "adaptyteam/paywall-expert",
+     "url": "https://github.com/adaptyteam/paywall-expert",
+     "description": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 1239,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "gwevans/skills",
+     "url": "https://github.com/gwevans/skills",
+     "description": "Collection of skills for coding agents.",
+     "kind": "Skill",
+     "language": null,
+     "stars": 790,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "OnlyTerp/TerpPilot",
+     "url": "https://github.com/OnlyTerp/TerpPilot",
+     "description": "Open-source voice assistant that works with your Windows apps.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 664,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "AgentlyLabs/OpenFactory",
+     "url": "https://github.com/AgentlyLabs/OpenFactory",
+     "description": "Open standard for AI factories that run on the AI plans you already pay for, with Claude Code support.",
+     "kind": "Agent framework",
+     "language": "JavaScript",
+     "stars": 576,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "samyin999/busy-clawd",
+     "url": "https://github.com/samyin999/busy-clawd",
+     "description": "Small Clawd on the Claude desktop app message box that acts out what Claude does.",
+     "kind": "Other",
+     "language": "TypeScript",
+     "stars": 561,
+     "gained": null,
+     "source": "GitHub search"
+    }
+   ]
+  },
+  "monthly": {
+   "topics": [
+    "Computer-use agents",
+    "Agent frameworks",
+    "3D tools for agents",
+    "Claude skills",
+    "MCP tools"
+   ],
+   "repos": [
+    {
+     "repo": "walidboulanouar/freefall",
+     "url": "https://github.com/walidboulanouar/freefall",
+     "description": "Open-source voice and screen agent for macOS, pitched as an alternative to OpenAI Skydive.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 45472,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "wrong-nebula/sculta",
+     "url": "https://github.com/wrong-nebula/sculta",
+     "description": "1.2 MB pure-Rust 3D modeling engine for AI agents, offered as an alternative to headless Blender.",
+     "kind": "Dev tool",
+     "language": "Rust",
+     "stars": 40474,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "doorlessai/explainer-video",
+     "url": "https://github.com/doorlessai/explainer-video",
+     "description": "Recreates the visual styles of more than 100 popular YouTube 3D and animation channels.",
+     "kind": "Other",
+     "language": "HTML",
+     "stars": 7142,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "yetone/alma",
+     "url": "https://github.com/yetone/alma",
+     "description": "AI agent harness with a GUI client for herdr on desktop and mobile.",
+     "kind": "Agent framework",
+     "language": "Go",
+     "stars": 6999,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "sai2fast/zword",
+     "url": "https://github.com/sai2fast/zword",
+     "description": "Reverse engineering engine for AI agents that decompiles whole binaries.",
+     "kind": "Dev tool",
+     "language": "Rust",
+     "stars": 6922,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "future-agi/omega",
+     "url": "https://github.com/future-agi/omega",
+     "description": "Open-source framework for long-running, self-improving autonomous AI agents.",
+     "kind": "Agent framework",
+     "language": "TypeScript",
+     "stars": 6780,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "lymvista/DeskDive",
+     "url": "https://github.com/lymvista/DeskDive",
+     "description": "Native Rust screen-capture agent for Linux, macOS and Windows with MCP support, under 25 MiB.",
+     "kind": "Other",
+     "language": "Rust",
+     "stars": 6699,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "RitOnchain/awesome-claude-trading",
+     "url": "https://github.com/RitOnchain/awesome-claude-trading",
+     "description": "Curated list of Claude trading resources.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 4845,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "Bndrwe/bob",
+     "url": "https://github.com/Bndrwe/bob",
+     "description": "3D modeling, lighting and rendering engine for AI agents in one small file with no dependencies.",
+     "kind": "Dev tool",
+     "language": "Python",
+     "stars": 4403,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "openai/mcpfs",
+     "url": "https://github.com/openai/mcpfs",
+     "description": "MCP filesystem tools from OpenAI.",
+     "kind": "MCP server",
+     "language": "Rust",
+     "stars": 4288,
+     "gained": null,
+     "source": "GitHub search"
+    }
+   ]
+  }
+ }
+}

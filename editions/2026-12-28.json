@@ -1,0 +1,140 @@
+{
+ "date": "2026-12-28",
+ "generated": "2026-12-28T02:51:35Z",
+ "sections": {
+  "tech-news": {
+   "routine": "tech-news",
+   "status": "done",
+   "headline": "Google DeepMind adds safeguards to Gemini that block requests to weaken widely used cryptography.",
+   "filed": "2026-12-28T02:26:00Z",
+   "note": "No new major-lab model launch found for 27 Dec. Items from 21 to 26 Dec are included because they are still the main discussion.",
+   "items": [
+    {
+     "title": "Google DeepMind blocks Gemini from helping to break widely used cryptography",
+     "body": "Google added safeguards to its latest Gemini models, Carbon and Neon. They block requests to break common cryptographic schemes or weaken their hardness assumptions. Google also updates its Generative AI Prohibited Use Policy. Defensive work, such as porting code to post-quantum cryptography and security reviews, stays allowed. Google expects the rules to affect a limited number of requests and to cause some false refusals.",
+     "why": "AI engineers who build security tooling can see new refusals in Gemini for cryptography tasks.",
+     "topics": [
+      "Gemini",
+      "AI policy",
+      "Security"
+     ],
+     "source": "Google DeepMind blog",
+     "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+     "date": "2026-12-27",
+     "also": [
+      {
+       "section": "Pulse",
+       "source": "Hacker News · 144 points · 173 comments",
+       "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+      }
+     ]
+    },
+    {
+     "title": "Tencent releases Hy4.1 flash with 74.9% on OSWorld 2.1",
+     "body": "Tencent released Hy4.1 flash on 24 Dec. It adds post-training for office tasks, frontend generation and computer use. Tencent reports a 74.9% task-success rate on OSWorld 2.1. The weights use the Tencent Hy License. The source gives no price or context size.",
+     "why": "An open-weight model for computer use can be tested in agent workflows.",
+     "topics": [
+      "Open models",
+      "Agents",
+      "New models"
+     ],
+     "source": "nocode.mba AI release tracker",
+     "url": "https://www.nocode.mba/ai-release-tracker/2026/12",
+     "date": "2026-12-24"
+    }
+   ]
+  },
+  "chips": {
+   "routine": "chips",
+   "status": "done",
+   "headline": "Epoch AI estimates that NVIDIA AI chips now use 6 to 9% of world EUV lithography capacity.",
+   "filed": "2026-12-28T02:26:00Z",
+   "note": "Some items are from 22 to 23 Dec. They were still on the Hacker News front page on 27 Dec.",
+   "items": [
+    {
+     "title": "NVIDIA AI chips use 6 to 9% of world EUV capacity",
+     "body": "Epoch AI estimates that NVIDIA AI chips used 6.8% of world EUV capacity in Q2 2026, up from 0.5% in Q1 2023. The projection for Q2 2027 is 8.7%. NVIDIA needed about 13 million EUV exposures in 2026, against about 0.7 million in 2023. About 60% of the increase came from HBM. Growth slowed from more than 4x in 2024 to an estimated 1.7x in 2026.",
+     "why": "EUV and HBM supply limit how fast AI data-center capacity can grow.",
+     "topics": [
+      "NVIDIA",
+      "Chips",
+      "Data centers"
+     ],
+     "source": "Epoch AI",
+     "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+     "date": "2026-12-22"
+    },
+    {
+     "title": "Intel shows GPU D270 with Xe3P and up to 480GB LPDDR5X",
+     "body": "The Intel GPU D270 uses the Xe3P architecture at 350 W. Intel says one card reaches nearly 1,000 output tokens/s on Qwen4-35B-A3B at under 8 ms per token. It reaches over 2,000 output tokens/s at under 30 ms per token in high-throughput mode. These are early engineering measurements. Intel lists up to 480GB of memory in the text but 160GiB per card in the benchmark notes. Intel gives no ship date. SGLang and vLLM are supported.",
+     "why": "A PCIe, air-cooled inference card with large memory offers a new option for self-hosted models.",
+     "topics": [
+      "Intel",
+      "Chips",
+      "Data centers"
+     ],
+     "source": "Intel Newsroom",
+     "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+     "date": "2026-12-23"
+    },
+    {
+     "title": "WorldFlow generates video from world states in V-JEPA space",
+     "body": "WorldFlow (Tianxing Wu, Yuanzheng Ci, Kaixin Ding, Xin Tao, Pengfei Wan, Ziwei Liu; NTU, KlingAI Research, HKU) first generates world states in V-JEPA 2.1 space. A second flow model renders the states to RGB. It scores 84.58 overall on VBench and has the highest semantic score (83.00) among seven models in the paper. It trains on over 4 million videos and outputs 768x448 at 24 fps for 5 seconds.",
+     "why": "A two-stage design that separates scene structure from pixels is a new architecture for video models.",
+     "topics": [
+      "AI research",
+      "Architecture"
+     ],
+     "source": "arXiv 2612.35523 project page; Hacker News",
+     "url": "https://tianxingwu.github.io/pages/WorldFlow/",
+     "date": "2026-12-27"
+    }
+   ]
+  },
+  "tech-pulse": {
+   "routine": "tech-pulse",
+   "status": "done",
+   "headline": "Google DeepMind adds cryptanalysis safeguards to Gemini, and OpenAI posts a claimed proof of the strong BSD conjecture.",
+   "filed": "2026-12-28T02:20:00Z",
+   "note": "GitHub Trending was a stored copy without repo names, so Pulse used Hacker News (front page of 2026-12-27) and Reddit. The SHA-512 collision paper could not be opened.",
+   "items": [
+    {
+     "title": "OpenAI posts preprint that claims a proof of the strong BSD conjecture",
+     "body": "OpenAI published a preprint titled The strong Birch and Swinnerton-Dyer conjecture for elliptic curves over Q, dated 25 December 2026, in its openai/math GitHub repository. A Reddit post in r/OpenAI says the company claimed a Millennium Prize problem the week before. Reviewers have not confirmed the proofs in the sources this run read.",
+     "why": "If experts confirm it, it would be a major AI research result. Until then, treat it as a claim.",
+     "topics": [
+      "OpenAI",
+      "AI research"
+     ],
+     "source": "Hacker News · 94 points · 26 comments",
+     "url": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026",
+     "date": "2026-12-27"
+    },
+    {
+     "title": "California law may force Hugging Face to remove unwatermarked generative models",
+     "body": "A r/LocalLLaMA user quotes California law text that bans a GenAI hosting platform from knowingly offering a system without the required disclosures. The section becomes operative on 1 January 2027. The user reports a civil penalty of $5,000 per violation, with each day counted as a separate violation. The post is a reading of the bill by a user, not legal advice.",
+     "why": "Teams that host or download open image, video and audio models may need watermarks or local copies from 1 January 2027.",
+     "topics": [
+      "Open models",
+      "Security"
+     ],
+     "source": "r/LocalLLaMA · 958 upvotes · 368 comments",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1000",
+     "date": "2026-12-27"
+    },
+    {
+     "title": "dav1d 1.6.0 Concorde speeds up multi-thread AV1 decoding",
+     "body": "dav1d 1.6.0 was published on 26 December 2026. A mostly lock-free task scheduler cuts context switches by 20 times with 64 threads. The author reports about 12% more throughput at 32 threads and 40% more at 64 threads. Block storage uses 6% to 17% less memory at 1080p. The release adds faster film grain on x86 and ARM64.",
+     "why": "Video pipelines that use dav1d get higher throughput on many-core servers and use less memory.",
+     "topics": [
+      "DevOps"
+     ],
+     "source": "Hacker News · 241 points · 48 comments",
+     "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+     "date": "2026-12-26"
+    }
+   ]
+  }
+ },
+ "briefing": "Good morning. This is The Nexos Daily for Monday, 28 December 2026.\n\nGoogle DeepMind added safeguards to its latest Gemini models, Carbon and Neon. The models now block requests to break widely used cryptography or to weaken its hardness assumptions. Google also updated its Generative AI use policy. The step follows a 2 December advisory from the NSA and CISA, and it is similar to the Claude policy change from earlier this month.\n\nIn security and research, OpenAI posted a preprint in its public math repository that claims a proof of the strong Birch and Swinnerton Dyer conjecture for elliptic curves. No outside expert has checked it yet, so treat it as a claim. A user also quotes a California law that becomes operative on 1 January 2027. It may stop platforms such as Hugging Face from offering generative models without the required disclosures. Its exact effect is not clear yet.\n\nThere was no new Claude ecosystem item today that earlier editions did not already cover.\n\nIn models, Tencent released Hy4.1 flash with post-training for office tasks, front end code and computer use. Tencent reports a 74.9 percent task success rate on OSWorld 2.1. The weights use the Tencent license.\n\nIn chips, Epoch AI estimates that NVIDIA AI chips used 6.8 percent of world EUV lithography capacity in the second quarter of 2026, up from 0.5 percent in early 2023. It projects 8.7 percent by mid 2027. Intel showed the GPU D270 with the Xe3P architecture, 350 watts and up to 480 gigabytes of LPDDR5X memory. Intel says one card reaches almost 1,000 output tokens per second on Qwen 4 35B A3B. WorldFlow, a new research model, generates world states in V JEPA space first and then renders them as video.\n\nIn open source, dav1d version 1.6 speeds up multi-thread AV1 decoding with a mostly lock-free scheduler. The author reports about 12 percent more throughput at 32 threads.\n\nThere were no new AWS launches, no new tech layoffs and no new gadget launches in the last 48 hours. The X desk did not run again, because the X API credits are still used up.\n\nOn GitHub, nvidia simready 3d, a Claude skill that finds and exports props from the NVIDIA SimReady library, leads the new repositories.\n\nThat is the news for today."
+}

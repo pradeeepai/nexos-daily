@@ -6067,9 +6067,10 @@
    "description": "OpenAI preprint claims matrix multiplication exponent is nine fourths",
    "seen_in": [
     "Chips & Research",
-    "AI"
+    "AI",
+    "Pulse"
    ],
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-28"
   },
   "google-research/google-research": {
    "first_seen": "2026-11-26",
@@ -7001,7 +7002,7 @@
     "Trending",
     "AI"
    ],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "reported": {
     "2026-12-02": 17,
     "2026-12-04": 138,
@@ -7018,7 +7019,8 @@
     "2026-12-22": 4175,
     "2026-12-23": 4195,
     "2026-12-24": 4210,
-    "2026-12-27": 4273
+    "2026-12-27": 4273,
+    "2026-12-28": 4288
    }
   },
   "Root0ne/gguf-radar": {
@@ -7957,7 +7959,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "reported": {
     "2026-12-08": 396,
     "2026-12-09": 1326,
@@ -7969,7 +7971,8 @@
     "2026-12-24": 6139,
     "2026-12-25": 6410,
     "2026-12-26": 6577,
-    "2026-12-27": 6724
+    "2026-12-27": 6724,
+    "2026-12-28": 6922
    }
   },
   "chengqing198-lang/paper-ai-detector": {
@@ -8088,7 +8091,7 @@
     "Trending",
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "reported": {
     "2026-12-08": 12829,
     "2026-12-09": 14052,
@@ -8106,7 +8109,8 @@
     "2026-12-24": 36905,
     "2026-12-25": 37604,
     "2026-12-26": 38518,
-    "2026-12-27": 39601
+    "2026-12-27": 39601,
+    "2026-12-28": 40474
    }
   },
   "HKUDS/Game-Anything": {
@@ -8738,7 +8742,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-28",
    "reported": {
     "2026-12-12": 4357,
     "2026-12-14": 4520,
@@ -8748,7 +8752,8 @@
     "2026-12-21": 4756,
     "2026-12-23": 4792,
     "2026-12-24": 4801,
-    "2026-12-25": 4811
+    "2026-12-25": 4811,
+    "2026-12-28": 4845
    }
   },
   "liebridunin1973/meshmuse": {
@@ -9263,7 +9268,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "reported": {
     "2026-12-16": 7532,
     "2026-12-17": 19043,
@@ -9276,7 +9281,8 @@
     "2026-12-24": 41716,
     "2026-12-25": 42788,
     "2026-12-26": 43692,
-    "2026-12-27": 44612
+    "2026-12-27": 44612,
+    "2026-12-28": 45472
    }
   },
   "current/matter": {
@@ -9324,7 +9330,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "reported": {
     "2026-12-16": 89,
     "2026-12-17": 1237,
@@ -9335,7 +9341,8 @@
     "2026-12-23": 5495,
     "2026-12-24": 5876,
     "2026-12-25": 6151,
-    "2026-12-27": 6540
+    "2026-12-27": 6540,
+    "2026-12-28": 6699
    }
   },
   "kendrekaran/freefall": {
@@ -9405,14 +9412,15 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "reported": {
     "2026-12-16": 892,
     "2026-12-17": 1477,
     "2026-12-22": 2662,
     "2026-12-25": 4633,
     "2026-12-26": 5792,
-    "2026-12-27": 6291
+    "2026-12-27": 6291,
+    "2026-12-28": 6780
    }
   },
   "O2eg/prompt-and-agent-engineering": {
@@ -9828,14 +9836,15 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "reported": {
     "2026-12-18": 3223,
     "2026-12-20": 3959,
     "2026-12-23": 5431,
     "2026-12-24": 5846,
     "2026-12-25": 6190,
-    "2026-12-27": 6782
+    "2026-12-27": 6782,
+    "2026-12-28": 7142
    }
   },
   "infinitary-labs/infinitary-apps": {
@@ -10273,7 +10282,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "reported": {
     "2026-12-21": 2417,
     "2026-12-22": 2840,
@@ -10281,7 +10290,8 @@
     "2026-12-24": 3523,
     "2026-12-25": 3861,
     "2026-12-26": 4098,
-    "2026-12-27": 4284
+    "2026-12-27": 4284,
+    "2026-12-28": 4403
    }
   },
   "awslabs/cli-agent-orchestrator": {
@@ -10532,11 +10542,12 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "reported": {
     "2026-12-23": 55,
     "2026-12-26": 373,
-    "2026-12-27": 599
+    "2026-12-27": 599,
+    "2026-12-28": 664
    }
   },
   "IwannaYuJie/dorobot": {
@@ -10801,11 +10812,12 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "reported": {
     "2026-12-25": 1604,
     "2026-12-26": 4997,
-    "2026-12-27": 6178
+    "2026-12-27": 6178,
+    "2026-12-28": 6999
    }
   },
   "adaptyteam/paywall-expert": {
@@ -10815,10 +10827,11 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "reported": {
     "2026-12-25": 1095,
-    "2026-12-27": 1220
+    "2026-12-27": 1220,
+    "2026-12-28": 1239
    }
   },
   "AgentlyLabs/OpenFactory": {
@@ -10828,9 +10841,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-28",
    "reported": {
-    "2026-12-25": 41
+    "2026-12-25": 41,
+    "2026-12-28": 576
    }
   },
   "gkpacker/skills": {
@@ -11070,10 +11084,11 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "reported": {
     "2026-12-26": 319,
-    "2026-12-27": 2156
+    "2026-12-27": 2156,
+    "2026-12-28": 3357
    }
   },
   "ShuaixinHuang/sculta-rattle": {
@@ -11245,9 +11260,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "reported": {
-    "2026-12-27": 1357
+    "2026-12-27": 1357,
+    "2026-12-28": 1632
    }
   },
   "gwevans/skills": {
@@ -11257,9 +11273,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "reported": {
-    "2026-12-27": 703
+    "2026-12-27": 703,
+    "2026-12-28": 790
    }
   },
   "aimrdy/dotta-experiments": {
@@ -11279,9 +11296,133 @@
    "kind": "Plugin",
    "description": "busy-clawd plugin animates Clawd for Claude Code activity",
    "seen_in": [
-    "Claude Ecosystem"
+    "Claude Ecosystem",
+    "Trending"
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28",
+   "reported": {
+    "2026-12-28": 561
+   }
+  },
+  "typeu910722-gife/nvidia-simready-3d": {
+   "first_seen": "2026-12-28",
+   "kind": "Skill",
+   "description": "Claude skill that finds props in the NVIDIA SimReady free 3D library, reduces the mesh and exports game-ready glTF.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-28",
+   "reported": {
+    "2026-12-28": 117
+   }
+  },
+  "EddizEge/nobody": {
+   "first_seen": "2026-12-28",
+   "kind": "Other",
+   "description": "Browser toy that draws a person who does not exist, live, and lets you poke, splash or snow on him.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-28",
+   "reported": {
+    "2026-12-28": 80
+   }
+  },
+  "iprotsiuk/garage": {
+   "first_seen": "2026-12-28",
+   "kind": "Other",
+   "description": "Open-source 3D car repair guides built and run by AI agents, with phone 3D scans to add new cars.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-28",
+   "reported": {
+    "2026-12-28": 49
+   }
+  },
+  "Zeloc-Studio/Zeloc-IM-Studio": {
+   "first_seen": "2026-12-28",
+   "kind": "Dev tool",
+   "description": "Open-source platform to control lab instruments and run automated tests, with AI access and plugins.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-28",
+   "reported": {
+    "2026-12-28": 48
+   }
+  },
+  "bojieli/context-shield": {
+   "first_seen": "2026-12-28",
+   "kind": "Dev tool",
+   "description": "Screens tool output and subagent replies in Codex CLI and Claude Code.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-28",
+   "reported": {
+    "2026-12-28": 30
+   }
+  },
+  "pelifether/genealogia-skill-do-felipe": {
+   "first_seen": "2026-12-28",
+   "kind": "Skill",
+   "description": "Portuguese Claude skill that builds a family tree from a link you send to Claude.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-28",
+   "reported": {
+    "2026-12-28": 30
+   }
+  },
+  "asilachev/rex-wip": {
+   "first_seen": "2026-12-28",
+   "kind": "Dev tool",
+   "description": "One dashboard in Rex that shows what each coding agent does and which agents wait for input.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-28",
+   "reported": {
+    "2026-12-28": 26
+   }
+  },
+  "Yahiaashry/rustifinizer": {
+   "first_seen": "2026-12-28",
+   "kind": "Skill",
+   "description": "Agent skill that analyzes a codebase and plans a conversion to Rust.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-28",
+   "reported": {
+    "2026-12-28": 25
+   }
+  },
+  "index-pages/humanizer-all": {
+   "first_seen": "2026-12-28",
+   "kind": "Skill",
+   "description": "Skill for Claude Code and Agent Skills that edits AI-sounding writing.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-28",
+   "reported": {
+    "2026-12-28": 24
+   }
+  },
+  "HFZL4444/agy-bili": {
+   "first_seen": "2026-12-28",
+   "kind": "MCP server",
+   "description": "Plugin and MCP server that reads Bilibili videos from transcripts for Google Antigravity and Claude Code.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-28",
+   "reported": {
+    "2026-12-28": 23
+   }
   }
  }
 }
