@@ -87,6 +87,7 @@ tail = f"""
 {S} .sec[data-s="producthunt"]{{background:var(--s-ph-w);color:var(--s-ph)}}
 {S} .sec[data-s="aws-news"]{{background:var(--s-aws-w);color:var(--s-aws)}}
 {S} .sec[data-s="gadgets"]{{background:var(--s-gad-w);color:var(--s-gad)}}
+{S} .sec[data-s="security"]{{background:light-dark(#ffe3ec,#2a1020);color:light-dark(#a3123f,#ff8fb0)}}
 {S} .sec[data-s="layoffs"]{{background:var(--s-lay-w);color:var(--s-lay)}}
 {S} .lead .kick .sec[data-s]{{background:var(--acc);color:#0e1116}}
 /* Stories: compact white cards */
@@ -178,6 +179,13 @@ tail = f"""
 {S} .sg-lane button i{{width:10px;height:10px;border-radius:50%;box-shadow:0 0 0 2px var(--card)}}{S} .sg-lane button[aria-pressed="true"] i{{width:14px;height:14px;box-shadow:0 0 0 2px var(--ink)}}
 {S} .sg-axis p{{margin:0;display:flex;justify-content:space-between;font-family:var(--f-mono);font-size:11px;color:var(--mute)}}
 {S} .sg-pick{{margin:0;padding:8px 10px;border-radius:8px;background:var(--bg-2);font-size:13px}}{S} .sg-pick a{{color:var(--ink)}}
+{S} .sg-sec{{background:#0e1116;color:#eef0f4;border:1px solid var(--line);border-radius:var(--r-lg);padding:16px 18px;display:flex;flex-direction:column;gap:10px}}
+{S} .sg-sec .sg-h small{{color:#a9b0bc}}{S} .sg-sec .sg-note{{color:#a9b0bc}}
+{S} .sg-sbar{{display:flex;gap:2px;height:10px;border-radius:3px;overflow:hidden}}
+{S} .sg-slg{{margin:0;display:flex;gap:14px;font-size:12px;color:#c8cdd6}}{S} .sg-slg b{{font-weight:600;color:#eef0f4}}
+{S} .sg-cve{{display:grid;grid-template-columns:68px minmax(0,1fr);gap:8px;font-size:13px;color:#eef0f4;text-decoration:none}}{S} a.sg-cve:hover span:last-child{{text-decoration:underline}}
+{S} .sg-sv{{justify-self:start;align-self:start;padding:0 6px;border-radius:4px;font-size:11px;font-weight:700;line-height:18px;color:#0e1116;background:#ff9f1c}}
+{S} .sv-critical{{background:#ff4d4f}}{S} .sv-medium{{background:#c8cdd6}}{S} .sv-low{{background:#8a93a3}}
 @media (max-width:640px){{{S} .sg-row{{grid-template-columns:minmax(0,1fr);gap:4px}}{S} .sg-m{{display:none}}}}
 @media (prefers-reduced-motion:reduce){{{S} .sg-race>div,{S} .sg-race i>i{{transition:none}}}}
 """

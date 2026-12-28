@@ -1,10 +1,10 @@
 /* ---------- Signal front page (data-style="signal") ---------- */
 const SG = { race: null, lay: "month", model: null };
-const SGC = { "tech-news": "#5b73ff", chips: "#ff8a3d", ecosystem: "#8f6bff", "x-desk": "#8a93a3", gadgets: "#9aa1ad", "tech-pulse": "#f0508f", producthunt: "#22b8a8", "aws-news": "#e0a020", layoffs: "#e5484d" };
+const SGC = { "tech-news": "#5b73ff", chips: "#ff8a3d", ecosystem: "#8f6bff", "x-desk": "#8a93a3", gadgets: "#9aa1ad", "tech-pulse": "#f0508f", producthunt: "#22b8a8", "aws-news": "#e0a020", security: "#d6336c", layoffs: "#e5484d" };
 const SGLAB = [["Anthropic", /anthropic|claude|opus|sonnet|haiku/i, "#d97757"], ["OpenAI", /openai|\bgpt|\bo\d\b|sora|codex/i, "#8a93a3"], ["Google", /google|gemini|gemma|deepmind|veo|imagen|lyria|nano banana/i, "#2a78d6"],
   ["Meta", /\bmeta\b|llama|muse/i, "#5b73ff"], ["Mistral", /mistral|magistral|devstral|codestral/i, "#ff8a3d"], ["NVIDIA", /nvidia|nemotron|alpamayo/i, "#4caf50"],
   ["China labs", /deepseek|qwen|alibaba|kimi|moonshot|glm|zhipu|minimax|tencent|\bhy\d|hunyuan|baidu|ernie|bytedance|seed/i, "#e5397a"]];
-const SGS = { chips: "Chips", ecosystem: "Ecosystem", "x-desk": "X", "aws-news": "Cloud", "tech-news": "AI", "tech-pulse": "Pulse" };
+const SGS = { chips: "Chips", ecosystem: "Ecosystem", "x-desk": "X", "aws-news": "Cloud", "tech-news": "AI", "tech-pulse": "Pulse", security: "Security" };
 const sgName = s => SGS[s.id] || s.name;
 const sgDays = (k, n) => editionDates().filter(d => d <= k).slice(-n);
 const sgAge = (st, k) => { if (!st.date) return null; return Math.max(0, Math.round((keyDate(k) - keyDate(st.date)) / 864e5)); };
@@ -70,6 +70,13 @@ function readViewSignal(k) {
       : `<div class="sg-hb">${inds.map(([n, v]) => `<span>${esc(n)}</span><i><i style="width:${(v / iMax * 100).toFixed(1)}%"></i></i><b>${v.toLocaleString("en-IN")}</b>`).join("")}</div><p class="sg-note">Jobs cut in the last 6 months, by industry.</p>`}</section>`;
   }
 
+  const sd = ed.security, sc = sd && sd.counts, sit = items(sd).slice(0, 4);
+  const sevC = { critical: "#ff4d4f", high: "#ff9f1c", medium: "#3a4150" };
+  const secw = sd && sit.length ? `<section class="sg-sec"><div class="sg-h"><h2>Security watch</h2>${sc && sc.total ? `<small>${sc.total} new CVEs${sc.feed ? " · " + esc(sdate(sc.feed)) : ""}</small>` : ""}</div>
+    ${sc && sc.total ? `<div class="sg-sbar" role="img" aria-label="${esc(`Severity: ${sc.critical || 0} critical, ${sc.high || 0} high, ${sc.medium || 0} medium`)}">${["critical", "high", "medium"].map(x => `<i style="flex:${+sc[x] || 0};background:${sevC[x]}"></i>`).join("")}</div>
+    <p class="sg-slg"><span><b style="color:#ff7a7c">${+sc.critical || 0}</b> critical</span><span><b style="color:#ffb45c">${+sc.high || 0}</b> high</span><span><b>${+sc.medium || 0}</b> medium</span></p>` : ""}
+    ${sit.map(it => { const v = String(it.sev || "high").toLowerCase(), u = safeUrl(it.url); return `<${u ? `a href="${esc(u)}" target="_blank" rel="noopener noreferrer"` : "div"} class="sg-cve"><span class="sg-sv sv-${esc(v)}">${esc(v.toUpperCase())}</span><span>${esc(it.title)}</span></${u ? "a" : "div"}>`; }).join("")}
+    <p class="sg-note">General CVE news from public feeds. Check your own versions before you act.</p></section>` : "";
   const days14 = sgDays(k, 14), hRows = SECTIONS.map(s => ({ s, v: days14.map(d => items(editionFor(d)[s.id]).length) })).filter(r => r.v.some(Boolean));
   const shade = n => n === 0 ? "0" : n <= 2 ? "1" : n <= 4 ? "2" : n <= 6 ? "3" : "4";
   const heat = `<section class="sg-box"><div class="sg-h"><h2>Section heatmap</h2><small>stories a day, ${esc(sdate(days14[0]))} to ${esc(sdate(k))}</small></div>
@@ -98,7 +105,7 @@ function readViewSignal(k) {
       ${brief ? `<div class="sg-player"><button type="button" id="listenBtn" aria-label="${playing ? "Pause the briefing" : "Play the briefing"}">${playing ? "❚❚" : "▶"}</button><div><p><b>Briefing${AUD.on && AUD.k === k ? " · playing" : ""}</b><small>about ${Math.max(1, Math.round(words(brief) / 150))} min</small></p><i class="sg-prog"><i style="width:${AUD.on && AUD.k === k && AUD.el && AUD.el.duration ? (AUD.el.currentTime / AUD.el.duration * 100).toFixed(1) : 0}%"></i></i></div></div>` : ""}</article>
     <section class="sg-wire"><div class="sg-h"><h2>The wire</h2><div class="sg-chips" role="group" aria-label="Filter by section">${chips}</div></div>${rows || `<p class="sg-note" style="padding:16px">No more stories in this section today.</p>`}
       <p class="sg-note" style="padding:10px 18px">Bar: points or upvotes for community stories, freshness for the rest. NEW: filed today.</p></section>
-  </div><aside class="sg-side">${week}${race}${lay}
+  </div><aside class="sg-side">${week}${race}${lay}${secw}
     <section class="sg-box"><div class="sg-h"><h2>Back issues</h2></div><div class="sg-days">${editionDates().slice().reverse().slice(0, 9).map(d => `<button type="button" data-d="${d}" aria-current="${d === k}">${esc(sdate(d))}</button>`).join("")}</div></section></aside></div>
   <section class="sg-ins" aria-label="Insights"><h2 class="sg-ih">Insights</h2><div class="sg-igrid">${heat}${trends}${models}</div></section>`;
 }

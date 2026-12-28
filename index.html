@@ -1520,6 +1520,7 @@ footer.band{margin-top:24px}
 :root[data-style="signal"] .sec[data-s="producthunt"]{background:var(--s-ph-w);color:var(--s-ph)}
 :root[data-style="signal"] .sec[data-s="aws-news"]{background:var(--s-aws-w);color:var(--s-aws)}
 :root[data-style="signal"] .sec[data-s="gadgets"]{background:var(--s-gad-w);color:var(--s-gad)}
+:root[data-style="signal"] .sec[data-s="security"]{background:light-dark(#ffe3ec,#2a1020);color:light-dark(#a3123f,#ff8fb0)}
 :root[data-style="signal"] .sec[data-s="layoffs"]{background:var(--s-lay-w);color:var(--s-lay)}
 :root[data-style="signal"] .lead .kick .sec[data-s]{background:var(--acc);color:#0e1116}
 /* Stories: compact white cards */
@@ -1611,6 +1612,13 @@ footer.band{margin-top:24px}
 :root[data-style="signal"] .sg-lane button i{width:10px;height:10px;border-radius:50%;box-shadow:0 0 0 2px var(--card)}:root[data-style="signal"] .sg-lane button[aria-pressed="true"] i{width:14px;height:14px;box-shadow:0 0 0 2px var(--ink)}
 :root[data-style="signal"] .sg-axis p{margin:0;display:flex;justify-content:space-between;font-family:var(--f-mono);font-size:11px;color:var(--mute)}
 :root[data-style="signal"] .sg-pick{margin:0;padding:8px 10px;border-radius:8px;background:var(--bg-2);font-size:13px}:root[data-style="signal"] .sg-pick a{color:var(--ink)}
+:root[data-style="signal"] .sg-sec{background:#0e1116;color:#eef0f4;border:1px solid var(--line);border-radius:var(--r-lg);padding:16px 18px;display:flex;flex-direction:column;gap:10px}
+:root[data-style="signal"] .sg-sec .sg-h small{color:#a9b0bc}:root[data-style="signal"] .sg-sec .sg-note{color:#a9b0bc}
+:root[data-style="signal"] .sg-sbar{display:flex;gap:2px;height:10px;border-radius:3px;overflow:hidden}
+:root[data-style="signal"] .sg-slg{margin:0;display:flex;gap:14px;font-size:12px;color:#c8cdd6}:root[data-style="signal"] .sg-slg b{font-weight:600;color:#eef0f4}
+:root[data-style="signal"] .sg-cve{display:grid;grid-template-columns:68px minmax(0,1fr);gap:8px;font-size:13px;color:#eef0f4;text-decoration:none}:root[data-style="signal"] a.sg-cve:hover span:last-child{text-decoration:underline}
+:root[data-style="signal"] .sg-sv{justify-self:start;align-self:start;padding:0 6px;border-radius:4px;font-size:11px;font-weight:700;line-height:18px;color:#0e1116;background:#ff9f1c}
+:root[data-style="signal"] .sv-critical{background:#ff4d4f}:root[data-style="signal"] .sv-medium{background:#c8cdd6}:root[data-style="signal"] .sv-low{background:#8a93a3}
 @media (max-width:640px){:root[data-style="signal"] .sg-row{grid-template-columns:minmax(0,1fr);gap:4px}:root[data-style="signal"] .sg-m{display:none}}
 @media (prefers-reduced-motion:reduce){:root[data-style="signal"] .sg-race>div,:root[data-style="signal"] .sg-race i>i{transition:none}}
 /*SIGNAL:END*/
@@ -1680,6 +1688,7 @@ const SECTIONS = [
   { id: "tech-pulse", name: "Pulse", desk: "Tech desk" },
   { id: "producthunt", name: "Product Hunt", desk: "Tech desk" },
   { id: "aws-news", name: "Cloud", desk: "Tech desk" },
+  { id: "security", name: "Security watch", desk: "Tech desk" },
   { id: "layoffs", name: "Layoffs", desk: "Tech desk" }
 ];
 const secOf = id => SECTIONS.find(s => s.id === id) || { id, name: id, desk: id };
@@ -2069,11 +2078,11 @@ function readViewMin(k) {
 /*SIGNALJS:START*/
 /* ---------- Signal front page (data-style="signal") ---------- */
 const SG = { race: null, lay: "month", model: null };
-const SGC = { "tech-news": "#5b73ff", chips: "#ff8a3d", ecosystem: "#8f6bff", "x-desk": "#8a93a3", gadgets: "#9aa1ad", "tech-pulse": "#f0508f", producthunt: "#22b8a8", "aws-news": "#e0a020", layoffs: "#e5484d" };
+const SGC = { "tech-news": "#5b73ff", chips: "#ff8a3d", ecosystem: "#8f6bff", "x-desk": "#8a93a3", gadgets: "#9aa1ad", "tech-pulse": "#f0508f", producthunt: "#22b8a8", "aws-news": "#e0a020", security: "#d6336c", layoffs: "#e5484d" };
 const SGLAB = [["Anthropic", /anthropic|claude|opus|sonnet|haiku/i, "#d97757"], ["OpenAI", /openai|\bgpt|\bo\d\b|sora|codex/i, "#8a93a3"], ["Google", /google|gemini|gemma|deepmind|veo|imagen|lyria|nano banana/i, "#2a78d6"],
   ["Meta", /\bmeta\b|llama|muse/i, "#5b73ff"], ["Mistral", /mistral|magistral|devstral|codestral/i, "#ff8a3d"], ["NVIDIA", /nvidia|nemotron|alpamayo/i, "#4caf50"],
   ["China labs", /deepseek|qwen|alibaba|kimi|moonshot|glm|zhipu|minimax|tencent|\bhy\d|hunyuan|baidu|ernie|bytedance|seed/i, "#e5397a"]];
-const SGS = { chips: "Chips", ecosystem: "Ecosystem", "x-desk": "X", "aws-news": "Cloud", "tech-news": "AI", "tech-pulse": "Pulse" };
+const SGS = { chips: "Chips", ecosystem: "Ecosystem", "x-desk": "X", "aws-news": "Cloud", "tech-news": "AI", "tech-pulse": "Pulse", security: "Security" };
 const sgName = s => SGS[s.id] || s.name;
 const sgDays = (k, n) => editionDates().filter(d => d <= k).slice(-n);
 const sgAge = (st, k) => { if (!st.date) return null; return Math.max(0, Math.round((keyDate(k) - keyDate(st.date)) / 864e5)); };
@@ -2139,6 +2148,13 @@ function readViewSignal(k) {
       : `<div class="sg-hb">${inds.map(([n, v]) => `<span>${esc(n)}</span><i><i style="width:${(v / iMax * 100).toFixed(1)}%"></i></i><b>${v.toLocaleString("en-IN")}</b>`).join("")}</div><p class="sg-note">Jobs cut in the last 6 months, by industry.</p>`}</section>`;
   }
 
+  const sd = ed.security, sc = sd && sd.counts, sit = items(sd).slice(0, 4);
+  const sevC = { critical: "#ff4d4f", high: "#ff9f1c", medium: "#3a4150" };
+  const secw = sd && sit.length ? `<section class="sg-sec"><div class="sg-h"><h2>Security watch</h2>${sc && sc.total ? `<small>${sc.total} new CVEs${sc.feed ? " · " + esc(sdate(sc.feed)) : ""}</small>` : ""}</div>
+    ${sc && sc.total ? `<div class="sg-sbar" role="img" aria-label="${esc(`Severity: ${sc.critical || 0} critical, ${sc.high || 0} high, ${sc.medium || 0} medium`)}">${["critical", "high", "medium"].map(x => `<i style="flex:${+sc[x] || 0};background:${sevC[x]}"></i>`).join("")}</div>
+    <p class="sg-slg"><span><b style="color:#ff7a7c">${+sc.critical || 0}</b> critical</span><span><b style="color:#ffb45c">${+sc.high || 0}</b> high</span><span><b>${+sc.medium || 0}</b> medium</span></p>` : ""}
+    ${sit.map(it => { const v = String(it.sev || "high").toLowerCase(), u = safeUrl(it.url); return `<${u ? `a href="${esc(u)}" target="_blank" rel="noopener noreferrer"` : "div"} class="sg-cve"><span class="sg-sv sv-${esc(v)}">${esc(v.toUpperCase())}</span><span>${esc(it.title)}</span></${u ? "a" : "div"}>`; }).join("")}
+    <p class="sg-note">General CVE news from public feeds. Check your own versions before you act.</p></section>` : "";
   const days14 = sgDays(k, 14), hRows = SECTIONS.map(s => ({ s, v: days14.map(d => items(editionFor(d)[s.id]).length) })).filter(r => r.v.some(Boolean));
   const shade = n => n === 0 ? "0" : n <= 2 ? "1" : n <= 4 ? "2" : n <= 6 ? "3" : "4";
   const heat = `<section class="sg-box"><div class="sg-h"><h2>Section heatmap</h2><small>stories a day, ${esc(sdate(days14[0]))} to ${esc(sdate(k))}</small></div>
@@ -2167,7 +2183,7 @@ function readViewSignal(k) {
       ${brief ? `<div class="sg-player"><button type="button" id="listenBtn" aria-label="${playing ? "Pause the briefing" : "Play the briefing"}">${playing ? "❚❚" : "▶"}</button><div><p><b>Briefing${AUD.on && AUD.k === k ? " · playing" : ""}</b><small>about ${Math.max(1, Math.round(words(brief) / 150))} min</small></p><i class="sg-prog"><i style="width:${AUD.on && AUD.k === k && AUD.el && AUD.el.duration ? (AUD.el.currentTime / AUD.el.duration * 100).toFixed(1) : 0}%"></i></i></div></div>` : ""}</article>
     <section class="sg-wire"><div class="sg-h"><h2>The wire</h2><div class="sg-chips" role="group" aria-label="Filter by section">${chips}</div></div>${rows || `<p class="sg-note" style="padding:16px">No more stories in this section today.</p>`}
       <p class="sg-note" style="padding:10px 18px">Bar: points or upvotes for community stories, freshness for the rest. NEW: filed today.</p></section>
-  </div><aside class="sg-side">${week}${race}${lay}
+  </div><aside class="sg-side">${week}${race}${lay}${secw}
     <section class="sg-box"><div class="sg-h"><h2>Back issues</h2></div><div class="sg-days">${editionDates().slice().reverse().slice(0, 9).map(d => `<button type="button" data-d="${d}" aria-current="${d === k}">${esc(sdate(d))}</button>`).join("")}</div></section></aside></div>
   <section class="sg-ins" aria-label="Insights"><h2 class="sg-ih">Insights</h2><div class="sg-igrid">${heat}${trends}${models}</div></section>`;
 }
@@ -2255,7 +2271,7 @@ $("menuBtn").addEventListener("click", openSheet); $("sheetClose").addEventListe
     const idx = await (await fetch("editions/index.json", { cache: "no-cache" })).json();
     const eds = await Promise.all((idx.editions || []).map(e => fetch(`editions/${e.date}.json`, { cache: "no-cache" }).then(r => r.ok ? r.json() : null).catch(() => null)));
     const out = [];
-    eds.filter(Boolean).forEach(ed => Object.values(ed.sections || {}).forEach(sec => out.push({ id: `${sec.routine}-${ed.date.replace(/-/g, "")}`, routine: sec.routine, status: sec.status, headline: sec.headline, note: sec.note, end: sec.filed, start: sec.filed, items: sec.items || [] })));
+    eds.filter(Boolean).forEach(ed => Object.values(ed.sections || {}).forEach(sec => out.push({ id: `${sec.routine}-${ed.date.replace(/-/g, "")}`, routine: sec.routine, status: sec.status, headline: sec.headline, note: sec.note, counts: sec.counts, end: sec.filed, start: sec.filed, items: sec.items || [] })));
     ST.digests = out;
     eds.filter(Boolean).forEach(ed => { if (ed.briefing) ST.briefs[ed.date] = ed.briefing; });
     try { AUD.days = ((await (await fetch("audio/index.json", { cache: "no-cache" })).json()).days || []); } catch (e) { AUD.days = []; }

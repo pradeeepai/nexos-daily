@@ -10,10 +10,10 @@ if len(args) == 4:  # old style: 4th positional arg is the overrides file
 OV = json.load(open(opt["--ov"])) if opt.get("--ov") else {}
 BRIEF = open(opt["--brief"]).read().strip() if opt.get("--brief") else ""
 DID = DAY.replace("-", "")
-ORDER = ["tech-news", "chips", "ecosystem", "x-desk", "gadgets", "tech-pulse", "producthunt", "aws-news", "layoffs"]
+ORDER = ["tech-news", "chips", "ecosystem", "x-desk", "gadgets", "tech-pulse", "producthunt", "aws-news", "security", "layoffs"]
 PERSONAL = re.compile(r"Pradeep|\bhis\b|wedding|your feed", re.I)
 NAMES = {"tech-news": "AI", "chips": "Chips & Research", "ecosystem": "Claude Ecosystem", "x-desk": "Trending on X",
-         "gadgets": "Gadgets", "tech-pulse": "Pulse", "producthunt": "Product Hunt", "aws-news": "Cloud", "layoffs": "Layoffs"}
+         "gadgets": "Gadgets", "tech-pulse": "Pulse", "producthunt": "Product Hunt", "security": "Security watch", "aws-news": "Cloud", "layoffs": "Layoffs"}
 
 # ---------- load sections ----------
 secs = {}
@@ -26,7 +26,7 @@ for r in ORDER:
         continue
     items = []
     for i, it in enumerate(d.get("items", [])):
-        keys = ["title", "body", "why", "topics", "source", "url", "date"] + (["company", "count", "pct", "country", "location", "industry", "kind"] if r == "layoffs" else [])
+        keys = ["title", "body", "why", "topics", "source", "url", "date"] + (["company", "count", "pct", "country", "location", "industry", "kind"] if r == "layoffs" else []) + (["sev", "cves", "product"] if r == "security" else [])
         o = {k: it[k] for k in keys if k in it}
         o["source"] = o.get("source", "").replace(" · from your feed", "")
         o["_id"] = f"{r}:{i}"
@@ -37,6 +37,7 @@ for r in ORDER:
         items.append(o)
     secs[r] = {"routine": r, "status": d.get("status"), "headline": d.get("headline", ""),
                "filed": d.get("end") or d.get("start"), "note": d.get("note", ""), "items": items}
+    if isinstance(d.get("counts"), dict): secs[r]["counts"] = {k: v for k, v in d["counts"].items() if k in ("critical", "high", "medium", "total", "feed") and isinstance(v, (int, str))}
     if re.search(r"Pradeep", secs[r]["headline"] + secs[r]["note"]):
         raise SystemExit(f"personal text in {r} headline/note")
 

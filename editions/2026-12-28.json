@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "generated": "2026-12-28T05:44:11Z",
+ "generated": "2026-12-28T11:22:06Z",
  "sections": {
   "tech-news": {
    "routine": "tech-news",
@@ -189,6 +189,74 @@
      "date": "2026-12-28"
     }
    ]
+  },
+  "security": {
+   "routine": "security",
+   "status": "done",
+   "headline": "Apache ActiveMQ gets 11 critical and high CVEs, including an auth bypass and remote code execution.",
+   "filed": "2026-12-28T11:25:00Z",
+   "note": "",
+   "items": [
+    {
+     "title": "Apache ActiveMQ: 11 CVEs, 7 critical, incl. auth bypass and code execution",
+     "body": "Tenable lists 11 new critical and high CVEs for Apache ActiveMQ. They include a WebSocket transport flaw that can lead to code execution (CVE-2026-149118), TLS client-certificate bypasses and connection takeover. Fixes are in 5.19.13 and later 6.4 releases; see the Apache advisories.",
+     "why": "Teams that run ActiveMQ brokers should patch first: several flaws work before authentication.",
+     "topics": [
+      "Security"
+     ],
+     "source": "Tenable · 11 CVEs",
+     "url": "https://www.tenable.com/cve/CVE-2026-149118",
+     "date": "2026-12-27",
+     "sev": "critical",
+     "product": "Apache ActiveMQ"
+    },
+    {
+     "title": "Easypanel 2.32.0 and earlier: command injection and missing auth",
+     "body": "Five critical CVEs affect Easypanel 2.32.0 and earlier: OS command injection in tRPC procedures and the serviceLogs WebSocket, path traversal in /api/upload-code, and missing authorization on container endpoints. Version 2.32.2 fixes them.",
+     "why": "Self-hosted Docker panels exposed to the internet are at risk until they run 2.32.2.",
+     "topics": [
+      "Security"
+     ],
+     "source": "Tenable · 5 CVEs",
+     "url": "https://www.tenable.com/cve/CVE-2026-160325",
+     "date": "2026-12-27",
+     "sev": "critical",
+     "product": "Easypanel"
+    },
+    {
+     "title": "HAProxy below 3.4.8: HTTP/2 and HTTP/3 frames crash the process",
+     "body": "Four high CVEs let crafted HTTP/2 CONTINUATION frames, HTTP/2 or HTTP/3 trailers and incomplete HTTP/3 DATA frames crash HAProxy. Upgrade to 3.4.8, or 3.4.9 for CVE-2026-145734.",
+     "why": "Load balancers that run HAProxy with HTTP/2 or QUIC can be knocked offline remotely.",
+     "topics": [
+      "Security"
+     ],
+     "source": "Tenable · 4 CVEs",
+     "url": "https://www.tenable.com/cve/CVE-2026-145759",
+     "date": "2026-12-27",
+     "sev": "high",
+     "product": "HAProxy"
+    },
+    {
+     "title": "Vim below 9.2.1611: crafted files can run shell commands",
+     "body": "One high and three medium CVEs let a modeline, a backtick in an import path or crafted directory names run shell commands. Upgrade Vim to 9.2.1611 or later.",
+     "why": "Vim ships on most Linux servers and images, so a routine package update closes these.",
+     "topics": [
+      "Security"
+     ],
+     "source": "Tenable · 4 CVEs",
+     "url": "https://www.tenable.com/cve/CVE-2026-160591",
+     "date": "2026-12-27",
+     "sev": "high",
+     "product": "Vim"
+    }
+   ],
+   "counts": {
+    "critical": 14,
+    "high": 10,
+    "medium": 26,
+    "total": 50,
+    "feed": "2026-12-27"
+   }
   }
  },
  "briefing": "Good morning. This is The Nexos Daily for Monday, 28 December 2026.\n\nGoogle DeepMind added safeguards to its latest Gemini models, Carbon and Neon. The models now block requests to break widely used cryptography or to weaken its hardness assumptions. Google also updated its Generative AI use policy. The step follows a 2 December advisory from the NSA and CISA, and it is similar to the Claude policy change from earlier this month.\n\nIn security and research, OpenAI posted a preprint in its public math repository that claims a proof of the strong Birch and Swinnerton Dyer conjecture for elliptic curves. No outside expert has checked it yet, so treat it as a claim. A user also quotes a California law that becomes operative on 1 January 2027. It may stop platforms such as Hugging Face from offering generative models without the required disclosures. Its exact effect is not clear yet.\n\nThere was no new Claude ecosystem item today that earlier editions did not already cover.\n\nIn models, Tencent released Hy4.1 flash with post-training for office tasks, front end code and computer use. Tencent reports a 74.9 percent task success rate on OSWorld 2.1. The weights use the Tencent license.\n\nIn chips, Epoch AI estimates that NVIDIA AI chips used 6.8 percent of world EUV lithography capacity in the second quarter of 2026, up from 0.5 percent in early 2023. It projects 8.7 percent by mid 2027. Intel showed the GPU D270 with the Xe3P architecture, 350 watts and up to 480 gigabytes of LPDDR5X memory. Intel says one card reaches almost 1,000 output tokens per second on Qwen 4 35B A3B. WorldFlow, a new research model, generates world states in V JEPA space first and then renders them as video.\n\nIn open source, dav1d version 1.6 speeds up multi-thread AV1 decoding with a mostly lock-free scheduler. The author reports about 12 percent more throughput at 32 threads.\n\nThere were no new AWS launches, no new tech layoffs and no new gadget launches in the last 48 hours. The X desk did not run again, because the X API credits are still used up.\n\nOn GitHub, nvidia simready 3d, a Claude skill that finds and exports props from the NVIDIA SimReady library, leads the new repositories.\n\nThat is the news for today."
