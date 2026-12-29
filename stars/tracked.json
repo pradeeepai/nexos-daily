@@ -2298,11 +2298,12 @@
     "Claude Ecosystem",
     "Trending"
    ],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-29",
    "reported": {
     "2026-12-13": 37860,
     "2026-12-14": 38891,
-    "2026-12-15": 40379
+    "2026-12-15": 40379,
+    "2026-12-29": 45041
    }
   },
   "Dicklesworthstone/destructive_command_guard": {
@@ -2834,12 +2835,13 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-12-29",
    "reported": {
     "2026-11-05": 9659,
     "2026-11-12": 19793,
     "2026-11-14": 21849,
-    "2026-11-18": 26105
+    "2026-11-18": 26105,
+    "2026-12-29": 83496
    }
   },
   "BekirEfeoglu/proof-of-green": {
@@ -4516,7 +4518,7 @@
     "Trending",
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-29",
    "reported": {
     "2026-11-17": 196091,
     "2026-12-13": 207411,
@@ -7228,9 +7230,13 @@
    "kind": "Skill",
    "description": "ui-ux-pro-max-skill passes 157,000 stars",
    "seen_in": [
-    "Claude Ecosystem"
+    "Claude Ecosystem",
+    "Trending"
    ],
-   "last_seen": "2026-12-03"
+   "last_seen": "2026-12-29",
+   "reported": {
+    "2026-12-29": 174878
+   }
   },
   "aws/credential-daemon": {
    "first_seen": "2026-12-03",
@@ -7438,11 +7444,12 @@
     "Claude Ecosystem",
     "Trending"
    ],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-29",
    "reported": {
     "2026-12-13": 83835,
     "2026-12-14": 83978,
-    "2026-12-15": 84480
+    "2026-12-15": 84480,
+    "2026-12-29": 88504
    }
   },
   "xikhar/pixelcore": {
@@ -8250,11 +8257,12 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-29",
    "reported": {
     "2026-12-09": 20129,
     "2026-12-13": 23101,
-    "2026-12-14": 23375
+    "2026-12-14": 23375,
+    "2026-12-29": 28157
    }
   },
   "magnitudedev/magnitude": {
@@ -8274,16 +8282,17 @@
   },
   "BitterSecurity/Decepticon": {
    "first_seen": "2026-12-09",
-   "kind": "Other",
+   "kind": "Agent framework",
    "description": "Autonomous hacking agent for red team work.",
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-29",
    "reported": {
     "2026-12-09": 8257,
     "2026-12-13": 11270,
-    "2026-12-15": 14036
+    "2026-12-15": 14036,
+    "2026-12-29": 28389
    }
   },
   "Infisical/infisical": {
@@ -8817,16 +8826,17 @@
   },
   "BaaRai/ARTEX": {
    "first_seen": "2026-12-13",
-   "kind": "Other",
+   "kind": "Agent framework",
    "description": "Self-hosted AI penetration testing system that works with different models.",
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-29",
    "reported": {
     "2026-12-13": 39126,
     "2026-12-14": 39669,
-    "2026-12-15": 41674
+    "2026-12-15": 41674,
+    "2026-12-29": 56521
    }
   },
   "langbot-app/LangBot": {
@@ -8836,11 +8846,12 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-29",
    "reported": {
     "2026-12-13": 23876,
     "2026-12-14": 24395,
-    "2026-12-15": 24786
+    "2026-12-15": 24786,
+    "2026-12-29": 27712
    }
   },
   "zed-industries/gpui": {
@@ -8917,11 +8928,12 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-29",
    "reported": {
     "2026-12-13": 177676,
     "2026-12-14": 179499,
-    "2026-12-15": 183189
+    "2026-12-15": 183189,
+    "2026-12-29": 220317
    }
   },
   "VoltAgent/awesome-design-md": {
@@ -8931,10 +8943,11 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-29",
    "reported": {
     "2026-12-13": 139644,
-    "2026-12-14": 140102
+    "2026-12-14": 140102,
+    "2026-12-29": 147993
    }
   },
   "jesdga95/basalt": {
@@ -8944,9 +8957,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-29",
    "reported": {
-    "2026-12-13": 6432
+    "2026-12-13": 6432,
+    "2026-12-29": 10794
    }
   },
   "PurpleDoubleD/locally-uncensored": {
@@ -11422,6 +11436,198 @@
    "last_seen": "2026-12-28",
    "reported": {
     "2026-12-28": 23
+   }
+  },
+  "Panniantong/Agent-Reach": {
+   "first_seen": "2026-12-29",
+   "kind": "Dev tool",
+   "description": "A command-line tool that lets an AI agent read and search Twitter, Reddit, YouTube, GitHub and other sites without API fees.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-29",
+   "reported": {
+    "2026-12-29": 128747
+   }
+  },
+  "Thysrael/Horizon": {
+   "first_seen": "2026-12-29",
+   "kind": "Other",
+   "description": "A personal AI news radar that filters news into a short feed.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-29",
+   "reported": {
+    "2026-12-29": 22746
+   }
+  },
+  "0x0funky/agent-sprite-forge": {
+   "first_seen": "2026-12-29",
+   "kind": "Skill",
+   "description": "Agent skills that turn a request into 2D game art, maps and browser games.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-29",
+   "reported": {
+    "2026-12-29": 10943
+   }
+  },
+  "opendatalab/MinerU": {
+   "first_seen": "2026-12-29",
+   "kind": "AI infra",
+   "description": "Converts PDFs and Office files into LLM-ready Markdown or JSON for agent workflows.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-29",
+   "reported": {
+    "2026-12-29": 88405
+   }
+  },
+  "lusor-ai/lusor": {
+   "first_seen": "2026-12-29",
+   "kind": "AI infra",
+   "description": "Runs real iPhones and Android devices in the cloud so agents can use mobile apps.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-29",
+   "reported": {
+    "2026-12-29": 2658
+   }
+  },
+  "sergebulaev/linkedin-skills": {
+   "first_seen": "2026-12-29",
+   "kind": "Skill",
+   "description": "Twelve Claude Code and Codex skills for LinkedIn posts, comments and feed analysis.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-29",
+   "reported": {
+    "2026-12-29": 8982
+   }
+  },
+  "thisnick/agent-wechat": {
+   "first_seen": "2026-12-29",
+   "kind": "Dev tool",
+   "description": "An open source WeChat client with a CLI and API for desktop use and AI agents.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-29",
+   "reported": {
+    "2026-12-29": 3740
+   }
+  },
+  "NVIDIA/warp": {
+   "first_seen": "2026-12-29",
+   "kind": "AI infra",
+   "description": "A Python framework for GPU-accelerated simulation, robotics and machine learning.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-29",
+   "reported": {
+    "2026-12-29": 8734
+   }
+  },
+  "yushui2022/Moltskin-Browser": {
+   "first_seen": "2026-12-29",
+   "kind": "Dev tool",
+   "description": "An open source fingerprint browser on patched Chromium with isolated profiles and a local runtime for AI agents.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-29",
+   "reported": {
+    "2026-12-29": 1738
+   }
+  },
+  "Ray-lea/Argus": {
+   "first_seen": "2026-12-29",
+   "kind": "Other",
+   "description": "A modern Windows task manager built with Rust and GPUI.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-29",
+   "reported": {
+    "2026-12-29": 41979
+   }
+  },
+  "kalil0321/reverse-api-engineer": {
+   "first_seen": "2026-12-29",
+   "kind": "Dev tool",
+   "description": "Turns any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-29",
+   "reported": {
+    "2026-12-29": 14742
+   }
+  },
+  "Leonxlnx/cinetic": {
+   "first_seen": "2026-12-29",
+   "kind": "Skill",
+   "description": "Makes launch films and motion design from code, directed by a coding agent.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-29",
+   "reported": {
+    "2026-12-29": 15235
+   }
+  },
+  "google/GNM": {
+   "first_seen": "2026-12-29",
+   "kind": "Model",
+   "description": "An open set of parametric human models and perception tools, starting with GNM Head.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-29",
+   "reported": {
+    "2026-12-29": 11078
+   }
+  },
+  "HKUDS/Vibe-Trading": {
+   "first_seen": "2026-12-29",
+   "kind": "Agent framework",
+   "description": "A personal trading agent.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-29",
+   "reported": {
+    "2026-12-29": 44631
+   }
+  },
+  "fastrepl/anarlog": {
+   "first_seen": "2026-12-29",
+   "kind": "Other",
+   "description": "An open source, local-first AI notepad for private meetings, written in Rust.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-29",
+   "reported": {
+    "2026-12-29": 15176
+   }
+  },
+  "openhackai/OpenHack": {
+   "first_seen": "2026-12-29",
+   "kind": "Agent framework",
+   "description": "An open source pentest harness for AI agents.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-29",
+   "reported": {
+    "2026-12-29": 6492
    }
   }
  }

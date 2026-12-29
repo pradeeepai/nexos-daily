@@ -1,6 +1,20 @@
 {
  "entries": [
   {
+   "date": "2026-12-28",
+   "company": "Karsun Solutions",
+   "count": 235,
+   "count_text": "",
+   "pct": null,
+   "location": "Herndon, Virginia; remote staff in several states",
+   "country": "United States",
+   "industry": "IT services",
+   "kind": "layoff",
+   "confirmed": true,
+   "source": "Diya TV",
+   "url": "https://diyatvusa.com/karsun-solutions-to-lay-off-235-employees-in-2027/"
+  },
+  {
    "date": "2026-12-25",
    "company": "Plaud",
    "count": 40,
@@ -2521,5 +2535,5 @@
    "url": "https://golayoffs.com/tech-layoff-tracker/"
   }
  ],
- "updated": "2026-12-27T02:57:51Z"
+ "updated": "2026-12-29T02:52:11Z"
 }

@@ -1,0 +1,357 @@
+{
+ "date": "2026-12-29",
+ "generated": "2026-12-29T02:52:11Z",
+ "sections": {
+  "tech-news": {
+   "routine": "tech-news",
+   "status": "done",
+   "headline": "A Reddit post says Claude Desktop ran a 136-field device inspection module called Umber Finch, and a newer app build removes it.",
+   "filed": "2026-12-29T02:17:06Z",
+   "note": "No major-lab model release was found dated 28 December. Sources for 21-25 December items are stored copies. The Hacker News front page for 28 December had no AI story.",
+   "items": [
+    {
+     "title": "Claude Desktop 'Umber Finch' device inspection module reported and removed",
+     "body": "A post on r/ClaudeAI (7,731 votes, 570 comments) says Claude Desktop contained a module named Umber Finch. The post says it ran 153 system queries on Windows and built a 136-field report. The fields cover device IDs, hardware, network, security settings and VM or cloud indicators. The post says the latest app build (20.3155.2) removed the module. Anthropic has not confirmed this in the sources I read.",
+     "why": "Teams that deploy Claude Desktop on managed machines need to know what device data the app collects.",
+     "topics": [
+      "Claude",
+      "Security"
+     ],
+     "source": "Reddit · r/ClaudeAI · 7731 upvotes · 570 comments",
+     "url": "https://www.reddit.com/r/ClaudeAI/comments/1yvfv1d/umber_finch_claude_desktop_literally_installs/",
+     "date": "2026-12-28",
+     "also": [
+      {
+       "section": "Pulse",
+       "source": "Hacker News · 2,939 points · 768 comments",
+       "url": "https://news.ycombinator.com/item?id=51080837"
+      }
+     ]
+    },
+    {
+     "title": "Claude API adds Resumable Messages in beta",
+     "body": "Resumable Messages is in beta with the header value resumption-2026-10-08. It continues responses that stopped at max_tokens, a server timeout or pause_turn. The same release note adds Claude Tag API control of a Bundle's service credentials and allowed or blocked domains (beta).",
+     "why": "Agent code can continue a response that stopped at max_tokens, a server timeout or pause_turn instead of restarting the call.",
+     "topics": [
+      "Claude",
+      "Agents"
+     ],
+     "source": "Claude API release notes · 22 Dec",
+     "url": "https://platform.claude.com/docs/en/release-notes/overview",
+     "date": "2026-12-22"
+    }
+   ]
+  },
+  "chips": {
+   "routine": "chips",
+   "status": "done",
+   "headline": "HBM supply for 2027 is sold out, and Micron expects the HBM market to near $200B in 2027.",
+   "filed": "2026-12-29T02:17:06Z",
+   "note": "Little chip news dated in the last 48 hours was reachable. Three items come from a 23 December roundup. The two papers have titles and votes only.",
+   "items": [
+    {
+     "title": "HBM 2027 supply committed; market forecast near $200B",
+     "body": "SK hynix, Samsung and Micron have committed their 2027 HBM output. Micron expects the HBM market to approach $200B in 2027, about three times 2026. TrendForce forecasts a 121% rise in average selling price. HBM4 was 60% of Samsung's HBM revenue in Q3. SK hynix expects HBM4 to pass HBM3E in Q4.",
+     "why": "HBM supply sets the limit on GPU and accelerator availability for AWS and other cloud buyers in 2027.",
+     "topics": [
+      "Chips",
+      "Data centers"
+     ],
+     "source": "The CODEW, AI Infrastructure Watch, 23 Dec (stored copy)",
+     "url": "https://www.thecodew.com/2026/12/ai-infrastructure-watch-december-23-2026.html",
+     "date": "2026-12-23"
+    },
+    {
+     "title": "NVIDIA Quantum-X Photonics co-packaged optics switch ships",
+     "body": "NVIDIA's Quantum-X Photonics Q3450-LD is its first co-packaged optics switch. It has 144 ports at 800G. It is shipping, and Lambda has adopted it. NVIDIA also says it will supply complete Vera Rubin systems to regional cloud providers.",
+     "why": "Co-packaged optics cut the power and size of cluster networking for large GPU systems.",
+     "topics": [
+      "NVIDIA",
+      "Data centers"
+     ],
+     "source": "The CODEW, AI Infrastructure Watch, 23 Dec (stored copy)",
+     "url": "https://www.thecodew.com/2026/12/ai-infrastructure-watch-december-23-2026.html",
+     "date": "2026-12-23"
+    },
+    {
+     "title": "Angle-Scheduled Muon: explicit schedule for the Muon optimizer",
+     "body": "AMAP-ML posted this paper. It was the top trending paper on Hugging Face Papers with 34 upvotes. The page shows no abstract, so the claim here comes from the title: an explicit schedule replaces implicit step decay in Muon. No benchmark numbers were available.",
+     "why": "A training method that replaces implicit step decay may change how teams tune large training runs.",
+     "topics": [
+      "AI research",
+      "Architecture"
+     ],
+     "source": "Hugging Face Papers trending · AMAP-ML · 34 upvotes",
+     "url": "https://huggingface.co/papers",
+     "date": "2026-12-28"
+    },
+    {
+     "title": "NumericBridge: fixing numeric differences across GPU and NPU stacks",
+     "body": "FreedomAI posted this paper on Hugging Face Papers with 9 upvotes. The title says it reduces numerical discrepancies in GPU and NPU software stacks at scale. The page shows no abstract and no numbers.",
+     "why": "Teams that train or serve on mixed accelerators need matching numeric results across hardware.",
+     "topics": [
+      "AI research",
+      "Chips"
+     ],
+     "source": "Hugging Face Papers trending · FreedomAI · 9 upvotes",
+     "url": "https://huggingface.co/papers",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  "ecosystem": {
+   "routine": "ecosystem",
+   "status": "done",
+   "headline": "Anthropic's official skills repo passes 212k GitHub stars.",
+   "filed": "2026-12-29T02:17:06Z",
+   "note": "GitHub data came from search and page copies. Star growth was not available. No install commands were shown in the sources.",
+   "items": [
+    {
+     "title": "anthropics/skills passes 212k GitHub stars",
+     "body": "The official Anthropic repo holds the skills folder, a spec, a template and a .claude-plugin folder. It had 212.3k stars and 67 commits on the page copy I read. Growth rate is not known.",
+     "why": "This is the official source of Claude skills and a base for team skill libraries.",
+     "topics": [
+      "Skills",
+      "Plugins"
+     ],
+     "source": "GitHub · anthropics · 212.3k stars",
+     "url": "https://github.com/anthropics/skills",
+     "date": "2026-12-26"
+    }
+   ]
+  },
+  "tech-pulse": {
+   "routine": "tech-pulse",
+   "status": "done",
+   "headline": "Developers focused on the Claude Desktop hidden device check, the Ansible Galaxy breach and the OpenSSH 10.7 release.",
+   "filed": "2026-12-29T02:23:00Z",
+   "note": "Reddit data came through Composio. WebFetch returned old copies of some pages, so Hacker News and GitHub data came from the cloud browser.",
+   "items": [
+    {
+     "title": "Ansible Galaxy registry breach: collections may need an integrity check",
+     "body": "Lava Security reports that an attacker used a zero-day flaw to compromise Ansible Galaxy production infrastructure on 7 December 2026. Lava found the attack on 26 December and reported it to Red Hat Product Security. The Ansible Community team confirmed an incident on 28 December. The site is offline, and nobody has yet confirmed that any collection was changed. Lava advises teams to compare SHA-256 checksums of collections downloaded since 7 December and to rotate credentials if a difference has no explanation.",
+     "why": "Teams that pull Ansible collections in CI/CD pipelines must check what they downloaded since 7 December.",
+     "topics": [
+      "DevOps",
+      "Security"
+     ],
+     "source": "Hacker News · 445 points · 100 comments",
+     "url": "https://news.ycombinator.com/item?id=51090466",
+     "date": "2026-12-28"
+    },
+    {
+     "title": "OpenSSH 10.7 fixes a client use-after-free and changes defaults",
+     "body": "OpenSSH 10.7 came out on 28 December 2026. It fixes a client-side use-after-free that a hostile server can trigger in the non-default '-O proxy' multiplexing mode. It also fixes a Kerberos ticket substitution issue and closes an RSA/SHA-1 bypass of PubkeyAcceptedAlgorithms. Ssh-keygen now defaults to ECDSA on NIST P-384. The release also adds post-quantum composite signatures. Several changes are incompatible, for example the new limit of 256 KiB per authorized_keys line.",
+     "why": "Admins who upgrade OpenSSH must read the incompatible changes before they roll out the release.",
+     "topics": [
+      "DevOps",
+      "Security"
+     ],
+     "source": "Hacker News · 521 points · 141 comments",
+     "url": "https://www.openssh.org/releasenotes.html",
+     "date": "2026-12-28"
+    },
+    {
+     "title": "FastAPI adds built-in MCP server support through FastMCP",
+     "body": "FastAPI now creates an MCP server with 'app.mcp()'. Install it with 'uv add \"fastapi[standard,mcp]\"'. The server runs at /mcp over Streamable HTTP, and the decorator '@mcp.tool' exposes a function as a tool. By default, anyone who can reach the server can call its tools, and FastAPI dependencies do not apply to MCP tools. Pass a FastMCP auth provider with 'app.mcp(auth=...)' to protect it.",
+     "why": "Python teams can expose existing API functions as MCP tools with a few lines of code.",
+     "topics": [
+      "MCP",
+      "AI tools"
+     ],
+     "source": "Hacker News · 198 points · 45 comments",
+     "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
+     "date": "2026-12-28"
+    },
+    {
+     "title": "Unsloth releases Qwen4 Dynamic v3.5 GGUFs for local use",
+     "body": "Unsloth announced Qwen4 Dynamic v3.5 GGUF files on r/LocalLLaMA. The post reached 498 upvotes. The Unsloth repository describes a tool to run and train LLMs and diffusion models locally, with GGUF and MLX support. The repository has 85,627 stars.",
+     "why": "Engineers who run open models locally get new quantized Qwen4 files.",
+     "topics": [
+      "Open models",
+      "AI tools"
+     ],
+     "source": "r/LocalLLaMA · 498 upvotes · 113 comments",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yvptcd/introducing_qwen4_dynamic_v35_unsloth_ggufs/",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  "producthunt": {
+   "routine": "producthunt",
+   "status": "done",
+   "headline": "AI Engineering from Scratch, a free open source AI curriculum with an MCP server, ranked number 1 on Product Hunt.",
+   "filed": "2026-12-29T02:23:00Z",
+   "note": "I read yesterday's leaderboard. Today's launches were not read, and the product pages loaded older copies.",
+   "items": [
+    {
+     "title": "AI Engineering from Scratch: free open source lessons from neural nets to agents",
+     "body": "The course is free and MIT-licensed. It starts with a neural network in Python, then covers a tokenizer, a small GPT and a coding agent that edits files and runs tests. It has 79 projects and six books as PDF or EPUB. Lessons run in the browser, and an MCP server lets Claude Code, Codex or Cursor act as a tutor. Rohit Ghumare made it.",
+     "why": "Engineers who move into AI work get a free, hands-on path from basics to a coding agent.",
+     "topics": [
+      "Open source",
+      "AI tools",
+      "MCP"
+     ],
+     "source": "Product Hunt · 227 upvotes · 20 comments",
+     "url": "https://www.producthunt.com/products/ai-engineering-from-scratch",
+     "date": "2026-12-28"
+    },
+    {
+     "title": "Lanes by Polylane: agents that fix software drift with pull requests",
+     "body": "Lanes are autonomous agents that watch a goal, for example a checkout time under 300 milliseconds. They find the cause of drift, open a fix pull request and check that the metric recovers. Polylane connects code, infrastructure and observability data and offers MCP server endpoints. The page does not state the price.",
+     "why": "Platform teams can test agents that tie code, infrastructure and observability data to a target metric.",
+     "topics": [
+      "Agents",
+      "DevOps",
+      "Dev tools"
+     ],
+     "source": "Product Hunt · 107 upvotes · 3 comments",
+     "url": "https://www.producthunt.com/products/polylane",
+     "date": "2026-12-28"
+    },
+    {
+     "title": "visiongrep: command-line image search for coding agents",
+     "body": "visiongrep is a command-line tool written in Rust. It runs CLIP locally and returns ranked file paths for a text description, an example photo, or both. Uday made it, and it is free and open source under the MIT license. No upload or API key is needed. Prebuilt binaries exist for Apple Silicon and Linux.",
+     "why": "Agents can find images in a project folder by text or example photo, with no cloud upload.",
+     "topics": [
+      "Dev tools",
+      "Open source",
+      "AI tools"
+     ],
+     "source": "Product Hunt · 87 upvotes · 15 comments",
+     "url": "https://www.producthunt.com/products/visiongrep",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  "aws-news": {
+   "routine": "aws-news",
+   "status": "done",
+   "headline": "AWS Quick adds Flows, research and upgraded agents in GovCloud (US-West).",
+   "filed": "2026-12-29T02:23:00Z",
+   "note": "AWS posted few launches over the holiday weekend. The AWS blog pages loaded old copies, so the What's New feed was the main source.",
+   "items": [
+    {
+     "title": "AWS Quick adds Flows, research and upgraded agents in GovCloud (US-West)",
+     "body": "AWS Quick now offers Flows, research and upgraded chat agents in AWS GovCloud (US-West). Flows builds on-demand or scheduled automations from a chat description. Research writes cited reports from a single question. Data and model inference stay in the Region. The launch also adds Microsoft 365 GCC High connectivity.",
+     "why": "Government teams get Quick automations and cited research reports inside the GovCloud boundary.",
+     "topics": [
+      "Agents",
+      "Security"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-flows-govcloud-west/",
+     "date": "2026-12-28"
+    },
+    {
+     "title": "AWS IoT Core accepts P-384 server certificates for custom domains",
+     "body": "AWS IoT Core now accepts ECDSA P-384 server certificates for custom domains. AWS states that P-384 gives 192-bit security strength, against 112-bit for RSA 2048 and 128-bit for P-256. The feature is available in all Regions that offer IoT Core, at no extra cost. Check that your device TLS libraries support P-384 before you switch.",
+     "why": "IoT teams can move custom-domain endpoints to a stronger elliptic curve if their devices support it.",
+     "topics": [
+      "Security"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iot-core-p384-custom-domain/",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  "security": {
+   "routine": "security",
+   "status": "done",
+   "headline": "node-forge has 11 high-severity flaws in certificate and TLS checks, fixed in versions 1.4.5 and 1.4.6.",
+   "filed": "2026-12-29T02:23:00Z",
+   "note": "The CISA Known Exploited Vulnerabilities feed did not load, so I did not check exploit status. Counts cover the CVEs updated on 2026-12-29 on the first Tenable page. Items below also include critical and high CVEs updated on 2026-12-28.",
+   "items": [
+    {
+     "title": "node-forge: 11 high flaws in certificate and TLS checks",
+     "body": "Eleven high-severity flaws affect node-forge name constraints, session caching, RSA parsing and PKCS#12 handling. Some let a certificate pass checks that it should fail, and some cause hangs or high CPU use. For example, CVE-2026-161290 ignores a trailing dot in name constraints, which can enable host impersonation. Fixes are in 1.4.5 and 1.4.6.",
+     "why": "Node.js teams that use node-forge for TLS or certificate checks should upgrade to 1.4.6.",
+     "topics": [
+      "Security"
+     ],
+     "source": "Tenable · 11 CVEs",
+     "url": "https://www.tenable.com/cve/CVE-2026-161290",
+     "date": "2026-12-28",
+     "sev": "high",
+     "product": "node-forge"
+    },
+    {
+     "title": "ArangoDB: 9 critical and high flaws, including auth bypass",
+     "body": "Four critical and five high flaws affect authentication, Foxx services, task execution and self-hosted JavaScript. CVE-2026-161269 lets an ES256 JWT accept a public key as an HMAC key, which enables an authentication bypass. Fixes span versions 3.12.9 to 3.12.13.",
+     "why": "Teams that run ArangoDB should upgrade to 3.12.13, which carries the fixes for this group.",
+     "topics": [
+      "Security"
+     ],
+     "source": "Tenable · 9 CVEs",
+     "url": "https://www.tenable.com/cve/CVE-2026-161269",
+     "date": "2026-12-28",
+     "sev": "critical",
+     "product": "ArangoDB"
+    },
+    {
+     "title": "PaperCut MF: unauthenticated code execution and 2 more flaws",
+     "body": "CVE-2026-160619 is critical: the MF integration deserializes untrusted data, which allows unauthenticated code execution. CVE-2026-160616 is high: the external API skips permission checks, so non-privileged users can change settings. CVE-2026-160618 is medium: the scan-job folder is not validated, which allows arbitrary file writes. The Tenable page does not list fixed versions.",
+     "why": "Admins of print management servers should check the vendor advisory for fixed versions.",
+     "topics": [
+      "Security"
+     ],
+     "source": "Tenable · 3 CVEs",
+     "url": "https://www.tenable.com/cve/CVE-2026-160619",
+     "date": "2026-12-29",
+     "sev": "critical",
+     "product": "PaperCut MF/NG"
+    },
+    {
+     "title": "Velociraptor: GUI TLS flaw lets an attacker act as another user",
+     "body": "CVE-2026-147839 affects how the Velociraptor GUI handles TLS certificates. An attacker can authenticate as another user. The Tenable page does not list a fixed version.",
+     "why": "Incident response teams that run Velociraptor should review the vendor advisory.",
+     "topics": [
+      "Security"
+     ],
+     "source": "Tenable · 1 CVE",
+     "url": "https://www.tenable.com/cve/CVE-2026-147839",
+     "date": "2026-12-29",
+     "sev": "high",
+     "product": "Velociraptor"
+    }
+   ],
+   "counts": {
+    "critical": 1,
+    "feed": "2026-12-29",
+    "high": 3,
+    "medium": 5,
+    "total": 9
+   }
+  },
+  "layoffs": {
+   "routine": "layoffs",
+   "status": "done",
+   "headline": "Karsun Solutions plans to lay off 235 employees after losing its FAA software contract.",
+   "filed": "2026-12-29T02:23:00Z",
+   "note": "Tracker pages showed no other new tech layoffs. The Karsun report comes from a small news site that cites a Virginia WARN notice, so treat the number as reported.",
+   "items": [
+    {
+     "title": "Karsun Solutions to lay off 235 employees in 2027",
+     "body": "Karsun Solutions, a federal contractor in Herndon, Virginia, plans to cut 235 jobs in 2027. The report cites a WARN notice filed with Virginia officials. The cuts affect software developers, business analysts, engineers and project managers, many of them remote. The company ran a five-year, $445 million FAA software delivery contract, and the FAA gave the successor contract to Deloitte Consulting. The FAA-related unit in Herndon is expected to shut down.",
+     "why": "The cut shows how the loss of one federal software contract can remove a whole operating unit.",
+     "topics": [
+      "Layoffs"
+     ],
+     "source": "Diya TV · Virginia WARN notice",
+     "url": "https://diyatvusa.com/karsun-solutions-to-lay-off-235-employees-in-2027/",
+     "date": "2026-12-28",
+     "company": "Karsun Solutions",
+     "count": 235,
+     "pct": null,
+     "country": "United States",
+     "location": "Herndon, Virginia; remote staff in several states",
+     "industry": "IT services",
+     "kind": "layoff"
+    }
+   ]
+  }
+ },
+ "briefing": "Good morning. This is The Nexos Daily for Tuesday, the twenty-ninth of December.\n\nThe lead story comes from the Claude community. A post on the Claude subreddit says Claude Desktop held a module called Umber Finch. The post says the module ran one hundred fifty-three system queries on Windows and built a device report with one hundred thirty-six fields. On Hacker News, the story reached almost three thousand points. Posts say an Anthropic employee linked the check to account resellers. The newest app build, twenty point three one five five point two, removes the module. Anthropic has not confirmed the details in a public statement yet. Teams that deploy Claude Desktop on managed machines should follow this story.\n\nSecurity next. The Ansible Galaxy registry reports a breach, so teams that pull collections in their pipelines should check them. OpenSSH ten point seven fixes a client use-after-free flaw and changes some defaults. In the Security watch, node-forge gets eleven high-severity flaws in certificate and TLS checks. The fixes are in versions one point four point five and one point four point six. ArangoDB also gets nine critical and high flaws, including an authentication bypass.\n\nIn the Claude ecosystem, the Claude API adds Resumable Messages in beta. Agent code can now continue a response that stopped at the token limit or a server timeout. The official Anthropic skills repository passes two hundred twelve thousand GitHub stars. And FastAPI adds built-in MCP server support through FastMCP, so Python teams can expose their API functions as MCP tools.\n\nIn chips, the three big memory makers have committed their full twenty twenty-seven HBM output. Micron expects the HBM market to near two hundred billion dollars next year. NVIDIA ships its first co-packaged optics switch, Quantum-X Photonics, with one hundred forty-four ports at eight hundred gigabits.\n\nOn AWS, Quick adds Flows, research and upgraded agents in the GovCloud US-West Region. IoT Core now accepts P-three-eighty-four server certificates for custom domains.\n\nOn layoffs, federal contractor Karsun Solutions plans to cut two hundred thirty-five jobs in twenty twenty-seven.\n\nOn Product Hunt, AI Engineering from Scratch offers free, open source lessons, from a first neural network to a working coding agent.\n\nThe top trending repository today is Agent-Reach. It lets an AI agent read and search Twitter, Reddit, YouTube and GitHub, and it gained more than two thousand stars in a day.\n\nThat is the briefing. Every story links to its source on the site."
+}

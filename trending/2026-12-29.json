@@ -1,0 +1,340 @@
+{
+ "date": "2026-12-29",
+ "generated": "2026-12-29T02:52:11Z",
+ "headline": "Panniantong/Agent-Reach gained 2,232 stars today, the most on GitHub Trending.",
+ "periods": {
+  "daily": {
+   "topics": [
+    "Agent skills",
+    "Agent web access",
+    "Autonomous security agents",
+    "Document parsing for LLMs",
+    "Mobile agent infrastructure"
+   ],
+   "repos": [
+    {
+     "repo": "Panniantong/Agent-Reach",
+     "url": "https://github.com/Panniantong/Agent-Reach",
+     "description": "A command-line tool that lets an AI agent read and search Twitter, Reddit, YouTube, GitHub and other sites without API fees.",
+     "kind": "Dev tool",
+     "language": "Python",
+     "stars": 128747,
+     "gained": 2232,
+     "source": "GitHub Trending"
+    },
+    {
+     "repo": "Thysrael/Horizon",
+     "url": "https://github.com/Thysrael/Horizon",
+     "description": "A personal AI news radar that filters news into a short feed.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 22747,
+     "gained": 1853,
+     "source": "GitHub Trending"
+    },
+    {
+     "repo": "BitterSecurity/Decepticon",
+     "url": "https://github.com/BitterSecurity/Decepticon",
+     "description": "An autonomous hacking agent for red team work.",
+     "kind": "Agent framework",
+     "language": "Python",
+     "stars": 28389,
+     "gained": 1546,
+     "source": "GitHub Trending"
+    },
+    {
+     "repo": "0x0funky/agent-sprite-forge",
+     "url": "https://github.com/0x0funky/agent-sprite-forge",
+     "description": "Agent skills that turn a request into 2D game art, maps and browser games.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 10945,
+     "gained": 1492,
+     "source": "GitHub Trending"
+    },
+    {
+     "repo": "opendatalab/MinerU",
+     "url": "https://github.com/opendatalab/MinerU",
+     "description": "Converts PDFs and Office files into LLM-ready Markdown or JSON for agent workflows.",
+     "kind": "AI infra",
+     "language": "Python",
+     "stars": 88405,
+     "gained": 1071,
+     "source": "GitHub Trending"
+    },
+    {
+     "repo": "lusor-ai/lusor",
+     "url": "https://github.com/lusor-ai/lusor",
+     "description": "Runs real iPhones and Android devices in the cloud so agents can use mobile apps.",
+     "kind": "AI infra",
+     "language": "TypeScript",
+     "stars": 2658,
+     "gained": 920,
+     "source": "GitHub Trending"
+    },
+    {
+     "repo": "sergebulaev/linkedin-skills",
+     "url": "https://github.com/sergebulaev/linkedin-skills",
+     "description": "Twelve Claude Code and Codex skills for LinkedIn posts, comments and feed analysis.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 8982,
+     "gained": 910,
+     "source": "GitHub Trending"
+    },
+    {
+     "repo": "thisnick/agent-wechat",
+     "url": "https://github.com/thisnick/agent-wechat",
+     "description": "An open source WeChat client with a CLI and API for desktop use and AI agents.",
+     "kind": "Dev tool",
+     "language": "Rust",
+     "stars": 3740,
+     "gained": 841,
+     "source": "GitHub Trending"
+    },
+    {
+     "repo": "NVIDIA/warp",
+     "url": "https://github.com/NVIDIA/warp",
+     "description": "A Python framework for GPU-accelerated simulation, robotics and machine learning.",
+     "kind": "AI infra",
+     "language": "Python",
+     "stars": 8734,
+     "gained": 680,
+     "source": "GitHub Trending"
+    },
+    {
+     "repo": "yushui2022/Moltskin-Browser",
+     "url": "https://github.com/yushui2022/Moltskin-Browser",
+     "description": "An open source fingerprint browser on patched Chromium with isolated profiles and a local runtime for AI agents.",
+     "kind": "Dev tool",
+     "language": "Python",
+     "stars": 1738,
+     "gained": 532,
+     "source": "GitHub Trending"
+    }
+   ]
+  },
+  "weekly": {
+   "topics": [
+    "Agent skills",
+    "Coding-agent tools",
+    "Security agents",
+    "Local-first AI apps",
+    "Agent design tools"
+   ],
+   "repos": [
+    {
+     "repo": "Ray-lea/Argus",
+     "url": "https://github.com/Ray-lea/Argus",
+     "description": "A modern Windows task manager built with Rust and GPUI.",
+     "kind": "Other",
+     "language": "Rust",
+     "stars": 41979,
+     "gained": 10904,
+     "source": "GitHub Trending"
+    },
+    {
+     "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+     "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+     "description": "An AI skill that gives coding agents design knowledge for UI and UX work.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 174878,
+     "gained": 8272,
+     "source": "GitHub Trending"
+    },
+    {
+     "repo": "kalil0321/reverse-api-engineer",
+     "url": "https://github.com/kalil0321/reverse-api-engineer",
+     "description": "Turns any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+     "kind": "Dev tool",
+     "language": "Python",
+     "stars": 14742,
+     "gained": 7825,
+     "source": "GitHub Trending"
+    },
+    {
+     "repo": "Leonxlnx/cinetic",
+     "url": "https://github.com/Leonxlnx/cinetic",
+     "description": "Makes launch films and motion design from code, directed by a coding agent.",
+     "kind": "Skill",
+     "language": "TypeScript",
+     "stars": 15235,
+     "gained": 6968,
+     "source": "GitHub Trending"
+    },
+    {
+     "repo": "Thysrael/Horizon",
+     "url": "https://github.com/Thysrael/Horizon",
+     "description": "A personal AI news radar that filters news into a short feed.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 22746,
+     "gained": 6163,
+     "source": "GitHub Trending"
+    },
+    {
+     "repo": "google/GNM",
+     "url": "https://github.com/google/GNM",
+     "description": "An open set of parametric human models and perception tools, starting with GNM Head.",
+     "kind": "Model",
+     "language": "Python",
+     "stars": 11078,
+     "gained": 5340,
+     "source": "GitHub Trending"
+    },
+    {
+     "repo": "HKUDS/Vibe-Trading",
+     "url": "https://github.com/HKUDS/Vibe-Trading",
+     "description": "A personal trading agent.",
+     "kind": "Agent framework",
+     "language": "Python",
+     "stars": 44631,
+     "gained": 3228,
+     "source": "GitHub Trending"
+    },
+    {
+     "repo": "0x0funky/agent-sprite-forge",
+     "url": "https://github.com/0x0funky/agent-sprite-forge",
+     "description": "Agent skills that turn a request into 2D game art, maps and browser games.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 10943,
+     "gained": 3153,
+     "source": "GitHub Trending"
+    },
+    {
+     "repo": "fastrepl/anarlog",
+     "url": "https://github.com/fastrepl/anarlog",
+     "description": "An open source, local-first AI notepad for private meetings, written in Rust.",
+     "kind": "Other",
+     "language": "Rust",
+     "stars": 15176,
+     "gained": 2923,
+     "source": "GitHub Trending"
+    },
+    {
+     "repo": "openhackai/OpenHack",
+     "url": "https://github.com/openhackai/OpenHack",
+     "description": "An open source pentest harness for AI agents.",
+     "kind": "Agent framework",
+     "language": "TypeScript",
+     "stars": 6492,
+     "gained": 2828,
+     "source": "GitHub Trending"
+    }
+   ]
+  },
+  "monthly": {
+   "topics": [
+    "Agent fleet managers",
+    "Autonomous pentest agents",
+    "Skills and plugins for coding agents",
+    "Local inference engines",
+    "Generative UI"
+   ],
+   "repos": [
+    {
+     "repo": "stablyai/orca",
+     "url": "https://github.com/stablyai/orca",
+     "description": "Runs a fleet of coding bots such as Claude Code, Grok and Codex under your own subscription, on desktop, mobile and remote.",
+     "kind": "Agent framework",
+     "language": "TypeScript",
+     "stars": 220317,
+     "gained": 76969,
+     "source": "GitHub Trending"
+    },
+    {
+     "repo": "ccch1mneyyy/dsh-Go",
+     "url": "https://github.com/ccch1mneyyy/dsh-Go",
+     "description": "Runs coding agents such as Claude Code and Codex on a phone and controls a computer from it.",
+     "kind": "Coding agent",
+     "language": "Dart",
+     "stars": 83496,
+     "gained": 51425,
+     "source": "GitHub Trending"
+    },
+    {
+     "repo": "BaaRai/ARTEX",
+     "url": "https://github.com/BaaRai/ARTEX",
+     "description": "A self-hosted, model-agnostic AI system for autonomous penetration tests with evidence for each finding.",
+     "kind": "Agent framework",
+     "language": "Go",
+     "stars": 56521,
+     "gained": 32080,
+     "source": "GitHub Trending"
+    },
+    {
+     "repo": "BitterSecurity/Decepticon",
+     "url": "https://github.com/BitterSecurity/Decepticon",
+     "description": "An autonomous hacking agent for red team work.",
+     "kind": "Agent framework",
+     "language": "Python",
+     "stars": 28389,
+     "gained": 20027,
+     "source": "GitHub Trending"
+    },
+    {
+     "repo": "VoltAgent/awesome-design-md",
+     "url": "https://github.com/VoltAgent/awesome-design-md",
+     "description": "DESIGN.md files that describe popular brand design systems, so coding agents can build a matching UI.",
+     "kind": "Other",
+     "language": null,
+     "stars": 147993,
+     "gained": 18612,
+     "source": "GitHub Trending"
+    },
+    {
+     "repo": "thesysdev/openui",
+     "url": "https://github.com/thesysdev/openui",
+     "description": "An open standard for generative UI.",
+     "kind": "Dev tool",
+     "language": "TypeScript",
+     "stars": 28157,
+     "gained": 12373,
+     "source": "GitHub Trending"
+    },
+    {
+     "repo": "mvanhorn/last30days-skill",
+     "url": "https://github.com/mvanhorn/last30days-skill",
+     "description": "An agent skill that researches a topic across Reddit, X, YouTube, HN and more than 15 other sources.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 88504,
+     "gained": 12086,
+     "source": "GitHub Trending"
+    },
+    {
+     "repo": "mksglu/context-mode",
+     "url": "https://github.com/mksglu/context-mode",
+     "description": "A local plugin that keeps tool output out of the coding agent context window, with SQLite search.",
+     "kind": "Plugin",
+     "language": "JavaScript",
+     "stars": 45041,
+     "gained": 10685,
+     "source": "GitHub Trending"
+    },
+    {
+     "repo": "langbot-app/LangBot",
+     "url": "https://github.com/langbot-app/LangBot",
+     "description": "Runs AI agents inside chat apps such as Discord, Slack, Telegram and WeChat.",
+     "kind": "Agent framework",
+     "language": "Python",
+     "stars": 27712,
+     "gained": 8515,
+     "source": "GitHub Trending"
+    },
+    {
+     "repo": "jesdga95/basalt",
+     "url": "https://github.com/jesdga95/basalt",
+     "description": "A local inference engine tuned for NVIDIA Blackwell GPUs.",
+     "kind": "AI infra",
+     "language": "C++",
+     "stars": 10794,
+     "gained": 8430,
+     "source": "GitHub Trending"
+    }
+   ]
+  }
+ }
+}
