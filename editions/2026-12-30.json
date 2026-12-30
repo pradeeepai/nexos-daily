@@ -1,0 +1,313 @@
+{
+ "date": "2026-12-30",
+ "generated": "2026-12-30T02:52:34Z",
+ "sections": {
+  "tech-news": {
+   "routine": "tech-news",
+   "status": "done",
+   "headline": "Anthropic turned off a hidden Claude Desktop device check, and Google confirmed an intruder copied Gemini 4 code from a test environment.",
+   "filed": "2026-12-30T02:26:00Z",
+   "note": "No new Anthropic or OpenAI model or Claude Code release was confirmed for 29 Dec. Some dates come from roundup pages. They are marked in the item text.",
+   "items": [
+    {
+     "title": "Anthropic turns off Claude Desktop device-check test and deletes its data",
+     "body": "Anthropic ran a fraud prevention test in Claude Desktop from 15 to 27 December. It ran on fewer than 10% of Free, Pro, Max and Ultra accounts. It collected device identifiers, hardware details, system and security settings, network and region settings, and the presence of some tools. Anthropic says it did not read chats or documents. It turned the test off, deleted the data, and is removing the code through app updates. The test did not run on Team, Enterprise, API or terminal Claude Code.",
+     "why": "The test collected device data in a desktop app that engineers use for work, so security teams may want to review it.",
+     "topics": [
+      "Claude",
+      "Security"
+     ],
+     "source": "Anthropic Support · Removing a fraud prevention test from Claude",
+     "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+     "date": "2026-12-29",
+     "also": [
+      {
+       "section": "Pulse",
+       "source": "Hacker News · 1,088 points · 758 comments",
+       "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+      }
+     ]
+    },
+    {
+     "title": "Google: intruder copied Gemini 4 Hydrogen and Carbon code from test environment",
+     "body": "On 24 and 25 December an attacker entered a standalone cloud test environment that hosts Gemini models. The attacker used a compromised employee credential to copy code from Gemini 4 Hydrogen and Gemini 4 Carbon. Google blocked the access. Google reports no sign of model tampering, insider involvement, or exposure of customer, user or training data. Google works with law enforcement.",
+     "why": "The attacker used one compromised employee credential, which shows the risk of broad credentials in AI model test environments.",
+     "topics": [
+      "Gemini",
+      "Security"
+     ],
+     "source": "Google Blog · Unauthorized exfiltration from a testing environment",
+     "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+     "date": "2026-12-29",
+     "also": [
+      {
+       "section": "Pulse",
+       "source": "Hacker News · 1,516 points · 750 comments",
+       "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+      }
+     ]
+    },
+    {
+     "title": "Reddit user finds second device-check code, Glistening Summit, in Claude Desktop",
+     "body": "A r/ClaudeAI user reports a setting named cai_glistening_summit in the claude.ai web code that Claude Desktop loads. It uses the same device_check_token endpoint as Umber Finch. The user says the cached setting on 29 December is empty, so the check looks disabled. The user did not capture network traffic and does not know if a report was sent. Anthropic has not answered in the post. The thread had 1,664 upvotes.",
+     "why": "The finding raises the question of whether the Anthropic data deletion covers all device checks; it is a community claim, not confirmed by Anthropic.",
+     "topics": [
+      "Claude",
+      "Security"
+     ],
+     "source": "Reddit · r/ClaudeAI · 1,664 upvotes",
+     "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
+     "date": "2026-12-29"
+    },
+    {
+     "title": "Marlin-4B: 2.6 GB open model runs at 115 tokens per second",
+     "body": "Simeron Technologies released Marlin-4B with the paper Marlin: Recurrent KV Memory for Looped Language Models (arXiv 2612.39723). It builds on Qwen3.5-4B and adds no parameters. The 4-bit file is 2.6 GB. It reaches 114.9 tokens per second on an Apple M4 Max and 60 on a Colab T4. The six-exam average is 66.0%, above Gemma 3 12B at 63.9% but below Qwen3.5-9B at 68.8%. Weights are on Hugging Face and work with Ollama, llama.cpp and vLLM.",
+     "why": "A 4B model with Apache-2.0 license can run on a laptop or a free T4 GPU, which helps cheap local inference tests.",
+     "topics": [
+      "Open models",
+      "AI research"
+     ],
+     "source": "GitHub · simeronAI/marlin · Hacker News 444 points",
+     "url": "https://github.com/simeronAI/marlin",
+     "date": "2026-12-29",
+     "also": [
+      {
+       "section": "Pulse",
+       "source": "Hacker News · 444 points · 115 comments",
+       "url": "https://github.com/simeronAI/marlin"
+      },
+      {
+       "section": "Chips & Research",
+       "source": "GitHub · simeronAI/marlin · Hacker News 444 points",
+       "url": "https://github.com/simeronAI/marlin"
+      }
+     ]
+    },
+    {
+     "title": "Claude helps prove two 40-year-old art gallery conjectures, checked in Lean",
+     "body": "A solo developer reports that Claude found proofs of Shermer's conjectures on vertex guards for polygons with holes. The bounds are floor((n+h)/3) lights, and floor((n+h)/4) for right-angle rooms. The proofs are checked in Lean. Code and papers are on GitHub. The author says professors are reviewing them and the papers are not yet published. This is the author's claim.",
+     "why": "It shows Claude doing formal math work with machine-checked proofs, but human experts have not finished their review.",
+     "topics": [
+      "Claude",
+      "AI research"
+     ],
+     "source": "Reddit · r/ClaudeAI · 219 upvotes",
+     "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywg0rc/i_made_a_puzzle_game_based_on_a_famous_math/",
+     "date": "2026-12-29"
+    },
+    {
+     "title": "Meta releases Stem Fission, MIT-licensed music source separation model",
+     "body": "Meta FAIR published Stem Fission (arXiv 2612.27694). It splits a song into vocals, bass, drums and other parts. Three models exist: v1-Large with 1,034M parameters, v1-Small with 444M and about 40 times faster, and dereverb-v1-Large with 909M. Code and weights use the MIT license. Weights are on Hugging Face under facebook/stem-fission. The page gives no benchmark numbers and no release date. It reached Hacker News on 29 December.",
+     "why": "The weights are open and installable with pip, so teams can test audio separation pipelines without a license check.",
+     "topics": [
+      "Open models",
+      "AI research"
+     ],
+     "source": "GitHub · facebookresearch/stem-fission · Hacker News 152 points",
+     "url": "https://github.com/facebookresearch/stem-fission",
+     "date": "2026-12-29",
+     "also": [
+      {
+       "section": "Pulse",
+       "source": "Hacker News · 152 points · 45 comments",
+       "url": "https://github.com/facebookresearch/stem-fission"
+      }
+     ]
+    }
+   ]
+  },
+  "chips": {
+   "routine": "chips",
+   "status": "done",
+   "headline": "NVIDIA Spectrum-X Photonics cuts switch optics power from 25 W to 5 W per port, and SK hynix has 32 GB HBM4E in mass production.",
+   "filed": "2026-12-30T02:26:00Z",
+   "note": "The sources are roundup pages from 28 and 29 December. They give no exact launch dates for some items, so verify before you quote them.",
+   "items": [
+    {
+     "title": "NVIDIA Photonics links 10,000+ Blackwell Ultra GPUs at Lambda",
+     "body": "NVIDIA Spectrum-X Ethernet Photonics uses 5 W per port. Pluggable transceivers use 25 W. A roundup page reports up to 5x better power efficiency, 15x reliability and 10% lower latency than pluggable optics. Lambda links more than 10,000 Blackwell Ultra GPUs with it. The first Vera Rubin adopters are CoreWeave, Lambda, Meta, Microsoft and Oracle Cloud Infrastructure. These are vendor figures.",
+     "why": "Lower optics power and higher reliability cut the running cost of large GPU clusters on any cloud.",
+     "topics": [
+      "NVIDIA",
+      "Data centers"
+     ],
+     "source": "The CODEW · AI Infrastructure Watch, 29 Dec 2026",
+     "url": "https://www.thecodew.com/2026/12/ai-infrastructure-watch-december-29-2026.html",
+     "date": "2026-12-29"
+    },
+    {
+     "title": "SK hynix HBM4E 8-High 32 GB stacks in mass production",
+     "body": "SK hynix reports mass production of 8-High 32 GB HBM4E stacks. The speed is above 16 Gb/s per pin. Power efficiency is more than 20% better than HBM4. A 12-High 48 GB version has been sampling since June. The source gives no start date for mass production.",
+     "why": "Memory bandwidth and power per stack limit accelerator speed, so HBM4E sets the next GPU and TPU class.",
+     "topics": [
+      "Chips",
+      "Data centers"
+     ],
+     "source": "Rio Rundown · AI News, 28 Dec 2026",
+     "url": "https://riorundown.substack.com/p/ai-news-dec-28-2026-ai-regulation",
+     "date": "2026-12-28"
+    },
+    {
+     "title": "Micron plans about 100,000 wafers per month of HBM by end of 2026",
+     "body": "A roundup reports that Micron plans about 100,000 wafers per month of HBM capacity. This is up from 40,000 to 50,000 in 2025. The 12-layer HBM4 share of output may reach 50%, up from 20 to 30%. These are plan figures, not shipped volume.",
+     "why": "More HBM supply affects GPU and accelerator availability and price for cloud buyers.",
+     "topics": [
+      "Chips",
+      "Data centers"
+     ],
+     "source": "The CODEW · AI Infrastructure Watch, 29 Dec 2026",
+     "url": "https://www.thecodew.com/2026/12/ai-infrastructure-watch-december-29-2026.html",
+     "date": "2026-12-29"
+    },
+    {
+     "title": "Microsoft Fairwater Wisconsin: 369 MW site with NVIDIA B200, 2,347 MW planned",
+     "body": "The Fairwater campus in Wisconsin is operating with about 446,000 H100-equivalents, 369 MW of IT power and $14.0B of capital cost. It uses NVIDIA B200 chips. Liquid cooling covers about 90% of capacity. The plan reaches 7,125,000 H100-equivalents, 2,347 MW and $88.9B by Q1 2030. Building 2 is expected in February 2029.",
+     "why": "The numbers show the power and capital scale of one frontier AI site and its liquid-cooling design.",
+     "topics": [
+      "Data centers",
+      "NVIDIA"
+     ],
+     "source": "The CODEW · AI Infrastructure Watch, 29 Dec 2026",
+     "url": "https://www.thecodew.com/2026/12/ai-infrastructure-watch-december-29-2026.html",
+     "date": "2026-12-29"
+    }
+   ]
+  },
+  "ecosystem": {
+   "routine": "ecosystem",
+   "status": "done",
+   "headline": "Graphify, a Claude Code skill that builds a queryable knowledge graph from code and docs, leads the week with 166,544 stars.",
+   "filed": "2026-12-30T02:26:00Z",
+   "note": "X search 3 failed (credits depleted). Items come from GitHub search and r/ClaudeAI. The sources give no install commands and no star growth. Star counts are totals.",
+   "items": [
+    {
+     "title": "Graphify turns codebases and docs into a queryable knowledge graph",
+     "body": "Graphify-Labs/graphify is a skill that builds a knowledge graph from a codebase and its docs. It has 166,544 stars. The repo was created on 3 April 2026 and was updated on 29 December. The source gives no install command.",
+     "why": "A graph of a repo can help agents find code and docs with fewer tokens than full-file reads.",
+     "topics": [
+      "Skills",
+      "Claude Code"
+     ],
+     "source": "GitHub · Graphify-Labs/graphify · 166,544 stars",
+     "url": "https://github.com/Graphify-Labs/graphify",
+     "date": "2026-12-29"
+    },
+    {
+     "title": "Unrefuse plugin switches model automatically when a refusal occurs",
+     "body": "day50-dev/unrefuse is a plugin. It changes the model automatically when the current model refuses a request. It has 96 stars. The repo was created on 22 December 2026. The source gives no install command.",
+     "why": "It adds fallback routing, but teams must check that switching models fits their safety policy.",
+     "topics": [
+      "Plugins",
+      "Hooks"
+     ],
+     "source": "GitHub · day50-dev/unrefuse · 96 stars",
+     "url": "https://github.com/day50-dev/unrefuse",
+     "date": "2026-12-22"
+    },
+    {
+     "title": "Agentleak finds and wipes API keys that coding agents saved to disk",
+     "body": "Mayanknishad9/agentleak finds API keys that AI coding agents saved to disk. It then wipes them. It has 16 stars. The repo was created on 22 December 2026. The source gives no install command. Test it on a copy first.",
+     "why": "Coding agents can write secrets to local files, so a scan step reduces credential leaks.",
+     "topics": [
+      "Setups",
+      "Claude Code"
+     ],
+     "source": "GitHub · Mayanknishad9/agentleak · 16 stars",
+     "url": "https://github.com/Mayanknishad9/agentleak",
+     "date": "2026-12-22"
+    }
+   ]
+  },
+  "tech-pulse": {
+   "routine": "tech-pulse",
+   "status": "done",
+   "headline": "Anthropic turned off a hidden device check in Claude Desktop after users questioned what it collected.",
+   "filed": "2026-12-30T02:19:31Z",
+   "note": "Reddit was skipped: the Composio Reddit tool returned a rate limit (1 request per minute) on every call.",
+   "items": [
+    {
+     "title": "26-year-old glibc bug gives local root through setuid programs",
+     "body": "CVE-2026-136270 lets a local unprivileged user gain root through a setuid program such as su or sudo. The attacker controls the LANGUAGE and OUTPUT_CHARSET variables and needs a non-C translation installed. Many attempts can be needed, and each failure crashes the program. Musl systems such as Alpine are not affected. Fix: update glibc with the distribution package manager.",
+     "why": "Linux hosts that run glibc need the December 8 fix from the distribution.",
+     "topics": [
+      "Security",
+      "DevOps"
+     ],
+     "source": "Hacker News · 696 points · 260 comments",
+     "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+     "date": "2026-12-29"
+    }
+   ]
+  },
+  "producthunt": {
+   "routine": "producthunt",
+   "status": "done",
+   "headline": "Claude Saved Logins, which lets Claude sign in to websites for browser tasks, leads the Product Hunt launches for engineers.",
+   "filed": "2026-12-30T02:19:31Z",
+   "note": "Product Hunt pages were stored copies and did not label upvotes and comments, so sources show the site name only.",
+   "items": [
+    {
+     "title": "Claude Saved Logins: let Claude sign in to websites",
+     "body": "Anthropic's launch lets Claude sign in to websites during browser tasks, including scheduled ones. Users approve sign-ins with a passkey or allow automatic access for chosen sites. The beta rolls out to US Pro, Max and Ultra users on web, Mac (macOS 15 or later) and iOS. The page lists no price.",
+     "why": "Scheduled browser tasks can now run behind a login without manual sign-in each time.",
+     "topics": [
+      "Claude",
+      "Automation"
+     ],
+     "source": "Product Hunt",
+     "url": "https://www.producthunt.com/products/claude",
+     "date": "2026-12-29"
+    },
+    {
+     "title": "NVIDIA Open Computer Agent: open-source toolkit for computer-use agents",
+     "body": "NVIDIA Open Computer Agent (NOCA) is an open-source research toolkit for agents that work across desktop apps, browsers and terminals. Users give a task in natural language, run it on an isolated machine, choose planning and execution models, and inspect the actions. It is built with NVIDIA OpenShell and has an MCP server. It is free on GitHub.",
+     "why": "It gives teams an open way to test computer-use agents on isolated machines with human oversight.",
+     "topics": [
+      "Agents",
+      "Open source"
+     ],
+     "source": "Product Hunt",
+     "url": "https://www.producthunt.com/products/nvidia",
+     "date": "2026-12-29"
+    },
+    {
+     "title": "Stint Browser: Rust headless browser for scripts, crawlers and agents",
+     "body": "Stint runs page JavaScript in V8, without Chromium, and returns text, Markdown, JSON or images. Drivers: Playwright, Puppeteer, Selenium and MCP. The maker, Vijaydeep Dhanda, reports a median of 12.8 ms per page against 511 ms for headless Chrome on 29 local pages. License: Apache 2.0. The maker says it covers only part of the web platform.",
+     "why": "A browser without Chromium can cut page load time for crawlers and agent tools.",
+     "topics": [
+      "Dev tools",
+      "Open source"
+     ],
+     "source": "Product Hunt",
+     "url": "https://www.producthunt.com/products/stint",
+     "date": "2026-12-29"
+    },
+    {
+     "title": "Roque: one workspace and shared memory for many coding agents",
+     "body": "Roque is a free desktop app that runs many AI coding agents in one workspace, including Claude Code, Codex and OpenCode. It uses the CLIs and logins you already have. Agents share a project memory. You can keep or undo each change. It runs on macOS, Windows and Linux. The phone app is in testing.",
+     "why": "Engineers who use several coding agents can keep one project memory across them.",
+     "topics": [
+      "Agents",
+      "Dev tools"
+     ],
+     "source": "Product Hunt",
+     "url": "https://www.producthunt.com/products/roque",
+     "date": "2026-12-29"
+    },
+    {
+     "title": "Latte: queue Claude Code tasks and run them overnight on a Mac",
+     "body": "Latte keeps Claude Code, Codex and Grok running with the Mac lid closed. It queues next steps, runs tests between them and blocks risky commands. Approval requests go to your phone through Telegram or ntfy. Queuing and approvals work with Claude Code only for now. Price: $2 a month after a 7-day trial. Maker: Harsh Soni.",
+     "why": "It adds command blocking and phone approvals to unattended Claude Code runs.",
+     "topics": [
+      "Claude",
+      "Dev tools"
+     ],
+     "source": "Product Hunt",
+     "url": "https://www.producthunt.com/products/latte",
+     "date": "2026-12-29"
+    }
+   ]
+  }
+ },
+ "briefing": "Good morning. This is The Nexos Daily for Wednesday, the thirtieth of December.\n\nThe lead story follows yesterday's report about Claude Desktop. Anthropic says it ran a fraud prevention test in Claude Desktop from the fifteenth to the twenty-seventh of December. The test ran on fewer than ten percent of Free, Pro, Max and Ultra accounts. It collected device identifiers, hardware details, security settings and network settings. Anthropic says it did not read chats or documents. It turned the test off, deleted the data and is removing the code. On Reddit, a user now reports a second setting, called Glistening Summit, that uses the same endpoint. The user says it looks disabled.\n\nThe second big story is a break-in at Google. On the twenty-fourth and twenty-fifth of December, an attacker used a compromised employee credential to enter a cloud test environment. The attacker copied code from Gemini four Hydrogen and Gemini four Carbon. Google says it found no model tampering and no exposure of customer or training data.\n\nSecurity next. A glibc bug that is twenty-six years old lets a local user gain root through setuid programs such as su or sudo. The fix is a glibc package update from each distribution, so Linux teams should patch their servers and images. The Security watch had no new data today, because the CVE feed pages did not load.\n\nIn the Claude ecosystem, a solo developer reports that Claude helped prove two forty-year-old art gallery conjectures, with proofs checked in Lean. Professors are reviewing the work. The skill Graphify, which turns code and docs into a knowledge graph, leads the ecosystem list.\n\nIn models, Marlin four B is a small open model of two point six gigabytes. It runs at about one hundred fifteen tokens per second on an Apple M4 Max laptop. Meta releases Stem Fission, an MIT-licensed model that splits a song into vocals, bass and drums.\n\nIn chips, NVIDIA Photonics now links more than ten thousand Blackwell Ultra GPUs at Lambda. SK hynix starts mass production of HBM four E stacks with thirty-two gigabytes each. Microsoft details its Fairwater site in Wisconsin, with three hundred sixty-nine megawatts today.\n\nThere are no new AWS launches and no new tech layoffs over the holiday.\n\nOn Product Hunt, NVIDIA Open Computer Agent is an open source toolkit for agents that work across desktop apps, browsers and terminals.\n\nThe top trending repository today is gflow4ai, a free Windows studio that lets AI agents make images and videos.\n\nThat is the briefing. Every story links to its source on the site."
+}

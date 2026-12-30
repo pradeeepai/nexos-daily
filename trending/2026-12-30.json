@@ -1,0 +1,340 @@
+{
+ "date": "2026-12-30",
+ "generated": "2026-12-30T02:52:34Z",
+ "headline": "andrew-babo/gflow4ai is the fastest riser today: 2,077 stars on its first day, a Windows studio for AI agents that make images and videos.",
+ "periods": {
+  "daily": {
+   "topics": [
+    "Agent skills",
+    "Computer-use agents",
+    "Agent security and cost",
+    "Dev tools for agents",
+    "MCP servers"
+   ],
+   "repos": [
+    {
+     "repo": "andrew-babo/gflow4ai",
+     "url": "https://github.com/andrew-babo/gflow4ai",
+     "description": "Free Windows studio that lets AI agents make images and videos through Google Flow.",
+     "kind": "Other",
+     "language": "TypeScript",
+     "stars": 2077,
+     "gained": 2077,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "rileycx/better-microcopy",
+     "url": "https://github.com/rileycx/better-microcopy",
+     "description": "Skill that improves button labels, dialogs and error messages.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 258,
+     "gained": 258,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "R44VC0RP/bleed",
+     "url": "https://github.com/R44VC0RP/bleed",
+     "description": "Browser design tool for people and agents, with layout, photo editing and shaders.",
+     "kind": "Dev tool",
+     "language": "",
+     "stars": 238,
+     "gained": 238,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "elsyegvirre/TokenPulse",
+     "url": "https://github.com/elsyegvirre/TokenPulse",
+     "description": "System tray kill switch and cost tracker for AI APIs.",
+     "kind": "AI infra",
+     "language": "",
+     "stars": 174,
+     "gained": 174,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "frankchu91/elemental-agent-skills",
+     "url": "https://github.com/frankchu91/elemental-agent-skills",
+     "description": "Three agent skills for design principles, project goals and empirical research.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 119,
+     "gained": 119,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "Keven-Crick/hardwire",
+     "url": "https://github.com/Keven-Crick/hardwire",
+     "description": "Local agent workbench for ESP32, Arduino, Pico and STM32 boards.",
+     "kind": "Dev tool",
+     "language": "JavaScript",
+     "stars": 119,
+     "gained": 119,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "elsyegvirre/claw-shield",
+     "url": "https://github.com/elsyegvirre/claw-shield",
+     "description": "Zero-trust firewall and sandbox for local AI agents.",
+     "kind": "AI infra",
+     "language": "",
+     "stars": 118,
+     "gained": 118,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "zhengxinlan1995-code/Atelier-Canvas",
+     "url": "https://github.com/zhengxinlan1995-code/Atelier-Canvas",
+     "description": "Infinite-canvas creative desktop studio built with Tauri, React and MCP.",
+     "kind": "MCP server",
+     "language": "TypeScript",
+     "stars": 106,
+     "gained": 106,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "foxn2000/stratum",
+     "url": "https://github.com/foxn2000/stratum",
+     "description": "Desktop inspector for AI coding agent trajectories.",
+     "kind": "Dev tool",
+     "language": "Rust",
+     "stars": 57,
+     "gained": 57,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "kkmookhey/outpace",
+     "url": "https://github.com/kkmookhey/outpace",
+     "description": "Field guide, indicators, log scanner and Claude skills for AI-run intrusions.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 50,
+     "gained": 50,
+     "source": "GitHub search"
+    }
+   ]
+  },
+  "weekly": {
+   "topics": [
+    "Agent harnesses",
+    "Computer-use agents",
+    "Agent skills",
+    "Headless browsers",
+    "Self-hosted tools"
+   ],
+   "repos": [
+    {
+     "repo": "yetone/alma",
+     "url": "https://github.com/yetone/alma",
+     "description": "AI agent harness with a GUI client.",
+     "kind": "Coding agent",
+     "language": "Go",
+     "stars": 8073,
+     "gained": 8073,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "context-dot-dev/blood-browser",
+     "url": "https://github.com/context-dot-dev/blood-browser",
+     "description": "Headless browser with HTML and Markdown output and an automation API.",
+     "kind": "Dev tool",
+     "language": "JavaScript",
+     "stars": 4986,
+     "gained": 4986,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "andrew-babo/gflow4ai",
+     "url": "https://github.com/andrew-babo/gflow4ai",
+     "description": "Free Windows studio that lets AI agents make images and videos through Google Flow.",
+     "kind": "Other",
+     "language": "TypeScript",
+     "stars": 2077,
+     "gained": 2077,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "AliSharjeell/BUADive",
+     "url": "https://github.com/AliSharjeell/BUADive",
+     "description": "Computer-use agent in Rust with voice control.",
+     "kind": "Other",
+     "language": "Rust",
+     "stars": 1009,
+     "gained": 1009,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "sherwinvishesh/bungee",
+     "url": "https://github.com/sherwinvishesh/bungee",
+     "description": "Desktop agent that acts in your apps and can rewind its actions.",
+     "kind": "Other",
+     "language": "TypeScript",
+     "stars": 708,
+     "gained": 708,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "farrashaykar/not-just-x",
+     "url": "https://github.com/farrashaykar/not-just-x",
+     "description": "Anti-slop writing skill that works in several languages.",
+     "kind": "Skill",
+     "language": "JavaScript",
+     "stars": 661,
+     "gained": 661,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "Motionsites-AI/cinematic-scroll",
+     "url": "https://github.com/Motionsites-AI/cinematic-scroll",
+     "description": "Skill that builds scroll-driven cinematic websites.",
+     "kind": "Skill",
+     "language": "JavaScript",
+     "stars": 511,
+     "gained": 511,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "every-app/openhawk",
+     "url": "https://github.com/every-app/openhawk",
+     "description": "Self-hostable product analytics tool, an alternative to PostHog.",
+     "kind": "Dev tool",
+     "language": "TypeScript",
+     "stars": 503,
+     "gained": 503,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "danielwh2/dormer",
+     "url": "https://github.com/danielwh2/dormer",
+     "description": "Rendering engine in Rust with WebKit views for macOS.",
+     "kind": "Dev tool",
+     "language": "Rust",
+     "stars": 491,
+     "gained": 491,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "atharvamhaske/viral-hook-launch",
+     "url": "https://github.com/atharvamhaske/viral-hook-launch",
+     "description": "Agent skill that turns a website link into a 7-second launch video.",
+     "kind": "Skill",
+     "language": "TypeScript",
+     "stars": 426,
+     "gained": 426,
+     "source": "GitHub search"
+    }
+   ]
+  },
+  "monthly": {
+   "topics": [
+    "MCP servers",
+    "Agent harnesses",
+    "Agent skills",
+    "Computer-use agents",
+    "Agent security"
+   ],
+   "repos": [
+    {
+     "repo": "wrong-nebula/forma",
+     "url": "https://github.com/wrong-nebula/forma",
+     "description": "Pure-Rust headless Blender alternative for AI agents, with a CLI and an MCP server.",
+     "kind": "MCP server",
+     "language": "Rust",
+     "stars": 11334,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "yetone/alma",
+     "url": "https://github.com/yetone/alma",
+     "description": "AI agent harness with a GUI client.",
+     "kind": "Coding agent",
+     "language": "Go",
+     "stars": 8073,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "context-dot-dev/blood-browser",
+     "url": "https://github.com/context-dot-dev/blood-browser",
+     "description": "Headless browser with HTML and Markdown output and an automation API.",
+     "kind": "Dev tool",
+     "language": "JavaScript",
+     "stars": 4986,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "openai/mcpfs",
+     "url": "https://github.com/openai/mcpfs",
+     "description": "MCP filesystem tools written in Rust.",
+     "kind": "MCP server",
+     "language": "Rust",
+     "stars": 2588,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "andrew-babo/gflow4ai",
+     "url": "https://github.com/andrew-babo/gflow4ai",
+     "description": "Free Windows studio that lets AI agents make images and videos through Google Flow.",
+     "kind": "Other",
+     "language": "TypeScript",
+     "stars": 2077,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "ibelick/skills",
+     "url": "https://github.com/ibelick/skills",
+     "description": "Personal collection of agent skills.",
+     "kind": "Skill",
+     "language": "Markdown",
+     "stars": 1824,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "okimesem1983/blender-ai-mcp-addon",
+     "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+     "description": "Blender add-on with an AI assistant and an MCP server for several models.",
+     "kind": "MCP server",
+     "language": "",
+     "stars": 1576,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "NebuSec/ArtexPot",
+     "url": "https://github.com/NebuSec/ArtexPot",
+     "description": "Honeypots built to counter hacking agents.",
+     "kind": "AI infra",
+     "language": "Python",
+     "stars": 1060,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "AliSharjeell/BUADive",
+     "url": "https://github.com/AliSharjeell/BUADive",
+     "description": "Computer-use agent in Rust with voice control.",
+     "kind": "Other",
+     "language": "Rust",
+     "stars": 1009,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "finiteloop/truss",
+     "url": "https://github.com/finiteloop/truss",
+     "description": "Programming language designed for software that agents write.",
+     "kind": "Dev tool",
+     "language": "Rust",
+     "stars": 859,
+     "gained": null,
+     "source": "GitHub search"
+    }
+   ]
+  }
+ }
+}

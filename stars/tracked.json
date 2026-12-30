@@ -5153,7 +5153,7 @@
    "seen_in": [
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-11-27"
+   "last_seen": "2026-12-30"
   },
   "EveryInc/compound-engineering-plugin": {
    "first_seen": "2026-11-20",
@@ -6765,7 +6765,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-30",
    "reported": {
     "2026-12-01": 254,
     "2026-12-02": 440,
@@ -6773,7 +6773,8 @@
     "2026-12-04": 740,
     "2026-12-05": 826,
     "2026-12-06": 844,
-    "2026-12-07": 859
+    "2026-12-07": 859,
+    "2026-12-30": 859
    }
   },
   "suki052/unspoken-heart": {
@@ -6937,14 +6938,15 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-30",
    "reported": {
     "2026-12-02": 307,
     "2026-12-03": 441,
     "2026-12-04": 578,
     "2026-12-05": 783,
     "2026-12-06": 893,
-    "2026-12-07": 1060
+    "2026-12-07": 1060,
+    "2026-12-30": 1060
    }
   },
   "xintu1314/screenbench": {
@@ -7004,7 +7006,7 @@
     "Trending",
     "AI"
    ],
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-30",
    "reported": {
     "2026-12-02": 17,
     "2026-12-04": 138,
@@ -7022,7 +7024,8 @@
     "2026-12-23": 4195,
     "2026-12-24": 4210,
     "2026-12-27": 4273,
-    "2026-12-28": 4288
+    "2026-12-28": 4288,
+    "2026-12-30": 2588
    }
   },
   "Root0ne/gguf-radar": {
@@ -7092,12 +7095,13 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-30",
    "reported": {
     "2026-12-03": 1029,
     "2026-12-05": 7821,
     "2026-12-06": 9900,
-    "2026-12-07": 11334
+    "2026-12-07": 11334,
+    "2026-12-30": 11334
    }
   },
   "matheusmongarde/zapflow": {
@@ -7713,11 +7717,12 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-30",
    "reported": {
     "2026-12-06": 481,
     "2026-12-07": 1824,
-    "2026-12-26": 3817
+    "2026-12-26": 3817,
+    "2026-12-30": 1824
    }
   },
   "MitchStares/drawio-design": {
@@ -7919,9 +7924,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-30",
    "reported": {
-    "2026-12-07": 1576
+    "2026-12-07": 1576,
+    "2026-12-30": 1576
    }
   },
   "sarvarbekabdupattoyev/dictator-win": {
@@ -10506,9 +10512,10 @@
    "kind": "Plugin",
    "description": "A plugin for Pi, Claude Code and OpenCode that switches to another model when a model refuses a request.",
    "seen_in": [
-    "Trending"
+    "Trending",
+    "Claude Ecosystem"
    ],
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-30",
    "reported": {
     "2026-12-23": 62
    }
@@ -10826,12 +10833,13 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-30",
    "reported": {
     "2026-12-25": 1604,
     "2026-12-26": 4997,
     "2026-12-27": 6178,
-    "2026-12-28": 6999
+    "2026-12-28": 6999,
+    "2026-12-30": 8073
    }
   },
   "adaptyteam/paywall-expert": {
@@ -10977,9 +10985,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-30",
    "reported": {
-    "2026-12-26": 74
+    "2026-12-26": 74,
+    "2026-12-30": 511
    }
   },
   "Serion89/gamedev": {
@@ -11085,10 +11094,11 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-30",
    "reported": {
     "2026-12-26": 410,
-    "2026-12-27": 448
+    "2026-12-27": 448,
+    "2026-12-30": 491
    }
   },
   "context-dot-dev/blood-browser": {
@@ -11098,11 +11108,12 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-30",
    "reported": {
     "2026-12-26": 319,
     "2026-12-27": 2156,
-    "2026-12-28": 3357
+    "2026-12-28": 3357,
+    "2026-12-30": 4986
    }
   },
   "ShuaixinHuang/sculta-rattle": {
@@ -11629,6 +11640,213 @@
    "reported": {
     "2026-12-29": 6492
    }
+  },
+  "andrew-babo/gflow4ai": {
+   "first_seen": "2026-12-30",
+   "kind": "Other",
+   "description": "Free Windows studio that lets AI agents make images and videos through Google Flow.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-30",
+   "reported": {
+    "2026-12-30": 2077
+   }
+  },
+  "rileycx/better-microcopy": {
+   "first_seen": "2026-12-30",
+   "kind": "Skill",
+   "description": "Skill that improves button labels, dialogs and error messages.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-30",
+   "reported": {
+    "2026-12-30": 258
+   }
+  },
+  "R44VC0RP/bleed": {
+   "first_seen": "2026-12-30",
+   "kind": "Dev tool",
+   "description": "Browser design tool for people and agents, with layout, photo editing and shaders.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-30",
+   "reported": {
+    "2026-12-30": 238
+   }
+  },
+  "elsyegvirre/TokenPulse": {
+   "first_seen": "2026-12-30",
+   "kind": "AI infra",
+   "description": "System tray kill switch and cost tracker for AI APIs.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-30",
+   "reported": {
+    "2026-12-30": 174
+   }
+  },
+  "frankchu91/elemental-agent-skills": {
+   "first_seen": "2026-12-30",
+   "kind": "Skill",
+   "description": "Three agent skills for design principles, project goals and empirical research.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-30",
+   "reported": {
+    "2026-12-30": 119
+   }
+  },
+  "Keven-Crick/hardwire": {
+   "first_seen": "2026-12-30",
+   "kind": "Dev tool",
+   "description": "Local agent workbench for ESP32, Arduino, Pico and STM32 boards.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-30",
+   "reported": {
+    "2026-12-30": 119
+   }
+  },
+  "elsyegvirre/claw-shield": {
+   "first_seen": "2026-12-30",
+   "kind": "AI infra",
+   "description": "Zero-trust firewall and sandbox for local AI agents.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-30",
+   "reported": {
+    "2026-12-30": 118
+   }
+  },
+  "zhengxinlan1995-code/Atelier-Canvas": {
+   "first_seen": "2026-12-30",
+   "kind": "MCP server",
+   "description": "Infinite-canvas creative desktop studio built with Tauri, React and MCP.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-30",
+   "reported": {
+    "2026-12-30": 106
+   }
+  },
+  "foxn2000/stratum": {
+   "first_seen": "2026-12-30",
+   "kind": "Dev tool",
+   "description": "Desktop inspector for AI coding agent trajectories.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-30",
+   "reported": {
+    "2026-12-30": 57
+   }
+  },
+  "kkmookhey/outpace": {
+   "first_seen": "2026-12-30",
+   "kind": "Skill",
+   "description": "Field guide, indicators, log scanner and Claude skills for AI-run intrusions.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-30",
+   "reported": {
+    "2026-12-30": 50
+   }
+  },
+  "AliSharjeell/BUADive": {
+   "first_seen": "2026-12-30",
+   "kind": "Other",
+   "description": "Computer-use agent in Rust with voice control.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-30",
+   "reported": {
+    "2026-12-30": 1009
+   }
+  },
+  "sherwinvishesh/bungee": {
+   "first_seen": "2026-12-30",
+   "kind": "Other",
+   "description": "Desktop agent that acts in your apps and can rewind its actions.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-30",
+   "reported": {
+    "2026-12-30": 708
+   }
+  },
+  "farrashaykar/not-just-x": {
+   "first_seen": "2026-12-30",
+   "kind": "Skill",
+   "description": "Anti-slop writing skill that works in several languages.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-30",
+   "reported": {
+    "2026-12-30": 661
+   }
+  },
+  "every-app/openhawk": {
+   "first_seen": "2026-12-30",
+   "kind": "Dev tool",
+   "description": "Self-hostable product analytics tool, an alternative to PostHog.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-30",
+   "reported": {
+    "2026-12-30": 503
+   }
+  },
+  "atharvamhaske/viral-hook-launch": {
+   "first_seen": "2026-12-30",
+   "kind": "Skill",
+   "description": "Agent skill that turns a website link into a 7-second launch video.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-30",
+   "reported": {
+    "2026-12-30": 426
+   }
+  },
+  "simeronAI/marlin": {
+   "first_seen": "2026-12-30",
+   "kind": "Other",
+   "description": "Marlin-4B: 2.6 GB open model runs at 115 tokens per second",
+   "seen_in": [
+    "AI"
+   ],
+   "last_seen": "2026-12-30"
+  },
+  "facebookresearch/stem-fission": {
+   "first_seen": "2026-12-30",
+   "kind": "Other",
+   "description": "Meta releases Stem Fission, MIT-licensed music source separation model",
+   "seen_in": [
+    "AI"
+   ],
+   "last_seen": "2026-12-30"
+  },
+  "Mayanknishad9/agentleak": {
+   "first_seen": "2026-12-30",
+   "kind": "Other",
+   "description": "Agentleak finds and wipes API keys that coding agents saved to disk",
+   "seen_in": [
+    "Claude Ecosystem"
+   ],
+   "last_seen": "2026-12-30"
   }
  }
 }
