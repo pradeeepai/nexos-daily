@@ -1,0 +1,340 @@
+{
+ "date": "2026-12-31",
+ "generated": "2026-12-31T02:52:10Z",
+ "headline": "DeadInternetStudios/wet-pixels, an agent skill for pixel art with dynamic lighting, reached 2,134 stars within a day of creation.",
+ "periods": {
+  "daily": {
+   "topics": [
+    "Agent skills",
+    "Game and 3D tooling",
+    "Multi-agent dev setups",
+    "Reverse engineering",
+    "Agent research"
+   ],
+   "repos": [
+    {
+     "repo": "DeadInternetStudios/wet-pixels",
+     "url": "https://github.com/DeadInternetStudios/wet-pixels",
+     "description": "Agent skill and Python toolkit that makes pixel art with dynamic lighting for game engines.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 2134,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "luisMDev/game-mechanics-skill",
+     "url": "https://github.com/luisMDev/game-mechanics-skill",
+     "description": "Claude Code skill that holds 20 game design mechanics.",
+     "kind": "Skill",
+     "language": "",
+     "stars": 405,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "toyxyz/Anime-Character-AI-Guide",
+     "url": "https://github.com/toyxyz/Anime-Character-AI-Guide",
+     "description": "Guide and fitting toolkit that lets AI agents model 3D anime characters.",
+     "kind": "Other",
+     "language": "HTML",
+     "stars": 254,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "sinaty-ae/Ultimate-Channel-Agent",
+     "url": "https://github.com/sinaty-ae/Ultimate-Channel-Agent",
+     "description": "Local workspace for YouTube creators with channel analytics, video ideas and scripts.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 97,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "paulo-amaral/t3-teamkit",
+     "url": "https://github.com/paulo-amaral/t3-teamkit",
+     "description": "One-command setup of a multi-agent dev team for T3 Code with Claude, Codex and Gemini.",
+     "kind": "Agent framework",
+     "language": "JavaScript",
+     "stars": 33,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "forgoneops/blood-craft-anything",
+     "url": "https://github.com/forgoneops/blood-craft-anything",
+     "description": "Reverse engineering toolkit that outputs pseudo-C and security reports for x86_64 and ARM64 binaries.",
+     "kind": "Dev tool",
+     "language": "Shell",
+     "stars": 32,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "EddizEge/photoskin",
+     "url": "https://github.com/EddizEge/photoskin",
+     "description": "Claude Code skill that gives a plain 3D model a realistic surface made of code.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 29,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "cnfjlhj/autoresearch-for-humans",
+     "url": "https://github.com/cnfjlhj/autoresearch-for-humans",
+     "description": "Agent skills for learning, scientific inquiry and independent work.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 27,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "StiensWout/fleet-public",
+     "url": "https://github.com/StiensWout/fleet-public",
+     "description": "Showcase of how to run T3 Code and coding agents across several machines.",
+     "kind": "Dev tool",
+     "language": "Python",
+     "stars": 22,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "Jakeschincariol/quant-os",
+     "url": "https://github.com/Jakeschincariol/quant-os",
+     "description": "AI paper-trading desk that runs inside Claude Code.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 21,
+     "gained": null,
+     "source": "GitHub search"
+    }
+   ]
+  },
+  "weekly": {
+   "topics": [
+    "Agent harnesses",
+    "Agent skills",
+    "Computer-use agents",
+    "Headless browsers for agents",
+    "Agent security"
+   ],
+   "repos": [
+    {
+     "repo": "yetone/alma",
+     "url": "https://github.com/yetone/alma",
+     "description": "AI agent harness and GUI client for herdr on desktop and mobile.",
+     "kind": "Agent framework",
+     "language": "Go",
+     "stars": 8288,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "context-dot-dev/blood-browser",
+     "url": "https://github.com/context-dot-dev/blood-browser",
+     "description": "Headless browser written from scratch that outputs HTML, Markdown and screenshots and works with Playwright and Puppeteer.",
+     "kind": "Dev tool",
+     "language": "JavaScript",
+     "stars": 5552,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "DeadInternetStudios/wet-pixels",
+     "url": "https://github.com/DeadInternetStudios/wet-pixels",
+     "description": "Agent skill and Python toolkit that makes pixel art with dynamic lighting.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 2134,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "andrew-babo/gflow4ai",
+     "url": "https://github.com/andrew-babo/gflow4ai",
+     "description": "Free open-source Windows studio that Claude, ChatGPT, Cursor or any MCP or REST agent can control.",
+     "kind": "Dev tool",
+     "language": "TypeScript",
+     "stars": 2126,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "AgentlyLabs/OpenFactory",
+     "url": "https://github.com/AgentlyLabs/OpenFactory",
+     "description": "Open standard for AI factories that connects Claude Code, Codex and other agents to the AI plans you already pay for.",
+     "kind": "Agent framework",
+     "language": "JavaScript",
+     "stars": 1355,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "AliSharjeell/BUADive",
+     "url": "https://github.com/AliSharjeell/BUADive",
+     "description": "Fast computer-use agent written in Rust that you can talk to while it works.",
+     "kind": "Other",
+     "language": "Rust",
+     "stars": 1313,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "adaptyteam/paywall-expert",
+     "url": "https://github.com/adaptyteam/paywall-expert",
+     "description": "Claude Code skill for paywall and pricing decisions.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 1281,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "colombo-77/Trapman",
+     "url": "https://github.com/colombo-77/Trapman",
+     "description": "Endless honeypot maze that traps AI attack agents.",
+     "kind": "Dev tool",
+     "language": "JavaScript",
+     "stars": 843,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "samyin999/busy-clawd",
+     "url": "https://github.com/samyin999/busy-clawd",
+     "description": "Small animated Clawd on the Claude Code message box that acts out what Claude is doing.",
+     "kind": "Plugin",
+     "language": "TypeScript",
+     "stars": 718,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "farrashaykar/not-just-x",
+     "url": "https://github.com/farrashaykar/not-just-x",
+     "description": "Anti-slop and humanizer skill that detects machine-made writing in English, Indonesian and Mandarin.",
+     "kind": "Skill",
+     "language": "JavaScript",
+     "stars": 665,
+     "gained": null,
+     "source": "GitHub search"
+    }
+   ]
+  },
+  "monthly": {
+   "topics": [
+    "Computer-use agents",
+    "3D and reverse engineering for agents",
+    "Agent frameworks",
+    "Agent skills",
+    "MCP servers"
+   ],
+   "repos": [
+    {
+     "repo": "walidboulanouar/freefall",
+     "url": "https://github.com/walidboulanouar/freefall",
+     "description": "Open-source voice and screen agent for macOS, built as an alternative to a commercial product.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 47798,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "wrong-nebula/sculta",
+     "url": "https://github.com/wrong-nebula/sculta",
+     "description": "Small pure-Rust 3D modeling engine that AI agents can drive.",
+     "kind": "AI infra",
+     "language": "Rust",
+     "stars": 42574,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "yetone/alma",
+     "url": "https://github.com/yetone/alma",
+     "description": "AI agent harness and GUI client for herdr on desktop and mobile.",
+     "kind": "Agent framework",
+     "language": "Go",
+     "stars": 8288,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "future-agi/omega",
+     "url": "https://github.com/future-agi/omega",
+     "description": "Open-source framework for long-running, self-improving autonomous agents and agent teams.",
+     "kind": "Agent framework",
+     "language": "TypeScript",
+     "stars": 8157,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "doorlessai/explainer-video",
+     "url": "https://github.com/doorlessai/explainer-video",
+     "description": "Skill that recreates the visual styles of over 100 popular explainer video channels.",
+     "kind": "Skill",
+     "language": "HTML",
+     "stars": 8041,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "sai2fast/zword",
+     "url": "https://github.com/sai2fast/zword",
+     "description": "Reverse engineering engine for AI agents that decompiles whole binaries in seconds.",
+     "kind": "Dev tool",
+     "language": "Rust",
+     "stars": 7382,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "lymvista/DeskDive",
+     "url": "https://github.com/lymvista/DeskDive",
+     "description": "Native Rust computer-use tool for Linux, macOS and Windows with an MCP interface for coding agents.",
+     "kind": "MCP server",
+     "language": "Rust",
+     "stars": 7320,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "context-dot-dev/blood-browser",
+     "url": "https://github.com/context-dot-dev/blood-browser",
+     "description": "Headless browser written from scratch that works with Playwright, Puppeteer and Selenium.",
+     "kind": "Dev tool",
+     "language": "JavaScript",
+     "stars": 5552,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "Bndrwe/bob",
+     "url": "https://github.com/Bndrwe/bob",
+     "description": "Single-file 3D modeling, lighting and rendering engine for AI agents with no dependencies.",
+     "kind": "Dev tool",
+     "language": "Python",
+     "stars": 5247,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "openai/mcpfs",
+     "url": "https://github.com/openai/mcpfs",
+     "description": "MCP filesystem tools written in Rust.",
+     "kind": "MCP server",
+     "language": "Rust",
+     "stars": 4313,
+     "gained": null,
+     "source": "GitHub search"
+    }
+   ]
+  }
+ }
+}

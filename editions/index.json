@@ -1,6 +1,11 @@
 {
  "editions": [
   {
+   "date": "2026-12-31",
+   "stories": 19,
+   "headline": "Coding agents write code policies that match small neural nets"
+  },
+  {
    "date": "2026-12-30",
    "stories": 19,
    "headline": "Anthropic turns off Claude Desktop device-check test and deletes its data"

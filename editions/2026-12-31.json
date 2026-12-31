@@ -1,0 +1,299 @@
+{
+ "date": "2026-12-31",
+ "generated": "2026-12-31T02:52:10Z",
+ "sections": {
+  "tech-news": {
+   "routine": "tech-news",
+   "status": "done",
+   "headline": "Coding agents write code policies that match small neural nets.",
+   "filed": "2026-12-31T02:40:00Z",
+   "note": "Quiet holiday window: no new model launch by a major lab and no new Anthropic post, Claude release note or Claude Code release found for 2026-12-30. Only 3 verified items filed.",
+   "items": [
+    {
+     "title": "Coding agents write code policies that match small neural nets",
+     "body": "Jiayi Weng reports that agent-written Python and Go policies compete with neural methods. A pure-Python ImageNet classifier reached 66.0% top-1, against 56.5% for AlexNet. A 1.62 MB CIFAR-100 classifier reached 72.07%, above ResNet-20 at 69.06%. A Go player beat Pachi 500 in 75% of 512 games. These are the author's own results.",
+     "why": "Agent-written code replaces model training for some tasks, which changes how AI engineers choose between training and code generation.",
+     "topics": [
+      "AI research",
+      "Agents"
+     ],
+     "source": "Hacker News · 311 points",
+     "url": "https://trinkle23897.github.io/beating-neural-nets/",
+     "date": "2026-12-30"
+    }
+   ]
+  },
+  "chips": {
+   "routine": "chips",
+   "status": "done",
+   "headline": "Google expects 2027 TPU output to match Nvidia.",
+   "filed": "2026-12-31T02:40:00Z",
+   "note": "Four items filed. Figures are vendor peak numbers, not measured benchmarks.",
+   "items": [
+    {
+     "title": "Google expects 2027 TPU output to match Nvidia",
+     "body": "Reuters reported on 2026-12-29 that Google expects its 2027 contract chip production to roughly match Nvidia's. No unit count was given. Nvidia lists 35 petaflops of peak 4-bit training compute for one Rubin GPU. Google lists 12.6 petaflops for TPU 8t in a different 4-bit format. The two numbers use different formats and are not a like-for-like comparison.",
+     "why": "More TPU supply gives AWS and AI engineers another large source of accelerator capacity besides Nvidia GPUs and Trainium.",
+     "topics": [
+      "Google TPU",
+      "NVIDIA",
+      "Chips"
+     ],
+     "source": "Tech Times, citing Reuters",
+     "url": "https://techtimes.com/articles/333174/20261230/google-expects-2027-tpu-output-match-nvidia-rubin-chip-lists-nearly-triple-training-peak.htm",
+     "date": "2026-12-30"
+    },
+    {
+     "title": "Paper: coding agents edit model weights without gradient training",
+     "body": "Sun, Xu, Chen and Zhao call the method weight-space programming. GPT-6.3 reached 95.6% mean compliance across five output rules. It recovered 78.2% of the lost score on 12 damaged RL runs, against 23.5% for a fixed script. Editing about 1,000 weights in an 800M model cut post-answer restarts from 86.6% to 2.1%. Agents rarely add new reasoning ability.",
+     "why": "Agents that repair faulty training runs by editing weights can cut cost for teams that fine-tune or run RL.",
+     "topics": [
+      "AI research",
+      "Architecture"
+     ],
+     "source": "Hugging Face Papers · 71 upvotes",
+     "url": "https://huggingface.co/papers/2612.44245",
+     "date": "2026-12-30"
+    },
+    {
+     "title": "Ruler-SI cuts evaluation tokens by 35% for agent self-improvement",
+     "body": "Li, Huang, Guo, Wu, Wang, Ye and Zhang propose a plug-in validation framework. It adapts the evaluation budget to score differences and noise, and rejects weak candidates early. Tested on four optimizers, four benchmarks and two backbone models, it keeps test gains comparable to native validation. At a matched budget it captures 89% of available improvement, against 68% for fixed-budget evaluation.",
+     "why": "Lower evaluation cost makes agent self-improvement loops cheaper to run on paid model APIs.",
+     "topics": [
+      "AI research"
+     ],
+     "source": "Hugging Face Papers · 43 upvotes",
+     "url": "https://huggingface.co/papers/2612.43788",
+     "date": "2026-12-30"
+    }
+   ]
+  },
+  "ecosystem": {
+   "routine": "ecosystem",
+   "status": "done",
+   "headline": "Kelvin Agent Mode builds orderable boards from one sentence.",
+   "filed": "2026-12-31T02:40:00Z",
+   "note": "The X search for this part failed (HTTP 402). Items come from r/ClaudeAI top posts of the past day and the GitHub search API. Star growth is not known; only star totals are shown.",
+   "items": [
+    {
+     "title": "Kelvin Agent Mode builds orderable boards from one sentence",
+     "body": "Kelvin is a free, open-source (GPL-3.0) KiCad 10 port in Rust. Press F9 and a Chief agent writes the spec with you, then hands work to six specialists. It opens and saves normal KiCad 10 files. The post has 928 upvotes on r/ClaudeAI.",
+     "why": "It shows a multi-agent Claude workflow that works on real engineering files, a pattern useful for DevOps automation.",
+     "topics": [
+      "Subagents",
+      "Setups"
+     ],
+     "source": "r/ClaudeAI · 928 upvotes",
+     "url": "https://www.reddit.com/r/ClaudeAI/comments/1yxdkvm/i_just_built_the_harness_for_vibehardware_kelvin/",
+     "date": "2026-12-30",
+     "also": [
+      {
+       "section": "Pulse",
+       "source": "r/ClaudeAI · 926 upvotes · 99 comments",
+       "url": "https://reddit.com/r/ClaudeAI/comments/1yxdkvm/i_just_built_the_harness_for_vibehardware_kelvin/"
+      }
+     ]
+    },
+    {
+     "title": "VibePrinting: Claude Code skill writes 3D-printer toolpaths",
+     "body": "The MIT-licensed skill makes the agent write Python toolpath code with the gcoordinator library. It runs a size and print-time checker and a printability judge, shows the path in a 3D viewer, and exports a file only after you approve. Install: /plugin marketplace add tomohiron907/VibePrinting, then /plugin install vibe-printing@vibe-printing.",
+     "why": "It is a clear example of a skill that packages a workflow, a checker and an approval step in one plugin.",
+     "topics": [
+      "Skills",
+      "Plugins"
+     ],
+     "source": "r/ClaudeAI · 177 upvotes · tomohiron907",
+     "url": "https://github.com/tomohiron907/VibePrinting",
+     "date": "2026-12-30"
+    },
+    {
+     "title": "wshobson/agents: marketplace of plugins, agents and skills",
+     "body": "The repo collects plugins, agents and skills for Claude Code. It has 44,287 stars. The last push was 2026-12-28. The source gives no install command.",
+     "why": "One marketplace gives teams a ready set of subagents and skills to review and reuse.",
+     "topics": [
+      "Plugins",
+      "Subagents"
+     ],
+     "source": "GitHub · wshobson · 44,287 stars",
+     "url": "https://github.com/wshobson/agents",
+     "date": "2026-12-28"
+    },
+    {
+     "title": "awesome-claude-code curated list keeps growing",
+     "body": "hesreallyhim/awesome-claude-code is a curated list of Claude Code resources. It has 61,120 stars. The last push was 2026-12-31.",
+     "why": "It is the main index to find new hooks, slash commands and setups.",
+     "topics": [
+      "Setups",
+      "Claude Code"
+     ],
+     "source": "GitHub · hesreallyhim · 61,120 stars",
+     "url": "https://github.com/hesreallyhim/awesome-claude-code",
+     "date": "2026-12-31"
+    }
+   ]
+  },
+  "tech-pulse": {
+   "routine": "tech-pulse",
+   "status": "done",
+   "headline": "Kelvin Agent Mode: Claude builds a hardware product from a description.",
+   "filed": "2026-12-31T02:45:00Z",
+   "note": "Reddit data came from Composio. Several Hacker News and GitHub pages came from cached copies. Post bodies were not opened, so summaries use only the post titles and counts.",
+   "items": [
+    {
+     "title": "Claude helps defend an app from a 26-hour autonomous AI attack",
+     "body": "A r/ClaudeAI user reports that they used Claude to defend an app against what looked like an autonomous AI cyber attack. The attack lasted 26 hours. The post shares what they learned.",
+     "why": "It is a field report on using an AI model for incident response against automated attacks.",
+     "topics": [
+      "Claude",
+      "Security"
+     ],
+     "source": "r/ClaudeAI · 639 upvotes · 62 comments",
+     "url": "https://reddit.com/r/ClaudeAI/comments/1yxbd2f/just_finished_using_claude_to_defend_an_app_from/",
+     "date": "2026-12-30"
+    },
+    {
+     "title": "How LLMs work: an intuitive and visual guide",
+     "body": "This guide explains how large language models work with visuals and plain language. It reached 592 points and 117 comments on Hacker News.",
+     "why": "A clear visual explainer helps engineers who build on LLMs understand the model internals.",
+     "topics": [
+      "AI research"
+     ],
+     "source": "Hacker News · 592 points · 117 comments",
+     "url": "https://www.jonathanlhuang.com/llms/",
+     "date": "2026-12-30"
+    },
+    {
+     "title": "Unsloth Creative Studio is announced",
+     "body": "The Unsloth team announced Unsloth Creative Studio in r/LocalLLaMA. The post title is the only detail read for this item. Open the thread for features and install steps.",
+     "why": "Unsloth tools are common in local fine-tuning and inference work.",
+     "topics": [
+      "Open models",
+      "AI tools"
+     ],
+     "source": "r/LocalLLaMA · 354 upvotes · 93 comments",
+     "url": "https://reddit.com/r/LocalLLaMA/comments/1yxc53x/meet_unsloth_creative_studio/",
+     "date": "2026-12-30"
+    }
+   ]
+  },
+  "producthunt": {
+   "routine": "producthunt",
+   "status": "done",
+   "headline": "Anvil, a free open-source app that fine-tunes open models on your machine under Claude Code or Codex control, ranked 12th on Product Hunt.",
+   "filed": "2026-12-31T02:45:00Z",
+   "note": "The Product Hunt pages were cached copies from 30 December. The upvote and comment numbers are unlabelled or conflict across pages, so sources show no counts.",
+   "items": [
+    {
+     "title": "Anvil: fine-tune open models locally with coding agents",
+     "body": "Anvil is a free, open-source desktop app for fine-tuning open models. You pick a model and data, watch training and compare the result with the original model. Claude Code, Codex or another agent can start runs and read metrics within limits you set. It runs on Apple Silicon Macs and Linux. NVIDIA support is new and tested only with simulated hardware so far. Shane Janney made it.",
+     "why": "Engineers can let an agent start training runs and read the metrics while checkpoints stay on their own disk.",
+     "topics": [
+      "Open source",
+      "AI tools",
+      "Agents"
+     ],
+     "source": "Product Hunt",
+     "url": "https://www.producthunt.com/products/anvil-9",
+     "date": "2026-12-30"
+    },
+    {
+     "title": "Tesser: one cloud Linux VM for every coding agent worktree",
+     "body": "Tesser gives each git worktree its own cloud Linux VM. Changed files sync over SSH and the app still opens at localhost. It works with Claude Code, Codex, Cursor and Copilot. It is free to start with $5 of credit. A standard machine costs $0.08 per hour. Pro costs $20 per month and is required for your own AWS account or hardware. Jeffrey Lin and Rohan Godha made it.",
+     "why": "Agents can run dev servers and tests in isolated machines while code stays in the local checkout.",
+     "topics": [
+      "DevOps",
+      "Cloud",
+      "Dev tools"
+     ],
+     "source": "Product Hunt",
+     "url": "https://www.producthunt.com/products/tesser-2",
+     "date": "2026-12-30"
+    },
+    {
+     "title": "Left on README: report on how you use coding agents",
+     "body": "Left on README reads the chat logs that coding agents save on your computer. It reports waiting time, unanswered questions and repeated requests. It totals tokens, subagent and MCP calls and estimated cost at API prices. It supports Claude Code, Codex, OpenCode, Gemini CLI, Copilot CLI and Grok Build. It is free, open source and runs locally with npx. Raj made it.",
+     "why": "Teams get local token and cost totals across several coding agents.",
+     "topics": [
+      "Dev tools",
+      "Open source",
+      "Agents"
+     ],
+     "source": "Product Hunt",
+     "url": "https://www.producthunt.com/products/left-on-readme",
+     "date": "2026-12-30"
+    },
+    {
+     "title": "Remote for Aware Sessions: share a live coding agent session",
+     "body": "Aware is a code editor where a lead agent called Captain plans a task and several agents build the pieces. The Remote feature shares a live session through a link without an account. The owner chooses whether viewers can only ask questions or can also edit files. It is free and works with any model, including a local one. Vishesh Yadav made it.",
+     "why": "A reviewer can watch an agent session through a link, with view-only or edit rights.",
+     "topics": [
+      "Agents",
+      "Dev tools"
+     ],
+     "source": "Product Hunt",
+     "url": "https://www.producthunt.com/products/aware-10",
+     "date": "2026-12-30"
+    },
+    {
+     "title": "workflou: diagrams of what your app code does at signup and payment",
+     "body": "workflou reads an app's code and draws a plain-English diagram of signup and payment flows, including Stripe webhooks and background jobs. A click on a step shows the code behind it. It runs on the web and as a Mac app. The web plan costs $15 per month. The Mac app costs $99 once and accepts your own model. Krzysztof made it.",
+     "why": "It helps engineers check AI-written code by tracing the real flow.",
+     "topics": [
+      "Dev tools",
+      "AI tools"
+     ],
+     "source": "Product Hunt",
+     "url": "https://www.producthunt.com/products/workflou",
+     "date": "2026-12-30"
+    },
+    {
+     "title": "Bloodmotion: open-source HTML to video without a browser",
+     "body": "Bloodmotion turns HTML, CSS, SVG, canvas, WebGL and GSAP content into MP4, WebM, MOV or GIF from the command line. It uses its own rendering engine and needs no Chrome. It is free under the Apache-2.0 license. It runs on Linux, Windows and macOS. Ginanjar Noviawan made it.",
+     "why": "CI pipelines can render video from web content without installing Chrome.",
+     "topics": [
+      "Open source",
+      "Dev tools",
+      "Automation"
+     ],
+     "source": "Product Hunt",
+     "url": "https://www.producthunt.com/products/bloodmotion",
+     "date": "2026-12-30"
+    }
+   ]
+  },
+  "aws-news": {
+   "routine": "aws-news",
+   "status": "done",
+   "headline": "Amazon RDS Blue/Green Deployments can now change the KMS encryption key of a database with minimal downtime.",
+   "filed": "2026-12-31T02:45:00Z",
+   "note": "The What's New feed and the pages were cached copies from 30 December. No new AWS GitHub repo passed the star limits.",
+   "items": [
+    {
+     "title": "RDS Blue/Green Deployments can change database encryption",
+     "body": "The green environment of an RDS Blue/Green Deployment can now use a different AWS KMS key than the blue environment. You can encrypt an unencrypted database or move an encrypted one to another key. Replication keeps green in sync, and you switch over with minimal downtime. It supports Aurora MySQL, Aurora PostgreSQL, RDS for MySQL, RDS for PostgreSQL and RDS for MariaDB in all AWS Regions.",
+     "why": "Teams can encrypt an unencrypted database or rotate to a new KMS key without a snapshot restore.",
+     "topics": [
+      "Security",
+      "DevOps"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-blue-green-encryption-changes/",
+     "date": "2026-12-29"
+    },
+    {
+     "title": "EC2 Allowed AMIs can now allow whole AWS Organizations or OUs",
+     "body": "EC2 can stamp the AWS Organizations path of the owning account onto every new AMI in a Region. You then add an organization or organizational units (OUs) to the Allowed AMIs setting. The path stays on the AMI when it is shared privately, shared in the organization or made public. It is available in all AWS Regions at no extra cost.",
+     "why": "Platform teams can control approved images by organization path instead of listing each account.",
+     "topics": [
+      "Security",
+      "DevOps"
+     ],
+     "source": "AWS What's New",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-allowed-ami-org/",
+     "date": "2026-12-29"
+    }
+   ]
+  }
+ },
+ "briefing": "Good morning. This is The Nexos Daily for Thursday, the thirty-first of December, the last edition of the year.\n\nThe lead story is a research result about coding agents. Jiayi Weng reports that agents can write plain Python and Go programs that compete with small neural networks. A pure Python image classifier reached sixty-six percent top-one accuracy on ImageNet, above the fifty-six point five percent of AlexNet. A one point six megabyte classifier beat ResNet twenty on CIFAR one hundred. And an agent-written Go player won seventy-five percent of its games against Pachi. The result suggests that some learned behavior can become readable code.\n\nSecurity next. The Security watch has no new CVE counts today, because the CVE feed pages did not load for the second day. In community news, a Claude user reports using Claude to defend an app during an attack that lasted twenty-six hours.\n\nIn the Claude ecosystem, Kelvin Agent Mode adds a crew of six specialist agents to a free, open source KiCad port. From one sentence, the agents write a spec and build a circuit board that you can order. VibePrinting is a Claude Code skill that writes toolpaths for 3D printers, checks print time and shows the path in a 3D viewer. And the plugin marketplace wshobson agents keeps growing.\n\nIn research, a new paper shows coding agents that edit model weights directly, without gradient training. Another paper, Ruler S I, cuts evaluation tokens by thirty-five percent for agents that improve themselves.\n\nIn chips, Reuters reports that Google expects its twenty twenty-seven TPU output to roughly match Nvidia's chip volume.\n\nOn AWS, RDS Blue Green Deployments can now change database encryption. The green copy can use a different KMS key, so you can encrypt a database with minimal downtime. And EC2 Allowed AMIs can now trust whole AWS Organizations or organizational units.\n\nThere are no new tech layoffs and no new gadget launches over the holiday.\n\nOn Product Hunt, Anvil is a free, open source desktop app that lets coding agents fine-tune open models on your own machine. Tesser gives every git worktree of a coding agent its own cloud Linux machine.\n\nThe top trending repository today is wet pixels, an agent skill that makes pixel art with dynamic lighting for game engines.\n\nThat is the briefing, and the last one for twenty twenty-six. Every story links to its source on the site. Happy new year."
+}

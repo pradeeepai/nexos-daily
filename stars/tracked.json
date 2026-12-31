@@ -7006,7 +7006,7 @@
     "Trending",
     "AI"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reported": {
     "2026-12-02": 17,
     "2026-12-04": 138,
@@ -7025,7 +7025,8 @@
     "2026-12-24": 4210,
     "2026-12-27": 4273,
     "2026-12-28": 4288,
-    "2026-12-30": 2588
+    "2026-12-30": 2588,
+    "2026-12-31": 4313
    }
   },
   "Root0ne/gguf-radar": {
@@ -7972,7 +7973,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-31",
    "reported": {
     "2026-12-08": 396,
     "2026-12-09": 1326,
@@ -7985,7 +7986,8 @@
     "2026-12-25": 6410,
     "2026-12-26": 6577,
     "2026-12-27": 6724,
-    "2026-12-28": 6922
+    "2026-12-28": 6922,
+    "2026-12-31": 7382
    }
   },
   "chengqing198-lang/paper-ai-detector": {
@@ -8104,7 +8106,7 @@
     "Trending",
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-31",
    "reported": {
     "2026-12-08": 12829,
     "2026-12-09": 14052,
@@ -8123,7 +8125,8 @@
     "2026-12-25": 37604,
     "2026-12-26": 38518,
     "2026-12-27": 39601,
-    "2026-12-28": 40474
+    "2026-12-28": 40474,
+    "2026-12-31": 42574
    }
   },
   "HKUDS/Game-Anything": {
@@ -9288,7 +9291,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-31",
    "reported": {
     "2026-12-16": 7532,
     "2026-12-17": 19043,
@@ -9302,7 +9305,8 @@
     "2026-12-25": 42788,
     "2026-12-26": 43692,
     "2026-12-27": 44612,
-    "2026-12-28": 45472
+    "2026-12-28": 45472,
+    "2026-12-31": 47798
    }
   },
   "current/matter": {
@@ -9350,7 +9354,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-31",
    "reported": {
     "2026-12-16": 89,
     "2026-12-17": 1237,
@@ -9362,7 +9366,8 @@
     "2026-12-24": 5876,
     "2026-12-25": 6151,
     "2026-12-27": 6540,
-    "2026-12-28": 6699
+    "2026-12-28": 6699,
+    "2026-12-31": 7320
    }
   },
   "kendrekaran/freefall": {
@@ -9432,7 +9437,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-31",
    "reported": {
     "2026-12-16": 892,
     "2026-12-17": 1477,
@@ -9440,7 +9445,8 @@
     "2026-12-25": 4633,
     "2026-12-26": 5792,
     "2026-12-27": 6291,
-    "2026-12-28": 6780
+    "2026-12-28": 6780,
+    "2026-12-31": 8157
    }
   },
   "O2eg/prompt-and-agent-engineering": {
@@ -9856,7 +9862,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-31",
    "reported": {
     "2026-12-18": 3223,
     "2026-12-20": 3959,
@@ -9864,7 +9870,8 @@
     "2026-12-24": 5846,
     "2026-12-25": 6190,
     "2026-12-27": 6782,
-    "2026-12-28": 7142
+    "2026-12-28": 7142,
+    "2026-12-31": 8041
    }
   },
   "infinitary-labs/infinitary-apps": {
@@ -10302,7 +10309,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-31",
    "reported": {
     "2026-12-21": 2417,
     "2026-12-22": 2840,
@@ -10311,7 +10318,8 @@
     "2026-12-25": 3861,
     "2026-12-26": 4098,
     "2026-12-27": 4284,
-    "2026-12-28": 4403
+    "2026-12-28": 4403,
+    "2026-12-31": 5247
    }
   },
   "awslabs/cli-agent-orchestrator": {
@@ -10833,13 +10841,14 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reported": {
     "2026-12-25": 1604,
     "2026-12-26": 4997,
     "2026-12-27": 6178,
     "2026-12-28": 6999,
-    "2026-12-30": 8073
+    "2026-12-30": 8073,
+    "2026-12-31": 8288
    }
   },
   "adaptyteam/paywall-expert": {
@@ -10849,11 +10858,12 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-31",
    "reported": {
     "2026-12-25": 1095,
     "2026-12-27": 1220,
-    "2026-12-28": 1239
+    "2026-12-28": 1239,
+    "2026-12-31": 1281
    }
   },
   "AgentlyLabs/OpenFactory": {
@@ -10863,10 +10873,11 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-31",
    "reported": {
     "2026-12-25": 41,
-    "2026-12-28": 576
+    "2026-12-28": 576,
+    "2026-12-31": 1355
    }
   },
   "gkpacker/skills": {
@@ -11108,12 +11119,13 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reported": {
     "2026-12-26": 319,
     "2026-12-27": 2156,
     "2026-12-28": 3357,
-    "2026-12-30": 4986
+    "2026-12-30": 4986,
+    "2026-12-31": 5552
    }
   },
   "ShuaixinHuang/sculta-rattle": {
@@ -11324,9 +11336,10 @@
     "Claude Ecosystem",
     "Trending"
    ],
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-31",
    "reported": {
-    "2026-12-28": 561
+    "2026-12-28": 561,
+    "2026-12-31": 718
    }
   },
   "typeu910722-gife/nvidia-simready-3d": {
@@ -11643,14 +11656,15 @@
   },
   "andrew-babo/gflow4ai": {
    "first_seen": "2026-12-30",
-   "kind": "Other",
+   "kind": "Dev tool",
    "description": "Free Windows studio that lets AI agents make images and videos through Google Flow.",
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reported": {
-    "2026-12-30": 2077
+    "2026-12-30": 2077,
+    "2026-12-31": 2126
    }
   },
   "rileycx/better-microcopy": {
@@ -11768,9 +11782,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reported": {
-    "2026-12-30": 1009
+    "2026-12-30": 1009,
+    "2026-12-31": 1313
    }
   },
   "sherwinvishesh/bungee": {
@@ -11792,9 +11807,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reported": {
-    "2026-12-30": 661
+    "2026-12-30": 661,
+    "2026-12-31": 665
    }
   },
   "every-app/openhawk": {
@@ -11847,6 +11863,165 @@
     "Claude Ecosystem"
    ],
    "last_seen": "2026-12-30"
+  },
+  "DeadInternetStudios/wet-pixels": {
+   "first_seen": "2026-12-31",
+   "kind": "Skill",
+   "description": "Agent skill and Python toolkit that makes pixel art with dynamic lighting for game engines.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-31",
+   "reported": {
+    "2026-12-31": 2134
+   }
+  },
+  "luisMDev/game-mechanics-skill": {
+   "first_seen": "2026-12-31",
+   "kind": "Skill",
+   "description": "Claude Code skill that holds 20 game design mechanics.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-31",
+   "reported": {
+    "2026-12-31": 405
+   }
+  },
+  "toyxyz/Anime-Character-AI-Guide": {
+   "first_seen": "2026-12-31",
+   "kind": "Other",
+   "description": "Guide and fitting toolkit that lets AI agents model 3D anime characters.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-31",
+   "reported": {
+    "2026-12-31": 254
+   }
+  },
+  "sinaty-ae/Ultimate-Channel-Agent": {
+   "first_seen": "2026-12-31",
+   "kind": "Other",
+   "description": "Local workspace for YouTube creators with channel analytics, video ideas and scripts.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-31",
+   "reported": {
+    "2026-12-31": 97
+   }
+  },
+  "paulo-amaral/t3-teamkit": {
+   "first_seen": "2026-12-31",
+   "kind": "Agent framework",
+   "description": "One-command setup of a multi-agent dev team for T3 Code with Claude, Codex and Gemini.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-31",
+   "reported": {
+    "2026-12-31": 33
+   }
+  },
+  "forgoneops/blood-craft-anything": {
+   "first_seen": "2026-12-31",
+   "kind": "Dev tool",
+   "description": "Reverse engineering toolkit that outputs pseudo-C and security reports for x86_64 and ARM64 binaries.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-31",
+   "reported": {
+    "2026-12-31": 32
+   }
+  },
+  "EddizEge/photoskin": {
+   "first_seen": "2026-12-31",
+   "kind": "Skill",
+   "description": "Claude Code skill that gives a plain 3D model a realistic surface made of code.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-31",
+   "reported": {
+    "2026-12-31": 29
+   }
+  },
+  "cnfjlhj/autoresearch-for-humans": {
+   "first_seen": "2026-12-31",
+   "kind": "Skill",
+   "description": "Agent skills for learning, scientific inquiry and independent work.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-31",
+   "reported": {
+    "2026-12-31": 27
+   }
+  },
+  "StiensWout/fleet-public": {
+   "first_seen": "2026-12-31",
+   "kind": "Dev tool",
+   "description": "Showcase of how to run T3 Code and coding agents across several machines.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-31",
+   "reported": {
+    "2026-12-31": 22
+   }
+  },
+  "Jakeschincariol/quant-os": {
+   "first_seen": "2026-12-31",
+   "kind": "Other",
+   "description": "AI paper-trading desk that runs inside Claude Code.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-31",
+   "reported": {
+    "2026-12-31": 21
+   }
+  },
+  "colombo-77/Trapman": {
+   "first_seen": "2026-12-31",
+   "kind": "Dev tool",
+   "description": "Endless honeypot maze that traps AI attack agents.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2026-12-31",
+   "reported": {
+    "2026-12-31": 843
+   }
+  },
+  "tomohiron907/VibePrinting": {
+   "first_seen": "2026-12-31",
+   "kind": "Skill",
+   "description": "VibePrinting: Claude Code skill writes 3D-printer toolpaths",
+   "seen_in": [
+    "Claude Ecosystem"
+   ],
+   "last_seen": "2026-12-31"
+  },
+  "wshobson/agents": {
+   "first_seen": "2026-12-31",
+   "kind": "Plugin",
+   "description": "wshobson/agents: marketplace of plugins, agents and skills",
+   "seen_in": [
+    "Claude Ecosystem"
+   ],
+   "last_seen": "2026-12-31"
+  },
+  "hesreallyhim/awesome-claude-code": {
+   "first_seen": "2026-12-31",
+   "kind": "Other",
+   "description": "awesome-claude-code curated list keeps growing",
+   "seen_in": [
+    "Claude Ecosystem"
+   ],
+   "last_seen": "2026-12-31"
   }
  }
 }
