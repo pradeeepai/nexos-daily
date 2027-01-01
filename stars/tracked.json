@@ -7464,7 +7464,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-26",
+   "last_seen": "2027-01-01",
    "reported": {
     "2026-12-05": 260,
     "2026-12-06": 412,
@@ -7473,7 +7473,8 @@
     "2026-12-09": 1979,
     "2026-12-10": 2274,
     "2026-12-11": 2403,
-    "2026-12-26": 3623
+    "2026-12-26": 3623,
+    "2027-01-01": 4054
    }
   },
   "alchaincyf/huashu-douyin-kit": {
@@ -7973,7 +7974,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reported": {
     "2026-12-08": 396,
     "2026-12-09": 1326,
@@ -7987,7 +7988,8 @@
     "2026-12-26": 6577,
     "2026-12-27": 6724,
     "2026-12-28": 6922,
-    "2026-12-31": 7382
+    "2026-12-31": 7382,
+    "2027-01-01": 7470
    }
   },
   "chengqing198-lang/paper-ai-detector": {
@@ -8106,7 +8108,7 @@
     "Trending",
     "Claude Ecosystem"
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reported": {
     "2026-12-08": 12829,
     "2026-12-09": 14052,
@@ -8126,7 +8128,8 @@
     "2026-12-26": 38518,
     "2026-12-27": 39601,
     "2026-12-28": 40474,
-    "2026-12-31": 42574
+    "2026-12-31": 42574,
+    "2027-01-01": 43128
    }
   },
   "HKUDS/Game-Anything": {
@@ -9291,7 +9294,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reported": {
     "2026-12-16": 7532,
     "2026-12-17": 19043,
@@ -9306,7 +9309,8 @@
     "2026-12-26": 43692,
     "2026-12-27": 44612,
     "2026-12-28": 45472,
-    "2026-12-31": 47798
+    "2026-12-31": 47798,
+    "2027-01-01": 48312
    }
   },
   "current/matter": {
@@ -9354,7 +9358,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reported": {
     "2026-12-16": 89,
     "2026-12-17": 1237,
@@ -9367,7 +9371,8 @@
     "2026-12-25": 6151,
     "2026-12-27": 6540,
     "2026-12-28": 6699,
-    "2026-12-31": 7320
+    "2026-12-31": 7320,
+    "2027-01-01": 7471
    }
   },
   "kendrekaran/freefall": {
@@ -9437,7 +9442,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reported": {
     "2026-12-16": 892,
     "2026-12-17": 1477,
@@ -9446,7 +9451,8 @@
     "2026-12-26": 5792,
     "2026-12-27": 6291,
     "2026-12-28": 6780,
-    "2026-12-31": 8157
+    "2026-12-31": 8157,
+    "2027-01-01": 8443
    }
   },
   "O2eg/prompt-and-agent-engineering": {
@@ -10309,7 +10315,7 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reported": {
     "2026-12-21": 2417,
     "2026-12-22": 2840,
@@ -10319,7 +10325,8 @@
     "2026-12-26": 4098,
     "2026-12-27": 4284,
     "2026-12-28": 4403,
-    "2026-12-31": 5247
+    "2026-12-31": 5247,
+    "2027-01-01": 5433
    }
   },
   "awslabs/cli-agent-orchestrator": {
@@ -10770,11 +10777,12 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-26",
+   "last_seen": "2027-01-01",
    "reported": {
     "2026-12-24": 1977,
     "2026-12-25": 2670,
-    "2026-12-26": 2931
+    "2026-12-26": 2931,
+    "2027-01-01": 3443
    }
   },
   "thom-heinrich/piratecontextprotocol": {
@@ -10841,14 +10849,15 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reported": {
     "2026-12-25": 1604,
     "2026-12-26": 4997,
     "2026-12-27": 6178,
     "2026-12-28": 6999,
     "2026-12-30": 8073,
-    "2026-12-31": 8288
+    "2026-12-31": 8288,
+    "2027-01-01": 8482
    }
   },
   "adaptyteam/paywall-expert": {
@@ -10996,10 +11005,11 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "reported": {
     "2026-12-26": 74,
-    "2026-12-30": 511
+    "2026-12-30": 511,
+    "2027-01-01": 678
    }
   },
   "Serion89/gamedev": {
@@ -11119,13 +11129,14 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reported": {
     "2026-12-26": 319,
     "2026-12-27": 2156,
     "2026-12-28": 3357,
     "2026-12-30": 4986,
-    "2026-12-31": 5552
+    "2026-12-31": 5552,
+    "2027-01-01": 5918
    }
   },
   "ShuaixinHuang/sculta-rattle": {
@@ -11336,10 +11347,11 @@
     "Claude Ecosystem",
     "Trending"
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reported": {
     "2026-12-28": 561,
-    "2026-12-31": 718
+    "2026-12-31": 718,
+    "2027-01-01": 722
    }
   },
   "typeu910722-gife/nvidia-simready-3d": {
@@ -11661,10 +11673,11 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reported": {
     "2026-12-30": 2077,
-    "2026-12-31": 2126
+    "2026-12-31": 2126,
+    "2027-01-01": 2159
    }
   },
   "rileycx/better-microcopy": {
@@ -11782,10 +11795,11 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reported": {
     "2026-12-30": 1009,
-    "2026-12-31": 1313
+    "2026-12-31": 1313,
+    "2027-01-01": 1453
    }
   },
   "sherwinvishesh/bungee": {
@@ -11807,10 +11821,11 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reported": {
     "2026-12-30": 661,
-    "2026-12-31": 665
+    "2026-12-31": 665,
+    "2027-01-01": 1169
    }
   },
   "every-app/openhawk": {
@@ -11871,9 +11886,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reported": {
-    "2026-12-31": 2134
+    "2026-12-31": 2134,
+    "2027-01-01": 3953
    }
   },
   "luisMDev/game-mechanics-skill": {
@@ -11991,9 +12007,10 @@
    "seen_in": [
     "Trending"
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reported": {
-    "2026-12-31": 843
+    "2026-12-31": 843,
+    "2027-01-01": 1377
    }
   },
   "tomohiron907/VibePrinting": {
@@ -12022,6 +12039,145 @@
     "Claude Ecosystem"
    ],
    "last_seen": "2026-12-31"
+  },
+  "DavidBellamy/claude-sift-beacon-evidence": {
+   "first_seen": "2027-01-01",
+   "kind": "Other",
+   "description": "Repo with no description; the name points to evidence on a Claude 'Sift' beacon, and it reached the Hacker News front page.",
+   "seen_in": [
+    "Trending",
+    "AI"
+   ],
+   "last_seen": "2027-01-01",
+   "reported": {
+    "2027-01-01": 494
+   }
+  },
+  "yasirnoori/unslop-dashboard": {
+   "first_seen": "2027-01-01",
+   "kind": "Skill",
+   "description": "Claude skill that makes vibecoded dashboards look designed.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2027-01-01",
+   "reported": {
+    "2027-01-01": 334
+   }
+  },
+  "dawsbot/fingerless-claude": {
+   "first_seen": "2027-01-01",
+   "kind": "Dev tool",
+   "description": "Local HTTPS filter that blocks the device check in Claude.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2027-01-01",
+   "reported": {
+    "2027-01-01": 56
+   }
+  },
+  "chenhonggang-dev/astra-playbook": {
+   "first_seen": "2027-01-01",
+   "kind": "Skill",
+   "description": "Manual skill for tracing values across files.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2027-01-01",
+   "reported": {
+    "2027-01-01": 28
+   }
+  },
+  "eamodio/code-review-skill": {
+   "first_seen": "2027-01-01",
+   "kind": "Skill",
+   "description": "Multi-angle code review skill modeled on the Claude Code /code-review command.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2027-01-01",
+   "reported": {
+    "2027-01-01": 17
+   }
+  },
+  "YukiagoTpf/design-principles": {
+   "first_seen": "2027-01-01",
+   "kind": "Skill",
+   "description": "Visual design skill covering layout, fonts, color and charts.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2027-01-01",
+   "reported": {
+    "2027-01-01": 14
+   }
+  },
+  "ZephrFish/StairGate": {
+   "first_seen": "2027-01-01",
+   "kind": "Coding agent",
+   "description": "Runs coding agents without giving them access to your machine.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2027-01-01",
+   "reported": {
+    "2027-01-01": 7
+   }
+  },
+  "noahelhadedy/pilot-browser": {
+   "first_seen": "2027-01-01",
+   "kind": "Dev tool",
+   "description": "Lets Claude Code use your real Chrome profile.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2027-01-01",
+   "reported": {
+    "2027-01-01": 6
+   }
+  },
+  "yyqq751429-source/win-git-bash-mcp": {
+   "first_seen": "2027-01-01",
+   "kind": "MCP server",
+   "description": "Zero-dependency MCP server for Git Bash on Windows.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2027-01-01",
+   "reported": {
+    "2027-01-01": 5
+   }
+  },
+  "lusor-ai/phone-cli": {
+   "first_seen": "2027-01-01",
+   "kind": "MCP server",
+   "description": "CLI and MCP server that controls iPhones and Android phones.",
+   "seen_in": [
+    "Trending"
+   ],
+   "last_seen": "2027-01-01",
+   "reported": {
+    "2027-01-01": 531
+   }
+  },
+  "kaelorlabs/smitline": {
+   "first_seen": "2027-01-01",
+   "kind": "MCP server",
+   "description": "Smitline: open-source MCP tool lets Claude make phone calls and join meetings",
+   "seen_in": [
+    "Claude Ecosystem"
+   ],
+   "last_seen": "2027-01-01"
+  },
+  "enhengX/krita-relay": {
+   "first_seen": "2027-01-01",
+   "kind": "MCP server",
+   "description": "krita-relay: Krita plugin and CLI let AI agents read the canvas and edit layers",
+   "seen_in": [
+    "Claude Ecosystem"
+   ],
+   "last_seen": "2027-01-01"
   }
  }
 }

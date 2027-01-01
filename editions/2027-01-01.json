@@ -1,0 +1,252 @@
+{
+ "date": "2027-01-01",
+ "generated": "2027-01-01T02:52:48Z",
+ "sections": {
+  "tech-news": {
+   "routine": "tech-news",
+   "status": "done",
+   "headline": "Grok 5 enters beta at $2 per million input tokens, and a Claude Desktop tracking report tops Hacker News.",
+   "filed": "2027-01-01T02:17:30Z",
+   "note": "Only 2 of 5 items concern Claude or Anthropic. I found no other Claude news in the window. Anthropic news page newest post is 21 Dec 2026.",
+   "items": [
+    {
+     "title": "Grok 5 enters beta at $2 input and $6 output per million tokens",
+     "body": "The announcement page is from SpaceX Super Intelligence and is dated 31 Dec 2026. Grok 5 is in beta. Access needs an application through grok.com. Prices are $2 per million input tokens, $6 per million output tokens and $0.20 per million cached tokens, with 50% off during the beta. A 1M-token context comes after the beta at 3 times the standard price. The company reports 67.5% on CodeBench 4.1 against 63.9% for Opus 5.6. These numbers are not independently verified.",
+     "why": "A new frontier model API with public prices gives AI engineers a new option to test against Claude Opus 5.6.",
+     "topics": [
+      "New models",
+      "AI tools"
+     ],
+     "source": "SpaceX Super Intelligence · Hacker News 539 points",
+     "url": "https://spacexsi.com/news/grok-5",
+     "date": "2026-12-31"
+    },
+    {
+     "title": "Report claims Claude Desktop sends chat titles to fraud vendor Sift",
+     "body": "A public GitHub repository says a Claude Desktop page-view beacon on macOS carried a chat title, the chat URL, account and session IDs, and about 75 device parameters to Sift Science. The author says message text was not in the beacon and that Anthropic lists Sift as a fraud-detection subprocessor. The repository has cache files and checksums. No Anthropic reply was on the page. These claims are not independently checked. The post led Hacker News on 31 Dec 2026 with 1334 points.",
+     "why": "Teams that approve AI tools for staff need to know what page data a desktop client can send to a third party.",
+     "topics": [
+      "Claude",
+      "Security"
+     ],
+     "source": "GitHub · DavidBellamy · Hacker News 1334 points",
+     "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+     "date": "2026-12-31"
+    },
+    {
+     "title": "Alibaba Qwen adds three Qwen-Audio-4 models and Qwen Image 3.5",
+     "body": "LLM Gateway lists four Alibaba releases on 30 Dec 2026: Qwen-Audio-4-TTS, Qwen-Audio-4-ASR, Qwen-Audio-4-Live and Qwen Image 3.5. The page gives no context size, price or availability. Check each model page before use.",
+     "why": "Speech and image models from a major open-model lab can reduce cost in voice and media pipelines.",
+     "topics": [
+      "New models",
+      "Open models"
+     ],
+     "source": "LLM Gateway model timeline",
+     "url": "https://llmgateway.io/timeline",
+     "date": "2026-12-30"
+    }
+   ]
+  },
+  "chips": {
+   "routine": "chips",
+   "status": "done",
+   "headline": "River-1-Base shows a 2.66T mixture-of-experts design trained on 2,304 NVIDIA GB300 GPUs.",
+   "filed": "2027-01-01T02:17:30Z",
+   "note": "Hardware news was thin. I could not reach NVIDIA, AMD or Tom's Hardware pages. Two items come from a secondary newsletter.",
+   "items": [
+    {
+     "title": "River-1-Base: 2.66T mixture-of-experts model trained on 2,304 GB300 GPUs",
+     "body": "River AI reports 52.8B active parameters per token, latent MoE layers, and about 235B parameters of conditional memory called Engram. It reports 57.3% model FLOPs utilization and 97.7% median 24-hour goodput on 2,304 NVIDIA GB300 GPUs. The page estimates 1.38M GPU-hours for 15.42T tokens. All numbers are self-reported.",
+     "why": "It gives public numbers for GB300 training efficiency and a sparse design with 50.4 times sparsity.",
+     "topics": [
+      "Architecture",
+      "NVIDIA",
+      "AI research"
+     ],
+     "source": "River AI",
+     "url": "https://river.ai/river-1-base",
+     "date": "2026-12-31",
+     "also": [
+      {
+       "section": "AI",
+       "source": "River AI · Hacker News 448 points",
+       "url": "https://river.ai/river-1-base"
+      },
+      {
+       "section": "Pulse",
+       "source": "Hacker News · 448 points · 102 comments",
+       "url": "https://river.ai/river-1-base"
+      }
+     ]
+    },
+    {
+     "title": "R-DiT adds recursion depth as a new scaling axis for diffusion models",
+     "body": "KAIST AI authors reuse shared Transformer blocks to refine hidden states inside each denoising step. On ImageNet 256x256, FID falls from 2.25 with one block to 1.65 with three. In text-to-image tests, GenEval rises from 13.46 to 81.12 when recursion scales in one multimodal block. The authors report gains across image, language and molecular diffusion.",
+     "why": "The method raises image quality without many more unique parameters, which lowers memory needs for inference.",
+     "topics": [
+      "Architecture",
+      "AI research"
+     ],
+     "source": "Hugging Face Papers · KAIST AI · arXiv 2612.48479",
+     "url": "https://huggingface.co/papers/2612.48479",
+     "date": "2026-12-31"
+    },
+    {
+     "title": "Paper finds weight reuse alone does not shorten reasoning in looped LLMs",
+     "body": "The authors compare weight-tied looped models with untied models on six open-weight models, with equal compute per token. Weight reuse gave no accuracy gain and no chain-of-thought reduction. Untied models were more accurate in all pairs. The authors say the gains come from added compute, and the real benefit of looping is memory efficiency.",
+     "why": "The result tells teams that looped models save memory but do not reason better from weight sharing alone.",
+     "topics": [
+      "Architecture",
+      "AI research"
+     ],
+     "source": "Hugging Face Papers · arXiv 2612.45939",
+     "url": "https://huggingface.co/papers/2612.45939",
+     "date": "2026-12-31"
+    },
+    {
+     "title": "New US law raises penalties for AI chip export violations from 1 January",
+     "body": "CBS News, as summarized by a newsletter, reports that penalties rise to $1.2M per violation from about $374,000. The statute of limitations doubles from 5 to 10 years. Buyers must verify diversion within one year. The law takes effect on 1 Jan 2027.",
+     "why": "Teams that buy or resell GPU capacity face stricter diversion checks and higher fines.",
+     "topics": [
+      "Chips",
+      "Data centers"
+     ],
+     "source": "CBS News via Rio Rundown newsletter",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcW9DUjNqSG0zRWVkV1YwVlV5UTJ2bm8xS0lsOVgtNkR5ZUp4ZmxWbTAxX05MV21RNVpCeEJOQk1xU1ZWTFBlaHpfMWY0QVR6WkZIUkFNV0JHc1BUWldJWkF5LXEwZzgzOTJHTXlhX1EwZl9wQ0J2T1R1RE9IeVFyMFFBaVY?oc=5",
+     "date": "2026-12-31"
+    }
+   ]
+  },
+  "ecosystem": {
+   "routine": "ecosystem",
+   "status": "done",
+   "headline": "A Reddit post shares a git hook that strips Claude co-author lines from commits.",
+   "filed": "2027-01-01T02:17:30Z",
+   "note": "X search 3 failed (HTTP 402), so items come from Reddit and GitHub. Some new GitHub star counts may be inflated.",
+   "items": [
+    {
+     "title": "Git hook strips Claude co-author lines that Opus 5.6 adds to commits",
+     "body": "A Reddit user shares a shell script that deletes Co-Authored-By lines with noreply@anthropic.com and Generated with Claude Code lines. For git 2.54 or newer, set hook.strip-ai.event to prepare-commit-msg and hook.strip-ai.command to the script path in global git config. For older git, the post uses a global core.hooksPath that passes calls to each repo hook. Repos that set their own core.hooksPath, such as newer Husky, ignore the global one.",
+     "why": "Teams that keep AI attribution out of git history can enforce it with a global hook.",
+     "topics": [
+      "Hooks",
+      "Claude Code"
+     ],
+     "source": "Reddit r/ClaudeAI · 95 upvotes",
+     "url": "https://www.reddit.com/r/ClaudeAI/comments/1yy2s58/i_turned_off_claudes_commit_attribution_it_signed/",
+     "date": "2026-12-31",
+     "also": [
+      {
+       "section": "AI",
+       "source": "Reddit r/ClaudeAI · 95 upvotes",
+       "url": "https://www.reddit.com/r/ClaudeAI/comments/1yy2s58/i_turned_off_claudes_commit_attribution_it_signed/"
+      }
+     ]
+    },
+    {
+     "title": "Smitline: open-source MCP tool lets Claude make phone calls and join meetings",
+     "body": "The authors say Claude called customer service, waited on hold and explained a problem. The tool called the user when a human agent was ready. One 27-minute call cost $0.73. It runs in Docker and needs a GPT key for voice and a SignalWire or Twilio phone line. A hosted version exists at smitline.com.",
+     "why": "It shows an MCP server that lets an agent handle a phone task and hand the call to a human.",
+     "topics": [
+      "MCP",
+      "Agent SDK"
+     ],
+     "source": "Reddit r/ClaudeAI · 49 upvotes · GitHub kaelorlabs",
+     "url": "https://github.com/kaelorlabs/smitline",
+     "date": "2026-12-31"
+    },
+    {
+     "title": "krita-relay: Krita plugin and CLI let AI agents read the canvas and edit layers",
+     "body": "The repository was created on 22 Dec 2026 and showed 58 stars. It provides a Krita plugin and a command-line tool. An agent can inspect the canvas and edit layers through them. I did not read the install steps.",
+     "why": "It shows how to give an agent tool access to a desktop creative app.",
+     "topics": [
+      "Agent SDK",
+      "MCP"
+     ],
+     "source": "GitHub · enhengX · 58 stars",
+     "url": "https://github.com/enhengX/krita-relay",
+     "date": "2026-12-22"
+    }
+   ]
+  },
+  "tech-pulse": {
+   "routine": "tech-pulse",
+   "status": "done",
+   "headline": "A researcher open-sourced LastKV, a claimed fix for KV cache limits, and new small-active MoE models appeared.",
+   "filed": "2027-01-01T02:18:32Z",
+   "note": "Hacker News pages were stored copies. Reddit data came through Composio. Several Reddit and HN threads about Claude privacy claims were left out as unverified drama.",
+   "items": [
+    {
+     "title": "LastKV open-sourced: claimed fix for the KV cache problem",
+     "body": "A researcher named Cai Zefan open-sourced LastKV. The post says it solves the KV cache challenge. Independent results were not checked in this run.",
+     "why": "KV cache size limits long-context inference cost, so a working fix would cut serving memory.",
+     "topics": [
+      "Open models",
+      "AI research"
+     ],
+     "source": "r/LocalLLaMA · 1,472 upvotes · 156 comments",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yxzezk/cai_zefan_the_chinese_researcher_who_claimed_to/",
+     "date": "2026-12-31"
+    },
+    {
+     "title": "Agnes-3.1-Pro and Agnes-flash-3.1 MoE models appear",
+     "body": "Agnes-AI listed Agnes-3.1-Pro, a MoE model with 147B total and 8.3B active parameters. It also listed Agnes-flash-3.1 with 42B total and 4.4B active parameters.",
+     "why": "Small active-parameter MoE models can run on modest hardware.",
+     "topics": [
+      "Open models"
+     ],
+     "source": "r/LocalLLaMA · 502 upvotes · 100 comments",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yy0yab/agnesaiagnes31pro_moe_147b_a83b/",
+     "date": "2026-12-31"
+    },
+    {
+     "title": "PSA: hidden Unicode tag-block prompt injections found in offline dumps",
+     "body": "A user reports that a Wikipedia dump contained invisible Unicode tag-block characters. These characters can carry prompt injections that people cannot see. The post advises a scan of offline dumps before use.",
+     "why": "Teams that feed offline text dumps to LLMs can pass hidden instructions to the model.",
+     "topics": [
+      "Security",
+      "AI research"
+     ],
+     "source": "r/LocalLLaMA · 625 upvotes · 78 comments",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yxtyf7/psa_check_your_offline_dumps_for_hidden_unicode/",
+     "date": "2026-12-31"
+    },
+    {
+     "title": "Brendan Gregg: performance engineering moves to prompts and agents",
+     "body": "Gregg describes a third era of performance work after math and tools. His prompt asks for a ranked table of optimizations from a CPU profile, with expected speedups and trade-offs. He says AI analyzers need measured grading, because wrong output can sound correct.",
+     "why": "It gives a practical prompt for ranked CPU-profile optimizations and stresses grading AI analyzers.",
+     "topics": [
+      "DevOps",
+      "AI tools"
+     ],
+     "source": "Hacker News · 294 points · 52 comments",
+     "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+     "date": "2026-12-29"
+    }
+   ]
+  },
+  "producthunt": {
+   "routine": "producthunt",
+   "status": "done",
+   "headline": "0security is an open-source tool with AI agents that find and fix security holes.",
+   "filed": "2027-01-01T02:18:32Z",
+   "note": "The Product Hunt page was a stored copy from 31 December. The leaderboard page was not fetched.",
+   "items": [
+    {
+     "title": "0security: open-source AI agents that find and fix security holes",
+     "body": "0security uses AI agents to find security holes in code, dependencies and AI agents. It shows evidence for each finding, writes a fix on a branch and runs the tests. With Docker or Podman it can try the exploit in an isolated container. It runs in the terminal, in the browser and on pull requests. The core is free under Apache-2.0, and you bring your own model key or a local model. Company features need a paid plan. Makers: Doruk Tan Ozturk and Fabian Zbinden. Version 0.49 came out on 29 December.",
+     "why": "Engineers can scan code, dependencies and AI agents, and get tested fixes on a branch.",
+     "topics": [
+      "Security",
+      "Agents",
+      "Open source"
+     ],
+     "source": "Product Hunt",
+     "url": "https://www.producthunt.com/products/0security",
+     "date": "2026-12-31"
+    }
+   ]
+  }
+ },
+ "briefing": "Good morning. This is The Nexos Daily for Friday, the first of January, twenty twenty-seven. Happy new year.\n\nThe lead story. Grok 5 is in beta. Access needs an application through grok dot com. The price is two dollars per million input tokens and six dollars per million output tokens, with half off during the beta. A one-million-token context comes after the beta at three times the standard price. The company reports a higher coding score than Opus five point six. Nobody has checked these numbers independently yet.\n\nSecurity. The security feed did not load today, so there is no new CVE count. One related item: a user found hidden Unicode tag characters in an offline Wikipedia dump. These characters can carry prompt injections that people cannot see. Clean text dumps before you give them to a model.\n\nThe Claude ecosystem. A public GitHub repository claims that Claude Desktop on macOS sends chat titles, account IDs and device data to Sift, a fraud-detection vendor. The author says message text was not in the data. Anthropic had not replied. The post led Hacker News with more than thirteen hundred points, and its evidence repository is the fastest-growing repo on GitHub today. Separately, users report that Claude Code with Opus five point six adds co-author lines to commits even when settings turn them off. A shared git hook removes those lines. Also new: Smitline, an open-source MCP server that lets Claude make phone calls and join meetings.\n\nModels. River AI released River-1-Base, an open-weight mixture-of-experts model with two point six six trillion total parameters and fifty-two point eight billion active per token. River trained it on two thousand three hundred and four NVIDIA GB300 GPUs. Alibaba added three Qwen-Audio-4 models and Qwen Image three point five. Agnes AI listed two small-active mixture-of-experts models.\n\nChips and research. From today, a new US law raises penalties for AI chip export violations to one point two million dollars per violation. The statute of limitations doubles to ten years. A KAIST paper adds recursion depth as a new scaling axis for diffusion models.\n\nAWS. There were no new AWS launches in the last two days.\n\nLayoffs. No new tech layoffs were reported.\n\nOn Product Hunt, zero security launched open-source AI agents that find and fix security holes in code and dependencies.\n\nAnd Brendan Gregg writes that performance engineering now moves to prompts and agents, and he stresses that you must grade what the AI tells you.\n\nThat is the briefing. Have a good first day of the year."
+}

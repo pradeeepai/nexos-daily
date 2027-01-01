@@ -1,6 +1,11 @@
 {
  "editions": [
   {
+   "date": "2027-01-01",
+   "stories": 15,
+   "headline": "Grok 5 enters beta at $2 input and $6 output per million tokens"
+  },
+  {
    "date": "2026-12-31",
    "stories": 19,
    "headline": "Coding agents write code policies that match small neural nets"

@@ -1,0 +1,328 @@
+{
+ "date": "2027-01-01",
+ "generated": "2027-01-01T02:52:48Z",
+ "headline": "DavidBellamy/claude-sift-beacon-evidence is the fastest-growing repo today, with 494 stars a day after creation.",
+ "periods": {
+  "daily": {
+   "topics": [
+    "Agent skills",
+    "Claude tooling",
+    "Agent sandboxes",
+    "MCP servers"
+   ],
+   "repos": [
+    {
+     "repo": "DavidBellamy/claude-sift-beacon-evidence",
+     "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+     "description": "Repo with no description; the name points to evidence on a Claude 'Sift' beacon, and it reached the Hacker News front page.",
+     "kind": "Other",
+     "language": "",
+     "stars": 494,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "yasirnoori/unslop-dashboard",
+     "url": "https://github.com/yasirnoori/unslop-dashboard",
+     "description": "Claude skill that makes vibecoded dashboards look designed.",
+     "kind": "Skill",
+     "language": "CSS",
+     "stars": 334,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "dawsbot/fingerless-claude",
+     "url": "https://github.com/dawsbot/fingerless-claude",
+     "description": "Local HTTPS filter that blocks the device check in Claude.",
+     "kind": "Dev tool",
+     "language": "Python",
+     "stars": 56,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "chenhonggang-dev/astra-playbook",
+     "url": "https://github.com/chenhonggang-dev/astra-playbook",
+     "description": "Manual skill for tracing values across files.",
+     "kind": "Skill",
+     "language": "",
+     "stars": 28,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "eamodio/code-review-skill",
+     "url": "https://github.com/eamodio/code-review-skill",
+     "description": "Multi-angle code review skill modeled on the Claude Code /code-review command.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 17,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "YukiagoTpf/design-principles",
+     "url": "https://github.com/YukiagoTpf/design-principles",
+     "description": "Visual design skill covering layout, fonts, color and charts.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 14,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "ZephrFish/StairGate",
+     "url": "https://github.com/ZephrFish/StairGate",
+     "description": "Runs coding agents without giving them access to your machine.",
+     "kind": "Coding agent",
+     "language": "Go",
+     "stars": 7,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "noahelhadedy/pilot-browser",
+     "url": "https://github.com/noahelhadedy/pilot-browser",
+     "description": "Lets Claude Code use your real Chrome profile.",
+     "kind": "Dev tool",
+     "language": "JavaScript",
+     "stars": 6,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "yyqq751429-source/win-git-bash-mcp",
+     "url": "https://github.com/yyqq751429-source/win-git-bash-mcp",
+     "description": "Zero-dependency MCP server for Git Bash on Windows.",
+     "kind": "MCP server",
+     "language": "JavaScript",
+     "stars": 5,
+     "gained": null,
+     "source": "GitHub search"
+    }
+   ]
+  },
+  "weekly": {
+   "topics": [
+    "Agent skills",
+    "Agent browsers",
+    "Computer-use agents",
+    "MCP servers",
+    "Claude tooling"
+   ],
+   "repos": [
+    {
+     "repo": "context-dot-dev/blood-browser",
+     "url": "https://github.com/context-dot-dev/blood-browser",
+     "description": "Headless browser with Playwright, Puppeteer, Selenium and MCP support.",
+     "kind": "Dev tool",
+     "language": "JavaScript",
+     "stars": 5918,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "DeadInternetStudios/wet-pixels",
+     "url": "https://github.com/DeadInternetStudios/wet-pixels",
+     "description": "Pixel art toolkit and agent skill with dynamic lighting and weather for game engines.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 3953,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "andrew-babo/gflow4ai",
+     "url": "https://github.com/andrew-babo/gflow4ai",
+     "description": "Windows studio that lets AI agents make images and videos through Google Flow accounts.",
+     "kind": "Other",
+     "language": "TypeScript",
+     "stars": 2159,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "AliSharjeell/BUADive",
+     "url": "https://github.com/AliSharjeell/BUADive",
+     "description": "Computer-use agent with voice control.",
+     "kind": "Other",
+     "language": "Rust",
+     "stars": 1453,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "colombo-77/Trapman",
+     "url": "https://github.com/colombo-77/Trapman",
+     "description": "Honeypot maze built to trap AI attack agents.",
+     "kind": "Other",
+     "language": "JavaScript",
+     "stars": 1377,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "farrashaykar/not-just-x",
+     "url": "https://github.com/farrashaykar/not-just-x",
+     "description": "Skill that detects and rewrites machine-sounding writing in several languages.",
+     "kind": "Skill",
+     "language": "JavaScript",
+     "stars": 1169,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "samyin999/busy-clawd",
+     "url": "https://github.com/samyin999/busy-clawd",
+     "description": "Small Clawd character on the Claude Code message box that acts out what Claude does.",
+     "kind": "Plugin",
+     "language": "TypeScript",
+     "stars": 722,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "Motionsites-AI/cinematic-scroll",
+     "url": "https://github.com/Motionsites-AI/cinematic-scroll",
+     "description": "Skill for Claude Code, Codex and Cursor that builds scroll-animated websites.",
+     "kind": "Skill",
+     "language": "JavaScript",
+     "stars": 678,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "lusor-ai/phone-cli",
+     "url": "https://github.com/lusor-ai/phone-cli",
+     "description": "CLI and MCP server that controls iPhones and Android phones.",
+     "kind": "MCP server",
+     "language": "Rust",
+     "stars": 531,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "DavidBellamy/claude-sift-beacon-evidence",
+     "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+     "description": "Repo with no description; the name points to evidence on a Claude 'Sift' beacon.",
+     "kind": "Other",
+     "language": "",
+     "stars": 494,
+     "gained": null,
+     "source": "GitHub search"
+    }
+   ]
+  },
+  "monthly": {
+   "topics": [
+    "Computer-use agents",
+    "Agent frameworks",
+    "Agent skills",
+    "3D and reverse-engineering engines for agents"
+   ],
+   "repos": [
+    {
+     "repo": "walidboulanouar/freefall",
+     "url": "https://github.com/walidboulanouar/freefall",
+     "description": "Voice and screen agent for macOS that works with any model.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 48312,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "wrong-nebula/sculta",
+     "url": "https://github.com/wrong-nebula/sculta",
+     "description": "Pure-Rust 3D modeling engine for AI agents.",
+     "kind": "Dev tool",
+     "language": "Rust",
+     "stars": 43128,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "yetone/alma",
+     "url": "https://github.com/yetone/alma",
+     "description": "AI agent harness and GUI client for herdr across several platforms.",
+     "kind": "Agent framework",
+     "language": "Go",
+     "stars": 8482,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "future-agi/omega",
+     "url": "https://github.com/future-agi/omega",
+     "description": "Open-source framework for long-running, self-improving autonomous agents.",
+     "kind": "Agent framework",
+     "language": "TypeScript",
+     "stars": 8443,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "lymvista/DeskDive",
+     "url": "https://github.com/lymvista/DeskDive",
+     "description": "Native Rust computer-use agent for Linux, macOS and Windows.",
+     "kind": "Other",
+     "language": "Rust",
+     "stars": 7471,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "sai2fast/zword",
+     "url": "https://github.com/sai2fast/zword",
+     "description": "Reverse-engineering engine for AI agents that decompiles binaries.",
+     "kind": "Dev tool",
+     "language": "Rust",
+     "stars": 7470,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "Bndrwe/bob",
+     "url": "https://github.com/Bndrwe/bob",
+     "description": "3D modeling, lighting and rendering engine for AI agents.",
+     "kind": "Dev tool",
+     "language": "Python",
+     "stars": 5433,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "xikhar/pixelcore",
+     "url": "https://github.com/xikhar/pixelcore",
+     "description": "Agent skill for making pixel art games and animations.",
+     "kind": "Skill",
+     "language": "JavaScript",
+     "stars": 4054,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "DeadInternetStudios/wet-pixels",
+     "url": "https://github.com/DeadInternetStudios/wet-pixels",
+     "description": "Pixel art toolkit and agent skill with dynamic lighting and weather in Godot.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 3953,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "PycKamil/skyfall",
+     "url": "https://github.com/PycKamil/skyfall",
+     "description": "Local-first macOS computer-use agent powered by Gemma and Apple Core AI.",
+     "kind": "Other",
+     "language": "Swift",
+     "stars": 3443,
+     "gained": null,
+     "source": "GitHub search"
+    }
+   ]
+  }
+ }
+}
