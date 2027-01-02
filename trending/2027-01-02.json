@@ -1,0 +1,320 @@
+{
+ "date": "2027-01-02",
+ "generated": "2027-01-02T02:52:39Z",
+ "headline": "voicedive, a 2 MB Swift voice-control tool for macOS, reached 465 stars about one day after creation.",
+ "periods": {
+  "daily": {
+   "topics": [
+    "Agent skills",
+    "Voice and desktop agents",
+    "Agent sandboxes",
+    "Security agents",
+    "Dev CLIs"
+   ],
+   "repos": [
+    {
+     "repo": "KinGao294/voicedive",
+     "url": "https://github.com/KinGao294/voicedive",
+     "description": "Voice control for macOS in about 2 MB of Swift, an open-source take on SkyDive.",
+     "kind": "Other",
+     "language": "Swift",
+     "stars": 465,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "yasirnoori/unslop-dashboard",
+     "url": "https://github.com/yasirnoori/unslop-dashboard",
+     "description": "Claude skill that restyles a vibe-coded dashboard to look designed.",
+     "kind": "Skill",
+     "language": "CSS",
+     "stars": 334,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "wenfengwang/paddock",
+     "url": "https://github.com/wenfengwang/paddock",
+     "description": "Platform for always-on, self-improving AI agents.",
+     "kind": "Agent framework",
+     "language": "Go",
+     "stars": 174,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "dhh/hctl",
+     "url": "https://github.com/dhh/hctl",
+     "description": "Single-binary CLI and hub for smart-home control.",
+     "kind": "Dev tool",
+     "language": "Go",
+     "stars": 88,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "mikedesu/berserker",
+     "url": "https://github.com/mikedesu/berserker",
+     "description": "Harness for autonomous security-testing agents.",
+     "kind": "Coding agent",
+     "language": "Rust",
+     "stars": 82,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "transpire-dev/pocket-signer",
+     "url": "https://github.com/transpire-dev/pocket-signer",
+     "description": "SSH agent and certificate signer backed by an iPhone, with post-quantum keys.",
+     "kind": "Dev tool",
+     "language": "Go",
+     "stars": 75,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "0x90sh/pretend",
+     "url": "https://github.com/0x90sh/pretend",
+     "description": "Emulator for reverse engineering, built for use by agents.",
+     "kind": "Dev tool",
+     "language": "Rust",
+     "stars": 59,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "ogentoai/bloodhut",
+     "url": "https://github.com/ogentoai/bloodhut",
+     "description": "Agent sandboxes that start as a simulated shell.",
+     "kind": "AI infra",
+     "language": "Python",
+     "stars": 56,
+     "gained": null,
+     "source": "GitHub search"
+    }
+   ]
+  },
+  "weekly": {
+   "topics": [
+    "Agent skills",
+    "Computer-use agents",
+    "MCP servers",
+    "Agent security",
+    "Self-hosted dev tools"
+   ],
+   "repos": [
+    {
+     "repo": "DeadInternetStudios/wet-pixels",
+     "url": "https://github.com/DeadInternetStudios/wet-pixels",
+     "description": "Pixel-art toolkit with lighting and weather for Godot, plus an agent skill.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 5334,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "colombo-77/Trapman",
+     "url": "https://github.com/colombo-77/Trapman",
+     "description": "Honeypot maze that traps AI attack agents.",
+     "kind": "Other",
+     "language": "JavaScript",
+     "stars": 2493,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "andrew-babo/gflow4ai",
+     "url": "https://github.com/andrew-babo/gflow4ai",
+     "description": "Windows studio that lets AI agents make images and video through Google Flow accounts.",
+     "kind": "Other",
+     "language": "TypeScript",
+     "stars": 2177,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "farrashaykar/not-just-x",
+     "url": "https://github.com/farrashaykar/not-just-x",
+     "description": "Agent skill that removes AI-sounding phrasing from text in several languages.",
+     "kind": "Skill",
+     "language": "JavaScript",
+     "stars": 1205,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "every-app/openhawk",
+     "url": "https://github.com/every-app/openhawk",
+     "description": "Self-hostable alternative to PostHog.",
+     "kind": "Dev tool",
+     "language": "TypeScript",
+     "stars": 721,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "abedelez/assemblium",
+     "url": "https://github.com/abedelez/assemblium",
+     "description": "Web and AI-agent browser engine written in x86-64 assembly.",
+     "kind": "Dev tool",
+     "language": "Assembly",
+     "stars": 597,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "lusor-ai/blood-phone",
+     "url": "https://github.com/lusor-ai/blood-phone",
+     "description": "CLI and MCP server for control of a mobile phone.",
+     "kind": "MCP server",
+     "language": "Shell",
+     "stars": 557,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "KinGao294/voicedive",
+     "url": "https://github.com/KinGao294/voicedive",
+     "description": "Voice control for macOS in about 2 MB of Swift.",
+     "kind": "Other",
+     "language": "Swift",
+     "stars": 465,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "sunmodza/picgrep",
+     "url": "https://github.com/sunmodza/picgrep",
+     "description": "Grep-style search for local images using object, layout, OCR and CLIP matching.",
+     "kind": "Dev tool",
+     "language": "Rust",
+     "stars": 430,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "rileycx/better-microcopy",
+     "url": "https://github.com/rileycx/better-microcopy",
+     "description": "Skill that helps coding agents write clear button labels, dialogs and error messages.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 380,
+     "gained": null,
+     "source": "GitHub search"
+    }
+   ]
+  },
+  "monthly": {
+   "topics": [
+    "Computer-use agents",
+    "Agent harnesses",
+    "Agent skills",
+    "Agents for 3D and media",
+    "Agent memory"
+   ],
+   "repos": [
+    {
+     "repo": "walidboulanouar/freefall",
+     "url": "https://github.com/walidboulanouar/freefall",
+     "description": "Voice and screen agent for macOS.",
+     "kind": "Other",
+     "language": "Python",
+     "stars": 48790,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "wrong-nebula/sculta",
+     "url": "https://github.com/wrong-nebula/sculta",
+     "description": "Pure-Rust 3D modeling engine for AI agents.",
+     "kind": "AI infra",
+     "language": "Rust",
+     "stars": 43706,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "future-agi/omega",
+     "url": "https://github.com/future-agi/omega",
+     "description": "Framework for long-running autonomous agents.",
+     "kind": "Agent framework",
+     "language": "TypeScript",
+     "stars": 8628,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "yetone/alma",
+     "url": "https://github.com/yetone/alma",
+     "description": "AI agent harness with a GUI client.",
+     "kind": "Agent framework",
+     "language": "Go",
+     "stars": 8606,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "lymvista/DeskDive",
+     "url": "https://github.com/lymvista/DeskDive",
+     "description": "Native Rust desktop agent with voice and vision for Linux, macOS and Windows.",
+     "kind": "Other",
+     "language": "Rust",
+     "stars": 7611,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "sai2fast/zword",
+     "url": "https://github.com/sai2fast/zword",
+     "description": "Reverse-engineering engine for agents.",
+     "kind": "Dev tool",
+     "language": "Rust",
+     "stars": 7550,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "Bndrwe/bob",
+     "url": "https://github.com/Bndrwe/bob",
+     "description": "3D modeling, lighting and rendering engine for AI agents.",
+     "kind": "AI infra",
+     "language": "Python",
+     "stars": 5714,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "DeadInternetStudios/wet-pixels",
+     "url": "https://github.com/DeadInternetStudios/wet-pixels",
+     "description": "Pixel-art toolkit for Godot with an agent skill.",
+     "kind": "Skill",
+     "language": "Python",
+     "stars": 5334,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "xikhar/pixelcore",
+     "url": "https://github.com/xikhar/pixelcore",
+     "description": "Agent skill for pixel-art games.",
+     "kind": "Skill",
+     "language": "JavaScript",
+     "stars": 4122,
+     "gained": null,
+     "source": "GitHub search"
+    },
+    {
+     "repo": "PycKamil/skyfall",
+     "url": "https://github.com/PycKamil/skyfall",
+     "description": "Local computer-use agent for macOS.",
+     "kind": "Other",
+     "language": "Swift",
+     "stars": 3475,
+     "gained": null,
+     "source": "GitHub search"
+    }
+   ]
+  }
+ }
+}

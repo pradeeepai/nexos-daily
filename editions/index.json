@@ -1,6 +1,11 @@
 {
  "editions": [
   {
+   "date": "2027-01-02",
+   "stories": 24,
+   "headline": "Anthropic admits it sent Claude chat titles to fraud vendor Sift"
+  },
+  {
    "date": "2027-01-01",
    "stories": 15,
    "headline": "Grok 5 enters beta at $2 input and $6 output per million tokens"
